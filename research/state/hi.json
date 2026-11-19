@@ -1,0 +1,109 @@
+{
+ "state": "HI",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Josh Green, M.D.",
+    "title": "Governor of Hawaii",
+    "photo": "hi-state-josh-green-m-d",
+    "url": "https://governor.hawaii.gov/",
+    "role": "Appoints the Public Utilities Commission, Land Use Commission, DBEDT director and Attorne…"
+   },
+   {
+    "name": "Sylvia Luke",
+    "title": "Lieutenant Governor of Hawaii",
+    "photo": "hi-state-sylvia-luke",
+    "url": "https://ltgov.hawaii.gov/lg-luke/",
+    "role": "First in line to succeed the Governor; oversees business registration and other state fun…",
+    "until": "2026-12-07"
+   },
+   {
+    "name": "Jon S. Itomura",
+    "title": "Chair, Hawaii Public Utilities Commission",
+    "photo": "hi-state-jon-s-itomura",
+    "url": "https://puc.hawaii.gov/about/commissioners/",
+    "role": "Chairs the three-member PUC, which regulates Hawaiian Electric and other utilities, appro…",
+    "email": "puc@hawaii.gov"
+   },
+   {
+    "name": "Naomi U. Kuwaye",
+    "title": "Commissioner, Hawaii Public Utilities Commission",
+    "photo": "hi-state-naomi-u-kuwaye",
+    "url": "https://puc.hawaii.gov/about/commissioners/",
+    "role": "One of three PUC commissioners deciding utility rate, tariff and project cases.",
+    "email": "puc@hawaii.gov"
+   },
+   {
+    "name": "Colin A. Yost",
+    "title": "Commissioner, Hawaii Public Utilities Commission",
+    "photo": "hi-state-colin-a-yost",
+    "url": "https://puc.hawaii.gov/about/commissioners/",
+    "role": "One of three PUC commissioners deciding utility rate, tariff and project cases.",
+    "email": "puc@hawaii.gov"
+   },
+   {
+    "name": "Kenneth S. Fink",
+    "title": "Director of Health, Hawaii Department of Health",
+    "url": "https://health.hawaii.gov/about/office-of-the-director/",
+    "role": "Leads the Department of Health, whose environmental health programs issue the air and wastewater permits a data center and its backup generators need."
+   },
+   {
+    "name": "James Kunane Tokioka",
+    "title": "Director, Department of Business, Economic Development and Tourism (DBEDT)",
+    "photo": "hi-state-james-kunane-tokioka",
+    "url": "https://dbedt.hawaii.gov/overview/director",
+    "role": "Leads DBEDT, which includes the Hawaii State Energy Office, the Land Use Commission (atta…"
+   },
+   {
+    "name": "Brian Lee",
+    "title": "Chair, State Land Use Commission",
+    "url": "https://luc.hawaii.gov/about/members/",
+    "role": "Chairs the nine-member LUC, which decides district boundary amendments (reclassifying lan…",
+    "email": "dbedt.luc.web@hawaii.gov"
+   },
+   {
+    "name": "Anne E. Lopez",
+    "title": "Attorney General, State of Hawaii",
+    "photo": "hi-state-anne-e-lopez",
+    "url": "https://ag.hawaii.gov/",
+    "role": "Chief legal officer; advises state agencies and the Governor, represents the state in cou…",
+    "email": "hawaiiag@hawaii.gov"
+   },
+   {
+    "name": "Ronald D. Kouchi",
+    "title": "President of the Hawaii State Senate",
+    "party": "D",
+    "photo": "hi-state-ronald-d-kouchi",
+    "url": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=192&year=2026",
+    "role": "Presides over the 25-member Senate, which confirms Governor appointments to the PUC, Land…",
+    "email": "senkouchi@capitol.hawaii.gov"
+   },
+   {
+    "name": "Nadine K. Nakamura",
+    "title": "Speaker of the Hawaii House of Representatives",
+    "party": "D",
+    "photo": "hi-state-nadine-k-nakamura",
+    "url": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=100&year=2026",
+    "role": "Presides over the 51-member House, assigns committees and controls the floor, shaping ene…",
+    "email": "repnakamura@capitol.hawaii.gov"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Read today on hawaii.gov pages and unchanged: Governor Josh Green, Lieutenant Governor Sylvia Luke, Attorney General Anne Lopez, the three Public Utilities Commission members, DBEDT Director James Kunane Tokioka and Land Use Commission Chair Brian Lee; Director of Health Kenneth S. Fink (the department that issues environmental permits) was added. Not re-verified, kept as bundled: Senate President Ronald D. Kouchi and House Speaker Nadine K. Nakamura (capitol.hawaii.gov blocks automated reading); neither appears as a contest in the general election summary. Election of Nov 3, 2026: the Office of Elections' statewide summary is marked FINAL (printed Nov 10, 2026) but, unlike the primary reports, is not yet labelled certified, so no winner has been added. It shows Josh Green re-elected Governor with 279,445 votes (71.2%), with Derek S.K. Kawakami as his running mate for Lieutenant Governor, against Gary Cordery and Daniel Anthony (105,258). Sylvia Luke was not on the ballot, so she carries an end date: Hawaii Constitution, Article V, sections 1 and 2, starts the governor's and lieutenant governor's term at noon on the first Monday in December (Dec 7, 2026). Add Derek S.K. Kawakami as Lieutenant Governor from 2026-12-07 once the Office of Elections posts certified results. Green, as a re-elected incumbent, needs no dates."
+ },
+ "registry": {
+  "election": "Hawaii voted for governor and county councils on Nov 3, 2026; the governor's new term begins Dec 7, 2026."
+ },
+ "sources": [
+  "https://governor.hawaii.gov/",
+  "https://ltgov.hawaii.gov/lg-luke/",
+  "https://ag.hawaii.gov/",
+  "https://puc.hawaii.gov/about/commissioners/",
+  "https://health.hawaii.gov/about/office-of-the-director/",
+  "https://dbedt.hawaii.gov/overview/director",
+  "https://luc.hawaii.gov/about/members/",
+  "https://elections.hawaii.gov/election-results/",
+  "https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf",
+  "https://lrb.hawaii.gov/constitution/"
+ ]
+}

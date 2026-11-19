@@ -1,0 +1,100 @@
+{
+  "state": "NY",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Kathy Hochul",
+        "title": "Governor",
+        "party": "D",
+        "photo": "ny-state-kathy-hochul",
+        "url": "https://www.governor.ny.gov/about-governor-hochul",
+        "role": "Signs state laws and budgets; appoints PSC, DEC and ESD leaders"
+      },
+      {
+        "name": "Antonio Delgado",
+        "title": "Lieutenant Governor",
+        "url": "https://www.governor.ny.gov/lt-governor-antonio-delgado",
+        "role": "Second-in-command; presides over state Senate and serves on state boards",
+        "until": "2027-01-01"
+      },
+      {
+        "name": "Rory M. Christian",
+        "title": "Chair and CEO",
+        "photo": "ny-state-rory-m-christian",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Leads regulator of utility rates, power plants and large-load connections"
+      },
+      {
+        "name": "James S. Alesi",
+        "title": "Commissioner, New York State Public Service Commission",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Votes on utility rates, power plant and transmission approvals and large-load (data center) connection rules"
+      },
+      {
+        "name": "David J. Valesky",
+        "title": "Commissioner, New York State Public Service Commission",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Votes on utility rates, power plant and transmission approvals and large-load (data center) connection rules"
+      },
+      {
+        "name": "John B. Maggiore",
+        "title": "Commissioner, New York State Public Service Commission",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Votes on utility rates, power plant and transmission approvals and large-load (data center) connection rules"
+      },
+      {
+        "name": "Uchenna S. Bright",
+        "title": "Commissioner, New York State Public Service Commission",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Votes on utility rates, power plant and transmission approvals and large-load (data center) connection rules"
+      },
+      {
+        "name": "Denise M. Sheehan",
+        "title": "Commissioner, New York State Public Service Commission",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Votes on utility rates, power plant and transmission approvals and large-load (data center) connection rules"
+      },
+      {
+        "name": "Radina R. Valova",
+        "title": "Commissioner, New York State Public Service Commission",
+        "url": "https://dps.ny.gov/dps-commissioners",
+        "role": "Votes on utility rates, power plant and transmission approvals and large-load (data center) connection rules"
+      },
+      {
+        "name": "Amanda Lefton",
+        "title": "Commissioner",
+        "photo": "ny-state-amanda-lefton",
+        "url": "https://dec.ny.gov/about/commissioner-and-executive-team",
+        "role": "Oversees air, water and permits for data centers and power plants"
+      },
+      {
+        "name": "Hope Knight",
+        "title": "President, CEO and Commissioner",
+        "photo": "ny-state-hope-knight",
+        "url": "https://esd.ny.gov/about-us/leadership",
+        "role": "Leads state incentives and site deals that attract data center projects"
+      }
+    ],
+    "note": "NEEDS FOLLOW-UP after certification. Checked 19 Nov 2026. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. The State Board of Elections site (elections.ny.gov) refused automated access, so statewide results and their certification status could not be read and no winner is recorded; Gov. Kathy Hochul (a candidate) carries no dates. The New York City Board of Elections' unofficial election night results list two tickets for Governor/Lieutenant Governor: Kathy C. Hochul with Adrienne E. Adams, and Bruce A. Blakeman with Todd Hood. Lt. Gov. Antonio Delgado is on neither ticket, so the office changes hands on 1 January 2027: Public Officers Law section 4 starts an elective officer's term on the first day of January after the election, and Constitution Article XIII, section 4 begins the political year on 1 January. Add the new lieutenant governor (and a new governor, if the seat changes) with \"from\": \"2027-01-01\" once the State Board certifies. All seven Public Service Commission members are listed as shown on the Department of Public Service page; that page gives the terms of Chair Christian and Commissioners Alesi, Valesky and Maggiore as running through February 2027. PSC, DEC and ESD heads are appointed by the governor.",
+    "contact": {
+      "form": "https://www.governor.ny.gov/content/governor-contact-form",
+      "phone": "(518) 474-8390",
+      "label": "the office"
+    },
+    "contactNote": "No individual emails published. Governor: use the web form (no email). PSC/DPS: web.questions@dps.ny.gov appeared on a DPS brochure page; other DPS/ESD emails were obfuscated in search results. DPS phones: Helpline 1-800-342-3377 (utility …"
+  },
+  "sources": [
+    "https://www.governor.ny.gov/about-governor-hochul",
+    "https://www.governor.ny.gov/lt-governor-antonio-delgado",
+    "https://dps.ny.gov/dps-commissioners",
+    "https://dec.ny.gov/about/commissioner-and-executive-team",
+    "https://esd.ny.gov/about-us/leadership",
+    "https://enr.boenyc.gov/",
+    "https://enr.boenyc.gov/OF4CY0PY3.html",
+    "https://www.nysenate.gov/legislation/laws/PBO/4",
+    "https://www.nysenate.gov/legislation/laws/CNS/A13S4",
+    "https://www.nysenate.gov/legislation/laws/CNS/A4S1",
+    "https://elections.ny.gov/"
+  ]
+}

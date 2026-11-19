@@ -1,0 +1,88 @@
+{
+ "state": "DE",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Matt Meyer",
+    "title": "Governor of Delaware",
+    "photo": "de-state-matt-meyer",
+    "url": "https://governor.delaware.gov/",
+    "role": "Appoints the Public Service Commission, the DNREC Secretary and the Secretary of State (w…"
+   },
+   {
+    "name": "Kyle Evans Gay",
+    "title": "Lieutenant Governor of Delaware",
+    "photo": "de-state-kyle-evans-gay",
+    "url": "https://ltgov.delaware.gov/",
+    "role": "Presides over the State Senate and is next in line to the Governor; no direct permitting …"
+   },
+   {
+    "name": "Harold Gray",
+    "title": "Chair, Delaware Public Service Commission",
+    "url": "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/",
+    "role": "Leads the five-member PSC, which sets electric rates and approves utility tariffs, interc…"
+   },
+   {
+    "name": "Regina A. Iorii",
+    "title": "Commissioner, Delaware Public Service Commission",
+    "url": "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/",
+    "role": "One of five PSC commissioners who vote on electric rates, utility tariffs and large-load rules that affect data centers."
+   },
+   {
+    "name": "Michael T. Richard",
+    "title": "Commissioner, Delaware Public Service Commission",
+    "url": "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/",
+    "role": "One of five PSC commissioners who vote on electric rates, utility tariffs and large-load rules that affect data centers."
+   },
+   {
+    "name": "Robert C. Wheatley",
+    "title": "Commissioner, Delaware Public Service Commission",
+    "url": "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/",
+    "role": "One of five PSC commissioners who vote on electric rates, utility tariffs and large-load rules that affect data centers."
+   },
+   {
+    "name": "Anthony J. DePrima",
+    "title": "Commissioner, Delaware Public Service Commission",
+    "url": "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/",
+    "role": "One of five PSC commissioners who vote on electric rates, utility tariffs and large-load rules that affect data centers."
+   },
+   {
+    "name": "Greg Patterson",
+    "title": "Secretary, Department of Natural Resources and Environmental Control (DNREC)",
+    "photo": "de-state-greg-patterson",
+    "url": "https://dnrec.delaware.gov/greg-patterson/",
+    "role": "Heads DNREC, which issues the air permits (including backup generators), water, wetlands …"
+   },
+   {
+    "name": "CJ Bell",
+    "title": "Director, Delaware Division of Small Business",
+    "url": "https://business.delaware.gov/contact/",
+    "email": "business@delaware.gov",
+    "role": "Leads the Division of Small Business in the Department of State, the state agency that supports businesses starting and growing in Delaware."
+   },
+   {
+    "name": "David Edgell",
+    "title": "State Planning Director (State Planning Coordinator), Office of State Planning Coordinati…",
+    "url": "https://stateplanning.delaware.gov/",
+    "role": "Directs OSPC, which coordinates state land-use policy and runs the Preliminary Land Use S…",
+    "until": "2027-01-01"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Everyone listed was read on a delaware.gov page today. The Public Service Commission page lists five members: Chair Harold Gray plus Regina A. Iorii, Michael T. Richard, Robert C. Wheatley and Dr. Anthony J. DePrima, who were added. CJ Bell, Director of the Division of Small Business (part of the Department of State; the address given is the division's mailbox), was added as the head of the state's business development agency. State Planning Director David Edgell has announced his retirement effective Jan 1, 2027 (notice on stateplanning.delaware.gov) and carries that end date; no successor is named yet. Delaware's governor and lieutenant governor were elected in November 2024 and were not on the Nov 3, 2026 ballot, so that election changes no seat in this list. Delaware has no separate state siting board; the Public Service Commission and DNREC handle power and environmental permits."
+ },
+ "registry": {
+  "election": "New Castle County Council seats were on the Nov 3, 2026 ballot; Delaware’s governor was elected in 2024."
+ },
+ "sources": [
+  "https://governor.delaware.gov/",
+  "https://ltgov.delaware.gov/",
+  "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/",
+  "https://dnrec.delaware.gov/greg-patterson/",
+  "https://business.delaware.gov/",
+  "https://business.delaware.gov/contact/",
+  "https://stateplanning.delaware.gov/",
+  "https://stateplanning.delaware.gov/contact.shtml",
+  "https://stateplanning.delaware.gov/publications/documents/edgell-retirement-announcement.pdf"
+ ]
+}

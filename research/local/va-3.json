@@ -1,0 +1,857 @@
+{
+ "state": "VA",
+ "checked": "2026-11-19",
+ "counties": {
+  "Appomattox County": {
+   "seat": "Appomattox",
+   "website": "https://www.appomattoxcountyva.gov/",
+   "leadershipPage": "https://www.appomattoxcountyva.gov/247/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "John F. Hinkle",
+     "title": "Chairman, Falling River District",
+     "email": "john.hinkle@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/m/directory/employee?eid=52"
+    },
+    {
+     "name": "Alfred L. Jones III",
+     "title": "Vice-Chairman, Piney Mountain District",
+     "email": "al.jones@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/m/directory/employee?eid=53"
+    },
+    {
+     "name": "Ken Wolfskill",
+     "title": "Supervisor, Appomattox River District",
+     "email": "Kwolfskill@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/m/directory/employee?eid=73"
+    },
+    {
+     "name": "Trevor L. Hipps",
+     "title": "Supervisor, Wreck Island District",
+     "email": "trevor.hipps@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/m/directory/employee?eid=54"
+    },
+    {
+     "name": "Nathan Simpson",
+     "title": "Supervisor, Courthouse District",
+     "email": "NSimpson@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/m/directory/employee?eid=86"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Joint Appomattox Planning Commission",
+     "role": "planning",
+     "url": "https://www.appomattoxcountyva.gov/246/Joint-Appomattox-Planning-Commission",
+     "email": "johnnie.roark@appomattoxcountyva.gov",
+     "phone": "434-352-8183",
+     "address": "P.O. Box 863 (153A Morton Lane), Appomattox, VA 24522",
+     "members": [
+      {
+       "name": "George Almond",
+       "title": "Appomattox River District Representative"
+      },
+      {
+       "name": "Cathryn Mobley",
+       "title": "Falling River District Representative"
+      },
+      {
+       "name": "Derek Lee",
+       "title": "Courthouse District Representative"
+      },
+      {
+       "name": "Tom Adams",
+       "title": "Wreck Island District Representative"
+      },
+      {
+       "name": "Kevin O'Brien",
+       "title": "At-Large Representative"
+      },
+      {
+       "name": "Annie Trent",
+       "title": "Piney Mountain District Representative"
+      },
+      {
+       "name": "Sarah Blackwell",
+       "title": "Town of Pamplin Governing Body Representative"
+      }
+     ]
+    },
+    {
+     "name": "Appomattox County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.appomattoxcountyva.gov/243/Board-of-Zoning-Appeals",
+     "email": "johnnie.roark@appomattoxcountyva.gov",
+     "phone": "434-352-8183",
+     "address": "P.O. Box 863 (153A Morton Lane), Appomattox, VA 24522",
+     "members": [
+      {
+       "name": "Steve Connor",
+       "title": "Member (Town of Appomattox appointment)"
+      },
+      {
+       "name": "Jacob Ranson",
+       "title": "Member (Town of Appomattox appointment)"
+      },
+      {
+       "name": "Darlene Reed",
+       "title": "Member"
+      },
+      {
+       "name": "James J. Boyce",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Vandergrift",
+       "title": "Member (At-Large appointment)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Susan M. Adams",
+     "title": "County Administrator (Clerk to the Board)",
+     "email": "susan.adams@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/158/Administration"
+    },
+    {
+     "name": "Johnnie Roark",
+     "title": "Director of Community Development",
+     "email": "johnnie.roark@appomattoxcountyva.gov",
+     "url": "https://www.appomattoxcountyva.gov/168/Community-Development"
+    }
+   ],
+   "contact": {
+    "email": "susan.adams@appomattoxcountyva.gov",
+    "phone": "434-352-2637",
+    "address": "Appomattox County Administration, P.O. Box 863 (153A Morton Lane), Appomattox, VA 24522",
+    "label": "the County Administrator's office (Clerk to the Board of Supervisors)"
+   },
+   "confidence": "high",
+   "note": "Roster read on the county site on 2026-11-18. Supervisors' published terms run to 31 Dec 2027 or 31 Dec 2029; none were on the November 2026 ballot. Two planning commissioners' terms (Wreck Island, At-Large) are published as ending 31 Dec 2026; no end date is recorded because appointed members may be reappointed or hold over. The planning commission is a joint body of the County and the Town of Pamplin; the Board of Zoning Appeals includes two Town of Appomattox appointees.",
+   "sources": [
+    "https://www.appomattoxcountyva.gov/247/Board-of-Supervisors",
+    "https://www.appomattoxcountyva.gov/m/directory/employee?eid=52",
+    "https://www.appomattoxcountyva.gov/m/directory/employee?eid=53",
+    "https://www.appomattoxcountyva.gov/m/directory/employee?eid=73",
+    "https://www.appomattoxcountyva.gov/m/directory/employee?eid=54",
+    "https://www.appomattoxcountyva.gov/m/directory/employee?eid=86",
+    "https://www.appomattoxcountyva.gov/246/Joint-Appomattox-Planning-Commission",
+    "https://www.appomattoxcountyva.gov/243/Board-of-Zoning-Appeals",
+    "https://www.appomattoxcountyva.gov/158/Administration",
+    "https://www.appomattoxcountyva.gov/168/Community-Development"
+   ]
+  },
+  "City of Virginia Beach": {
+   "seat": "Virginia Beach",
+   "website": "https://virginiabeach.gov/",
+   "leadershipPage": "https://clerk.virginiabeach.gov/city-council/city-council-members",
+   "governmentType": "City Council (11: mayor elected at large and 10 district members); council-manager form",
+   "leaders": [
+    {
+     "name": "Robert M. \"Bobby\" Dyer",
+     "title": "Mayor",
+     "email": "mayorsoffice@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Rosemary Wilson",
+     "title": "Vice Mayor, District 5",
+     "email": "rcwilson@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "David Hutcheson",
+     "title": "Council Member, District 1",
+     "email": "dhutcheson@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Barbara Henley",
+     "title": "Council Member, District 2",
+     "email": "bhenley@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Michael Berlucchi",
+     "title": "Council Member, District 3",
+     "email": "mberlucc@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Dr. Amelia Ross-Hammond",
+     "title": "Council Member, District 4",
+     "email": "arosshammond@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Robert W. \"Worth\" Remick",
+     "title": "Council Member, District 6",
+     "email": "wremick@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Cal \"Cash\" Jackson-Green",
+     "title": "Council Member, District 7",
+     "email": "cjacksongreen@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Stacy Cummings",
+     "title": "Council Member, District 8",
+     "email": "stcummings@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Joashua F. Schulman",
+     "title": "Council Member, District 9",
+     "email": "jschulman@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    },
+    {
+     "name": "Jennifer V. Rouse",
+     "title": "Council Member, District 10",
+     "email": "jvrouse@vbgov.com",
+     "url": "https://clerk.virginiabeach.gov/city-council/city-council-members"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Virginia Beach Planning Commission",
+     "role": "planning",
+     "url": "https://planning.virginiabeach.gov/boards-commissions/planning-commission",
+     "email": "PlanningCommissioners@vbgov.com",
+     "phone": "757-385-4621",
+     "address": "Planning Administration, 2403 Courthouse Drive, Virginia Beach, VA 23456",
+     "members": [
+      {
+       "name": "John Coston",
+       "title": "Chair, District 9"
+      },
+      {
+       "name": "Kathryn Byler",
+       "title": "Vice Chair, District 4"
+      },
+      {
+       "name": "Walter T. Camp",
+       "title": "District 1"
+      },
+      {
+       "name": "John Cromwell",
+       "title": "District 2"
+      },
+      {
+       "name": "Michael Anderson",
+       "title": "District 3"
+      },
+      {
+       "name": "Katherine Schoonover",
+       "title": "District 5"
+      },
+      {
+       "name": "Bryan Plumlee",
+       "title": "District 6"
+      },
+      {
+       "name": "Susan Hippen",
+       "title": "District 7"
+      },
+      {
+       "name": "Holly Cuellar",
+       "title": "District 8"
+      },
+      {
+       "name": "Neena Moorjani",
+       "title": "District 10"
+      },
+      {
+       "name": "Michael Mauch",
+       "title": "At large"
+      }
+     ]
+    },
+    {
+     "name": "Virginia Beach Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://planning.virginiabeach.gov/boards-commissions/board-of-zoning-appeals",
+     "email": "BZA@vbgov.com",
+     "phone": "757-385-8074",
+     "address": "2403 Courthouse Drive, Virginia Beach, VA 23456",
+     "members": [
+      {
+       "name": "Kevin Newton",
+       "title": "Chair"
+      },
+      {
+       "name": "Robert Thornton",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Myles Pocta",
+       "title": "Secretary"
+      },
+      {
+       "name": "Janice Anderson",
+       "title": "Member"
+      },
+      {
+       "name": "Janice Hall",
+       "title": "Member"
+      },
+      {
+       "name": "Harry Purkey, Jr.",
+       "title": "Member"
+      },
+      {
+       "name": "George Wall, Jr.",
+       "title": "Member"
+      },
+      {
+       "name": "Natalie Borecki",
+       "title": "Alternate"
+      },
+      {
+       "name": "Richard Corner",
+       "title": "Alternate"
+      },
+      {
+       "name": "Ben Willis",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Patrick A. Duhaney",
+     "title": "City Manager",
+     "email": "CMOffice@vbgov.com",
+     "url": "https://manager.virginiabeach.gov"
+    },
+    {
+     "name": "Kathy Walsh",
+     "title": "Director of Planning & Community Development",
+     "email": "planadmn@vbgov.com",
+     "url": "https://planning.virginiabeach.gov/divisions-offices/directors-office"
+    }
+   ],
+   "contact": {
+    "email": "citycouncil@vbgov.com",
+    "phone": "757-385-4303",
+    "address": "Office of the City Clerk, City Hall (Building 1), 2401 Courthouse Drive, Virginia Beach, VA 23456",
+    "label": "the City Council, through the Office of the City Clerk"
+   },
+   "confidence": "medium",
+   "note": "Current council, planning commission and BZA rosters read on the city's own pages on 2026-11-18. Council Districts 2, 4, 6, 8, 9 and 10 (seats now held by Henley, Ross-Hammond, Remick, Cummings, Schulman and Rouse) were on the 3 November 2026 ballot. The city's General Registrar site (read 2026-11-18) still describes the 3 November 2026 results as unofficial and points to the Virginia Department of Elections results site, which could not be opened from this research session (HTTP 403). No winner is recorded and no 'from'/'until' dates were set; re-check after certification. Terms of members elected in November begin 1 January (Va. Code 24.2-222.1). The clerk's page lists Rosemary Wilson as Vice Mayor for the term 1/1/2025 - 12/31/2026; council chooses a vice mayor again in January 2027. BZA member Harry Purkey, Jr.'s published term ends 31 Dec 2026. Staff emails given are the published office mailboxes (CMOffice@vbgov.com, planadmn@vbgov.com), not personal addresses.",
+   "sources": [
+    "https://clerk.virginiabeach.gov/city-council",
+    "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "https://clerk.virginiabeach.gov/city-council/history-of-vice-mayors",
+    "https://planning.virginiabeach.gov/boards-commissions/planning-commission",
+    "https://planning.virginiabeach.gov/boards-commissions/board-of-zoning-appeals",
+    "https://manager.virginiabeach.gov",
+    "https://planning.virginiabeach.gov/divisions-offices/directors-office",
+    "https://voter.virginiabeach.gov/",
+    "https://voter.virginiabeach.gov/elections/upcoming-election",
+    "https://voter.virginiabeach.gov/elections/elections-results",
+    "https://voter.virginiabeach.gov/elections/elections-results/elected-offices-terms",
+    "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+   ]
+  },
+  "City of Harrisonburg": {
+   "seat": "Harrisonburg",
+   "website": "https://www.harrisonburgva.gov/",
+   "leadershipPage": "https://www.harrisonburgva.gov/city-council",
+   "governmentType": "City Council (5, elected at large; mayor and vice mayor chosen by council); council-manager form",
+   "leaders": [
+    {
+     "name": "Deanna R. Reed",
+     "title": "Mayor (at large)",
+     "email": "Deanna.Reed@harrisonburgva.gov",
+     "url": "https://www.harrisonburgva.gov/deanna-reed"
+    },
+    {
+     "name": "Dany Fleming",
+     "title": "Vice Mayor (at large)",
+     "email": "Dany.Fleming@harrisonburgva.gov",
+     "url": "https://www.harrisonburgva.gov/dany-fleming"
+    },
+    {
+     "name": "Laura Dent",
+     "title": "Council Member (at large)",
+     "email": "Laura.Dent@HarrisonburgVA.gov",
+     "url": "https://www.harrisonburgva.gov/laura-dent"
+    },
+    {
+     "name": "Monica Robinson",
+     "title": "Council Member (at large)",
+     "email": "Monica.Robinson@HarrisonburgVA.gov",
+     "url": "https://www.harrisonburgva.gov/monica-robinson"
+    },
+    {
+     "name": "Nasser A. Alsaadun",
+     "title": "Council Member (at large)",
+     "email": "Nasser.Alsaadun@harrisonburgva.gov",
+     "url": "https://www.harrisonburgva.gov/nasser-alsaadun"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Harrisonburg Planning Commission",
+     "role": "planning",
+     "url": "https://harrisonburg-va.granicus.com/boards/w/f77330ac58fb903c/boards/40292",
+     "email": "CDPlanning@harrisonburgva.gov",
+     "phone": "540-432-7700",
+     "address": "Department of Community Development, 409 South Main Street, Harrisonburg, VA 22801",
+     "members": [
+      {
+       "name": "Richard A. Baugh",
+       "title": "Chair"
+      },
+      {
+       "name": "Shannon D. Porter",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Laura Dent",
+       "title": "City Council Representative"
+      },
+      {
+       "name": "Randall S. Seitz",
+       "title": "Member"
+      },
+      {
+       "name": "Kenneth C. Kettler",
+       "title": "Member"
+      },
+      {
+       "name": "Stanley (Rob) R. Jezior",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Harrisonburg Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://harrisonburg-va.granicus.com/boards/w/b723dd19e2ae2497/boards/40265",
+     "email": "ZoningDivision@harrisonburgva.gov",
+     "phone": "540-432-7700",
+     "address": "Department of Community Development, 409 South Main Street, Harrisonburg, VA 22801",
+     "members": [
+      {
+       "name": "Matthew R. Phillippi",
+       "title": "Member"
+      },
+      {
+       "name": "Todd W. Alexander",
+       "title": "Member"
+      },
+      {
+       "name": "Jeffrey W. Holsinger",
+       "title": "Member"
+      },
+      {
+       "name": "Shannon D. Porter",
+       "title": "Planning Commission Representative"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ande Banks",
+     "title": "City Manager",
+     "email": "Ande.Banks@harrisonburgva.gov",
+     "url": "https://www.harrisonburgva.gov/contact-city-manager"
+    },
+    {
+     "name": "Adam Fletcher",
+     "title": "Director of Community Development",
+     "email": "Adam.Fletcher@harrisonburgva.gov",
+     "url": "https://www.harrisonburgva.gov/contact-community-development"
+    },
+    {
+     "name": "Pamela Ulmer",
+     "title": "City Clerk",
+     "email": "Pamela.Ulmer@harrisonburgva.gov",
+     "url": "https://www.harrisonburgva.gov/contact-city-manager"
+    }
+   ],
+   "contact": {
+    "email": "Pamela.Ulmer@harrisonburgva.gov",
+    "phone": "540-432-7701",
+    "address": "City Clerk's Office, City Hall, 409 South Main Street, Harrisonburg, VA 22801",
+    "label": "the City Clerk's Office"
+   },
+   "confidence": "medium",
+   "note": "Current council read on the city's own pages on 2026-11-18. Two at-large council seats, now held by Dany Fleming and Monica Robinson (published terms 2023-2026), were on the 3 November 2026 ballot; the registrar's page lists three candidates (Dany R. Fleming, Monica L. Robinson, Sal T. Romero Jr.) for two seats. The city site publishes no results, and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403), so no winner is recorded and no 'from'/'until' dates were set; re-check after certification. New terms begin 1 January 2027 (Va. Code 24.2-222.1), and the council chooses its mayor and vice mayor at its January reorganization, so those two titles may also change. Planning Commission and BZA rosters come from the city's Boards & Commissions portal (linked from the city site); each shows one vacancy.",
+   "sources": [
+    "https://www.harrisonburgva.gov/city-council",
+    "https://www.harrisonburgva.gov/deanna-reed",
+    "https://www.harrisonburgva.gov/dany-fleming",
+    "https://www.harrisonburgva.gov/laura-dent",
+    "https://www.harrisonburgva.gov/monica-robinson",
+    "https://www.harrisonburgva.gov/nasser-alsaadun",
+    "https://www.harrisonburgva.gov/planning-commission",
+    "https://harrisonburg-va.granicus.com/boards/w/f77330ac58fb903c/boards/40292",
+    "https://harrisonburg-va.granicus.com/boards/w/b723dd19e2ae2497/boards/40265",
+    "https://www.harrisonburgva.gov/contact-city-manager",
+    "https://www.harrisonburgva.gov/contact-community-development",
+    "https://www.harrisonburgva.gov/clerk",
+    "https://www.harrisonburgva.gov/registrar",
+    "https://www.harrisonburgva.gov/election-day",
+    "https://www.harrisonburgva.gov/electoral-board",
+    "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+   ]
+  },
+  "City of Hopewell": {
+   "seat": "Hopewell",
+   "website": "https://hopewellva.gov/",
+   "leadershipPage": "https://hopewellva.gov/330/City-Council",
+   "governmentType": "City Council (7, one per ward; mayor and vice mayor chosen by council); council-manager form",
+   "leaders": [
+    {
+     "name": "Johnny Partin",
+     "title": "Mayor and Ward 3 Councilor",
+     "email": "jpartin@hopewellva.gov",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=65"
+    },
+    {
+     "name": "Rita Joyner",
+     "title": "Vice Mayor and Ward 1 Councilor",
+     "email": "rjoyner@hopewellva.gov",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=67"
+    },
+    {
+     "name": "Michael B. Harris",
+     "title": "Ward 2 Councilor",
+     "email": "mbharris@hopewellva.gov",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=68"
+    },
+    {
+     "name": "Ronnie Ellis",
+     "title": "Ward 4 Councilor",
+     "email": "rellis@hopewellva.gov",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=69"
+    },
+    {
+     "name": "Susan Daye",
+     "title": "Ward 5 Councilor",
+     "email": "sdaye@hopewellva.gov",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=70"
+    },
+    {
+     "name": "Malik Wheat",
+     "title": "Ward 6 Councilor",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=71"
+    },
+    {
+     "name": "Lovena Rapole",
+     "title": "Ward 7 Councilor",
+     "email": "lrapole@hopewellva.gov",
+     "url": "https://hopewellva.gov/m/directory/employee?eid=64"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Hopewell Planning Commission / Wetlands Board",
+     "role": "planning",
+     "url": "https://hopewellva.gov/1062/Planning-CommissionWetlands-Board",
+     "email": "dev.zone@hopewellva.gov",
+     "phone": "804-541-2220",
+     "address": "Department of Planning & Development, 300 N Main Street, Ground Floor, Hopewell, VA 23860",
+     "members": [
+      {
+       "name": "Carlos Roman",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Patience Bennett",
+       "title": "Member"
+      },
+      {
+       "name": "William Butler",
+       "title": "Member"
+      },
+      {
+       "name": "Todd Butterworth",
+       "title": "Member"
+      },
+      {
+       "name": "Arnold Daye",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Hopewell Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://hopewellva.gov/1031/Board-of-Zoning-Appeals",
+     "email": "dev.zone@hopewellva.gov",
+     "phone": "804-541-2220",
+     "address": "Department of Planning & Development, 300 N Main Street, Ground Floor, Hopewell, VA 23860",
+     "members": [
+      {
+       "name": "Cassandra Vanderkeift",
+       "title": "Chairman"
+      },
+      {
+       "name": "Jesse Spruill",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Robert Gains, Jr.",
+       "title": "Member"
+      },
+      {
+       "name": "Wayne Taylor",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Vincent Jones",
+     "title": "City Manager",
+     "email": "vjones@hopewellva.gov",
+     "url": "https://hopewellva.gov/170/City-Manager"
+    },
+    {
+     "name": "Christopher Ward",
+     "title": "Director of Planning & Development",
+     "email": "dev.zone@hopewellva.gov",
+     "url": "https://hopewellva.gov/176/Development"
+    },
+    {
+     "name": "Sadé Allen",
+     "title": "City Clerk",
+     "email": "sallen@hopewellva.gov",
+     "url": "https://hopewellva.gov/169/City-Clerk"
+    }
+   ],
+   "contact": {
+    "email": "sallen@hopewellva.gov",
+    "phone": "804-541-2408",
+    "address": "City Clerk's Office, Municipal Building, 300 N Main Street, Hopewell, VA 23860",
+    "label": "the City Clerk's Office"
+   },
+   "confidence": "medium",
+   "note": "Current council read on the city's own pages on 2026-11-18. No email address is published for the Ward 6 councilor; use the City Clerk. Hopewell elects ward councilors in November on staggered four-year terms; the city says terms run from 1 January and that council holds a reorganization meeting (choosing mayor and vice mayor) on the first Tuesday in January after an election. A general election was held on 3 November 2026, but the city site does not say which wards were on the ballot and publishes no results, and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403). No winner is recorded and no 'from'/'until' dates were set; re-check after certification, including the mayor and vice mayor titles after the January 2027 reorganization. The planning commission page shows Carlos Roman's term ending 31 Dec 2026; the BZA page shows two vacancies. dev.zone@hopewellva.gov is the published Development Department mailbox.",
+   "sources": [
+    "https://hopewellva.gov/330/City-Council",
+    "https://hopewellva.gov/m/directory/employee?eid=65",
+    "https://hopewellva.gov/m/directory/employee?eid=67",
+    "https://hopewellva.gov/m/directory/employee?eid=68",
+    "https://hopewellva.gov/m/directory/employee?eid=69",
+    "https://hopewellva.gov/m/directory/employee?eid=70",
+    "https://hopewellva.gov/m/directory/employee?eid=71",
+    "https://hopewellva.gov/m/directory/employee?eid=64",
+    "https://hopewellva.gov/1062/Planning-CommissionWetlands-Board",
+    "https://hopewellva.gov/1031/Board-of-Zoning-Appeals",
+    "https://hopewellva.gov/170/City-Manager",
+    "https://hopewellva.gov/176/Development",
+    "https://hopewellva.gov/169/City-Clerk",
+    "https://hopewellva.gov/315/Elections-Voting",
+    "https://hopewellva.gov/318/Day-of-Election",
+    "https://hopewellva.gov/539/After-the-Election",
+    "https://hopewellva.gov/1025/Canvas-Meeting"
+   ]
+  }
+ },
+ "munis": {
+  "Appomattox County|Appomattox": {
+   "municipality": "Town of Appomattox",
+   "type": "town",
+   "website": "https://www.townofappomattox.com/",
+   "bodies": [
+    {
+     "name": "Appomattox Town Council",
+     "role": "governing",
+     "url": "https://www.townofappomattox.com/mayor-town-council",
+     "form": "https://www.townofappomattox.com/contact-us",
+     "phone": "434-352-8268",
+     "address": "210 Linden Street, P.O. Box 705, Appomattox, VA 24522",
+     "members": [
+      {
+       "name": "Richard Conner",
+       "title": "Mayor",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      },
+      {
+       "name": "Timothy W. “Timmy” Garrett",
+       "title": "Vice Mayor",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      },
+      {
+       "name": "James Boyce, Sr.",
+       "title": "Council Member",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      },
+      {
+       "name": "McKinley Cardwell",
+       "title": "Council Member",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      },
+      {
+       "name": "Jack Hensley",
+       "title": "Council Member",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      },
+      {
+       "name": "Mary Lou Spiggle",
+       "title": "Council Member",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      },
+      {
+       "name": "Danielle Ulmer",
+       "title": "Council Member",
+       "url": "https://www.townofappomattox.com/mayor-town-council"
+      }
+     ]
+    },
+    {
+     "name": "Town of Appomattox Planning Commission",
+     "role": "planning",
+     "url": "https://www.townofappomattox.com/planning-commission",
+     "phone": "434-352-8268",
+     "address": "210 Linden Street, P.O. Box 705, Appomattox, VA 24522",
+     "members": [
+      {
+       "name": "James Boyce, Sr.",
+       "title": "Commission Member"
+      },
+      {
+       "name": "Roger Carson",
+       "title": "Commission Member"
+      },
+      {
+       "name": "Linda Lipscomb",
+       "title": "Commission Member"
+      },
+      {
+       "name": "Marvin H. Mitchell",
+       "title": "Commission Member"
+      },
+      {
+       "name": "Jacob Ranson",
+       "title": "Commission Member"
+      }
+     ]
+    },
+    {
+     "name": "Board of Zoning Appeals (joint with Appomattox County)",
+     "role": "zoning",
+     "url": "https://www.appomattoxcountyva.gov/243/Board-of-Zoning-Appeals",
+     "email": "johnnie.roark@appomattoxcountyva.gov",
+     "phone": "434-352-8183",
+     "address": "P.O. Box 863 (153A Morton Lane), Appomattox, VA 24522",
+     "members": [
+      {
+       "name": "Steve Connor",
+       "title": "Member (Town of Appomattox appointment)"
+      },
+      {
+       "name": "Jacob Ranson",
+       "title": "Member (Town of Appomattox appointment)"
+      },
+      {
+       "name": "Darlene Reed",
+       "title": "Member"
+      },
+      {
+       "name": "James J. Boyce",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Vandergrift",
+       "title": "Member (At-Large appointment)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Michael Campbell",
+     "title": "Town Manager",
+     "url": "https://www.townofappomattox.com/directory"
+    },
+    {
+     "name": "Robert Fowler",
+     "title": "Director of Community Development & Planning",
+     "url": "https://www.townofappomattox.com/directory"
+    }
+   ],
+   "contact": {
+    "form": "https://www.townofappomattox.com/contact-us",
+    "phone": "434-352-8268",
+    "address": "Town of Appomattox, 210 Linden Street, P.O. Box 705, Appomattox, VA 24522",
+    "label": "the Town Office"
+   },
+   "confidence": "medium",
+   "note": "The example address (1296 Confederate Blvd) is inside the Town of Appomattox per the U.S. Census geocoder, so the Town Council decides zoning there. Council, planning commission and staff were read on the town site on 2026-11-18; the town publishes no email addresses (web contact forms only). The Board of Zoning Appeals roster is published on the county site and includes Town appointees. The county registrar's page says town elections were on the 3 November 2026 ballot. The Virginia Department of Elections results pages (www.elections.virginia.gov, enr.elections.virginia.gov) could not be opened from this research session (HTTP 403 / host not reachable), so results of the 3 November 2026 election were not read. The council listed is the one in office today; any change on 1 January 2027 (Va. Code 24.2-222.1: November-elected council terms begin 1 January) is not recorded.",
+   "sources": [
+    "https://www.townofappomattox.com/mayor-town-council",
+    "https://www.townofappomattox.com/directory",
+    "https://www.townofappomattox.com/planning-commission",
+    "https://www.appomattoxcountyva.gov/243/Board-of-Zoning-Appeals",
+    "https://www.appomattoxcountyva.gov/225/Next-Election",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.82243&y=37.355537&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "City of Virginia Beach|Virginia Beach": {
+   "municipality": "City of Virginia Beach",
+   "type": "independent city",
+   "website": "https://virginiabeach.gov/",
+   "contact": {
+    "email": "citycouncil@vbgov.com",
+    "phone": "757-385-4303",
+    "address": "Office of the City Clerk, City Hall (Building 1), 2401 Courthouse Drive, Virginia Beach, VA 23456",
+    "label": "the City Council, through the Office of the City Clerk"
+   },
+   "confidence": "medium",
+   "note": "Virginia Beach is an independent city, not part of any county. The Virginia Beach City Council listed in the 'City of Virginia Beach' record decides rezonings and conditional use permits, after a recommendation from the Planning Commission. The example address (1632 Corporate Landing Pkwy) is inside the city per the U.S. Census geocoder.",
+   "sources": [
+    "https://clerk.virginiabeach.gov/city-council/city-council-members",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-76.00894&y=36.783707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "City of Harrisonburg|Harrisonburg": {
+   "municipality": "City of Harrisonburg",
+   "type": "independent city",
+   "website": "https://www.harrisonburgva.gov/",
+   "contact": {
+    "email": "Pamela.Ulmer@harrisonburgva.gov",
+    "phone": "540-432-7701",
+    "address": "City Clerk's Office, City Hall, 409 South Main Street, Harrisonburg, VA 22801",
+    "label": "the City Clerk's Office"
+   },
+   "confidence": "medium",
+   "note": "Harrisonburg is an independent city, not part of Rockingham County. The Harrisonburg City Council listed in the 'City of Harrisonburg' record decides rezonings and special use permits, after a recommendation from the Planning Commission. The example address (139 Tyco St) is inside the city per the U.S. Census geocoder.",
+   "sources": [
+    "https://www.harrisonburgva.gov/city-council",
+    "https://www.harrisonburgva.gov/planning-commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.8568&y=38.462486&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "City of Hopewell|Hopewell": {
+   "municipality": "City of Hopewell",
+   "type": "independent city",
+   "website": "https://hopewellva.gov/",
+   "contact": {
+    "email": "sallen@hopewellva.gov",
+    "phone": "804-541-2408",
+    "address": "City Clerk's Office, Municipal Building, 300 N Main Street, Hopewell, VA 23860",
+    "label": "the City Clerk's Office"
+   },
+   "confidence": "medium",
+   "note": "Hopewell is an independent city, not part of Prince George County. The Hopewell City Council listed in the 'City of Hopewell' record decides rezonings and conditional use permits, after a recommendation from the Planning Commission. The example address (701 S 6th Ave) is inside the city per the U.S. Census geocoder.",
+   "sources": [
+    "https://hopewellva.gov/330/City-Council",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.28919&y=37.2963&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  }
+ }
+}

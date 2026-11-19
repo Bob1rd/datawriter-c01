@@ -1,0 +1,107 @@
+{
+ "state": "ND",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Kelly Armstrong",
+    "title": "Governor of North Dakota",
+    "photo": "nd-state-kelly-armstrong",
+    "url": "https://www.governor.nd.gov/governor-kelly-armstrong",
+    "role": "Appoints agency heads and fills Public Service Commission vacancies, directs state econom…"
+   },
+   {
+    "name": "Michelle Strinden",
+    "title": "Lieutenant Governor of North Dakota",
+    "photo": "nd-state-michelle-strinden",
+    "url": "https://www.governor.nd.gov/lt-governor-michelle-strinden",
+    "role": "Second-ranking executive officer; presides over the State Senate on the Legislature's ros…"
+   },
+   {
+    "name": "Randy Christmann",
+    "title": "Chair, North Dakota Public Service Commission",
+    "photo": "nd-state-randy-christmann",
+    "url": "https://www.psc.nd.gov/commission",
+    "role": "Chairs the three-member elected PSC, which regulates electric and gas utilities, decides …",
+    "email": "ndpsc@nd.gov"
+   },
+   {
+    "name": "Sheri Haugen-Hoffart",
+    "title": "Commissioner, North Dakota Public Service Commission",
+    "photo": "nd-state-sheri-haugen-hoffart",
+    "url": "https://www.psc.nd.gov/commission",
+    "role": "Elected PSC commissioner; portfolio includes wind and solar reclamation, economic regulat…",
+    "email": "ndpsc@nd.gov"
+   },
+   {
+    "name": "Jill Kringstad",
+    "title": "Commissioner, North Dakota Public Service Commission",
+    "photo": "nd-state-jill-kringstad",
+    "url": "https://www.psc.nd.gov/commission",
+    "role": "Elected-seat PSC commissioner who heads the pipeline, electric transmission and energy co…",
+    "email": "ndpsc@nd.gov"
+   },
+   {
+    "name": "Jennifer Turnbow",
+    "title": "Director, North Dakota Department of Environmental Quality",
+    "url": "https://deq.nd.gov/director/",
+    "email": "jjturnbow@nd.gov",
+    "role": "Heads the department that issues the air quality, water and waste permits a data center and its backup generators need."
+   },
+   {
+    "name": "Chris Schilken",
+    "title": "Commissioner, North Dakota Department of Commerce",
+    "photo": "nd-state-chris-schilken",
+    "url": "https://www.commerce.nd.gov/contact-us/commerce-team-members",
+    "role": "Leads the Department of Commerce, which runs economic development, site readiness and inc…",
+    "email": "cschilken@nd.gov"
+   },
+   {
+    "name": "Drew H. Wrigley",
+    "title": "Attorney General of North Dakota",
+    "photo": "nd-state-drew-h-wrigley",
+    "url": "https://attorneygeneral.nd.gov/attorney-generals-office/attorney-general-drew-h-wrigley/",
+    "role": "State's chief legal officer; enforces consumer protection and landowner (eminent domain) …",
+    "email": "ndag@nd.gov"
+   },
+   {
+    "name": "David Hogue",
+    "title": "Senate Majority Leader, North Dakota Legislative Assembly",
+    "party": "R",
+    "photo": "nd-state-david-hogue",
+    "url": "https://ndlegis.gov/biography/david-hogue",
+    "role": "Leads the Senate majority caucus; chairs Legislative Management (the interim body that re…",
+    "email": "dhogue@ndlegis.gov"
+   },
+   {
+    "name": "Mike Lefor",
+    "title": "House Majority Leader, North Dakota Legislative Assembly",
+    "party": "R",
+    "photo": "nd-state-mike-lefor",
+    "url": "https://ndlegis.gov/biography/mike-lefor",
+    "role": "Leads the House majority caucus and helps set the House agenda on tax, energy and economi…",
+    "email": "mlefor@ndlegis.gov",
+    "until": "2026-12-01"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Everyone listed was read on an official nd.gov or ndlegis.gov page today and holds the same title; Jennifer Turnbow, Director of the Department of Environmental Quality, was added from deq.nd.gov. Election of Nov 3, 2026: the Secretary of State's results site is marked official (the State Canvassing Board met Nov 18, 2026). The governor and lieutenant governor were not on the ballot (elected in 2024). Public Service Commissioner Sheri Haugen-Hoffart was re-elected (61.19%), Commissioner Jill Kringstad was elected to the unexpired two-year term (61.71%) and Attorney General Drew H. Wrigley was re-elected (63.76%); Randy Christmann's seat was not up. No executive or PSC seat in this list changes hands. House Majority Leader Mike Lefor was not a candidate in House District 37, where Kylan Klauzer and Vicky Steiner were elected; under the North Dakota Constitution, Article IV, section 7, new legislative terms begin on the first day of December, so he carries an end date of Dec 1, 2026. The 70th Legislative Assembly chooses its leaders at its December organizational session; the new House majority leader is not yet known, and David Hogue's page shows him as Senate Majority Leader for the 69th Assembly only, so re-check both after that session. North Dakota has no separate siting board: the Public Service Commission sites large energy facilities."
+ },
+ "registry": {
+  "election": "North Dakota elected county commissioners on Nov 3, 2026; the governor was elected in 2024."
+ },
+ "sources": [
+  "https://www.governor.nd.gov/governor-kelly-armstrong",
+  "https://www.governor.nd.gov/lt-governor-michelle-strinden",
+  "https://www.psc.nd.gov/commission",
+  "https://deq.nd.gov/",
+  "https://deq.nd.gov/director/",
+  "https://www.commerce.nd.gov/contact-us/commerce-team-members",
+  "https://attorneygeneral.nd.gov/attorney-generals-office/attorney-general-drew-h-wrigley/",
+  "https://ndlegis.gov/biography/david-hogue",
+  "https://ndlegis.gov/biography/mike-lefor",
+  "https://www.sos.nd.gov/elections/election-results",
+  "https://resultsnd.sos.nd.gov/#election=348",
+  "https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW",
+  "https://ndlegis.gov/constit/a04.pdf"
+ ]
+}
