@@ -884,5 +884,6 @@
   "letter.tone_oppose_won_short": "欢迎暂停，并要求其不得以同样的条件重启",
   "letter.tone_questions_won_short": "欢迎暂停，并要求在任何重启之前作出答复",
   "letter.tone_conditions_won_short": "欢迎暂停，并为任何重启设定条件",
-  "letter.tone_oppose_past_short": "请求他们反对任何重启的企图"
+  "letter.tone_oppose_past_short": "请求他们反对任何重启的企图",
+  "panel.research_notes": "调研备注"
 }

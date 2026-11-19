@@ -884,5 +884,6 @@
   "letter.tone_oppose_won_short": "Welcomes the pause and asks that it not return on the same terms",
   "letter.tone_questions_won_short": "Welcomes the pause and asks for answers before any restart",
   "letter.tone_conditions_won_short": "Welcomes the pause and sets conditions for any restart",
-  "letter.tone_oppose_past_short": "Asks them to oppose any revival"
+  "letter.tone_oppose_past_short": "Asks them to oppose any revival",
+  "panel.research_notes": "Research notes"
 }

@@ -1,6 +1,6 @@
 # Privacy
 
-Datawriter, By CUAI is a browser extension that helps residents find the data center planned near them and write to the officials who decide. It is built by student volunteers of CU Amnesty International, the Columbia University chapter of Amnesty International.
+Datawriter c.01, By CUAI is a browser extension that helps residents find the data center planned near them and write to the officials who decide. It is built by student volunteers of CU Amnesty International, the Columbia University chapter of Amnesty International.
 
 **Datawriter sends nothing on its own.** It has no server, no account, no analytics and no advertising. Nothing you type is transmitted anywhere except in a letter you choose to send from your own email.
 
@@ -18,21 +18,21 @@ Remove the extension and all of it is deleted. You can also clear any field in t
 
 ## What it connects to
 
-- **trackdatacenters.com**: the panel runs on the tracker's own pages and reads the same public project data the site's map loads.
+- **FracTracker Alliance's public data service** (services.arcgis.com): the project list, the victories list, and the moratoriums and restrictions that cover a project's site. For the last of these the service receives the project's coordinates, not your ZIP.
 - **Esri's public map services** (server.arcgisonline.com): satellite and street images of the project site. Esri receives the coordinates of the project, not your ZIP.
-- **api.zippopotam.us**: a public ZIP-code lookup, used only for a ZIP outside the 34 states bundled with the extension. It receives the five-digit ZIP and nothing else.
+- **api.zippopotam.us**: a public ZIP-code lookup, used only for a ZIP code missing from the table bundled with the extension. It receives the five-digit ZIP and nothing else.
 
-When you choose to send a letter, your browser opens Gmail, Outlook, Yahoo Mail or your desktop mail program with the letter filled in. Those services receive the letter from you, not from Datawriter. The "Open in Google Maps" and "Add a reminder to your calendar" links open Google with the project's coordinates or a reminder title, only when you click them.
+When you choose to send a letter, your browser opens Gmail, Outlook, Yahoo Mail or your desktop mail program with the letter filled in. Those services receive the letter from you, not from Datawriter. The "Open in Google Maps" and "Add a reminder to your calendar" links open Google with the project's coordinates or a reminder title, only when you click them. The petition and community group links open pages run by residents or the press, only when you click them. "Show on FracTracker's map" opens the tracker's own page.
 
 ## Permissions it asks for
 
 - **storage** and **unlimitedStorage**: to keep the preferences above and the cached project data on your computer.
-- **scripting**: to move the tracker's own map to the project you are looking at.
-- Access to **trackdatacenters.com** (where the panel appears) and **api.zippopotam.us** (the ZIP lookup).
+- Access to **services.arcgis.com** (FracTracker's data) and **api.zippopotam.us** (the ZIP lookup).
+- The panel's button also appears on FracTracker's tracker page at experience.arcgis.com. There it reads one thing from the page: the record number in the page address, when you select a project on the map.
 
 ## Officials' information
 
-Names, titles, emails, phone numbers and portraits of public officials come from government websites, collected in October 2026 and dated in each record. Only official portraits are used; none come from news sites or social media. If you are an official and something is wrong or out of date, tell CU Amnesty International and the next build will correct it.
+Names, titles, emails, phone numbers and portraits of public officials come from government websites, collected in October and November 2026 and dated in each record. Only official portraits are used; none come from news sites or social media. If you are an official and something is wrong or out of date, tell CU Amnesty International and the next build will correct it.
 
 ## Contact
 

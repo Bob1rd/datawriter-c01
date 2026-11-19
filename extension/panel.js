@@ -1193,7 +1193,7 @@
         ${contactLine(st.contact)}
         <ul class="leaders">${seated(st.leaders).map((p) => person(p, sctx, true))}</ul>
         ${incomingNote(st.leaders)}</details>
-        ${st.note ? html`<div class="fine">${st.note}</div>` : ''}`));
+        ${st.note ? html`<details class="rnote"><summary>${t('panel.research_notes')}</summary><div class="fine">${st.note}</div></details>` : ''}`));
     }
 
     const emailable = recipients.filter((r) => r.contact.email).length;

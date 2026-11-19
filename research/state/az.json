@@ -66,8 +66,8 @@
     "countyLevel": true,
     "planningDecides": false,
     "directory": [
-      "https://www.countysupervisors.org/county-profiles",
-      "Find county supervisors (County Supervisors Association of Arizona, county profiles)"
+      "https://www.countysupervisors.org/counties",
+      "Arizona counties (County Supervisors Association of Arizona; follow through to each county website for its board)"
     ],
     "election": "County supervisors are elected at the presidential-year general election and take office the following 1 January, so county boards next change in January 2029 after the November 2028 election (A.R.S. s. 11-211); city and town councils follow their own schedules.",
     "tipSource": "https://www.azleg.gov/ars/11/00813.htm (A.R.S. s. 11-813 and s. 11-814: the county commission recommends and the board of supervisors acts on zoning and rezonings); https://www.azleg.gov/ars/9/00462-01.htm (A.R.S. s. 9-462.01: the legislative body of a municipality adopts zoning)"

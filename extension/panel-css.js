@@ -485,6 +485,7 @@ ol.near .sub { font-size: 12.5px; color: var(--muted); }
 .victory .vk { font-weight: 650; margin-top: 2px; }
 .victory p { margin: 6px 0 0; }
 .victory .fine { color: #2f5a33; }
+.victory + .stage { margin-top: 12px; }
 :host(.dark) .victory { background: #13261a; border-color: #2f6b35; color: #bfe6c1; }
 :host(.dark) .victory .fine { color: #9fd6a3; }
 ul.rules { list-style: none; margin: 8px 0 0; padding: 0; }
@@ -503,6 +504,8 @@ ol.winlist { list-style: none; margin: 0; padding: 0; }
 .wins .win .more { margin-top: 0; }
 :host(.dark) .wins .win .mi { color: #9fd6a3; }
 .incoming { margin: 6px 0 0 4px; }
+.rnote { margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+.rnote summary { cursor: pointer; font-weight: 650; }
 .until { font-size: 12px; color: var(--muted); white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) { .drawer, .launch, .meter span { transition: none; } .spinner { animation-duration: 2s; } .alt.fresh li { animation: none; } }

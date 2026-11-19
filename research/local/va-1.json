@@ -1,0 +1,981 @@
+{
+ "state": "VA",
+ "checked": "2026-11-19",
+ "counties": {
+  "Loudoun County": {
+   "seat": "Leesburg",
+   "website": "https://www.loudoun.gov/",
+   "leadershipPage": "https://www.loudoun.gov/86/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (9)",
+   "leaders": [
+    {
+     "name": "Phyllis J. Randall",
+     "title": "Chair At-Large",
+     "email": "Phyllis.Randall@loudoun.gov",
+     "url": "https://www.loudoun.gov/2223/Chair-Phyllis-J-Randall"
+    },
+    {
+     "name": "Michael R. Turner",
+     "title": "Vice Chair, Ashburn District Supervisor",
+     "email": "Mike.Turner@loudoun.gov",
+     "url": "https://www.loudoun.gov/ashburn"
+    },
+    {
+     "name": "Juli E. Briskman",
+     "title": "Algonkian District Supervisor",
+     "email": "Juli.Briskman@loudoun.gov",
+     "url": "https://www.loudoun.gov/algonkian"
+    },
+    {
+     "name": "Sylvia R. Glass",
+     "title": "Broad Run District Supervisor",
+     "email": "Sylvia.Glass@loudoun.gov",
+     "url": "https://www.loudoun.gov/broadrun"
+    },
+    {
+     "name": "Caleb A. Kershner",
+     "title": "Catoctin District Supervisor",
+     "email": "caleb.kershner@loudoun.gov",
+     "url": "https://www.loudoun.gov/catoctin"
+    },
+    {
+     "name": "Matthew F. Letourneau",
+     "title": "Dulles District Supervisor",
+     "email": "Matt.Letourneau@loudoun.gov",
+     "url": "https://www.loudoun.gov/2269/Dulles-Supervisor-Matthew-F-Letourneau"
+    },
+    {
+     "name": "Kristen C. Umstattd",
+     "title": "Leesburg District Supervisor",
+     "email": "Kristen.Umstattd@loudoun.gov",
+     "url": "https://www.loudoun.gov/2277/Leesburg-Supervisor-Kristen-C-Umstattd"
+    },
+    {
+     "name": "Laura A. TeKrony",
+     "title": "Little River District Supervisor",
+     "email": "Laura.TeKrony@loudoun.gov",
+     "url": "https://www.loudoun.gov/5968/Little-River-Supervisor-Laura-TeKrony"
+    },
+    {
+     "name": "Koran T. Saines",
+     "title": "Sterling District Supervisor",
+     "email": "Koran.Saines@loudoun.gov",
+     "url": "https://www.loudoun.gov/sterling"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Loudoun County Planning Commission",
+     "role": "planning",
+     "url": "https://onboard.loudoun.gov/board/3524",
+     "email": "loudounpc@loudoun.gov",
+     "phone": "571-627-8026",
+     "address": "Loudoun County Government Center, 1 Harrison Street SE, Leesburg, VA 20177",
+     "members": [
+      {
+       "name": "Clifford Keirce",
+       "title": "Chair, Sterling District",
+       "email": "Clifford.Keirce@loudoun.gov"
+      },
+      {
+       "name": "Madhava Madireddy",
+       "title": "Vice Chair, Dulles District",
+       "email": "Madhava.Madireddy@loudoun.gov"
+      },
+      {
+       "name": "James Banks Jr.",
+       "title": "Commissioner, Algonkian District",
+       "email": "James.Banks@loudoun.gov"
+      },
+      {
+       "name": "Eric Combs",
+       "title": "Commissioner, Ashburn District",
+       "email": "Eric.Combs@loudoun.gov"
+      },
+      {
+       "name": "Dale Polen Myers",
+       "title": "Commissioner, At-Large",
+       "email": "Dale.Myers@loudoun.gov"
+      },
+      {
+       "name": "Michelle Frank",
+       "title": "Commissioner, Broad Run District",
+       "email": "Michelle.Frank@loudoun.gov"
+      },
+      {
+       "name": "Mark Miller",
+       "title": "Commissioner, Catoctin District",
+       "email": "Mark.Miller@loudoun.gov"
+      },
+      {
+       "name": "Ad Barnes",
+       "title": "Commissioner, Leesburg District",
+       "email": "ad.barnes@loudoun.gov"
+      },
+      {
+       "name": "Robin-Eve Jasper",
+       "title": "Commissioner, Little River District",
+       "email": "RobinEve.Jasper@loudoun.gov"
+      }
+     ]
+    },
+    {
+     "name": "Loudoun County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://onboard.loudoun.gov/board/3529",
+     "email": "dpz@loudoun.gov",
+     "phone": "703-777-0246",
+     "address": "Department of Planning and Zoning, P.O. Box 7000, Leesburg, VA 20177-7000",
+     "members": [
+      {
+       "name": "Robert Kelly Gray",
+       "title": "Member"
+      },
+      {
+       "name": "Gorham Clark",
+       "title": "Member"
+      },
+      {
+       "name": "Louis Canonico",
+       "title": "Member"
+      },
+      {
+       "name": "Nan J Forbes",
+       "title": "Member"
+      },
+      {
+       "name": "Ibrahim A Moiz",
+       "title": "Member"
+      },
+      {
+       "name": "Brian James Walker",
+       "title": "Alternate Member"
+      },
+      {
+       "name": "Eric I Kramer",
+       "title": "Alternate Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Tim Hemstreet",
+     "title": "County Administrator and Clerk of the Board",
+     "email": "coadmin@loudoun.gov",
+     "url": "https://www.loudoun.gov/Directory.aspx?did=47"
+    },
+    {
+     "name": "Daniel Galindo",
+     "title": "Director, Planning & Zoning",
+     "email": "dpz@loudoun.gov",
+     "url": "https://www.loudoun.gov/m/directory/employee?eid=255"
+    }
+   ],
+   "contact": {
+    "email": "bos@loudoun.gov",
+    "phone": "703-777-0204",
+    "address": "P.O. Box 7000, Leesburg, VA 20177-7000",
+    "label": "the Board of Supervisors office"
+   },
+   "confidence": "high",
+   "note": "All nine supervisors were elected in November 2023 (their county pages say so); no supervisor seat was on the 3 November 2026 ballot. The Planning Commission roster page lists every seat with a term of 1/1/2024 - 12/31/2027. Board of Zoning Appeals members are appointed by the Circuit Court; the roster page shows alternate Eric I Kramer's term as ending 12/2/2026. BZA has no published mailbox of its own; the Department of Planning and Zoning mailbox and phone are given. Staff emails are the office mailboxes published in the county directory (no personal address is published for either).",
+   "sources": [
+    "https://www.loudoun.gov/86/Board-of-Supervisors",
+    "https://www.loudoun.gov/2223/Chair-Phyllis-J-Randall",
+    "https://www.loudoun.gov/ashburn",
+    "https://www.loudoun.gov/algonkian",
+    "https://www.loudoun.gov/broadrun",
+    "https://www.loudoun.gov/catoctin",
+    "https://www.loudoun.gov/2269/Dulles-Supervisor-Matthew-F-Letourneau",
+    "https://www.loudoun.gov/2277/Leesburg-Supervisor-Kristen-C-Umstattd",
+    "https://www.loudoun.gov/5968/Little-River-Supervisor-Laura-TeKrony",
+    "https://www.loudoun.gov/sterling",
+    "https://onboard.loudoun.gov/board/3524",
+    "https://onboard.loudoun.gov/board/3529",
+    "https://www.loudoun.gov/Directory.aspx?did=47",
+    "https://www.loudoun.gov/m/directory/employee?eid=255",
+    "https://www.loudoun.gov/planningandzoning",
+    "https://www.loudoun.gov/4260/About-the-Office"
+   ]
+  },
+  "Prince William County": {
+   "seat": "Manassas",
+   "website": "https://www.pwcva.gov/",
+   "leadershipPage": "https://www.pwcva.gov/department/board-county-supervisors",
+   "governmentType": "Board of County Supervisors (8)",
+   "leaders": [
+    {
+     "name": "Deshundra Jefferson",
+     "title": "Chair At-Large",
+     "email": "chair@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "Tom Gordy",
+     "title": "Brentsville District Supervisor, Chair Pro-Tem",
+     "email": "tgordy@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "Yesli Vega",
+     "title": "Coles District Supervisor",
+     "email": "yvega@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "George Stewart",
+     "title": "Gainesville District Supervisor",
+     "email": "gstewart@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "Victor S. Angry",
+     "title": "Neabsco District Supervisor, Vice Chair",
+     "email": "vsangry@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "Kenny A. Boddye",
+     "title": "Occoquan District Supervisor",
+     "email": "kboddye@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "Andrea O. Bailey",
+     "title": "Potomac District Supervisor",
+     "email": "abailey@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    },
+    {
+     "name": "Jeannie LaCroix",
+     "title": "Woodbridge District Supervisor",
+     "email": "JLaCroix@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/board-county-supervisors/contact-us"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Prince William County Planning Commission",
+     "role": "planning",
+     "url": "https://www.pwcva.gov/department/planning-office/planning-commission",
+     "email": "clerkpc@pwcgov.org",
+     "phone": "703-792-7615",
+     "address": "Planning Commission Clerk, 5 County Complex Ct., Suite 210, Prince William, VA 22192",
+     "members": [
+      {
+       "name": "Qwendolyn N. Brown",
+       "title": "Chair, Neabsco District",
+       "email": "neabscoplanning@pwcgov.org"
+      },
+      {
+       "name": "Karla Justice",
+       "title": "Vice Chair, Coles District",
+       "email": "colesplanning@pwcgov.org"
+      },
+      {
+       "name": "Christopher Carroll",
+       "title": "Commissioner, Brentsville District",
+       "email": "brentsvilleplanning@pwcgov.org"
+      },
+      {
+       "name": "Blake Ross",
+       "title": "Commissioner, Gainesville District",
+       "email": "gainesvilleplanning@pwcgov.org"
+      },
+      {
+       "name": "Michael Sherman",
+       "title": "Commissioner, Potomac District",
+       "email": "potomacplanning@pwcgov.org"
+      },
+      {
+       "name": "Brian Landrum",
+       "title": "Commissioner, Woodbridge District",
+       "email": "woodbridgeplanning@pwcgov.org"
+      },
+      {
+       "name": "Mark Scheufler",
+       "title": "Commissioner, At-Large",
+       "email": "atlargeplanning@pwcgov.org"
+      },
+      {
+       "name": "Raheel Sheikh",
+       "title": "Commissioner, Occoquan District",
+       "email": "occoquanplanning@pwcgov.org"
+      }
+     ]
+    },
+    {
+     "name": "Prince William County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.pwcva.gov/department/zoning-administration/board-of-zoning-appeals",
+     "email": "zoningadministration@pwcgov.org",
+     "phone": "703-792-3984",
+     "address": "Zoning Administration, 5 County Complex Court, Suite 180, Prince William, VA 22192",
+     "members": [
+      {
+       "name": "Paul F. Chamberlin",
+       "title": "Chairman"
+      },
+      {
+       "name": "Lucy Beauchamp",
+       "title": "Member"
+      },
+      {
+       "name": "Travis Goodman",
+       "title": "Member"
+      },
+      {
+       "name": "Davon A. Gray",
+       "title": "Member"
+      },
+      {
+       "name": "Clarence Hempfield, Jr",
+       "title": "Member"
+      },
+      {
+       "name": "Joseph R. Pasanello",
+       "title": "Member"
+      },
+      {
+       "name": "Robert Perry, Jr",
+       "title": "Member"
+      },
+      {
+       "name": "Jonathan N. Francis",
+       "title": "Alternate"
+      },
+      {
+       "name": "Rex Luzader",
+       "title": "Alternate"
+      },
+      {
+       "name": "Kenneth Nixon",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Christopher Shorter",
+     "title": "County Executive",
+     "email": "communications@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/office-executive-management"
+    },
+    {
+     "name": "Tanya M. Washington, AICP",
+     "title": "Director of Planning",
+     "email": "planning@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/planning-office"
+    },
+    {
+     "name": "Lisa Fink-Butler, CZA, CTM",
+     "title": "Zoning Administrator",
+     "email": "zoningadministration@pwcgov.org",
+     "url": "https://www.pwcva.gov/department/zoning-administration"
+    }
+   ],
+   "contact": {
+    "email": "chair@pwcgov.org",
+    "phone": "703-792-4640",
+    "address": "1 County Complex Court, Prince William, VA 22192",
+    "label": "the Board of County Supervisors (Chair's office)"
+   },
+   "confidence": "high",
+   "note": "Prince William has a County Executive form of government; the eight-member Board of County Supervisors decides rezonings and special use permits. The county site publishes no board-wide mailbox, so the Chair's office address, phone and email are given as the board contact. Planning Commission names and district mailboxes come from the 'PC Roster 2026' PDF linked from the commission page. Board of Zoning Appeals names come from the roster PDF linked from the BZA page (file dated April 2025); it shows the terms of Davon A. Gray, Robert Perry Jr, Jonathan N. Francis and Rex Luzader expiring 12-31-2026, so recheck that roster in January 2027. Staff emails are the office mailboxes shown beside each name. No supervisor seat was found on the 3 November 2026 ballot; the state results site could not be opened from this session to confirm.",
+   "sources": [
+    "https://www.pwcva.gov/department/board-county-supervisors",
+    "https://www.pwcva.gov/department/board-county-supervisors/contact-us",
+    "https://www.pwcva.gov/department/board-county-supervisors/about-us",
+    "https://www.pwcva.gov/department/planning-office/planning-commission",
+    "https://www.pwcva.gov/assets/2026-04/PC%20Roster%202026.pdf",
+    "https://www.pwcva.gov/department/zoning-administration/board-of-zoning-appeals",
+    "https://www.pwcva.gov/assets/2025-04/BZA%20Member%20Roster.pdf",
+    "https://www.pwcva.gov/department/office-executive-management",
+    "https://www.pwcva.gov/department/planning-office",
+    "https://www.pwcva.gov/department/zoning-administration"
+   ]
+  },
+  "Spotsylvania County": {
+   "seat": "Spotsylvania Courthouse",
+   "website": "https://www.spotsylvania.va.us/",
+   "leadershipPage": "https://www.spotsylvania.va.us/1195/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (7)",
+   "leaders": [
+    {
+     "name": "Chris Yakabouski",
+     "title": "Battlefield District Supervisor",
+     "email": "cyakabouski@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1143/Battlefield-District-Supervisor"
+    },
+    {
+     "name": "David Goosman",
+     "title": "Berkeley District Supervisor",
+     "email": "DGoosman@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1144/Berkeley-District-Supervisor"
+    },
+    {
+     "name": "Timothy J. McLaughlin",
+     "title": "Chancellor District Supervisor",
+     "email": "McLaughlinTJ@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1145/Chancellor-District-Supervisor"
+    },
+    {
+     "name": "Drew Mullins",
+     "title": "Courtland District Supervisor",
+     "email": "DMullins@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1146/Courtland-District-Supervisor"
+    },
+    {
+     "name": "Lori Hayes",
+     "title": "Lee Hill District Supervisor",
+     "email": "lhayes@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1202/Lee-Hill-District-Supervisor"
+    },
+    {
+     "name": "Jacob Lane",
+     "title": "Livingston District Supervisor",
+     "email": "JLane@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1203/Livingston-District-Supervisor"
+    },
+    {
+     "name": "Deborah Frazier",
+     "title": "Salem District Supervisor",
+     "email": "dhfrazier@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/1204/Salem-District-Supervisor"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Spotsylvania County Planning Commission",
+     "role": "planning",
+     "url": "https://www.spotsylvania.va.us/1243/Members",
+     "email": "planning@spotsylvania.va.us",
+     "phone": "540-507-7434",
+     "address": "Planning Department, 9019 Old Battlefield Blvd., Suite 100, Spotsylvania, VA 22553",
+     "members": [
+      {
+       "name": "C. Travis Bullock",
+       "title": "Commissioner, Battlefield District",
+       "email": "tbullock@spotsylvania.va.us"
+      },
+      {
+       "name": "W. Michael Wood",
+       "title": "Commissioner, Berkeley District",
+       "email": "wwood@spotsylvania.va.us"
+      },
+      {
+       "name": "Justin Bernier",
+       "title": "Commissioner, Chancellor District",
+       "email": "jbernier@spotsylvania.va.us"
+      },
+      {
+       "name": "Tim W. Gronau",
+       "title": "Commissioner, Courtland District",
+       "email": "tgronau@spotsylvania.va.us"
+      },
+      {
+       "name": "Scott Phelps",
+       "title": "Commissioner, Lee Hill District",
+       "email": "sphelps@spotsylvania.va.us"
+      },
+      {
+       "name": "Debbie Fregoso",
+       "title": "Commissioner, Livingston District",
+       "email": "dfregoso@spotsylvania.va.us"
+      },
+      {
+       "name": "Dr. Raymond Bell",
+       "title": "Commissioner, Salem District",
+       "email": "rbell@spotsylvania.va.us"
+      }
+     ]
+    },
+    {
+     "name": "Spotsylvania County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.spotsylvania.va.us/3146/Board-of-Zoning-Appeals-Roster",
+     "email": "planning@spotsylvania.va.us",
+     "phone": "540-507-7434",
+     "address": "Planning Department, 9019 Old Battlefield Blvd., Suite 100, Spotsylvania, VA 22553",
+     "members": [
+      {
+       "name": "Gregory Bell",
+       "title": "Chairman, Lee Hill District"
+      },
+      {
+       "name": "John Winkler",
+       "title": "Member, Battlefield District"
+      },
+      {
+       "name": "Cindy Robinson",
+       "title": "Member, Berkeley District"
+      },
+      {
+       "name": "John Thillmann",
+       "title": "Member, Chancellor District"
+      },
+      {
+       "name": "Richard Thompson",
+       "title": "Member, Courtland District"
+      },
+      {
+       "name": "Ronnie Hilldrup",
+       "title": "Member, Livingston District"
+      },
+      {
+       "name": "Elijah J. Brown",
+       "title": "Member, Salem District"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ed Petrovitch",
+     "title": "County Administrator",
+     "email": "coadmin@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/m/directory/department?did=106"
+    },
+    {
+     "name": "Kimberly Pomatto, AICP",
+     "title": "Director of Planning & Zoning",
+     "email": "kpomatto@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/m/directory/department?did=92"
+    },
+    {
+     "name": "Wanda C. Parrish, AICP",
+     "title": "Asst. County Administrator - Community Development",
+     "email": "wparrish@spotsylvania.va.us",
+     "url": "https://www.spotsylvania.va.us/m/directory/department?did=92"
+    }
+   ],
+   "contact": {
+    "email": "coadmin@spotsylvania.va.us",
+    "phone": "540-507-7010",
+    "address": "PO Box 99, Spotsylvania, VA 22553",
+    "label": "the Board of Supervisors (County Administration office)"
+   },
+   "confidence": "high",
+   "note": "The county pages read do not say which supervisor is chair or vice chair, so each is listed by district only. No board-wide mailbox is published; coadmin@spotsylvania.va.us is the County Administration office (which houses the clerk to the Board). Board of Zoning Appeals members' home addresses and personal email addresses shown on the roster page were not copied; the Planning Department is given as the BZA contact. Supervisors serve staggered four-year terms elected in odd years; no supervisor seat was found on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.spotsylvania.va.us/1195/Board-of-Supervisors",
+    "https://www.spotsylvania.va.us/1143/Battlefield-District-Supervisor",
+    "https://www.spotsylvania.va.us/1144/Berkeley-District-Supervisor",
+    "https://www.spotsylvania.va.us/1145/Chancellor-District-Supervisor",
+    "https://www.spotsylvania.va.us/1146/Courtland-District-Supervisor",
+    "https://www.spotsylvania.va.us/1202/Lee-Hill-District-Supervisor",
+    "https://www.spotsylvania.va.us/1203/Livingston-District-Supervisor",
+    "https://www.spotsylvania.va.us/1204/Salem-District-Supervisor",
+    "https://www.spotsylvania.va.us/1238/Planning-Commission",
+    "https://www.spotsylvania.va.us/1243/Members",
+    "https://www.spotsylvania.va.us/1231/Board-of-Zoning-Appeals",
+    "https://www.spotsylvania.va.us/3146/Board-of-Zoning-Appeals-Roster",
+    "https://www.spotsylvania.va.us/m/directory/department?did=106",
+    "https://www.spotsylvania.va.us/m/directory/department?did=92"
+   ]
+  },
+  "Caroline County": {
+   "seat": "Bowling Green",
+   "website": "https://co.caroline.va.us/",
+   "leadershipPage": "https://co.caroline.va.us/286/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (6)",
+   "leaders": [
+    {
+     "name": "Clayton T. Forehand",
+     "title": "Chairman, Madison District Supervisor",
+     "email": "cforehand@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/Directory.aspx?EID=127"
+    },
+    {
+     "name": "Jeffery M. Sili",
+     "title": "Vice-Chair, Bowling Green District Supervisor",
+     "email": "jsili@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/Directory.aspx?EID=97"
+    },
+    {
+     "name": "Floyd W. Thomas",
+     "title": "Mattaponi District Supervisor",
+     "email": "fthomas@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/Directory.aspx?EID=98"
+    },
+    {
+     "name": "Jeffrey S. Black",
+     "title": "Western Caroline District Supervisor",
+     "email": "jblack@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/Directory.aspx?EID=95"
+    },
+    {
+     "name": "Nancy L. Long",
+     "title": "Port Royal District Supervisor",
+     "email": "nlong@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/Directory.aspx?EID=128"
+    },
+    {
+     "name": "Reginald L. Underwood",
+     "title": "Reedy Church District Supervisor",
+     "email": "rlunderwood@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/Directory.aspx?EID=94"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Caroline County Planning Commission",
+     "role": "planning",
+     "url": "https://co.caroline.va.us/292/Planning-Commission",
+     "phone": "804-633-4303",
+     "address": "Department of Planning & Community Development, 233 W Broaddus Avenue, Bowling Green, VA 22427",
+     "members": [
+      {
+       "name": "Richard Williams",
+       "title": "Chairman, Western Caroline District",
+       "email": "rwilliams@co.caroline.va.us"
+      },
+      {
+       "name": "Steve Rollins",
+       "title": "Vice-Chairman, Mattaponi District",
+       "email": "srollins@co.caroline.va.us"
+      },
+      {
+       "name": "Mary Hodge",
+       "title": "Commissioner, Bowling Green District",
+       "email": "mhodge@co.caroline.va.us"
+      },
+      {
+       "name": "W. Lee Tingler",
+       "title": "Commissioner, Madison District",
+       "email": "wtingler@co.caroline.va.us"
+      },
+      {
+       "name": "Dr. Carol Horton",
+       "title": "Commissioner, Port Royal District",
+       "email": "chorton@co.caroline.va.us"
+      },
+      {
+       "name": "Juan D. Young",
+       "title": "Commissioner, Reedy Church District",
+       "email": "jyoung@co.caroline.va.us"
+      }
+     ]
+    },
+    {
+     "name": "Caroline County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://co.caroline.va.us/294/Zoning-Board-of-Appeals",
+     "phone": "804-633-4303",
+     "address": "Board of Zoning Appeals, 233 West Broaddus Avenue, Bowling Green, VA 22427",
+     "members": [
+      {
+       "name": "David Rababy",
+       "title": "Chairman, Madison District"
+      },
+      {
+       "name": "Delontae Coleman",
+       "title": "At Large Representative"
+      },
+      {
+       "name": "Dr. Sanja Jackson-Hudson",
+       "title": "Member, Bowling Green District"
+      },
+      {
+       "name": "Sharon Vickstrom",
+       "title": "Member, Western Caroline District"
+      },
+      {
+       "name": "Janette Washington",
+       "title": "Member, Reedy Church District"
+      },
+      {
+       "name": "James Street",
+       "title": "Member, Port Royal District"
+      },
+      {
+       "name": "Daronte Rollins",
+       "title": "Member, Mattaponi District"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Charles M. Culley, Jr.",
+     "title": "County Administrator",
+     "email": "cculley@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/m/directory/department?did=9"
+    },
+    {
+     "name": "B. Leon Hughes",
+     "title": "Director of Planning and Community Development",
+     "email": "bhughes@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/m/directory/department?did=16"
+    },
+    {
+     "name": "Brad Robinson",
+     "title": "Deputy Director/Zoning Administrator",
+     "email": "brobinson@co.caroline.va.us",
+     "url": "https://co.caroline.va.us/m/directory/department?did=16"
+    }
+   ],
+   "contact": {
+    "phone": "804-633-5380",
+    "address": "P.O. Box 447, Bowling Green, VA 22427",
+    "label": "the Board of Supervisors (County Administration office)"
+   },
+   "confidence": "high",
+   "note": "All six supervisors' directory pages say 'Current Term Expires December 31, 2027'; no supervisor seat was on the 3 November 2026 ballot. The county publishes no board-wide mailbox, so the board contact is the County Administration office phone and mailing address, and each supervisor has a published county email. The Planning Commission page still lists Steve Rollins (Mattaponi) with a term that expired October 31, 2026; recheck that seat. The Planning Commission and Board of Zoning Appeals have no mailbox of their own; the Planning & Community Development phone and address are given.",
+   "sources": [
+    "https://co.caroline.va.us/286/Board-of-Supervisors",
+    "https://co.caroline.va.us/m/directory/department?did=24",
+    "https://co.caroline.va.us/Directory.aspx?EID=98",
+    "https://co.caroline.va.us/Directory.aspx?EID=97",
+    "https://co.caroline.va.us/Directory.aspx?EID=95",
+    "https://co.caroline.va.us/Directory.aspx?EID=127",
+    "https://co.caroline.va.us/Directory.aspx?EID=128",
+    "https://co.caroline.va.us/Directory.aspx?EID=94",
+    "https://co.caroline.va.us/292/Planning-Commission",
+    "https://co.caroline.va.us/294/Zoning-Board-of-Appeals",
+    "https://co.caroline.va.us/m/directory/department?did=9",
+    "https://co.caroline.va.us/m/directory/department?did=16"
+   ]
+  }
+ },
+ "munis": {
+  "Loudoun County|Sterling": {
+   "municipality": "Sterling (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Sterling is a postal/community name, not a municipality. The tracker's example address (Aligned Data Centers Ashburn Campus - Building IAD-01: 22580 RELOCATION DR; 38.993076, -77.43411) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.43411&y=38.993076&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|Ashburn": {
+   "municipality": "Ashburn (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Ashburn is a postal/community name, not a municipality. The tracker's example address (ACC11 Digital Realty: Corner of Gresham and Waxpool; 39.014893, -77.46363) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.46363&y=39.014893&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|Dulles": {
+   "municipality": "Dulles (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Dulles is a postal/community name, not a municipality. The tracker's example address (DIGITAL LOUDOUN IV: 22125 BRODERICK DR; 39.005142, -77.451195) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.451195&y=39.005142&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|South Riding": {
+   "municipality": "South Riding (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "South Riding is a postal/community name, not a municipality. The tracker's example address (Amazon AWS IAD - H&M Property Campus: 25500 MEADOWDALE DR; 38.92111, -77.4863) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.4863&y=38.92111&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|ALDIE": {
+   "municipality": "Aldie (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Aldie is a postal/community name, not a municipality. The tracker's example address (Allegro North Campus: 41567 BRIARFIELD LN; 38.95632, -77.54516) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.54516&y=38.95632&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|ASHBURN": {
+   "municipality": "Ashburn (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Ashburn is a postal/community name, not a municipality. The tracker's example address (Brambleton Business Campus Data Center: 42842 ARCOLA BLVD; 38.95391, -77.51837) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). The example address is on Arcola Boulevard (Arcola/Brambleton area), still unincorporated Loudoun County.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51837&y=38.95391&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|STERLING": {
+   "municipality": "Sterling (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Sterling is a postal/community name, not a municipality. The tracker's example address (108 Carpenter Drive Data Center: 108 CARPENTER DR; 38.99123, -77.42243) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.42243&y=38.99123&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|Stone Ridge": {
+   "municipality": "Stone Ridge (unincorporated Loudoun County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Stone Ridge is a postal/community name, not a municipality. The tracker's example address (Amazon AWS IAD - 42090 Reeds Farm Ln Data Center: 42090 REEDS FARM LN; 38.944927, -77.549866) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Loudoun County, inside no town or city. The Loudoun County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.549866&y=38.944927&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.loudoun.gov/86/Board-of-Supervisors"
+   ]
+  },
+  "Loudoun County|Leesburg": {
+   "municipality": "Town of Leesburg",
+   "type": "town",
+   "website": "https://www.leesburgva.gov/",
+   "bodies": [
+    {
+     "name": "Leesburg Town Council",
+     "role": "governing",
+     "phone": "703-777-2420",
+     "address": "25 W Market Street, Leesburg, VA 20176",
+     "members": []
+    },
+    {
+     "name": "Leesburg Planning Commission",
+     "role": "planning",
+     "members": []
+    },
+    {
+     "name": "Leesburg Board of Zoning Appeals",
+     "role": "zoning",
+     "members": []
+    }
+   ],
+   "contact": {
+    "phone": "703-777-2420",
+    "address": "Town of Leesburg, 25 W Market Street, Leesburg, VA 20176",
+    "label": "Leesburg Town Hall"
+   },
+   "confidence": "low",
+   "note": "Leesburg is an incorporated town with its own zoning, but 'Leesburg' is also the postal name for a large unincorporated area. Each of the tracker's 20 Leesburg records was checked with the U.S. Census Bureau geocoder: 7 are inside the town limits (Compass Creek Parkway, Leesburg Gateway / Potomac Station Drive, Oaklawn Drive, Golf Club Road), where the Leesburg Town Council decides; 13, including the example address (Cochran Mill Road: 42277 COCHRAN MILL RD; 39.074635, -77.51654), are in unincorporated Loudoun County, where the Loudoun County Board of Supervisors decides (see the county record). No names are given: the town's website (www.leesburgva.gov) refused every request from this session (HTTP 403), so the council, planning commission and board of zoning appeals rosters could not be read. The town hall address and phone come from Loudoun County's Incorporated Towns page. Town seats may have been on the 3 November 2026 ballot; Loudoun County's election page showed only unofficial results on 18 November 2026 and the state results site could not be opened, so no winners are recorded.",
+   "sources": [
+    "https://www.loudoun.gov/193/Incorporated-Towns",
+    "https://www.loudoun.gov/181/Election-Results",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51654&y=39.074635&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Prince William County|Manassas": {
+   "municipality": "Manassas (unincorporated Prince William County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Manassas is a postal/community name, not a municipality. The tracker's example address (Airport Gateway Commerce Center: 10850 Airman Ave; 38.72144, -77.49643) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Prince William County, inside no town or city. The Prince William Board of County Supervisors decides rezonings and special permits there; write to it (see the county record). Decision: this is a Manassas postal address in the county, not the independent City of Manassas. All 61 tracker records filed under Manassas were geocoded and every one falls in unincorporated Prince William County, none inside the City of Manassas or the City of Manassas Park.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.49643&y=38.72144&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.pwcva.gov/department/board-county-supervisors"
+   ]
+  },
+  "Prince William County|Gainesville": {
+   "municipality": "Gainesville (unincorporated Prince William County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Gainesville is a postal/community name, not a municipality. The tracker's example address (COPT DC 19 LLC: 8170 BETHLEHEM RD; 38.779423, -77.54248) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Prince William County, inside no town or city. The Prince William Board of County Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.54248&y=38.779423&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.pwcva.gov/department/board-county-supervisors"
+   ]
+  },
+  "Prince William County|Bristow": {
+   "municipality": "Bristow (unincorporated Prince William County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Bristow is a postal/community name, not a municipality. The tracker's example address (Bristow Campus: 11480 NOKESVILLE RD; 38.73797, -77.54125) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Prince William County, inside no town or city. The Prince William Board of County Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.54125&y=38.73797&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.pwcva.gov/department/board-county-supervisors"
+   ]
+  },
+  "Prince William County|Bull Run": {
+   "municipality": "Bull Run (unincorporated Prince William County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Bull Run is a postal/community name, not a municipality. The tracker's example address (Compton Property SUP: 8750 RIXLEW LN; 38.775803, -77.51027) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Prince William County, inside no town or city. The Prince William Board of County Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51027&y=38.775803&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.pwcva.gov/department/board-county-supervisors"
+   ]
+  },
+  "Prince William County|Innovation": {
+   "municipality": "Innovation (unincorporated Prince William County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Innovation is a postal/community name, not a municipality. The tracker's example address (Iron Mountain VA-4: 10680 UNIVERSITY BLVD; 38.75263, -77.5165) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Prince William County, inside no town or city. The Prince William Board of County Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.5165&y=38.75263&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.pwcva.gov/department/board-county-supervisors"
+   ]
+  },
+  "Spotsylvania County|Fredericksburg": {
+   "municipality": "Fredericksburg (unincorporated Spotsylvania County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Fredericksburg is a postal/community name, not a municipality. The tracker's example address (Amazon AWS IAD450 - Cosner Tech Campus: 4049 Massaponax Church Rd,; 38.19853, -77.475) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Spotsylvania County, inside no town or city. The Spotsylvania County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Decision: this is a Fredericksburg postal address in the county, not the independent City of Fredericksburg. All 12 tracker records filed under Spotsylvania / Fredericksburg were geocoded and every one falls in unincorporated Spotsylvania County.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.475&y=38.19853&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.spotsylvania.va.us/1195/Board-of-Supervisors"
+   ]
+  },
+  "Spotsylvania County|Spotsylvania": {
+   "municipality": "Spotsylvania (unincorporated Spotsylvania County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Spotsylvania is a postal/community name, not a municipality. The tracker's example address (Gateway Commerce Center: 5654 Hickory Ridge RD; 38.165024, -77.529495) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Spotsylvania County, inside no town or city. The Spotsylvania County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.529495&y=38.165024&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.spotsylvania.va.us/1195/Board-of-Supervisors"
+   ]
+  },
+  "Spotsylvania County|Spotsylvania Courthouse": {
+   "municipality": "Spotsylvania Courthouse (unincorporated Spotsylvania County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Spotsylvania Courthouse is a postal/community name, not a municipality. The tracker's example address (SpotsyTech Campus: West of I-95, east of N Roxbury Mill Rd; 38.159935, -77.51494) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Spotsylvania County, inside no town or city. The Spotsylvania County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Spotsylvania Courthouse is the county seat but is not an incorporated town.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51494&y=38.159935&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.spotsylvania.va.us/1195/Board-of-Supervisors"
+   ]
+  },
+  "Spotsylvania County|Woodford": {
+   "municipality": "Woodford (unincorporated Spotsylvania County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Woodford is a postal/community name, not a municipality. The tracker's example address (Mattameade Tech Campus- Caroline : 6009 Mallard Road, Woodford, VA 22580; 38.12168, -77.504196) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Spotsylvania County, inside no town or city. The Spotsylvania County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Woodford is a Caroline County post office name, and this record is titled 'Mattameade Tech Campus- Caroline', but its coordinates fall in Spotsylvania County (Berkeley district), so the tracker's county matches the coordinates. The campus appears to straddle the Spotsylvania-Caroline line (the tracker has a twin record under Caroline County); each county's board decides the part inside its own boundary.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.504196&y=38.12168&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.spotsylvania.va.us/1195/Board-of-Supervisors"
+   ]
+  },
+  "Caroline County|Ruther Glen": {
+   "municipality": "Ruther Glen (unincorporated Caroline County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Ruther Glen is a postal/community name, not a municipality. The tracker's example address (ADP Ladysmith Data Hub: 18577 GREEN RD; 38.00433, -77.50445) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Caroline County, inside no town or city. The Caroline County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.50445&y=38.00433&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://co.caroline.va.us/286/Board-of-Supervisors"
+   ]
+  },
+  "Caroline County|(none)": {
+   "municipality": "No place name (unincorporated Caroline County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "No place name is a postal/community name, not a municipality. The tracker's example address (Bull Church Data Center: Bull Church Road, east of I-95 near the Ladysmith interchange; 38.009125, -77.49331) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Caroline County, inside no town or city. The Caroline County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). The tracker gives no place name for these records (the example is near the Ladysmith interchange of I-95).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.49331&y=38.009125&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://co.caroline.va.us/286/Board-of-Supervisors"
+   ]
+  },
+  "Caroline County|Woodford": {
+   "municipality": "Woodford (unincorporated Caroline County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Woodford is a postal/community name, not a municipality. The tracker's example address (Mattameade Tech Campus - Spotsylvania: Stonewall Jackson Road just east of the Mudd Tavern; 38.114647, -77.49115) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Caroline County, inside no town or city. The Caroline County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). This record is titled 'Mattameade Tech Campus - Spotsylvania', but its coordinates fall in Caroline County, so the tracker's county matches the coordinates. The campus appears to straddle the Caroline-Spotsylvania line (the tracker has a twin record under Spotsylvania County); each county's board decides the part inside its own boundary.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.49115&y=38.114647&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://co.caroline.va.us/286/Board-of-Supervisors"
+   ]
+  }
+ }
+}

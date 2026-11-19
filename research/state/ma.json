@@ -1,0 +1,79 @@
+{
+ "state": "MA",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Maura Healey",
+    "title": "Governor of Massachusetts",
+    "photo": "ma-state-maura-healey",
+    "url": "https://www.mass.gov/person/maura-healey-governor",
+    "role": "Appoints the DPU Commission (via the EEA Secretary), the EEA Secretary, the MassDEP Commi…",
+    "email": "constituent.services@state.ma.us"
+   },
+   {
+    "name": "Kim Driscoll",
+    "title": "Lieutenant Governor of Massachusetts",
+    "photo": "ma-state-kim-driscoll",
+    "url": "https://www.mass.gov/person/kim-driscoll-lieutenant-governor",
+    "role": "Succeeds the Governor and sits on the Governor's Council; no direct permitting authority …"
+   },
+   {
+    "name": "Jeremy McDiarmid",
+    "title": "Chair, Department of Public Utilities (DPU) Commission",
+    "photo": "ma-state-jeremy-mcdiarmid",
+    "url": "https://www.mass.gov/info-details/the-dpu-commission",
+    "role": "Chairs the three-member DPU Commission that sets electric and gas rates, reviews utility …"
+   },
+   {
+    "name": "Elizabeth (Liz) Anderson",
+    "title": "Commissioner, Department of Public Utilities (DPU) Commission",
+    "url": "https://www.mass.gov/info-details/the-dpu-commission",
+    "role": "One of three DPU commissioners who vote on electric and gas rates, utility plans and large-load service that affect data centers."
+   },
+   {
+    "name": "Staci Rubin",
+    "title": "Commissioner, Department of Public Utilities (DPU) Commission",
+    "url": "https://www.mass.gov/info-details/the-dpu-commission",
+    "role": "One of three DPU commissioners who vote on electric and gas rates, utility plans and large-load service that affect data centers."
+   },
+   {
+    "name": "Rebecca Tepper",
+    "title": "Secretary, Executive Office of Energy and Environmental Affairs (EEA); Chair, Energy Faci…",
+    "photo": "ma-state-rebecca-tepper",
+    "url": "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs",
+    "role": "Leads EEA, which oversees DPU, MassDEP, the Department of Energy Resources and the Energy…",
+    "email": "env.internet@mass.gov"
+   },
+   {
+    "name": "Bonnie Heiple",
+    "title": "Commissioner, Massachusetts Department of Environmental Protection (MassDEP)",
+    "photo": "ma-state-bonnie-heiple",
+    "url": "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep",
+    "role": "Heads MassDEP, which issues air quality permits for backup generators, wetlands, stormwat…"
+   },
+   {
+    "name": "Eric Paley",
+    "title": "Secretary, Executive Office of Economic Development (EOED)",
+    "photo": "ma-state-eric-paley",
+    "url": "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development",
+    "role": "Leads the state economic development office that runs business attraction, tax incentive …"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Every person listed was read on mass.gov today and is unchanged; DPU Commissioners Elizabeth (Liz) Anderson and Staci Rubin were added from the DPU Commission page, which lists three members with Jeremy McDiarmid as Chair. Election of Nov 3, 2026 (governor and lieutenant governor on the ballot): official results NOT read. The Secretary of the Commonwealth's site (sec.state.ma.us) blocks automated reading and its results archive (electionstats.state.ma.us) held nothing later than Sep 1, 2026 when checked, so no result is recorded and no winner or end date has been added. Governor Maura Healey and Lieutenant Governor Kim Driscoll are in office today (mass.gov); whether they continue after January 2027 is not re-verified. Re-check once certified results are published. The Energy Facilities Siting Board is chaired by the EEA Secretary, so no separate siting chair is listed."
+ },
+ "registry": {
+  "election": "Massachusetts voted for governor on Nov 3, 2026; these cities elected their councils in November 2025."
+ },
+ "sources": [
+  "https://www.mass.gov/person/maura-healey-governor",
+  "https://www.mass.gov/person/kim-driscoll-lieutenant-governor",
+  "https://www.mass.gov/info-details/the-dpu-commission",
+  "https://www.mass.gov/info-details/governors-cabinet",
+  "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep",
+  "https://www.mass.gov/orgs/energy-facilities-siting-board",
+  "https://electionstats.state.ma.us/",
+  "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs",
+  "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development"
+ ]
+}

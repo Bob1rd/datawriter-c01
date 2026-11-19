@@ -884,5 +884,6 @@
   "letter.tone_oppose_won_short": "Celebra la pausa y pide que no regrese en las mismas condiciones",
   "letter.tone_questions_won_short": "Celebra la pausa y pide respuestas antes de cualquier reanudación",
   "letter.tone_conditions_won_short": "Celebra la pausa y fija condiciones para cualquier reanudación",
-  "letter.tone_oppose_past_short": "Les pide que se opongan a cualquier intento de reactivarlo"
+  "letter.tone_oppose_past_short": "Les pide que se opongan a cualquier intento de reactivarlo",
+  "panel.research_notes": "Notas de la investigación"
 }

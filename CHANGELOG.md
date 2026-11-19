@@ -1,5 +1,24 @@
 # Changelog
 
+Datawriter c.01 is a fork of Datawriter. Its own history starts at c.01; Datawriter's follows below.
+
+## c.01 (build 0.1.0) · November 19, 2026 · not released
+
+- Project data now comes from FracTracker Alliance's U.S. Data Centers Tracker, a public ArcGIS feature service, read by `extension/tracker.js`. 1,733 projects in 48 states on November 18, 2026.
+- The panel runs as its own page (`app.html`), and as a drawer on FracTracker's tracker page, where it follows the project selected on the map.
+- New in the panel: the petition and community groups for a project; the moratoriums, bans and zoning restrictions that cover its site; victories, on the project and in a "Victories near you" list. FracTracker is credited beside each.
+- Stages follow the tracker's seven statuses. Suspended and cancelled projects are left out of a search unless asked for.
+- Letters: an approved, operating or expanding project gets an objection that asks for enforceable conditions. A suspended project gets a letter that welcomes the pause and asks that it not return on the same terms. A moratorium or ban over the site is cited in the letter, and so is a petition or public opposition.
+- Officials carry `from` and `until` dates, so a roster changes on the day a seat does. Seats that changed hands on November 3, 2026 show the incoming official with the date they take office.
+- The state registry and the ZIP table now cover all 50 states. Comparison figures were read again from their sources. Two were out of date and are corrected: Illinois pupils per teacher (14.6 to 13.5) and Kentucky teacher salary ($58,325 to $60,594).
+- The research rules, worklists and results are in `research/`; `tools/build-leaders.mjs` validates and merges them.
+- Removed: steering the tracker's map through the page, the per-state tracker pages, the jobs and approvals blocks (FracTracker records neither), and Datawriter's user guide, which described the other tracker.
+- Fixes carried from the fork point: the "as your constituent" check failed in Spanish because the county name arrived translated; Louisiana ZIPs were labelled "County"; the company role chip showed its catalog key.
+
+---
+
+Datawriter's history, up to the fork point:
+
 The public label (`version_name`) stays "Beta 0.5" across the 0.5.x builds. Wording, data refreshes and fixes bump the last number; a new state or panel feature bumps the middle one; the first non-beta release will be 1.0.
 
 ## 0.5.1 · November 17, 2026

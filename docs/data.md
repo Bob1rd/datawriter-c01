@@ -1,52 +1,124 @@
-# Officials data: how it was collected, how to refresh it, and where the gaps are
+# Data: the tracker's records, the officials files, and the gaps
 
-The panel's "Who decides" section comes from three generated files per state in `extension/data/`: `leaders/xx.js` (state, county and municipal officials), `photos/xx.js` (their official portraits, 96 px) and the shared `extension/states.js` (the state registry). All three are built from research files that the chapter keeps; the research files and the PowerShell build scripts are **not yet in this repository**. Until they are added, the generated files are the source of truth here and should be edited with care, or not at all.
+Datawriter c.01 reads two kinds of data. Projects come live from FracTracker Alliance. Officials ship with the extension.
 
-## What is covered (October 2026)
+## Projects: FracTracker's layers
 
-- **Projects:** every state the tracker covered. East Coast: Pennsylvania (93), New York (21), North Carolina (28), Maryland (14), New Jersey (12), Maine (6), Connecticut (5), Massachusetts (4), Delaware (3), New Hampshire (1), Rhode Island (1). Midwest and South: Ohio (56), Indiana (39), Missouri (31), Michigan (26), Iowa (23), Kentucky (19), Alabama (14), Tennessee (14), West Virginia (12), Mississippi (9), North Dakota (8), Arkansas (7), South Dakota (3), Alaska (2), Hawaii (1).
-- **Registered ahead of the tracker:** DC, Virginia, Illinois, Georgia, South Carolina and Florida had no rows in the tracker's API, so their ZIPs land on the nearest covered project; their state officials and comparison figures are in place. Iowa has rows but no tracker page, so the panel says "coming soon" and keeps the national map.
-- **State leaders:** all 31 states and DC: governor, lieutenant governor or senate president, utility regulator, environment agency, economic agency, and the siting board where one exists.
-- **Counties:** all 67 Pennsylvania counties, all 24 Maryland jurisdictions, DC, and every county with a project in the other states, about 300 in all, including consolidated governments (Indianapolis-Marion County, Louisville Metro, Lexington-Fayette, Metro Nashville, Cuyahoga County, Honolulu). County planning commissions and boards of adjustment where published.
-- **Municipalities:** the governing body, planning board and zoning board of the municipality each project sits in, about 310 in all, in every state except Pennsylvania. Connecticut, Massachusetts and Rhode Island have no county governments, so their towns carry the full set; Hawaii has no governments below the county.
-- **Emails:** only from official government websites: the research first, then `mailto:` links harvested from the officials' own pages and matched by name (1,114 individuals). Where a person has no published address, the letter goes to their board's or office's mailbox, or opens the office's contact form. 3,005 of 3,174 people are reachable one of those ways; every board has at least a phone number and a mailing address.
-- **Portraits:** official portraits from government websites only, reduced to 96 px squares. 1,907 of 1,947 links resolve; the rest show initials.
+`extension/tracker.js` is the only file that knows the tracker's field names. It reads three public layers on `services.arcgis.com/jDGuO8tYggdCCnUJ`:
 
-Where the tracker misspells a place ("Marlon County", "Southhaven", "Carrollton County") the research carries an alias so the lookup still works.
+| Layer | Read when | Used for |
+|---|---|---|
+| `data_centers_v4_agol_all/FeatureServer/0` | once per search, cached 30 minutes | every project |
+| `data_centers_wins_v2/FeatureServer/0` | with the projects | victories |
+| `DataCenterMoratoriums/FeatureServer` (layers 0 to 3) | once per project shown | moratoriums, bans and zoning restrictions over the site |
 
-## Data shapes
+The full description of these layers is in [data-report.md](data-report.md). Three facts matter to the code:
+
+- The layer answers 1,000 rows at a time, so a full read is two requests.
+- The tracker reissues its record numbers (`OBJECTID`) whenever it reloads the layer. The stable key is `facility_id`. The link to the tracker's map asks for a fresh record number each time a project is shown.
+- Many columns are free text. `tracker.js` parses them and leaves out what it cannot read. `tools/test/tracker.test.mjs` checks the parsers against a saved copy of all the rows.
+
+### The record the panel reads
+
+`DCF_TRACKER.normalise(row)` returns:
+
+| Field | From | Notes |
+|---|---|---|
+| `id` | `facility_id` | stable |
+| `objectId` | `OBJECTID` | changes when the tracker reloads |
+| `name`, `address`, `zip`, `lat`, `lon` | same | |
+| `state`, `stateCode` | `state` | full name and postal code |
+| `municipality.towns`, `.counties` | `city`, `county` | the county is given its full name: "Loudoun County", "Caddo Parish", "City of Petersburg" |
+| `phase` | `status` | see below |
+| `locationConfidence` | `location_confidence` | High, Medium, Low become exact, approximate, uncertain |
+| `capacityMw`, `capacityMaxMw` | `mw_low`, `mw_high` | |
+| `sizeAcres`, `facilitySizeSqft` | `property_size_acres`, `facility_size_sqft` | |
+| `numberOfBuildings`, `numberOfGenerators` (+`Max`) | free text | "8-16", "5+"; anything with words stays in `buildingsText`, `generatorsText` |
+| `projectCost`, `projectCostMax` | `project_cost` | "$14.5 billion", "$8-12M"; unreadable text stays in `costText` |
+| `dateOnline`, `dateOnlineMax` | `expected_date_online` | a year, or year and month |
+| `powerSource[]`, `btmPower`, `btmPowerName[]` | `power_source`, `dedicated_power_plant` | |
+| `coolingSource`, `coolingType`, `nda`, `purpose`, `niche[]`, `sizeRank` | same names | |
+| `stakeholders.D`, `.T` | `operator_name`, `tenant` | developer or owner, tenant |
+| `notes[]`, `sources[]` | `other_info`, `info_source_1` to `_8` | only web addresses are kept as sources |
+| `dateAdded`, `dateUpdated` | `date_created`, `date_updated` | |
+| `community` | `community_pushback`, `resistance_status`, `advocacy_information`, `community_group_website_1`, `_2`, `petition_url` | `{ pushback, resistance, advocacy, groups[], petition }`, or null |
+| `victory` | the victories layer | `{ kind, narrative, links[] }` when a victory matches the project |
+| `rules` | the restrictions layers | filled after the project is shown: `[{ level, name, status, category, from, to, notes, sources[] }]` |
+
+The tracker has no jobs, announcement dates, water use, dated approvals or site outlines. The panel leaves those cards out.
+
+### Stages
+
+| Tracker status | `phase` | In a search | Letter |
+|---|---|---|---|
+| Pre-proposal | `preliminary` | yes | asks for a no vote |
+| Proposed | `proposed` | yes | asks for a no vote |
+| Approved/Permitted/Under construction | `approved` | yes | objects, asks for enforceable conditions |
+| Expanding | `expansion` | yes | objects, asks for enforceable conditions |
+| Operating | `operational` | yes | objects, asks for enforceable conditions |
+| Suspended | `suspended` | only when included | welcomes the pause, asks that it not return on the same terms |
+| Cancelled | `cancelled` | only when included | spoken of in the past, opposes any revival |
+
+### Victories
+
+The victories layer has no key into the project layer. A victory is attached to the project with the same name in the same state, else to the nearest project within half a mile. On 18 November 2026, 31 of 54 victories matched a project. All 54 appear in "Victories near you".
+
+## Officials
+
+The "Who decides" section comes from `extension/data/leaders/xx.js` (officials), `extension/data/photos/xx.js` (portraits) and `extension/states.js` (the registry).
+
+Two origins:
+
+- **Inherited from Datawriter**: 31 states, compiled in October 2026. Datawriter's notes say they came from official websites, meeting minutes and news coverage.
+- **Researched for this fork**: November 2026, under the rules in [research/README.md](../research/README.md): government websites only, the page read is recorded, nothing is guessed. The raw results are in `research/state/` and `research/local/`.
+
+Coverage by state is in [coverage.md](coverage.md), generated by `tools/coverage.mjs`.
+
+### Dates on people
+
+A person may carry `from` and `until` (YYYY-MM-DD). The panel shows someone only between those dates. An official elected on 3 November 2026 who has not taken office is listed under the roster as "Taking office …" and joins the roster on that day. The outgoing holder shows "in office until …".
+
+### Shapes
 
 `leaders/xx.js` exports `AS_OF`, `STATE`, `COUNTIES` and `MUNIS`.
 
-- `STATE`: `{ leaders: [person], note, contact, contactNote }`.
-- `COUNTIES["Name County"]`: `{ seat, website, leadershipPage, governmentType, leaders: [person], bodies: [board], staff: [person], contact, confidence, note }`.
-- `MUNIS["County|Town"]`: `{ municipality, type, website, bodies: [board], staff: [person], contact, confidence, note }`.
-- `person`: `{ name, title, party?, email?, url?, photo?, role? }`. `photo` is an id into `photos/xx.js`.
-- `board`: `{ name, role: 'governing'|'planning'|'zoning'|'staff', url?, email?, form?, phone?, address?, social?, members: [person] }`.
-- `contact`: `{ email?, form?, phone?, address?, label?, social? }`, the office's own channels, used when a board or person has none.
+- `STATE`: `{ leaders: [person], note, contact, contactNote, checked }`.
+- `COUNTIES["Name County"]`: `{ seat, website, leadershipPage, governmentType, leaders: [person], bodies: [board], staff: [person], contact, confidence, note, sources, checked }`.
+- `MUNIS["County|Town"]`: `{ municipality, type, website, bodies: [board], staff: [person], contact, confidence, note, sources, checked }`. `Town` is the tracker's place name. A place with no government of its own has `type: "unincorporated community"` and no bodies; the county decides.
+- `person`: `{ name, title, party?, email?, url?, photo?, role?, from?, until? }`.
+- `board`: `{ name, role: 'governing'|'planning'|'zoning'|'staff', url?, email?, form?, phone?, address?, members: [person] }`.
+- `contact`: `{ email?, form?, phone?, address?, label? }`.
 - `confidence`: anything but `"high"` makes the panel show "check the official website".
 
-`states.js` carries one record per state: name, postal code, demonym, tracker page slug, whether counties have a zoning role, which city's electricity to compare against, population, teacher salary, pupils per teacher, spending per pupil, average farm size, grid CO₂ rate and year, the "who decides" tip (with `{here}` for the project's town), the directory link and the election note.
+`states.js` has one record per state: name, postal code, demonym, whether counties have a zoning role, which city's electricity to compare against, population, teacher salary, pupils per teacher, spending per pupil, average farm size, grid CO₂ rate and year, the "who decides" tip, the directory link, the election note, and whether an officials file ships.
 
-## Refreshing
-
-The chapter's pipeline, to be committed under `tools/` once the research files are reviewed for publication:
+### Refreshing
 
 ```
-states.json           the state registry → build-states.ps1 → extension/states.js
-list-projects.ps1     what the tracker has: counts per state, or one state's counties, towns and projects
-build-zips.ps1        GeoNames postal codes → extension/data/zips.js
-research/*.json       raw research, one file per batch, with sources and confidence
-scan-emails.ps1       harvests mailto: links from every known official page
-build-leaders.ps1     research + scan → extension/data/leaders/xx.js + a photo manifest
-build-photos.ps1      manifest → downloads, 96 px squares → extension/data/photos/xx.js
+node tools/make-worklists.mjs research/snapshot/<file>.json   # what the tracker holds, per state
+# research: write research/state/<xx>.json and research/local/<xx>-<n>.json (see research/README.md)
+node tools/build-leaders.mjs --check                          # validate
+node tools/build-leaders.mjs                                  # merge into extension/data/leaders/
+node tools/build-states.mjs                                   # registry, with each state's who-decides text
+node tools/coverage.mjs research/snapshot/<file>.json         # docs/coverage.md
 ```
 
-A later research file for the same jurisdiction merges with, rather than replaces, an earlier one. Some sites block scripted fetching (St. Louis County, Kansas City, Joplin, Maryville, Peculiar, Platte County, and about 230 portrait hosts); those were read once in a browser and cached.
+`build-leaders.mjs` prints a "to review by hand" list: sources and emails that are not on a `.gov` or `.us` address or the record's own site. Many towns publish on `.org` and `.com`, so these are checked, not refused.
 
-**Dates to watch.** Maryland, North Carolina and New Jersey county boards change in December 2026 after the November 3 election. Missouri commissions change in January 2027. Governors elected on November 3, 2026 in Illinois, Connecticut, Maine, Massachusetts, Rhode Island, New Hampshire, Georgia, South Carolina, Florida, Ohio, Michigan, Iowa, Alabama, Tennessee, South Dakota, Alaska, Hawaii and Arkansas take office in January 2027, and agency heads usually change with them. Kentucky's fiscal courts, and county boards in North Dakota, Arkansas, South Dakota, Indiana, Michigan and most of Ohio, reorganise in January 2027. Pennsylvania boards and New York councils reorganise each January. DC gets a new mayor in January 2027. Connecticut towns vote in November 2027.
+Portraits are not collected for new research yet. People without one show their initials.
 
-## Known gaps (October 2026)
+### Known gaps in this fork (November 2026)
+
+- **Counties and towns.** State officials cover every state on the tracker once the state files in `research/state/` are merged. County and municipal officials are missing for most of the states Datawriter never covered, and for most of Georgia, Illinois, South Carolina and Florida. See [coverage.md](coverage.md).
+- **County boards elected on 3 November 2026.** The inherited county and municipal records have not been checked against the election. Most new members take office in December 2026 or January 2027.
+- **Who-decides text.** A state without its own text shows a general sentence and the national county directory.
+- **Tips are English only**, as in Datawriter.
+- **Portraits** for officials researched in November 2026.
+- **The user guide** has not been written for this fork.
+
+## Gaps inherited from Datawriter (October 2026)
+
+These notes came with the officials files at the fork point. They describe the states Datawriter had researched.
 
 Research ran against a per-session web-search cap, so some batches worked from official websites only. Where a site blocked automated reading, the record is marked low confidence and the panel says so.
 

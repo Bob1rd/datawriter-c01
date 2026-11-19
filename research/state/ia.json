@@ -1,0 +1,81 @@
+{
+  "state": "IA",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Kim Reynolds",
+        "title": "Governor of Iowa",
+        "photo": "ia-state-kim-reynolds",
+        "url": "https://governor.iowa.gov/meet-governor-kim-reynolds",
+        "role": "Appoints the Iowa Utilities Commission members and the heads of the DNR and IEDA who deci…",
+        "until": "2027-01-12"
+      },
+      {
+        "name": "Chris Cournoyer",
+        "title": "Lieutenant Governor of Iowa",
+        "photo": "ia-state-chris-cournoyer",
+        "url": "https://governor.iowa.gov/meet-governor-kim-reynolds/meet-lieutenant-governor-chris-cournoyer",
+        "role": "Second in line to the Governor and a member of the executive branch; no direct permitting…",
+        "until": "2027-01-12"
+      },
+      {
+        "name": "Sarah M. Martz",
+        "title": "Chair, Iowa Utilities Commission",
+        "photo": "ia-state-sarah-m-martz",
+        "url": "https://iuc.iowa.gov/about/commissioners",
+        "role": "Leads the three-member IUC, which regulates electric rates, utility siting of transmissio…"
+      },
+      {
+        "name": "Joshua J. Byrnes",
+        "title": "Commissioner, Iowa Utilities Commission",
+        "url": "https://iuc.iowa.gov/about/commissioners",
+        "role": "One of three Iowa Utilities Commission members who vote on electric rates and on utility siting cases that serve data centers."
+      },
+      {
+        "name": "Jon Dunwell",
+        "title": "Commissioner, Iowa Utilities Commission",
+        "url": "https://iuc.iowa.gov/about/commissioners",
+        "role": "One of three Iowa Utilities Commission members who vote on electric rates and on utility siting cases that serve data centers."
+      },
+      {
+        "name": "Kayla Lyon",
+        "title": "Director, Iowa Department of Natural Resources",
+        "url": "https://www.iowadnr.gov/about/mission-vision-leadership",
+        "role": "Heads the DNR, which issues air, water, stormwater and wetland permits for data centers a…"
+      },
+      {
+        "name": "Debi Durham",
+        "title": "Director, Iowa Economic Development Authority (also Director, Iowa Finance Authority)",
+        "photo": "ia-state-debi-durham",
+        "url": "https://opportunityiowa.gov/about/boards/debi-durham",
+        "role": "Runs state business incentive, tax credit, grant and certified-site programs that can be …",
+        "email": "director@iowaeda.com"
+      },
+      {
+        "name": "Lanny Zieman",
+        "title": "Consumer Advocate, Office of Consumer Advocate (Iowa Attorney General's office)",
+        "photo": "ia-state-lanny-zieman",
+        "url": "https://www.iowaattorneygeneral.gov/for-consumers/office-of-consumer-advocate-utilities/about-consumer-advocate-mark-schuling",
+        "role": "Represents Iowa utility consumers in Iowa Utilities Commission proceedings, including rat…",
+        "email": "iowaoca@oca.iowa.gov"
+      }
+    ],
+    "note": "Checked Nov 19, 2026 on official pages. Iowa voted for governor and lieutenant governor on Nov 3, 2026; Gov. Kim Reynolds and Lt. Gov. Chris Cournoyer were not on that ballot, so both seats change hands. Their terms end when the new term begins on the Tuesday after the second Monday of January (Iowa Constitution, Art. IV, sec. 15), which is Jan 12, 2027, so both carry until 2027-01-12. The successors are NOT listed yet: the Iowa Secretary of State's results site (electionresults.iowa.gov) is still headed 'Unofficial Results' (last updated Nov 19, 2026; it shows the Rob Sand / Dave Muhlbauer ticket ahead of Zach Lahn / Derek Wulf), and the state canvass is due no later than 27 days after the election (Iowa Code 50.38), about Nov 30, 2026. Add the winners with from 2027-01-12 once the canvass is approved. The Iowa Utilities Commission page lists three members: Sarah M. Martz (Chair), Joshua J. Byrnes, and Jon Dunwell (appointed Oct 5, 2026); the two commissioners were added here. Kayla Lyon is not named on the DNR leadership page itself; she was confirmed as DNR director from a DNR news release dated Nov 9, 2026. A new governor will appoint or reappoint the DNR and IEDA directors and IUC members, so these may change in 2027. Iowa has no separate siting board; the IUC handles siting."
+  },
+  "registry": {
+    "election": "Iowa voted for governor and county supervisors on Nov 3, 2026 (state results were still unofficial on Nov 19, 2026); the new governor takes office Jan 12, 2027, and city councils were elected in November 2025."
+  },
+  "sources": [
+    "https://governor.iowa.gov/meet-governor-kim-reynolds",
+    "https://governor.iowa.gov/meet-governor-kim-reynolds/meet-lieutenant-governor-chris-cournoyer",
+    "https://iuc.iowa.gov/about/commissioners",
+    "https://www.iowadnr.gov/about/mission-vision-leadership",
+    "https://www.iowadnr.gov/news-release/2026-11-09/natural-resource-commission-meet-nov-12-des-moines",
+    "https://opportunityiowa.gov/about/boards/debi-durham",
+    "https://www.iowaattorneygeneral.gov/for-consumers/office-of-consumer-advocate-utilities/about-consumer-advocate-mark-schuling",
+    "https://electionresults.iowa.gov/IA/",
+    "https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf",
+    "https://www.legis.iowa.gov/docs/code/50.38.pdf"
+  ]
+}

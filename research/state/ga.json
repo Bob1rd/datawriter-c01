@@ -1,0 +1,94 @@
+{
+  "state": "GA",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Brian P. Kemp",
+        "title": "Governor of Georgia",
+        "photo": "ga-state-brian-p-kemp",
+        "url": "https://gov.georgia.gov/",
+        "role": "Appoints agency heads and board members (including the Environmental Protection Division …"
+      },
+      {
+        "name": "Burt Jones",
+        "title": "Lieutenant Governor of Georgia",
+        "photo": "ga-state-burt-jones",
+        "url": "https://ltgov.georgia.gov/",
+        "role": "Presides over the State Senate, which handles energy, utility and data center bills; no d…"
+      },
+      {
+        "name": "Jason Shaw",
+        "title": "Chairman, Georgia Public Service Commission",
+        "party": "R",
+        "photo": "ga-state-jason-shaw",
+        "url": "https://psc.ga.gov/about-the-psc/commissioners/jason-shaw/",
+        "role": "Chairs the elected five-member PSC, which sets Georgia Power's rates, approves its integr…",
+        "email": "jshaw@psc.ga.gov"
+      },
+      {
+        "name": "Lauren \"Bubba\" McDonald",
+        "title": "Vice Chairman, Georgia Public Service Commission",
+        "party": "R",
+        "url": "https://psc.ga.gov/about-the-psc/commissioners/lauren-mcdonald/",
+        "email": "lmcdonald@psc.ga.gov",
+        "role": "Votes on the elected five-member PSC, which sets Georgia Power's rates and approves its plans for new power plants and large-load (data center) service."
+      },
+      {
+        "name": "Peter Hubbard",
+        "title": "Commissioner, Georgia Public Service Commission",
+        "party": "D",
+        "url": "https://psc.ga.gov/about-the-psc/commissioners/peter-hubbard/",
+        "email": "phubbard@psc.ga.gov",
+        "role": "Votes on the elected five-member PSC, which sets Georgia Power's rates and approves its plans for new power plants and large-load (data center) service."
+      },
+      {
+        "name": "Alicia M. Johnson",
+        "title": "Commissioner, Georgia Public Service Commission",
+        "party": "D",
+        "url": "https://psc.ga.gov/about-the-psc/commissioners/alicia-johnson/",
+        "email": "ajohnson@psc.ga.gov",
+        "role": "Votes on the elected five-member PSC, which sets Georgia Power's rates and approves its plans for new power plants and large-load (data center) service."
+      },
+      {
+        "name": "Stan Wise",
+        "title": "Commissioner, Georgia Public Service Commission",
+        "party": "R",
+        "url": "https://psc.ga.gov/about-the-psc/commissioners/stan-wise/",
+        "email": "swise@psc.ga.gov",
+        "role": "Votes on the elected five-member PSC, which sets Georgia Power's rates and approves its plans for new power plants and large-load (data center) service.",
+        "until": "2027-01-01"
+      },
+      {
+        "name": "Jeff Cown",
+        "title": "Director, Environmental Protection Division (EPD), Georgia Department of Natural Resources",
+        "url": "https://epd.georgia.gov/about-us",
+        "role": "Heads EPD, which issues air, water withdrawal, wastewater, stormwater and land permits (i…"
+      },
+      {
+        "name": "Pat Wilson",
+        "title": "Commissioner, Georgia Department of Economic Development",
+        "role": "Leads the state agency that recruits business and investment, including data center and o…",
+        "url": "https://gov.georgia.gov/press-releases/2026-11-17/gov-kemp-hdi-america-invests-47-million-candler-county"
+      }
+    ],
+    "note": "NEEDS FOLLOW-UP after certification. Checked 19 Nov 2026. 3 November 2026 election: the Secretary of State's results site still flags the general election results as not official (all 159 counties reporting), so no winner is recorded here. The contests listed there are Governor: Keisha Lance Bottoms (Dem) and Rick Jackson (Rep); Lieutenant Governor: Josh McLaurin (Dem) and Greg Dolezal (Rep); PSC District 3: Peter Hubbard (incumbent, Dem) and Fitz Johnson (Rep); PSC District 5: Shelia Edwards (Dem) and Josh Tolbert (Rep). Gov. Brian Kemp and Lt. Gov. Burt Jones are not candidates for their offices, so both seats change hands when the winners are sworn in; they carry no \"until\" date because no official page stating the 2027 inauguration date could be read (add it once the date is published). PSC: the commission's own pages show Stan Wise (appointed in 2026 to finish Tricia Pridemore's District 5 term) and Peter Hubbard (District 3) serving through 31 December 2026; Wise is not on the ballot, so his seat passes to the District 5 winner on 1 January 2027 (the PSC pages show the members elected in 2025 taking office on 1 January). Hubbard's seat depends on the uncertified District 3 result, so he carries no date. Pat Wilson was read as \"GDEcD Commissioner\" in the Governor's 17 Nov 2026 press release; the department's own site (georgia.org) and sos.ga.gov refuse automated access."
+  },
+  "registry": {
+    "election": "Georgia voted for governor on Nov 3, 2026; the results were not yet certified on Nov 19, 2026, and Gov. Kemp is not a candidate, so the office changes hands."
+  },
+  "sources": [
+    "https://gov.georgia.gov/",
+    "https://ltgov.georgia.gov/",
+    "https://psc.ga.gov/about-the-psc/commissioners/",
+    "https://psc.ga.gov/about-the-psc/commissioners/jason-shaw/",
+    "https://psc.ga.gov/about-the-psc/commissioners/lauren-mcdonald/",
+    "https://psc.ga.gov/about-the-psc/commissioners/peter-hubbard/",
+    "https://psc.ga.gov/about-the-psc/commissioners/alicia-johnson/",
+    "https://psc.ga.gov/about-the-psc/commissioners/stan-wise/",
+    "https://epd.georgia.gov/about-us",
+    "https://gov.georgia.gov/press-releases/2026-11-17/gov-kemp-hdi-america-invests-47-million-candler-county",
+    "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "state": "KS",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      { "name": "Laura Kelly", "title": "Governor", "url": "https://portal.kansas.gov/", "email": "", "role": "Signs or vetoes state laws and tax incentives for data centers and appoints the Corporation Commissioners and the secretaries of commerce and of health and environment.", "until": "2027-01-11" },
+      { "name": "David Toland", "title": "Lieutenant Governor", "url": "https://www.kansascommerce.gov/", "email": "", "role": "First in line to the governor; has no vote of his own on data center permits or power rates.", "until": "2027-01-11" },
+      { "name": "Andrew J. French", "title": "Chairperson, Kansas Corporation Commission", "url": "https://www.kcc.ks.gov/about-us/meet-the-commissioners", "email": "", "role": "Votes on electric rates and on how utilities serve and charge large loads such as data centers." },
+      { "name": "Dwight D. Keen", "title": "Commissioner, Kansas Corporation Commission", "url": "https://www.kcc.ks.gov/about-us/meet-the-commissioners", "email": "", "role": "Votes on electric rates and on how utilities serve and charge large loads such as data centers." },
+      { "name": "Annie Kuether", "title": "Commissioner, Kansas Corporation Commission", "url": "https://www.kcc.ks.gov/about-us/meet-the-commissioners", "email": "", "role": "Votes on electric rates and on how utilities serve and charge large loads such as data centers." },
+      { "name": "David Toland", "title": "Secretary, Kansas Department of Commerce", "url": "https://www.kansascommerce.gov/", "email": "", "role": "Heads the department that recruits data center projects and administers state incentives for them." }
+    ],
+    "note": "NEEDS FOLLOW-UP. Governor: Laura Kelly's name was read on the official state portal (portal.kansas.gov); the Governor's own site (governor.ks.gov) refused automated access. 3 November 2026 election: governor and lieutenant governor were on the ballot, elected jointly. The Secretary of State publishes no unofficial general-election results online (available on request only) and lists 1 December 2026 as the last day for the State Board of Canvassers to certify, so the result is not official and no winner is recorded. The seats do change hands: the portal says Governor Kelly was sworn in for a second term on 9 January 2023, and Kansas Const. art. 1, s. 1 bars election to more than two successive terms; the Secretary of State's official 2026 primary totals list ten Governor / Lt. Governor tickets, none of which includes Laura Kelly or David Toland (highest totals: D-Cindy Holscher / KC Ohaebosim, R-Ty Masterson / Jeffrey Klemp). Toland's end date as lieutenant governor rests on that primary list; any independent ticket on the general ballot was not checked. End date: Kansas Const. art. 1, s. 1, terms 'begin on the second Monday of January next after their election', which is 11 January 2027. David Toland is also Secretary of Commerce, an appointed post; no successor is known, so that entry has no end date, but expect it to change with the new administration. Secretary of Health and Environment: left out because kdhe.ks.gov refused automated access and no other official page naming the current secretary could be read. Corporation Commission terms as published: French to 15 March 2028, Kuether to 15 March 2027. No commissioner emails are published. Kansas has no separate energy siting board. Add the governor-elect and lieutenant governor-elect after certification (due by 1 December 2026).",
+    "contact": { "email": "", "form": "", "phone": "(785) 296-7175", "address": "Governor's Office, 300 SW 10th Avenue, Suite 264W, Topeka, KS 66612", "label": "the Governor's constituent services office" },
+    "contactNote": "The Governor's own website could not be opened, so its contact form and main phone line were not read. The address and phone come from the Department of Administration's State of Kansas Agency Personnel Contacts Directory (December 2025), which lists the Governor's Office at this address and this number for its Director of Constituent Services. Confirm on governor.ks.gov before relying on it."
+  },
+  "registry": {
+    "tip": "In Kansas zoning is decided by the governing body: the board of county commissioners outside city limits, or the city council or commission inside a city{here}. The planning commission holds the public hearing and makes a recommendation first.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": ["https://portal.kansas.gov/government/county-list/", "Find county governments (Kansas.gov county list)"],
+    "election": "County commissioners elected on 3 November 2026 take office on the second Monday of January, 11 January 2027 (K.S.A. 19-202); city elections are held each November, usually in odd-numbered years (K.S.A. 25-2107).",
+    "tipSource": "https://www.ksrevisor.gov/statutes/chapters/ch12/012_007_0057.html (K.S.A. 12-757, zoning amendments; enabling act K.S.A. 12-741)"
+  },
+  "sources": [
+    "https://portal.kansas.gov/",
+    "https://portal.kansas.gov/government/agency-list/",
+    "https://portal.kansas.gov/government/county-list/",
+    "https://www.kansascommerce.gov/",
+    "https://www.kcc.ks.gov/about-us/meet-the-commissioners",
+    "https://www.kcc.ks.gov/contact-us",
+    "https://sos.ks.gov/elections/election-results.html",
+    "https://sos.ks.gov/elections/26elec/2026-Primary-Election-Official-Vote-Totals.pdf",
+    "https://sos.ks.gov/elections/important-election-dates.html",
+    "https://sos.ks.gov/publications/kansas-constitution/kansas-constitution-article-1.html",
+    "https://admin.ks.gov/media/cms/State_of_Kansas_Agency_Personnel_Contacts_Directory_Oct_2025_a4a613d8429d2.pdf",
+    "https://www.ksrevisor.gov/statutes/chapters/ch12/012_007_0041.html",
+    "https://www.ksrevisor.gov/statutes/chapters/ch12/012_007_0057.html",
+    "https://www.ksrevisor.gov/statutes/chapters/ch19/019_002_0002.html",
+    "https://www.ksrevisor.gov/statutes/chapters/ch25/025_021_0007.html"
+  ]
+}

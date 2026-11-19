@@ -1,0 +1,90 @@
+{
+  "state": "MD",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Wes Moore",
+        "title": "Governor",
+        "party": "D",
+        "photo": "md-state-wes-moore",
+        "url": "https://governor.maryland.gov/",
+        "role": "Signs state laws and budgets; appoints PSC, MDE and Commerce heads"
+      },
+      {
+        "name": "Aruna Miller",
+        "title": "Lieutenant Governor",
+        "party": "D",
+        "photo": "md-state-aruna-miller",
+        "url": "https://governor.maryland.gov/ltgovernor/",
+        "role": "Second-in-command; works with governor on state energy and economic policy"
+      },
+      {
+        "name": "Kumar P. Barve",
+        "title": "Chair",
+        "photo": "md-state-kumar-p-barve",
+        "url": "https://psc.maryland.gov/about/commissioners/",
+        "role": "Leads regulator of utility rates, power plants and large-load connections"
+      },
+      {
+        "name": "Frederick H. Hoover",
+        "title": "Commissioner, Public Service Commission",
+        "url": "https://psc.maryland.gov/about/commissioners/",
+        "role": "One of five PSC members who vote on utility rates, power plants and large-load connections"
+      },
+      {
+        "name": "Bonnie A. Suchman",
+        "title": "Commissioner, Public Service Commission",
+        "url": "https://psc.maryland.gov/about/commissioners/",
+        "role": "One of five PSC members who vote on utility rates, power plants and large-load connections"
+      },
+      {
+        "name": "Odogwu Obi Linton",
+        "title": "Commissioner, Public Service Commission",
+        "url": "https://psc.maryland.gov/about/commissioners/",
+        "role": "One of five PSC members who vote on utility rates, power plants and large-load connections"
+      },
+      {
+        "name": "Ryan C. McLean",
+        "title": "Commissioner, Public Service Commission",
+        "url": "https://psc.maryland.gov/about/commissioners/",
+        "role": "One of five PSC members who vote on utility rates, power plants and large-load connections"
+      },
+      {
+        "name": "Serena McIlwain",
+        "title": "Secretary of the Environment",
+        "photo": "md-state-serena-mcilwain",
+        "url": "https://governor.maryland.gov/leadership/cabinet/serena-c-mcllwain",
+        "role": "Oversees air, water and permits for data centers and power plants"
+      },
+      {
+        "name": "Harry Coker Jr.",
+        "title": "Secretary of Commerce",
+        "photo": "md-state-harry-coker-jr",
+        "url": "https://governor.maryland.gov/leadership/cabinet/harry-coker-jr",
+        "role": "Leads state business incentives and recruitment, including data center projects"
+      }
+    ],
+    "note": "Checked Nov 19, 2026 on official pages. Governor election Nov 3, 2026: the State Board of Elections page is still headed 'Unofficial 2026 Gubernatorial General Election Results' (all 1,979 election-day precincts reported); it shows incumbents Wes Moore and Aruna Miller (D) with 65.19% over Dan Cox and Rob Krop (R) with 30.45%. Results are not yet certified; as re-elected incumbents Moore and Miller carry no dates. The Public Service Commission page lists a chair and four commissioners: Kumar P. Barve (Chair since January 2026), Frederick H. Hoover, Bonnie A. Suchman, Odogwu Obi Linton and Ryan C. 'Chuck' McLean; the four commissioners were added. Barve's old page address no longer works, so his link now points to the commissioners page. The governor's cabinet pages still list Serena C. McIlwain (Environment) and Harry Coker Jr. (Commerce). Maryland has no separate siting board; the PSC approves power plants and transmission lines.",
+    "contact": {
+      "form": "https://governor.maryland.gov/contact-us",
+      "phone": "(410) 974-3901",
+      "label": "the office"
+    },
+    "contactNote": "Governor: no general email published; use the web form at governor.maryland.gov/contact-us (also toll-free (800) 811-8336). Lt. Governor, MDE Secretary and Commerce Secretary pages could not be fetched (rate-limited) and no emails were fou…"
+  },
+  "registry": {
+    "election": "Maryland county elections were held on Nov 3, 2026 (results still unofficial on Nov 19, 2026); winners take office in December."
+  },
+  "sources": [
+    "https://governor.maryland.gov/",
+    "https://governor.maryland.gov/ltgovernor/",
+    "https://psc.maryland.gov/about/commissioners/",
+    "https://governor.maryland.gov/leadership/cabinet",
+    "https://governor.maryland.gov/leadership/cabinet/serena-c-mcllwain",
+    "https://governor.maryland.gov/leadership/cabinet/harry-coker-jr",
+    "https://elections.maryland.gov/elections/2026/index.html",
+    "https://elections.maryland.gov/elections/2026/general_results/index.html",
+    "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html"
+  ]
+}

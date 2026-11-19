@@ -1,0 +1,79 @@
+{
+  "state": "NM",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Michelle Lujan Grisham",
+        "title": "Governor",
+        "url": "https://www.governor.state.nm.us/contact-the-governor/",
+        "role": "Appoints the Public Regulation Commission and the cabinet secretaries, and signs or vetoes state laws on data centers."
+      },
+      {
+        "name": "Howie Morales",
+        "title": "Lieutenant Governor",
+        "url": "https://www.governor.state.nm.us/our-leadership/",
+        "role": "Presides over the state Senate, where data center and energy bills are voted on, and acts as governor when the governor is away."
+      },
+      {
+        "name": "Patrick O'Connell",
+        "title": "Chair, New Mexico Public Regulation Commission",
+        "url": "https://www.prc.nm.gov/learn-about-the-commissioners/",
+        "role": "Votes on electric utility rates, new power plants and special service terms for large loads such as data centers."
+      },
+      {
+        "name": "Gabriel Aguilera",
+        "title": "Commissioner, New Mexico Public Regulation Commission",
+        "url": "https://www.prc.nm.gov/learn-about-the-commissioners/",
+        "role": "Votes on electric utility rates, new power plants and special service terms for large loads such as data centers."
+      },
+      {
+        "name": "Greg Nibert",
+        "title": "Commissioner, New Mexico Public Regulation Commission",
+        "url": "https://www.prc.nm.gov/learn-about-the-commissioners/",
+        "role": "Votes on electric utility rates, new power plants and special service terms for large loads such as data centers."
+      },
+      {
+        "name": "James Kenney",
+        "title": "Cabinet Secretary, New Mexico Environment Department",
+        "url": "https://www.governor.state.nm.us/our-leadership/",
+        "role": "Leads the agency that issues air and water quality permits for data centers and their backup generators."
+      },
+      {
+        "name": "Rob Black",
+        "title": "Cabinet Secretary, New Mexico Economic Development Department",
+        "url": "https://edd.newmexico.gov/about-us/",
+        "role": "Leads the state's economic development agency, which recruits large projects such as data centers and administers business incentives."
+      }
+    ],
+    "note": "3 November 2026 election: the Secretary of State's site labels the 2026 General Election results \"Unofficial Results\" and announces that the State Canvassing Board will meet on Tuesday 24 November 2026 to certify them (agenda read). No winners are added and no end dates are set; re-check the governor and lieutenant governor after 24 November 2026. The Secretary of State's results application (electionresults.sos.nm.gov) refused the request (HTTP 403) and was not read. The Public Regulation Commission and the cabinet secretaries are appointed. The Lieutenant Governor's own site (ltgov.state.nm.us) could not be reached, so that name was read on the Governor's \"Our Leadership\" page, which also lists James Kenney under the Environment Department; the Environment Department's own site did not show a leadership page. No separate state energy facility siting board was found. The registry.election sentence reflects New Mexico's general and regular local election cycle and was not read on an official page this session.",
+    "contact": {
+      "form": "https://www.governor.state.nm.us/contact-the-governor/",
+      "phone": "(505) 476-2200",
+      "address": "Office of the Governor, 490 Old Santa Fe Trail, Room 400, Santa Fe, NM 87501",
+      "label": "the Governor's office"
+    },
+    "contactNote": "Read on governor.state.nm.us/contact-the-governor/, which links the \"Send the Governor an Email\" form; toll free (833) 520-0020. No governor's email address is published. Public Regulation Commission: P.O. Box 1269, Santa Fe, NM 87504-1269, 1-888-427-5772."
+  },
+  "registry": {
+    "tip": "In New Mexico the county commission decides zoning outside city limits, and the city council or other municipal governing body decides inside a city, town or village{here}.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": ["https://www.nmcounties.org/about/counties-map/", "Find county officials (New Mexico Counties, counties map)"],
+    "election": "County commission seats are filled at even-year general elections, most recently 3 November 2026; city, town and village councils are elected at regular local elections in odd-numbered years, next in November 2027.",
+    "tipSource": "https://www.nmlegis.gov/Sessions/15%20Regular/bills/senate/SB0421.PDF (New Mexico Legislature bill text reproducing Section 3-21-1 NMSA 1978: a county or municipality is a zoning authority)"
+  },
+  "sources": [
+    "https://www.governor.state.nm.us/contact-the-governor/",
+    "https://www.governor.state.nm.us/our-leadership/",
+    "https://www.prc.nm.gov/",
+    "https://www.prc.nm.gov/learn-about-the-commissioners/",
+    "https://www.env.nm.gov/",
+    "https://edd.newmexico.gov/about-us/",
+    "https://www.sos.nm.gov/",
+    "https://www.sos.nm.gov/voting-and-elections/",
+    "https://www.sos.nm.gov/wp-content/uploads/2026/11/IT-1357-1A1E6A69998-0B20613FA21A200129-2026-General-Election-State-Canvassing-Board-Agenda.pdf",
+    "https://www.nmlegis.gov/Sessions/15%20Regular/bills/senate/SB0421.PDF",
+    "https://www.nmcounties.org/"
+  ]
+}

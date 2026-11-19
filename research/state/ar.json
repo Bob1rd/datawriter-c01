@@ -1,0 +1,95 @@
+{
+ "state": "AR",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Sarah Huckabee Sanders",
+    "title": "Governor of Arkansas",
+    "photo": "ar-state-sarah-huckabee-sanders",
+    "url": "https://governor.arkansas.gov/",
+    "role": "Signs or vetoes energy, tax-incentive and data center legislation, appoints the Public Se…"
+   },
+   {
+    "name": "Leslie Rutledge",
+    "title": "Lieutenant Governor of Arkansas",
+    "url": "https://ltgovernor.arkansas.gov/",
+    "role": "Presides over the State Senate and is first in line to succeed the Governor; no direct pe…"
+   },
+   {
+    "name": "Doyle Webb",
+    "title": "Chairman, Arkansas Public Service Commission",
+    "url": "https://apsc.arkansas.gov/commission-info/",
+    "role": "Chairs the three-member APSC, which approves utility rates, rate riders and new generatio…"
+   },
+   {
+    "name": "Katie Anderson",
+    "title": "Commissioner, Arkansas Public Service Commission",
+    "url": "https://apsc.arkansas.gov/commission-info/",
+    "role": "One of three APSC commissioners who vote on rates, riders and generation certificates aff…"
+   },
+   {
+    "name": "Justin Tate",
+    "title": "Commissioner, Arkansas Public Service Commission",
+    "url": "https://apsc.arkansas.gov/commission-info/",
+    "role": "One of three APSC commissioners who vote on rates, riders and generation certificates aff…"
+   },
+   {
+    "name": "Shane E. Khoury",
+    "title": "Secretary, Arkansas Department of Energy and Environment",
+    "url": "https://ee.arkansas.gov/secretary/",
+    "role": "Leads the department that includes the Division of Environmental Quality, which issues the air, water and waste permits a data center and its backup generators need."
+   },
+   {
+    "name": "Clint O'Neal",
+    "title": "Executive Director, Arkansas Economic Development Commission",
+    "photo": "ar-state-clint-o-neal",
+    "url": "https://www.arkansasedc.com/employee-detail/clint-o-neal",
+    "role": "Leads AEDC, which recruits large projects, negotiates state incentive packages and site r…",
+    "email": "coneal@arkansasedc.com"
+   },
+   {
+    "name": "Tim Griffin",
+    "title": "Attorney General of Arkansas",
+    "url": "https://arkansasag.gov/",
+    "role": "State's chief legal officer: issues legal opinions, enforces consumer-protection law, and…"
+   },
+   {
+    "name": "Bart Hester",
+    "title": "President Pro Tempore of the Arkansas Senate",
+    "party": "R",
+    "photo": "ar-state-bart-hester",
+    "url": "https://senate.arkansas.gov/senators/396/",
+    "role": "Senior Senate leader who shapes Senate committee assignments and floor agenda, including …",
+    "email": "bart.hester@senate.ar.gov"
+   },
+   {
+    "name": "Brian S. Evans",
+    "title": "Speaker of the Arkansas House of Representatives",
+    "party": "R",
+    "photo": "ar-state-brian-s-evans",
+    "url": "https://www.arkansashouse.org/representatives/meet-the-speaker/",
+    "role": "Presides over the House and controls committee referral and the floor calendar for energy…",
+    "email": "brian.evans@arkansashouse.org"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Election of Nov 3, 2026: the Secretary of State's results site (arkansas.tally-enr.com, linked from sos.arkansas.gov, and its data feed) is marked official as of Nov 19 with all 2,768 precincts reporting. Governor Sarah Huckabee Sanders (53.82%), Lieutenant Governor Leslie Rutledge (63.85%) and Attorney General Tim Griffin (unopposed) were re-elected, so no seat in this list changes hands. The Governor appoints the three Public Service Commission members, the Secretary of Energy and Environment and the AEDC executive director; all were read on their agencies' pages today. Bart Hester and Brian S. Evans are listed as Senate President Pro Tempore and House Speaker for the 95th General Assembly on the legislature's pages; the 96th General Assembly organizes in January 2027, so re-check both then."
+ },
+ "registry": {
+  "election": "Arkansas elected its governor and county officials on Nov 3, 2026."
+ },
+ "sources": [
+  "https://governor.arkansas.gov/",
+  "https://ltgovernor.arkansas.gov/",
+  "https://apsc.arkansas.gov/commission-info/",
+  "https://ee.arkansas.gov/",
+  "https://ee.arkansas.gov/secretary/",
+  "https://www.arkansasedc.com/employee-detail/clint-o-neal",
+  "https://arkansasag.gov/",
+  "https://senate.arkansas.gov/senators/396/",
+  "https://www.arkansashouse.org/representatives/meet-the-speaker/",
+  "https://www.sos.arkansas.gov/elections/research/election-results",
+  "https://arkansas.tally-enr.com/",
+  "https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide"
+ ]
+}

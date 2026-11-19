@@ -1,6 +1,6 @@
 # Comparison sources
 
-Every figure the panel turns into a human-scale comparison has a published source. Values live in `REF` in `extension/finder.js`, `BENCH` in `extension/perspectives.js`, and per state in `extension/states.js` (generated from the chapter's `states.json`). Money comparisons use the low end of a cost range. The panel says, under the cards, that comparisons show scale rather than where the money or land would otherwise go.
+Every figure the panel turns into a human-scale comparison has a published source. Values live in `REF` in `extension/finder.js`, `BENCH` in `extension/perspectives.js`, and per state in `extension/states.js` (generated from `tools/states.json`). The per-state columns were read again from their sources on 18 November 2026; the exact tables and addresses are recorded in `research/figures.json`. Money comparisons use the low end of a cost range. The panel says, under the cards, that comparisons show scale rather than where the money or land would otherwise go.
 
 ## Headline figures
 
@@ -15,7 +15,7 @@ Every figure the panel turns into a human-scale comparison has a published sourc
 | Central Park | 843 acres | NYC Parks |
 | Pentagon | 6.5 million sq ft | Pentagon gross floor area |
 | Build cost | $8.9M to $23.3M per MW, all-in, excluding servers and chips | Cushman & Wakefield, 2026 Data Center Development Cost Guide |
-| Grid CO₂ rate, per state | `co2LbPerMwh` in `states.js` (280 lb/MWh in NH to 1,912 in WV) | EIA State Electricity Profiles, Table 1, 2024 data |
+| Grid CO₂ rate, per state | `co2LbPerMwh` in `states.js` (249 lb/MWh in WA to 1,912 in WV) | EIA State Electricity Profiles, Table 1, 2024 data |
 | On-site gas plant CO₂ rate | 800 lb CO₂/MWh | EPA, 40 CFR 60 Subpart TTTTa, standard for new base-load combined-cycle gas turbines |
 | Gasoline car | 4.29 t CO₂e/year | EPA Greenhouse Gas Equivalencies (2022 data) |
 
@@ -25,7 +25,6 @@ Every figure the panel turns into a human-scale comparison has a published sourc
 | --- | --- | --- |
 | Server useful life | Amazon 5 years (2025), Microsoft 6 (2022), Alphabet 6 (2023), Meta 5.5 (2025) | each company's annual report (Form 10-K) |
 | Data center share of U.S. electricity | 4.4% in 2023; 6.7% to 12% by 2028 | Lawrence Berkeley National Laboratory for the U.S. Department of Energy, December 2024 |
-| Typical jobs promised | median of the tracker's own records, computed live | trackdatacenters.com |
 
 ## Electricity comparisons
 
@@ -88,7 +87,7 @@ Every figure the panel turns into a human-scale comparison has a published sourc
 
 | Data | Source |
 | --- | --- |
-| Projects, sizes, stages, approvals, companies | trackdatacenters.com, read live from its own pages |
-| ZIP code centroids (27,473 ZIPs in 34 states and DC) | GeoNames postal codes, CC BY 4.0 |
+| Projects, sizes, stages, companies, petitions, community groups, victories, local rules | FracTracker Alliance, U.S. Data Centers Tracker, read live from its public data service |
+| ZIP code centroids (40,977 ZIPs in 50 states and DC) | GeoNames postal codes, CC BY 4.0, file of 19 November 2026 |
 | Satellite and street imagery | Esri World Imagery and World Street Map (© Esri, Maxar, Earthstar Geographics, HERE, Garmin, OpenStreetMap contributors) |
-| Officials, titles, contacts, portraits | government websites, October 2026; see [data.md](data.md) |
+| Officials, titles, contacts, portraits | government websites, October and November 2026; see [data.md](data.md) and [research/README.md](../research/README.md) |
