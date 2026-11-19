@@ -1,0 +1,461 @@
+{
+ "state": "IN",
+ "records": 44,
+ "undecided": 26,
+ "stateOfficialsBundled": [
+  {
+   "name": "Mike Braun",
+   "title": "Governor of Indiana",
+   "url": "https://www.in.gov/gov/"
+  },
+  {
+   "name": "Micah Beckwith",
+   "title": "Lieutenant Governor of Indiana",
+   "url": "https://www.in.gov/lg/"
+  },
+  {
+   "name": "Anthony Swinger",
+   "title": "Chairman, Indiana Utility Regulatory Commission",
+   "url": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/commissioner-anthony-swinger"
+  },
+  {
+   "name": "Clint Woods",
+   "title": "Commissioner, Indiana Department of Environmental Management",
+   "url": "https://www.in.gov/idem/about/about-idems-commissioner"
+  },
+  {
+   "name": "Chuck Goodrich",
+   "title": "Secretary of Commerce, Indiana Economic Development Corporation",
+   "url": "https://iedc.in.gov/leadership"
+  },
+  {
+   "name": "Abby R. Gray",
+   "title": "Utility Consumer Counselor, Office of Utility Consumer Counselor",
+   "url": "https://www.in.gov/oucc/about-the-oucc"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Lake",
+   "records": 7,
+   "undecided": 6,
+   "bundledAs": "Lake County",
+   "places": [
+    {
+     "place": "Crown Point",
+     "records": 2,
+     "undecided": 2,
+     "example": "Karis Critical Data Center: E 101st Ave (41.43521, -87.3099)",
+     "bundled": false
+    },
+    {
+     "place": "Hammond",
+     "records": 2,
+     "undecided": 1,
+     "example": "CoreWeave: 301 Digital Crossroads Dr (41.70514, -87.5191)",
+     "bundled": true
+    },
+    {
+     "place": "Hebron",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sentinel Data Center: Project Shirley: Clay St and Hwy 2 (41.28743, -87.2737)",
+     "bundled": true
+    },
+    {
+     "place": "Hobart",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hobart Data Center: E 61st Ave and Colorado St (41.50489, -87.28408)",
+     "bundled": true
+    },
+    {
+     "place": "Merrillville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Province Group Data Center: Merrillville Technology Park (Harms Rd and Colorado St) (41.45333, -87.3033)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Marion",
+   "records": 8,
+   "undecided": 3,
+   "bundledAs": "Marion County",
+   "places": [
+    {
+     "place": "Indianapolis",
+     "records": 6,
+     "undecided": 2,
+     "example": "American Tower/ ATC Watertown LLC/ Edge Data Center: 7701 Walnut Dr (39.894096, -86.20275)",
+     "bundled": true
+    },
+    {
+     "place": "Decatur",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sabey Data Center: Kentucky Ave and Camby Rd (39.666195, -86.30182)",
+     "bundled": false
+    },
+    {
+     "place": "New Bethel/ Indianapolis",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Flo: South Post Road, East Troy Avenue, Davis Road and Vandergriff Rds (39.72007, -85.9992)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Clark",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Clark County",
+   "places": [
+    {
+     "place": "Charlestown",
+     "records": 1,
+     "undecided": 1,
+     "example": "QLevr Data Center: 1800 Cristiani Parkway (38.4303, -85.67671)",
+     "bundled": true
+    },
+    {
+     "place": "Jeffersonville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta Data Center: behind 300 Corporate Dr Suite 300 (38.36471, -85.66)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "LaPorte",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "LaPorte County",
+   "places": [
+    {
+     "place": "LaPorte",
+     "records": 1,
+     "undecided": 1,
+     "example": "Microsoft LaPorte Data Center: Radius Industrial Park, 300 Boyd Blvd (41.58093, -86.6924)",
+     "bundled": false
+    },
+    {
+     "place": "Michigan City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Maize: 402 Royal Rd (41.57408, -86.7276)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Porter",
+   "records": 5,
+   "undecided": 1,
+   "bundledAs": "Porter County",
+   "places": [
+    {
+     "place": "Porter",
+     "records": 1,
+     "undecided": 1,
+     "example": "Provident Realty Advisors Data Center: 100 Worthington Dr (41.61319, -87.1014)",
+     "bundled": false
+    },
+    {
+     "place": "Chesteron",
+     "records": 1,
+     "undecided": 0,
+     "example": "Provident Realty Advisors: 1110 Pearson Rd (41.59884, -87.094)",
+     "bundled": false
+    },
+    {
+     "place": "Union Township",
+     "records": 2,
+     "undecided": 0,
+     "example": "Jeremiah A QTS Data Center: Along W 450 N (41.50386, -87.2014)",
+     "bundled": false
+    },
+    {
+     "place": "Valparaiso",
+     "records": 1,
+     "undecided": 0,
+     "example": "Agincourt: Between County Road 400 North and County Road 500 North (41.50217, -87.01344)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "St. Joseph",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "St. Joseph County",
+   "places": [
+    {
+     "place": "Granger",
+     "records": 1,
+     "undecided": 1,
+     "example": "Granger Data Center Expansion: Cleveland Rd & Bittersweet Rd (41.72418, -86.1341)",
+     "bundled": false
+    },
+    {
+     "place": "New Carlisle",
+     "records": 2,
+     "undecided": 0,
+     "example": "Mall-O-Manor LLC Data Center: South of Chicago Trail, east of Timothy rd, west of Spruce Rd (41.72029, -86.4905)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Hancock",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Hancock County",
+   "places": [
+    {
+     "place": "Hancock County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Redline:  (39.82814, -85.7803)",
+     "bundled": false
+    },
+    {
+     "place": "McCordsville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Surge Development LLC: N 400 W and W 500 N County Rds (39.8564, -85.8785)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Allen",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Allen County",
+   "places": [
+    {
+     "place": "Fort Wayne",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Zodiac: near E Paulding Rd & Adams Ctr Rd (41.03761, -85.0481)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Decatur",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Decatur County",
+   "places": [
+    {
+     "place": "Greensburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jumping Bison LLC Data Center: near 2620 N County Rd 250 W (39.37664, -85.5201)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Howard",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Kokomo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Digital Realty : Industrial Park North (US 31 and County Road 400 North) (40.53475, -86.123055)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Boone",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Boone County",
+   "places": [
+    {
+     "place": "Lebanon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Domino:  (40.05408, -86.538)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jefferson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Jefferson County",
+   "places": [
+    {
+     "place": "Madison",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jefferson Proving Ground Data Center: 1661 W JPG Niblo Rd (38.83886, -85.413666)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Morgan",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Morgan County",
+   "places": [
+    {
+     "place": "Monroe Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Louie: between Keller Hill Road, North Antioch Road, Indiana 42, and West Union Church Rds (39.59592, -86.4602)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Hendricks",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Hendricks County",
+   "places": [
+    {
+     "place": "Plainfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "Radius Data Center: AllPoints Pkwy (39.741596, -86.36464)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Sullivan",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Sullivan County",
+   "places": [
+    {
+     "place": "Sullivan",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sullivan County Data Center: Between County Road 400 West and Merom, Heartland Industrial Park Generating Station (39.06341, -87.493484)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jasper",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Jasper County",
+   "places": [
+    {
+     "place": "Wheatfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Data Center: 2723 E 1500 N (41.22792, -87.00762)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "White",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Wolcott",
+     "records": 1,
+     "undecided": 1,
+     "example": "Blue Ladder Data Center \"Project Wolcott\": South of Hwy 24 (40.76224, -87.089355)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hamilton",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Carmell",
+     "records": 1,
+     "undecided": 0,
+     "example": "IND1: 701 Congressional Blvd (39.96264, -86.1456)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bartholomew",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Columbus",
+     "records": 1,
+     "undecided": 0,
+     "example": "DartPoints Data Center: 2425 Technology Blvd (39.18256, -85.8968)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Clinton",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Clinton County",
+   "places": [
+    {
+     "place": "Frankfort",
+     "records": 1,
+     "undecided": 0,
+     "example": "Logistix Data Center:  (40.3066, -86.5855)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Kosciusko",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Kosciusko County",
+   "places": [
+    {
+     "place": "Leesburg",
+     "records": 1,
+     "undecided": 0,
+     "example": "Prologis: 3375-3001 W 700 N (41.334984, -85.90404)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Shelby",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Shelby County",
+   "places": [
+    {
+     "place": "Shelbyville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Shelbyville Data Center: South of 3878 IN-44 (39.529045, -85.71126)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

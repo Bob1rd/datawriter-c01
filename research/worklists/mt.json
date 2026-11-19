@@ -1,0 +1,76 @@
+{
+ "state": "MT",
+ "records": 5,
+ "undecided": 3,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Yellowstone",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Broadview",
+     "records": 1,
+     "undecided": 1,
+     "example": "Quantica LLC Big Sky Campus: Buffalo Trail Rd (45.89389, -108.88078)",
+     "bundled": false
+    },
+    {
+     "place": "Yellowstone County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Quantica Data Center: Buffalo Trail Road and Hwy 3 (46.04485, -108.273)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cascade",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Great Falls",
+     "records": 1,
+     "undecided": 1,
+     "example": "TAC Data Centers: Project Cardinal: North of Perimeter Rd (47.52962, -111.179)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Missoula",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bonner",
+     "records": 1,
+     "undecided": 0,
+     "example": "Krambu Data Center: 9314 Bonner Mill Rd (46.872654, -113.86785)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Silver Bow",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Butte",
+     "records": 1,
+     "undecided": 0,
+     "example": "Butte Data Center: 155 W Granite St (45.99697, -112.66617)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

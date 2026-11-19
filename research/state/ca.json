@@ -1,0 +1,111 @@
+{
+  "state": "CA",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Gavin Newsom",
+        "title": "Governor",
+        "url": "https://www.gov.ca.gov/about/",
+        "until": "2027-01-04",
+        "role": "Signs or vetoes state bills on data centers, energy and water, and appoints the CPUC and Energy Commission members."
+      },
+      {
+        "name": "Eleni Kounalakis",
+        "title": "Lieutenant Governor",
+        "party": "D",
+        "url": "https://ltg.ca.gov/about/",
+        "until": "2027-01-04",
+        "role": "Acts as Governor when the Governor is out of state and, as President of the Senate, casts tie-breaking votes on bills."
+      },
+      {
+        "name": "John Reynolds",
+        "title": "President, California Public Utilities Commission",
+        "url": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+        "role": "One of five CPUC commissioners who regulate the investor-owned electric utilities, their rates and the grid upgrades that serve data centers."
+      },
+      {
+        "name": "Darcie L. Houck",
+        "title": "Commissioner, California Public Utilities Commission",
+        "url": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+        "role": "One of five CPUC commissioners who regulate the investor-owned electric utilities, their rates and the grid upgrades that serve data centers."
+      },
+      {
+        "name": "Karen Douglas",
+        "title": "Commissioner, California Public Utilities Commission",
+        "url": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+        "role": "One of five CPUC commissioners who regulate the investor-owned electric utilities, their rates and the grid upgrades that serve data centers."
+      },
+      {
+        "name": "Matthew Baker",
+        "title": "Commissioner, California Public Utilities Commission",
+        "url": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+        "role": "One of five CPUC commissioners who regulate the investor-owned electric utilities, their rates and the grid upgrades that serve data centers."
+      },
+      {
+        "name": "Christine Harada",
+        "title": "Commissioner, California Public Utilities Commission",
+        "url": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+        "role": "One of five CPUC commissioners who regulate the investor-owned electric utilities, their rates and the grid upgrades that serve data centers."
+      },
+      {
+        "name": "Yana Garcia",
+        "title": "Secretary, California Environmental Protection Agency",
+        "url": "https://www.gov.ca.gov/about/cabinet/",
+        "role": "Heads the agency over the state air and water boards, whose rules cover data center generators and water use."
+      },
+      {
+        "name": "Dee Dee Myers",
+        "title": "Director, Governor's Office of Business and Economic Development (GO-Biz)",
+        "url": "https://business.ca.gov/about/go-biz-team-page/",
+        "role": "Leads the state office that recruits large projects, including data centers, and manages state business incentives."
+      },
+      {
+        "name": "David Hochschild",
+        "title": "Chair, California Energy Commission",
+        "url": "https://www.energy.ca.gov/about/commissioners",
+        "role": "Chairs the commission that licenses thermal power plants of 50 megawatts or more, the state power plant siting authority."
+      }
+    ],
+    "note": "ELECTION RESULT NOT OFFICIAL, WINNERS NOT ADDED. Governor and Lieutenant Governor were on the 3 November 2026 ballot. The Secretary of State will certify results on 11 December 2026 (counties finish by 3 December), so no winner is recorded. The results site electionresults.sos.ca.gov could not be read (it answers with a bot check), so no vote totals were read at all. Both seats change hands whatever the result: the Secretary of State's certified list of candidates (27 August 2026) shows neither incumbent on the ballot for these offices (Governor: Xavier Becerra, Democratic, and Steve Hilton, Republican; Lieutenant Governor: Fiona Ma, Democratic, and Gloria Romero, Republican; Eleni Kounalakis is listed as a candidate for Treasurer). The new four-year terms begin on 4 January 2027 (Secretary of State qualifications sheet for Governor and Lieutenant Governor, citing Cal. Const. art. V, ss. 2 and 11), which is the \"until\" date given to both incumbents. The winners must be added with \"from\": \"2027-01-04\" once the results are certified. A new Governor may also replace the appointed agency heads listed here. leginfo.legislature.ca.gov (the state code site) and calepa.ca.gov both refused the connection (HTTP 403); the CalEPA Secretary and GO-Biz Director were read on the Governor's cabinet page. The Kounalakis party label is from the certified list of candidates; the pages read do not state a party for the others.",
+    "contact": {
+      "form": "https://www.gov.ca.gov/contact/",
+      "phone": "(916) 445-2841",
+      "address": "Office of the Governor, 1021 O Street, Suite 9000, Sacramento, CA 95814",
+      "label": "the Governor's office"
+    },
+    "contactNote": "Read on https://www.gov.ca.gov/contact/. The page calls the web form the best method and says mail may take longer; the published mailing line is addressed to \"Governor Gavin Newsom\" at this address. No public email address is published."
+  },
+  "registry": {
+    "tip": "In California each city and county adopts its own general plan and zoning, so the decision on a data center is made by the city council if the site is inside a city{here}, or by the county board of supervisors on unincorporated land.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": [
+      "https://www.counties.org/counties/",
+      "Find county websites and officials (California State Association of Counties, county map)"
+    ],
+    "election": "Local results from the 3 November 2026 election become final by 3 December 2026 (Secretary of State); new county supervisors and city council members are seated after that on each county's and city's own schedule.",
+    "tipSource": "https://lci.ca.gov/planning/general-plan/ (Governor's Office of Land Use and Climate Innovation: the general plan is each local government's blueprint, adopted by cities and counties); https://www.counties.org/counties/county-structure/ (CSAC: county powers, including land-use zoning, are exercised by the Board of Supervisors). The zoning statute, Government Code s. 65850, could not be opened on leginfo.legislature.ca.gov (HTTP 403)."
+  },
+  "sources": [
+    "https://www.gov.ca.gov/",
+    "https://www.gov.ca.gov/about/",
+    "https://www.gov.ca.gov/about/cabinet/",
+    "https://www.gov.ca.gov/contact/",
+    "https://ltg.ca.gov/",
+    "https://ltg.ca.gov/about/",
+    "https://ltg.ca.gov/contact/",
+    "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+    "https://business.ca.gov/about/go-biz-team-page/",
+    "https://www.energy.ca.gov/about/commissioners",
+    "https://www.energy.ca.gov/programs-and-topics/topics/power-plants",
+    "https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026",
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/cert-list-candidates.pdf",
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/qualifications-requirements/2026-governor-lt-governor.pdf",
+    "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/primary-election-june-2-2026/qualifications",
+    "https://lci.ca.gov/planning/general-plan/",
+    "https://lci.ca.gov/planning/land-use/",
+    "https://www.counties.org/counties/",
+    "https://www.counties.org/counties/county-structure/"
+  ]
+}

@@ -1,0 +1,947 @@
+{
+ "state": "GA",
+ "records": 187,
+ "undecided": 93,
+ "stateOfficialsBundled": [
+  {
+   "name": "Brian P. Kemp",
+   "title": "Governor of Georgia",
+   "url": "https://gov.georgia.gov/"
+  },
+  {
+   "name": "Burt Jones",
+   "title": "Lieutenant Governor of Georgia",
+   "url": "https://ltgov.georgia.gov/"
+  },
+  {
+   "name": "Jason Shaw",
+   "title": "Chairman, Georgia Public Service Commission",
+   "url": "https://psc.ga.gov/about-the-psc/commissioners/jason-shaw/"
+  },
+  {
+   "name": "Jeff Cown",
+   "title": "Director, Environmental Protection Division (EPD), Georgia Department of Natural Resources",
+   "url": "https://epd.georgia.gov/about-us"
+  },
+  {
+   "name": "Pat Wilson",
+   "title": "Commissioner, Georgia Department of Economic Development",
+   "url": ""
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Fulton",
+   "records": 62,
+   "undecided": 16,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Atlanta",
+     "records": 45,
+     "undecided": 9,
+     "example": "American Tower EDC Atlanta: 2374 Fairburn Road Southwest (33.68953, -84.51075)",
+     "bundled": false
+    },
+    {
+     "place": "Fairburn",
+     "records": 2,
+     "undecided": 2,
+     "example": "Fairburn Technology Center: 8125 Bohannon Drive (33.532734, -84.58926)",
+     "bundled": false
+    },
+    {
+     "place": "Union City",
+     "records": 2,
+     "undecided": 2,
+     "example": "ATL03/Red Oak: 7170 Red Oak Rd (33.56321, -84.5129)",
+     "bundled": false
+    },
+    {
+     "place": "Alpharetta",
+     "records": 5,
+     "undecided": 1,
+     "example": "Alpharetta GA1: 11650 Great Oaks Way (34.063183, -84.272896)",
+     "bundled": false
+    },
+    {
+     "place": "College Park",
+     "records": 4,
+     "undecided": 1,
+     "example": "ATL Data Center: 2380 Godby Park (33.614918, -84.467186)",
+     "bundled": false
+    },
+    {
+     "place": "Litha Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Data Bank ATL5 Data Center: 4764 Bakers Ferry Rd SW (33.7474, -84.5403)",
+     "bundled": false
+    },
+    {
+     "place": "East Point",
+     "records": 1,
+     "undecided": 0,
+     "example": "East Point Campus: 4165 Ben Hill Road (33.642456, -84.514824)",
+     "bundled": false
+    },
+    {
+     "place": "Palmetto",
+     "records": 1,
+     "undecided": 0,
+     "example": "Palmetto Campus: 8600 Tatum Rd (33.52662, -84.636375)",
+     "bundled": false
+    },
+    {
+     "place": "South Fulton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Westlake: Plumber Road SW & Riverside Dr SW (33.708332, -84.584564)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Douglas",
+   "records": 18,
+   "undecided": 5,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lithia Springs",
+     "records": 11,
+     "undecided": 3,
+     "example": "Atlanta ATL1a: 375 Riverside Parkway Suite 100 (33.74414, -84.581215)",
+     "bundled": false
+    },
+    {
+     "place": "Douglasville",
+     "records": 4,
+     "undecided": 1,
+     "example": "Atlanta-Douglasville 1: 1700 North River Road (33.73072, -84.61699)",
+     "bundled": false
+    },
+    {
+     "place": "Macon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Stream Data Center: Access is proposed to be from Jason Industrial Pkwy and N Baggett Rd (33.738323, -84.80737)",
+     "bundled": false
+    },
+    {
+     "place": "Villa Rica",
+     "records": 1,
+     "undecided": 0,
+     "example": "EdgeConneX Data Center/ Hickman Property: I-20 and Clinton Rd (33.707703, -84.86278)",
+     "bundled": false
+    },
+    {
+     "place": "Winston",
+     "records": 1,
+     "undecided": 0,
+     "example": "Stream Atlanta West Data Center: Jason Industrial Parkway and N Baggett Road (33.739944, -84.80678)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Floyd",
+   "records": 5,
+   "undecided": 5,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rome",
+     "records": 4,
+     "undecided": 4,
+     "example": "Atlas Battey Business Complex: Floyd County (34.2664, -85.3029)",
+     "bundled": false
+    },
+    {
+     "place": "Adairsville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Sassy: Plainville Road and Ga-53 (34.37998, -85.034)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bartow",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cartersville",
+     "records": 4,
+     "undecided": 4,
+     "example": "\tKingston Technology Hub: Hwy 293 (34.24775, -84.91278)",
+     "bundled": false
+    },
+    {
+     "place": "Adairsville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Springbank: Perkins Mountain Rd (34.30926, -84.9633)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Newton",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Covington",
+     "records": 3,
+     "undecided": 2,
+     "example": "Amazon Covington Data Center: Alcovy Rd near Hwy 142 (33.63342, -83.833015)",
+     "bundled": false
+    },
+    {
+     "place": "Oxford",
+     "records": 1,
+     "undecided": 1,
+     "example": "Gregory Road Data Center: Gregory Rd and Flat Rock Rd (33.65342, -83.8231)",
+     "bundled": false
+    },
+    {
+     "place": "Social Circle",
+     "records": 1,
+     "undecided": 1,
+     "example": "Stanton Springs Data Center: 100 Move Fast Way (33.60278, -83.698616)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Coweta",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Newnan",
+     "records": 3,
+     "undecided": 2,
+     "example": "Central Coweta Industrial Phase II: between Amlajack Boulevard and Coweta Industrial Parkway (33.42518, -84.72857)",
+     "bundled": false
+    },
+    {
+     "place": "Palmetto",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Peach: 300 Johnston Circle (33.50277, -84.6692)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Spalding",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Griffin",
+     "records": 4,
+     "undecided": 4,
+     "example": "75 South Data Center Campus: 1201 Tomochichi Rd (33.256115, -84.14383)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cobb",
+   "records": 9,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Marietta",
+     "records": 4,
+     "undecided": 3,
+     "example": "Atlanta AT2: 1130 Powers Ferry Place (33.925495, -84.48163)",
+     "bundled": false
+    },
+    {
+     "place": "Atlanta",
+     "records": 3,
+     "undecided": 0,
+     "example": "Coloblox SMY1 Data Center: 1100 Circle 75 Pkwy (33.88972, -84.465515)",
+     "bundled": false
+    },
+    {
+     "place": "Smyrna",
+     "records": 2,
+     "undecided": 0,
+     "example": "Smyrna GA2: 5600 United Drive (33.841206, -84.522415)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fayette",
+   "records": 6,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fayetteville",
+     "records": 4,
+     "undecided": 2,
+     "example": "Crow Holdings Development: south of Roberts Rd and west of Hwy 85 (33.484707, -84.43693)",
+     "bundled": false
+    },
+    {
+     "place": "Tyrone",
+     "records": 2,
+     "undecided": 1,
+     "example": "Microsoft: GA-74 (33.518105, -84.578316)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Columbia",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Appling",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project JGK (same project as Columbia County Data Center?): White Oak Technology Park, Appling-Harlem Rd (33.49546, -82.337)",
+     "bundled": false
+    },
+    {
+     "place": "Harlem",
+     "records": 1,
+     "undecided": 1,
+     "example": "Pumpkin Tech Campus: White Oak Road / Greenpoint Area (33.418, -82.316)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Henry",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hampton",
+     "records": 3,
+     "undecided": 3,
+     "example": "0 Rocky Creek Data Center Campus: GA-20 & Rocky Creek Rd (33.40101, -84.2243)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Troup",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "LaGrange",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Pegasus: 411 Pegasus Parkway (32.98697, -85.05588)",
+     "bundled": false
+    },
+    {
+     "place": "Hogansville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hogansville Data Center: Hightower Rd (33.14624, -84.94037)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Whitfield",
+   "records": 5,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Dalton",
+     "records": 5,
+     "undecided": 2,
+     "example": "CORE DALTON 4: 2768 Old Tilton Rd (34.68098, -84.94408)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Clayton",
+   "records": 4,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ellenwood",
+     "records": 1,
+     "undecided": 1,
+     "example": "Clayton Commerce III: 4350 E Tanners Church Rd (33.6353, -84.30396)",
+     "bundled": false
+    },
+    {
+     "place": "Forest Park",
+     "records": 1,
+     "undecided": 1,
+     "example": "Digital Realty Fort Gillem Campus: Fort Gillem (33.61974, -84.329025)",
+     "bundled": false
+    },
+    {
+     "place": "Atlanta",
+     "records": 1,
+     "undecided": 0,
+     "example": "Intero Systems: 1800 Phoenix Blvd (Suite 201) (33.61318, -84.44704)",
+     "bundled": false
+    },
+    {
+     "place": "Lovejoy",
+     "records": 1,
+     "undecided": 0,
+     "example": "Stillwater Data Center Campus: 11760 Panhandle Rd (33.43395, -84.3564)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Monroe",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Barnesville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Trammell Crow Company Data Center: near 1530 US-41 (33.104168, -84.009544)",
+     "bundled": false
+    },
+    {
+     "place": "Forsyth",
+     "records": 1,
+     "undecided": 1,
+     "example": "Rumble Technology Campus: Rumble Rd (32.99113, -83.8368)",
+     "bundled": false
+    },
+    {
+     "place": "Macon",
+     "records": 1,
+     "undecided": 0,
+     "example": "Bolingbroke Technology Campus: US Highway 41 (Dixie Highway) and I-475 (Exit 15) (32.94087, -83.8188)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Carroll",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Villa Rica",
+     "records": 2,
+     "undecided": 2,
+     "example": "Atlas: S. Van Wert Rd and NE Hickory Level Rd (33.70841, -84.9497)",
+     "bundled": false
+    },
+    {
+     "place": "Carrollton",
+     "records": 1,
+     "undecided": 0,
+     "example": "FOGO Carrollton: 340 Tom Reeve Drive (33.558292, -85.09067)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Clarke",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Athens",
+     "records": 1,
+     "undecided": 1,
+     "example": "Athens Studio Data Center: 900 Athena Dr (33.970966, -83.31563)",
+     "bundled": false
+    },
+    {
+     "place": "Shoals Crossing",
+     "records": 1,
+     "undecided": 1,
+     "example": "Athens Shoals Crossing Data Center: 0 Voyles Rd / 105 Old Elberton Rd (33.988262, -83.30194)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Richmond",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Augusta",
+     "records": 2,
+     "undecided": 2,
+     "example": "T5: Project Eisenhower: 2111 Powell Rd (33.43883, -82.1557)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lamar",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Barnesville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Barnesville Amazon Data Center: unknown location (33.05563, -84.1222)",
+     "bundled": false
+    },
+    {
+     "place": "Lamar County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lamar County Amazon Data Center: near Van Mar Blvd and High Falls Road (33.1795, -84.0563)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Rockdale",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Conyers",
+     "records": 2,
+     "undecided": 2,
+     "example": "DC BLOX Atlanta East Data Center Campus: 1726 Farmer Road (33.68936, -84.04566)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Jones",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Gordon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Eagle Rock Partners LLC and Thomas & Hutton Engineering Data Center: near 2349 GA-18 (32.91623, -83.382996)",
+     "bundled": false
+    },
+    {
+     "place": "(none)",
+     "records": 1,
+     "undecided": 0,
+     "example": "Eagle Rock Jones County: approximately 3 miles southwest of the intersection of Highway 49 and Highway 18 (32.91274, -83.472046)",
+     "bundled": false
+    },
+    {
+     "place": "Gray",
+     "records": 1,
+     "undecided": 0,
+     "example": "Crooked Creek Data Center: near Highway 18 and Highway 49 (32.937828, -83.396965)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Muscogee",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Box Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Ruby: Just west of Talbot Energy Facility (32.581497, -84.71003)",
+     "bundled": false
+    },
+    {
+     "place": "Columbus",
+     "records": 1,
+     "undecided": 0,
+     "example": "JMF IXP Farm Colombus: 8 Corporate Ridge Pkwy (32.498444, -84.883575)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bulloch",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Statesboro",
+     "records": 2,
+     "undecided": 1,
+     "example": "Burkhalter Data Center: 6539 Burkhalter Rd (32.39968, -81.753944)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Early",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Blakely",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Blue Hole: Martha Berry Hwy (31.406675, -84.912994)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Gordon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Calhoun",
+     "records": 1,
+     "undecided": 1,
+     "example": "Data Center: GA-53 Spur, adj to Fair's Auto Services (34.482914, -84.97241)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Crisp",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cordele",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Splice: Old Nesbitt Rd (31.97113, -83.7316)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Twiggs",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Dry Branch",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Eagle: 7015 Adams Park Rd (32.63236, -83.5072)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Putnam",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Eatonton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Eatonton 379 Data Center: Glenwood Springs Rd (33.301857, -83.40683)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hall",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Gainesville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Turbo: 24000 O’Kelly Rd (34.226425, -83.78167)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Butts",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jackson",
+     "records": 1,
+     "undecided": 1,
+     "example": "River Park: Logistics Pkwy (33.276512, -84.09031)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Jackson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Maysville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Northern Data: 121 Industrial Dr (34.24332, -83.54896)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Candler",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Metter",
+     "records": 1,
+     "undecided": 1,
+     "example": "Canoochee River RV Resort - Data Center Project: 2700 Airport Rd (32.372753, -82.081345)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Irwin",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ocilla",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Arrowhead: Between Ponderosa and Pinetta Rd (31.59873, -83.37431)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Effingham",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rincon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Camelia: Savannah Gateway Industrial Hub (32.265285, -81.24952)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Walton",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Social Circle",
+     "records": 1,
+     "undecided": 1,
+     "example": "0 Social Circle Parkway Data Center: 0 Social Circle Pkwy (33.664944, -83.68987)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Upson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Thomaston",
+     "records": 1,
+     "undecided": 1,
+     "example": "Upson County Megasite: 795 Windsweep Farm Road (32.885147, -84.24026)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "McDuffie",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Thomson",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Azalea: 2660-2358 Randall Hunt Rd (33.453014, -82.39851)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "(none)",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Union City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Microsoft Data Center: 4810 Stonewall Tell Rd (33.625, -84.5614)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lowndes",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Valdosta",
+     "records": 1,
+     "undecided": 1,
+     "example": "Valdosta Data Center: Near 4107 Quail Hollow cir (30.885855, -83.32822)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Houston",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Warner Robins",
+     "records": 1,
+     "undecided": 1,
+     "example": "Robins Air Force Base Data Center: Pike Avenue & South Perimeter Road (32.6389, -83.592094)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Gwinnett",
+   "records": 7,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Atlanta",
+     "records": 1,
+     "undecided": 0,
+     "example": "Lumen Doraville 1: 6855 Crescent Dr (33.90809, -84.236206)",
+     "bundled": false
+    },
+    {
+     "place": "Norcross",
+     "records": 2,
+     "undecided": 0,
+     "example": "Atlanta-Norcross: 2775 Northwoods Parkway NW (33.95475, -84.198616)",
+     "bundled": false
+    },
+    {
+     "place": "Suwanee",
+     "records": 4,
+     "undecided": 0,
+     "example": "ATL1 - Atlanta Data Center: 305 Satellite Blvd (34.03615, -84.06378)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "DeKalb",
+   "records": 3,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Atlanta",
+     "records": 2,
+     "undecided": 0,
+     "example": "ATL1: 40 Perimeter Center E (33.926537, -84.32673)",
+     "bundled": false
+    },
+    {
+     "place": "Ellenwood",
+     "records": 1,
+     "undecided": 0,
+     "example": "Conley Creek Data Center: 4280 Loveless Pl (33.64961, -84.294815)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Washington",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sandersville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cleanspark Sandersville: 2015 George J Lyons Pkwy (33.003277, -82.837395)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Carroll and Haralson",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Temple",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Bus: near Center Point Rd and Vaughn Rd (33.709145, -85.06483)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

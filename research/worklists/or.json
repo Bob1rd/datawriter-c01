@@ -1,0 +1,158 @@
+{
+ "state": "OR",
+ "records": 22,
+ "undecided": 10,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Washington",
+   "records": 12,
+   "undecided": 5,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hillsboro",
+     "records": 11,
+     "undecided": 4,
+     "example": "Adobe Data Center: 4455 NE Dawson Creek Dr (45.550182, -122.93266)",
+     "bundled": false
+    },
+    {
+     "place": "Forest Grove",
+     "records": 1,
+     "undecided": 1,
+     "example": "Crane Data Centers: 2975 Heather St (45.51555, -123.07915)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Morrow",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Boardman",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Boardman Data Center: 79388 Olson Rd (45.836727, -119.689735)",
+     "bundled": false
+    },
+    {
+     "place": "Heppner",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Data Center: OR-207 (45.604702, -119.573364)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Gilliam",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Arlington",
+     "records": 1,
+     "undecided": 1,
+     "example": "Arlington Data Center: mesa above Arlington (45.72153, -120.189)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wasco",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "The Dalles",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Dalles Data Center: 4200 Columbia Road (45.63318, -121.2)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Umatilla",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Umatilla",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sabey Data Center: Beach Access Rd (45.927284, -119.27303)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Crook",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Prineville",
+     "records": 2,
+     "undecided": 0,
+     "example": "Apple Prineville Data Center:  (44.28842, -120.876)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hood River",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cascade Locks",
+     "records": 1,
+     "undecided": 0,
+     "example": "Roundhouse Data Center: Cascade Locks area (45.67192, -121.886)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Deschutes",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "La Pine",
+     "records": 1,
+     "undecided": 0,
+     "example": "La Pine Data Center: William Foss Rd/ Reed Rd (43.66909, -121.4879)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Marion",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Salem",
+     "records": 1,
+     "undecided": 0,
+     "example": "Verrus Data Center: Deer Park Dr SE and Turner Rd SE (44.87692, -122.97173)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

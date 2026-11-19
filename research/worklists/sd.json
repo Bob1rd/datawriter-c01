@@ -1,0 +1,100 @@
+{
+ "state": "SD",
+ "records": 3,
+ "undecided": 2,
+ "stateOfficialsBundled": [
+  {
+   "name": "Larry Rhoden",
+   "title": "Governor of South Dakota",
+   "url": "https://governor.sd.gov/governor/about.aspx"
+  },
+  {
+   "name": "Tony Venhuizen",
+   "title": "Lieutenant Governor of South Dakota (President of the Senate)",
+   "url": "https://governor.sd.gov/governor/lt-governor.aspx"
+  },
+  {
+   "name": "Marty Jackley",
+   "title": "Attorney General of South Dakota",
+   "url": "https://atg.sd.gov/OurOffice/bio.aspx"
+  },
+  {
+   "name": "Chris Nelson",
+   "title": "Chairman, South Dakota Public Utilities Commission",
+   "url": "https://puc.sd.gov/chrisnelsonbio/default.aspx"
+  },
+  {
+   "name": "Kristie Fiegen",
+   "title": "Vice Chairperson, South Dakota Public Utilities Commission",
+   "url": "https://puc.sd.gov/kristiefiegen/default.aspx"
+  },
+  {
+   "name": "Gary Hanson",
+   "title": "Commissioner, South Dakota Public Utilities Commission",
+   "url": "https://puc.sd.gov/garysbio/default.aspx"
+  },
+  {
+   "name": "Bill Even",
+   "title": "Commissioner, Governor's Office of Economic Development (GOED)",
+   "url": "https://sdgoed.com/about-sdgoed/"
+  },
+  {
+   "name": "Chris Karr",
+   "title": "President Pro Tempore, South Dakota Senate",
+   "url": "https://sdlegislature.gov/Legislators/Profile/4773/Detail"
+  },
+  {
+   "name": "Jon Hansen",
+   "title": "Speaker of the House, South Dakota House of Representatives",
+   "url": "https://sdlegislature.gov/Legislators/Profile/4758/Detail"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Pennington",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Pennington County",
+   "places": [
+    {
+     "place": "Rapid City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sequitor Edge Data Center: South of Hwy 16 (44.03367, -103.18849)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Minnehaha",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Minnehaha County",
+   "places": [
+    {
+     "place": "Sioux Falls",
+     "records": 1,
+     "undecided": 1,
+     "example": "Gemini Data Center SD LLC: south of E Rice St, east of Veteran's Parkway (43.59399, -96.64092)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Deuel",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Deuel County",
+   "places": [
+    {
+     "place": "Toronto",
+     "records": 1,
+     "undecided": 0,
+     "example": "Applied Digital Data Center: East of Toronto (Scandanavia Twp) near gas turbine tower (44.583656, -96.56283)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

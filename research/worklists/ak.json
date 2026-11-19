@@ -1,0 +1,77 @@
+{
+ "state": "AK",
+ "records": 2,
+ "undecided": 1,
+ "stateOfficialsBundled": [
+  {
+   "name": "Mike Dunleavy",
+   "title": "Governor of Alaska",
+   "url": "https://gov.alaska.gov/"
+  },
+  {
+   "name": "Nancy Dahlstrom",
+   "title": "Lieutenant Governor of Alaska",
+   "url": "https://ltgov.alaska.gov/"
+  },
+  {
+   "name": "Cori Mills",
+   "title": "Acting Attorney General, State of Alaska (Department of Law)",
+   "url": "https://www.law.alaska.gov/department/about.html"
+  },
+  {
+   "name": "John M. Espindola",
+   "title": "Chair, Regulatory Commission of Alaska",
+   "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx"
+  },
+  {
+   "name": "Steve D. DeVries",
+   "title": "Commissioner, Regulatory Commission of Alaska",
+   "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx"
+  },
+  {
+   "name": "Mark A. Johnston",
+   "title": "Commissioner, Regulatory Commission of Alaska",
+   "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx"
+  },
+  {
+   "name": "John C. Springsteen",
+   "title": "Commissioner, Regulatory Commission of Alaska",
+   "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx"
+  },
+  {
+   "name": "Julie C. Vogler",
+   "title": "Commissioner, Regulatory Commission of Alaska",
+   "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx"
+  },
+  {
+   "name": "Julie Sande",
+   "title": "Commissioner, Alaska Department of Commerce, Community, and Economic Development",
+   "url": "https://www.commerce.alaska.gov/web/commissionersoffice"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "North Slope",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "North Slope Borough",
+     "records": 1,
+     "undecided": 1,
+     "example": "Stak Energy Data Center: Dalton Hwy, 26 miles south of Deadhorse (69.90071, -148.81477)",
+     "bundled": false
+    },
+    {
+     "place": "Prudhoe Bay",
+     "records": 1,
+     "undecided": 0,
+     "example": "Prudhoe Bay Data Center: Dalton Hwy (70.18478, -148.44)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

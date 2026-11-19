@@ -1,0 +1,216 @@
+{
+ "state": "NJ",
+ "records": 15,
+ "undecided": 6,
+ "stateOfficialsBundled": [
+  {
+   "name": "Mikie Sherrill",
+   "title": "Governor",
+   "url": "https://nj.gov/governor/admin/about"
+  },
+  {
+   "name": "Ben Hertz-Shargel",
+   "title": "President",
+   "url": "https://www.nj.gov/bpu/about/commissioners"
+  },
+  {
+   "name": "Ed Potosnak",
+   "title": "Commissioner",
+   "url": "https://nj.gov/governor/admin/cabinet"
+  },
+  {
+   "name": "Evan Weiss",
+   "title": "Chief Executive Officer",
+   "url": "https://www.njeda.gov/about/"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Burlington",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Burlington County",
+   "places": [
+    {
+     "place": "Fort Dix",
+     "records": 1,
+     "undecided": 1,
+     "example": "Joint Base McGuire-Dix-Lakehurst: 3021 McGuire Blvd (40.01661, -74.608765)",
+     "bundled": true
+    },
+    {
+     "place": "Moorestown",
+     "records": 1,
+     "undecided": 1,
+     "example": "Comcast Data Center: 650 Centerton Rd (39.98939, -74.8896)",
+     "bundled": false
+    },
+    {
+     "place": "Mansfield Twp",
+     "records": 1,
+     "undecided": 0,
+     "example": "Tower Gate Project: Route 130 and Kinkora Rd (40.118675, -74.751205)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Essex",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Essex County",
+   "places": [
+    {
+     "place": "Nutley",
+     "records": 2,
+     "undecided": 1,
+     "example": "GI Partners Data Center: 492 River Rd (40.82151, -74.1342)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Hunterdon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Clinton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Comcast Data Center: 92 W Main St (40.63284, -74.9191)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Atlantic",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hammonton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hexa Data Center: 3043 Black Horse Pike (39.564133, -74.82161)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cumberland",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Cumberland County",
+   "places": [
+    {
+     "place": "Vineland",
+     "records": 1,
+     "undecided": 1,
+     "example": "DataOne/ Nebius Data Center: Lincoln and Sheridan Aves (39.43012, -75.0131)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Hudson",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jersey City",
+     "records": 1,
+     "undecided": 0,
+     "example": "DataVerge: 111 Town Square Place (40.726536, -74.03348)",
+     "bundled": false
+    },
+    {
+     "place": "Secaucus",
+     "records": 1,
+     "undecided": 0,
+     "example": "Equinix (NY2, NY3, NY4) Data Centers: 755-800 Secaucus Ave (40.778534, -74.0711)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mercer",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "East Windsor",
+     "records": 1,
+     "undecided": 0,
+     "example": "QTS: 159 Princeton-Hightstown Rd (40.275524, -74.5491)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "(none)",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Mount Royal",
+     "records": 1,
+     "undecided": 0,
+     "example": "American Tower Data Center: 114 Mantua Rd (39.799442, -75.19943)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Middlesex",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Middlesex County",
+   "places": [
+    {
+     "place": "New Brunswick",
+     "records": 1,
+     "undecided": 0,
+     "example": "New Brunswick Data Center: 100 Jersey Ave (40.48662, -74.45843)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Sussex",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Sussex County",
+   "places": [
+    {
+     "place": "Newton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Newton Data Center: 248 Stickles Pond Rd (41.02557, -74.758255)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Monmouth",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Wall",
+     "records": 1,
+     "undecided": 0,
+     "example": "NJFX: 1410 Wall Church Rd (40.161446, -74.05334)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

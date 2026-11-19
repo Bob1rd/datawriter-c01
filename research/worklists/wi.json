@@ -1,0 +1,224 @@
+{
+ "state": "WI",
+ "records": 20,
+ "undecided": 10,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Rock",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Janesville",
+     "records": 2,
+     "undecided": 2,
+     "example": "Janesville Data Center: 1000 General Motors Dr (42.65851, -89.0211)",
+     "bundled": false
+    },
+    {
+     "place": "Beloit",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta Data Center: between Town Line Rd, South Prairie Ave, and East Philhower Rd (42.57651, -88.99512)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Racine",
+   "records": 4,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sturtevant",
+     "records": 2,
+     "undecided": 2,
+     "example": "Microsoft Fairwater Campus: 11508 Braun Rd (42.68763, -87.9269)",
+     "bundled": false
+    },
+    {
+     "place": "Mount Pleasant",
+     "records": 1,
+     "undecided": 0,
+     "example": "Microsoft Fairwater Data Center: 90th St and County Rd KR (42.68015, -87.90021)",
+     "bundled": false
+    },
+    {
+     "place": "Racine/ Caledonia",
+     "records": 1,
+     "undecided": 0,
+     "example": "Caledonia Data Center: 8676-8642 WI-32 (42.83487, -87.8458)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dodge",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Beaver Dam",
+     "records": 2,
+     "undecided": 2,
+     "example": "Beaver Dam Meta Data Center: 8715–8773 County Road A (43.51469, -88.8214)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ozaukee",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fredonia",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fredonia Data Center: near 117 Meadowlark Rd, Fredonia, WI 53021 (43.45566, -87.9353)",
+     "bundled": false
+    },
+    {
+     "place": "Port Washington",
+     "records": 1,
+     "undecided": 1,
+     "example": "Vantage Data Centers Lighthouse Campus: Between Lake and Dixie Rds (43.44933, -87.8525)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kenosha",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Kenosha",
+     "records": 1,
+     "undecided": 1,
+     "example": "Kenosha Microsoft Data Center: 12990 Burlington Rd (42.62348, -87.9679)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Milwaukee",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Franklin",
+     "records": 1,
+     "undecided": 0,
+     "example": "Expedient Milwaukee (MKE1) Data Center: 4777 W Ironwood (42.86316, -87.9779)",
+     "bundled": false
+    },
+    {
+     "place": "Milwaukee",
+     "records": 1,
+     "undecided": 0,
+     "example": "AFS Milwaukee Midtown Data Center: 5825 W. Hope Ave (43.09332, -87.9846)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kewaunee",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Carlton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Carlton Cloverleaf Data Center:  (44.42317, -87.53463)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Grant",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cassville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Driftless Area Data Center:  (42.725117, -90.98868)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dane",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "DeForest",
+     "records": 1,
+     "undecided": 0,
+     "example": "DeForest QTS Data Center:  (43.231842, -89.33042)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Brown",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Greenleaf",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cloverleaf Data Center: West of Hwy 57, south of Mallard Rd (44.32815, -88.110405)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dunn",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Red Cedar/ Elk Mound",
+     "records": 1,
+     "undecided": 0,
+     "example": "Menomonie Data Center: Between 650th and 690th Ave (44.92341, -91.8447)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wood",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Wisconsin Rapids",
+     "records": 1,
+     "undecided": 0,
+     "example": "Digital Power Optimization: west of Hwy 34 near water quality plant (44.41945, -89.8253)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

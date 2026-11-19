@@ -1,0 +1,378 @@
+{
+ "state": "CA",
+ "records": 47,
+ "undecided": 33,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Santa Clara",
+   "records": 20,
+   "undecided": 14,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "San Jose",
+     "records": 8,
+     "undecided": 8,
+     "example": " Blackstart Digital : 650 Harry Rd (37.21107, -121.807)",
+     "bundled": false
+    },
+    {
+     "place": "Santa Clara",
+     "records": 8,
+     "undecided": 4,
+     "example": "Colovore SJC01: 1101 Space Park Drive (37.37668, -121.953)",
+     "bundled": false
+    },
+    {
+     "place": "Gilroy",
+     "records": 1,
+     "undecided": 1,
+     "example": "AWS Gilroy: 8050 Camino Arroyo Dr (37.018684, -121.56053)",
+     "bundled": false
+    },
+    {
+     "place": "Sunnyvale",
+     "records": 2,
+     "undecided": 1,
+     "example": "Cerebras Systems Data Center: 1237 E Arques Ave (37.38112, -121.993)",
+     "bundled": false
+    },
+    {
+     "place": "Mountain View",
+     "records": 1,
+     "undecided": 0,
+     "example": "ECL: 411 Clyde Ave (37.39589, -122.047)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "San Mateo",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Brisbane",
+     "records": 1,
+     "undecided": 1,
+     "example": "Guadalupe Quarry Redevelopment Project Data Center: near Quarry Rd (37.68586, -122.416)",
+     "bundled": false
+    },
+    {
+     "place": "Daly City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Global Stack - Cow Palace Data Center: Cow Palace/ 2600 Geneva Ave (37.707058, -122.41972)",
+     "bundled": false
+    },
+    {
+     "place": "San Mateo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Global Stack - San Mateo County Event Center Data Center: San Mateo County Event Center/ 1346 Saratoga Dr (37.545677, -122.30192)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kern",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Edwards",
+     "records": 1,
+     "undecided": 1,
+     "example": "Edwards AFB Data Center: North Lancaster Boulevard (34.912052, -117.93109)",
+     "bundled": false
+    },
+    {
+     "place": "Inyokern",
+     "records": 1,
+     "undecided": 1,
+     "example": "Inyokern Data Center: Hwy 395 and Hwy 178 (35.651802, -117.8052)",
+     "bundled": false
+    },
+    {
+     "place": "Tupman",
+     "records": 1,
+     "undecided": 1,
+     "example": "Beacon Data Center: Elk Hills Oil Field (35.273212, -119.3995)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Los Angeles",
+   "records": 4,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pasadena",
+     "records": 1,
+     "undecided": 1,
+     "example": "AWS: 2964 Bradley St (34.166836, -118.08752)",
+     "bundled": false
+    },
+    {
+     "place": "Vernon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Digital Data Center: 4400 Pacific Blvd (34.00368, -118.22968)",
+     "bundled": false
+    },
+    {
+     "place": "El Segundo",
+     "records": 1,
+     "undecided": 0,
+     "example": "Eight Form Data Center: 750 N. Nash St (33.92638, -118.38692)",
+     "bundled": false
+    },
+    {
+     "place": "Monterey Park",
+     "records": 1,
+     "undecided": 0,
+     "example": "Monterey Park Data Center: 1977 Saturn St (34.04039, -118.11365)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Solano",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fairfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project North Bay Solutions Data Center: Betw Vanden and Northgate Rds (38.29837, -121.94208)",
+     "bundled": false
+    },
+    {
+     "place": "Vallejo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Global Stack - Solano County Fairgrounds Data Center: Solano County Fairgrounds/ 900 Fairgrounds Dr (38.1394, -122.22575)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "San Francisco",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "San Francisco",
+     "records": 2,
+     "undecided": 1,
+     "example": "NetworkOcean Data Center: San Francisco Bay (37.733433, -122.325226)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Riverside",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Coachella",
+     "records": 1,
+     "undecided": 1,
+     "example": "Coachella Valley Technology Campus: 52nd Ave & Fillmore St (33.6714, -116.129)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Imperial",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Imperial",
+     "records": 1,
+     "undecided": 1,
+     "example": "Imperial Data Center: N. 8th St and Clark Rd (32.81923, -115.56083)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Amador",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ione",
+     "records": 1,
+     "undecided": 1,
+     "example": "Buena Vista Biomass Power site Data Center: 4655 Coal Mine Rd (38.277733, -120.91554)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Stanislaus",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Modesto",
+     "records": 1,
+     "undecided": 1,
+     "example": "NorthPoint Data Center: 1200 Graphics Dr (37.651478, -121.01885)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Alameda",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Oakland",
+     "records": 1,
+     "undecided": 1,
+     "example": "Former Oakland Scientific Facility: 415 20th St/ Thomas L Berkley Way (37.80867, -122.26759)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Contra Costa",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pittsburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "AVAIO Perseus Data Center: Golf Club Rd (38.012596, -121.90993)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tulare",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Tulare",
+     "records": 1,
+     "undecided": 1,
+     "example": "Global Stack - Tulare County Fairgrounds Data Center: 620 South K St (36.201183, -119.3434)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ventura",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ventura",
+     "records": 1,
+     "undecided": 1,
+     "example": "Global Stack - Ventura County Fairgrounds Data Center: Ventura County Fairgrounds/ 10 E Harbor Blvd (34.276474, -119.2983)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Napa",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Calistoga",
+     "records": 1,
+     "undecided": 0,
+     "example": "Global Stack - Calistoga Fairgrounds Data Center: 1435 N Oak St.  (38.585007, -122.58886)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kings",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hanford",
+     "records": 1,
+     "undecided": 0,
+     "example": "Global Stack - Kings County Fairgrounds Data Center: 801 S 10th Ave (36.317932, -119.63556)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Siskiyou",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Mount Shasta",
+     "records": 1,
+     "undecided": 0,
+     "example": "Crystal Geyser location Data Center: 210 Ski Village Dr (41.32638, -122.31744)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Sacramento",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rancho Cordoba",
+     "records": 1,
+     "undecided": 0,
+     "example": "EdgeConneX Edge Data Center: 10980 Gold Center Dr. (38.59231, -121.277)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "San Joaquin",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Stockton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Nautilus Data Technology: 1002 Embarcadero (37.96411, -121.369)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

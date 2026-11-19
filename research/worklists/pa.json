@@ -1,0 +1,861 @@
+{
+ "state": "PA",
+ "records": 112,
+ "undecided": 60,
+ "stateOfficialsBundled": [
+  {
+   "name": "Josh Shapiro",
+   "title": "Governor",
+   "url": "https://www.pa.gov/governor/about/governor-josh-shapiro"
+  },
+  {
+   "name": "Austin Davis",
+   "title": "Lieutenant Governor",
+   "url": "https://www.pa.gov/ltgovernor/lt-governor-austin-davis"
+  },
+  {
+   "name": "Stephen M. DeFrank",
+   "title": "Chairman",
+   "url": "https://www.puc.pa.gov/about-the-puc/commissioners/"
+  },
+  {
+   "name": "Jessica Shirley",
+   "title": "Secretary of Environmental Protection",
+   "url": "https://www.pa.gov/governor/meet-governor-shapiro-s-cabinet/jessica-shirley.html"
+  },
+  {
+   "name": "Rick Siger",
+   "title": "Secretary of Community and Economic Development",
+   "url": "https://pa.gov/en/governor/meet-governor-shapiro-s-cabinet/rick-siger.html"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Lackawanna",
+   "records": 14,
+   "undecided": 11,
+   "bundledAs": "Lackawanna County",
+   "places": [
+    {
+     "place": "Archbald Borough",
+     "records": 6,
+     "undecided": 5,
+     "example": "Archbald Data Center: Former Highway Auto Parts site (41.51232, -75.5583)",
+     "bundled": false
+    },
+    {
+     "place": "Jessup Borough",
+     "records": 2,
+     "undecided": 2,
+     "example": "Breaker Street Associates LLC Data Center: off Breaker St (41.47588, -75.5564)",
+     "bundled": false
+    },
+    {
+     "place": "Clarks Summit",
+     "records": 1,
+     "undecided": 1,
+     "example": "Clarks Summit Data Center: near 980 Newton Rd (41.450073, -75.7125)",
+     "bundled": false
+    },
+    {
+     "place": "Clifton Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Gold Data Center: along Rt 380 between Covington and Clifton (41.24829, -75.5166)",
+     "bundled": false
+    },
+    {
+     "place": "Dickson City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Dickson City Development LLC s: Above Business Rte 6 (41.47686, -75.638275)",
+     "bundled": false
+    },
+    {
+     "place": "Ransom Township",
+     "records": 2,
+     "undecided": 1,
+     "example": "Mudiita Infra Data Center: Btwn Ransom Rd and South Keyser Ave (41.388218, -75.75709)",
+     "bundled": false
+    },
+    {
+     "place": "Blakely Borough",
+     "records": 1,
+     "undecided": 0,
+     "example": "Blakely Data Center: Terrace Dr corridor (41.48713, -75.59684)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Beaver",
+   "records": 5,
+   "undecided": 5,
+   "bundledAs": "Beaver County",
+   "places": [
+    {
+     "place": "Aliquippa",
+     "records": 1,
+     "undecided": 1,
+     "example": "Aliquippa Data Center Land Advertisement: 71 Woodlawn Road (40.630177, -80.23629)",
+     "bundled": false
+    },
+    {
+     "place": "Midland",
+     "records": 1,
+     "undecided": 1,
+     "example": "Big Digital Energy Midland: 950 10th St (40.632965, -80.4518)",
+     "bundled": false
+    },
+    {
+     "place": "Rochester",
+     "records": 1,
+     "undecided": 1,
+     "example": "Rochester Data Center: 501 Beaver Street (40.719757, -80.29056)",
+     "bundled": false
+    },
+    {
+     "place": "Shippingport",
+     "records": 1,
+     "undecided": 1,
+     "example": "Shippingport Bruce Mansfield Data Center/ Project Phoenix: 1312 Church St (40.632652, -80.41808)",
+     "bundled": false
+    },
+    {
+     "place": "Wampum",
+     "records": 1,
+     "undecided": 1,
+     "example": "Switch Pitt Race Data Center: 201 Penndale Road (40.848797, -80.34609)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Allegheny",
+   "records": 14,
+   "undecided": 3,
+   "bundledAs": "Allegheny County",
+   "places": [
+    {
+     "place": "Elizabeth Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Elizabeth Township Data Center: Off Henderson Road (40.28771, -79.792984)",
+     "bundled": false
+    },
+    {
+     "place": "Robinson Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Champion Data Center Land Advertisement: near Pittsburgh International Airport (40.41735, -80.30181)",
+     "bundled": false
+    },
+    {
+     "place": "Springdale",
+     "records": 1,
+     "undecided": 1,
+     "example": "Springdale/ Dynamo Data Center: 151 Porter St (40.53948, -79.79057)",
+     "bundled": false
+    },
+    {
+     "place": "McKees Rock",
+     "records": 1,
+     "undecided": 0,
+     "example": "Northern Data/ Ardent Data Center: 615 McMichael Rd (40.43956, -80.1421)",
+     "bundled": false
+    },
+    {
+     "place": "Pittsburgh",
+     "records": 9,
+     "undecided": 0,
+     "example": "Ascent Data: 90 Beta Dr (40.49623, -79.866455)",
+     "bundled": false
+    },
+    {
+     "place": "Tarentum",
+     "records": 1,
+     "undecided": 0,
+     "example": "Tarentum (Rockpointe) Data Center: 400 MSA Dr (40.60163, -79.8196)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Luzerne",
+   "records": 6,
+   "undecided": 3,
+   "bundledAs": "Luzerne County",
+   "places": [
+    {
+     "place": "Berwick",
+     "records": 2,
+     "undecided": 1,
+     "example": "Nautilus crypto mine: 1375 Electron Ave (41.08303, -76.1527)",
+     "bundled": false
+    },
+    {
+     "place": "Mountain Top",
+     "records": 1,
+     "undecided": 1,
+     "example": "Dorrance Township Data Center: S Main Rd corridor (41.080692, -75.95785)",
+     "bundled": false
+    },
+    {
+     "place": "Sugarloaf",
+     "records": 1,
+     "undecided": 1,
+     "example": "LBT Investment Group LLC Data Center: near 42 Tomhicken Rd (40.97039, -76.0435)",
+     "bundled": false
+    },
+    {
+     "place": "Hazle Township",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Hazelnut: Humboldt North Industrial Park, N Park Dr (40.9272, -76.0426)",
+     "bundled": false
+    },
+    {
+     "place": "Wapwallopen",
+     "records": 1,
+     "undecided": 0,
+     "example": "Salem Township Amazon Data Center: off US-11 (41.109283, -76.14361)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lehigh",
+   "records": 5,
+   "undecided": 3,
+   "bundledAs": "Lehigh County",
+   "places": [
+    {
+     "place": "Allentown",
+     "records": 3,
+     "undecided": 3,
+     "example": "Atlas Industrial Data Center: 2493 N Cedar Crest Blvd (40.643616, -75.53651)",
+     "bundled": false
+    },
+    {
+     "place": "Breinigsville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Tierpoint Allentown TekPark Data Center: 9999 Hamilton Blvd (40.543934, -75.649666)",
+     "bundled": false
+    },
+    {
+     "place": "Upper Macungie",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cetronia Road Data Center: 7300 Cetronia Road (40.55624, -75.59831)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Chester",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "Chester County",
+   "places": [
+    {
+     "place": "East Vincent Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Pennhurst Data Center: 1205 Commonwealth Dr (40.194553, -75.56007)",
+     "bundled": false
+    },
+    {
+     "place": "Exton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sentinel Data Center: Swedesford Rd, east of Valley Creek Blvd (40.039886, -75.5847)",
+     "bundled": false
+    },
+    {
+     "place": "Pottstown",
+     "records": 1,
+     "undecided": 1,
+     "example": "Pottstown Data Center: 2345 New Schuylkill Rd and Sanatoga Rds (40.21353, -75.596565)",
+     "bundled": false
+    },
+    {
+     "place": "West Chester",
+     "records": 1,
+     "undecided": 0,
+     "example": "Comcast West Chester Data Center: 1354 Boot Rd (39.9987, -75.5737)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Washington",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "Washington County",
+   "places": [
+    {
+     "place": "Burgettstown",
+     "records": 1,
+     "undecided": 1,
+     "example": "Starpointe Industrial Park Data Center: Starpointe Blvd (40.428024, -80.42856)",
+     "bundled": false
+    },
+    {
+     "place": "McDonald",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fort Cherry Development District: Fort Cherry Road (40.366688, -80.25504)",
+     "bundled": false
+    },
+    {
+     "place": "South Strabane Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Zediker Station Data Center Land Advertisement: off Zediker Station Rd (40.177643, -80.16159)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "York",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "York County",
+   "places": [
+    {
+     "place": "Delta",
+     "records": 1,
+     "undecided": 1,
+     "example": "Energy Capital Partners: near 1055 Pikes Peak Rd (39.75768, -76.2754)",
+     "bundled": false
+    },
+    {
+     "place": "Fairview Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fairview Crossroads Data Center: I-83 & Lewisberry Rd (40.206436, -76.871)",
+     "bundled": false
+    },
+    {
+     "place": "York",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fairview Crossroads LLC Data Center: Intersection I-83 and Lewisberry Rd (40.00698, -76.7439)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Carbon",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "Carbon County",
+   "places": [
+    {
+     "place": "Nesquehoning",
+     "records": 2,
+     "undecided": 2,
+     "example": "Keel Infrastructure AI: Industrial Rd (40.85592, -75.87033)",
+     "bundled": false
+    },
+    {
+     "place": "Jim Thorpe",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jim Thorpe Data Center: 460 Maury Rd (40.895737, -75.68105)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 8,
+   "undecided": 2,
+   "bundledAs": "Montgomery County",
+   "places": [
+    {
+     "place": "Pottstown",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Laurel: Sanatoga Rd, Possum Hollow Rd, Evergreen Rd (40.234047, -75.5769)",
+     "bundled": false
+    },
+    {
+     "place": "Conshohocken",
+     "records": 1,
+     "undecided": 1,
+     "example": "Conshohocken Road Data Center: 900 Conshohocken Rd (40.087227, -75.31888)",
+     "bundled": false
+    },
+    {
+     "place": "Collegeville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Flexential Collegeville Data Center: 101 Troutman Rd (40.152084, -75.476875)",
+     "bundled": false
+    },
+    {
+     "place": "King of Prussia",
+     "records": 1,
+     "undecided": 0,
+     "example": "Renaissance Park & Innovation Data Center: Renaissance Blvd properties, Horizon Dr, 2100 Renaissance Blvd, and River/Swedeland Rds (40.08432, -75.338295)",
+     "bundled": false
+    },
+    {
+     "place": "Norristown",
+     "records": 1,
+     "undecided": 0,
+     "example": "Tierpoint Valley Forge Data Center: 1000 Adams Ave (40.1223, -75.42087)",
+     "bundled": false
+    },
+    {
+     "place": "Plymouth Township",
+     "records": 1,
+     "undecided": 0,
+     "example": "Plymouth Township Data Center: 900 Conshohocken Rd (40.087204, -75.31887)",
+     "bundled": false
+    },
+    {
+     "place": "Upper Merion Township",
+     "records": 2,
+     "undecided": 0,
+     "example": "DaSTOR Data Center: 3400 Horizon Drive (40.08822, -75.339264)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lancaster",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Lancaster County",
+   "places": [
+    {
+     "place": "Lancaster",
+     "records": 3,
+     "undecided": 2,
+     "example": "CoreWeave Lancaster 1: 216 Greenfield Rd (40.0485, -76.2598)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dauphin",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Dauphin County",
+   "places": [
+    {
+     "place": "Harrisburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Harrisburg Data Center: 650 S Harrisburg St (40.22755, -76.8093)",
+     "bundled": false
+    },
+    {
+     "place": "Hummelstown",
+     "records": 1,
+     "undecided": 1,
+     "example": "HCI DP Land Acquisition Data Center: off Wagner St (40.278946, -76.70091)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Schuylkill",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Schuylkill County",
+   "places": [
+    {
+     "place": "McAdoo/ Kline Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Kline Township Data Center Campus: Lofty Rd (40.86813, -76.024254)",
+     "bundled": false
+    },
+    {
+     "place": "New Castle Twp",
+     "records": 1,
+     "undecided": 1,
+     "example": "KRNL Data Center: Constellation Energy (40.7742, -76.235)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bradford",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Bradford County",
+   "places": [
+    {
+     "place": "Towanda",
+     "records": 1,
+     "undecided": 1,
+     "example": "Soltier Cryptomine: 133 Sullivan St (41.76507, -76.42684)",
+     "bundled": false
+    },
+    {
+     "place": "Wyalusing",
+     "records": 1,
+     "undecided": 1,
+     "example": "Wyalusing Data Center: near 44170 US-6 (41.653572, -76.23531)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Berks",
+   "records": 5,
+   "undecided": 1,
+   "bundledAs": "Berks County",
+   "places": [
+    {
+     "place": "Hamburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "CloudHQ Berks 61 Hyperscale Campus: Berks 61 Industrial Park (near PA-61/I-78) (40.57368, -76.01037)",
+     "bundled": false
+    },
+    {
+     "place": "Reading",
+     "records": 3,
+     "undecided": 0,
+     "example": "DaSTOR (Reading) Data Center: 2561 Bernville Road (40.380787, -75.98114)",
+     "bundled": false
+    },
+    {
+     "place": "Wyomissing",
+     "records": 1,
+     "undecided": 0,
+     "example": "Contegix Wyomissing Data Center: One Meridian Blvd (40.354046, -75.98731)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Northampton",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "Northampton County",
+   "places": [
+    {
+     "place": "Mount Bethel",
+     "records": 1,
+     "undecided": 1,
+     "example": "Slate Belt Data Centers: River Rd (40.90595, -75.08598)",
+     "bundled": false
+    },
+    {
+     "place": "Bethlehem",
+     "records": 2,
+     "undecided": 0,
+     "example": "Tierpoint Bethlehem Data Center: 3864 Courtney Street, Ste 130 (40.67062, -75.37491)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Butler",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Butler County",
+   "places": [
+    {
+     "place": "Evans City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Misty Hollow Energy and Data Campus: 614 Prospect Rd (40.808056, -80.05584)",
+     "bundled": false
+    },
+    {
+     "place": "Boyers",
+     "records": 1,
+     "undecided": 0,
+     "example": "Iron Mountain Data Center: 1137 Branchton Rd (41.09156, -79.913376)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cumberland",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Cumberland County",
+   "places": [
+    {
+     "place": "Carlisle",
+     "records": 1,
+     "undecided": 1,
+     "example": "PAX-1 Data Center: Country Club Rd corridor (40.2481, -77.1092)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Perry",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Perry County",
+   "places": [
+    {
+     "place": "Duncannon",
+     "records": 1,
+     "undecided": 1,
+     "example": "MRP: Betw Amity Rd, Susquehanna Trail, and Hwy 322/22 (40.432003, -77.006775)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Monroe",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Monroe County",
+   "places": [
+    {
+     "place": "East Stroudsburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Smithfield Gateway Data Center: Mosier Farm Dr corridor, Smithfield Township (41.00482, -75.14695)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Greene",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Greene County",
+   "places": [
+    {
+     "place": "Greensboro",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Hummingbird: Alicia Road (39.830643, -79.93389)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Indiana",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Indiana County",
+   "places": [
+    {
+     "place": "Homer City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Homer City Energy Campus: 1750 Power Plant Rd (40.51395, -79.1967)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mifflin",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Mifflin County",
+   "places": [
+    {
+     "place": "Lewistown",
+     "records": 1,
+     "undecided": 1,
+     "example": "PA Data Center Partners: Miflin County Industrial Park, Loop Rd (40.568882, -77.61606)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bucks",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Bucks County",
+   "places": [
+    {
+     "place": "Morrisville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Falls Township Data Center: 1000 S Pennsylvania Ave (40.15494, -74.744415)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lycoming",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Lycoming County",
+   "places": [
+    {
+     "place": "Muncy",
+     "records": 1,
+     "undecided": 1,
+     "example": "Muncy Data Center: 572-824 John Brady Dr (41.22825, -76.81257)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lawrence",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Lawrence County",
+   "places": [
+    {
+     "place": "New Castle",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mahoning Township Data Center: 3478 Howard Dr (40.989223, -80.42953)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mercer",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Mercer County",
+   "places": [
+    {
+     "place": "Sharon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sharon Data Center: 201 Clark St (41.24472, -80.50655)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Philadelphia",
+   "records": 11,
+   "undecided": 0,
+   "bundledAs": "Philadelphia County",
+   "places": [
+    {
+     "place": "Philadelphia",
+     "records": 10,
+     "undecided": 0,
+     "example": "365 Data Centers Philadelphia Data Center: 1500 Spring Garden Street (39.962574, -75.16374)",
+     "bundled": false
+    },
+    {
+     "place": "Philadephia",
+     "records": 1,
+     "undecided": 0,
+     "example": "365 Data Centers Philadelphia Data Center: 3701 Market Street (39.956966, -75.19623)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Union",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Union County",
+   "places": [
+    {
+     "place": "Allenwood",
+     "records": 1,
+     "undecided": 0,
+     "example": "Data Centric LLC Data Center: 18000 Russell Rd (41.13256, -76.9053)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cambria",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Cambria County",
+   "places": [
+    {
+     "place": "Ebensburg",
+     "records": 1,
+     "undecided": 0,
+     "example": "viLogics Ebensburg: 378 Industrial Park Rd (40.45876, -78.758766)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Armstrong",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Armstrong County",
+   "places": [
+    {
+     "place": "Freeport",
+     "records": 1,
+     "undecided": 0,
+     "example": "Ark Pittsburgh Data Center: 161 Armstrong Drive (40.752384, -79.63733)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Venango",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Venango County",
+   "places": [
+    {
+     "place": "Kennerdell",
+     "records": 1,
+     "undecided": 0,
+     "example": "Keel Infrastructure Scrubgrass: 2151 Lisbon Road (41.26942, -79.81057)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Westmoreland",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Westmoreland County",
+   "places": [
+    {
+     "place": "New Kensington (Upper Burrell)",
+     "records": 1,
+     "undecided": 0,
+     "example": "Upper Burrell Data Center/TECfusions Keystone Connect: 100 Technical Ln (40.54624, -79.64745)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lebanon",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Lebanon County",
+   "places": [
+    {
+     "place": "South Annville Township",
+     "records": 1,
+     "undecided": 0,
+     "example": "South Annville Data Center: Mt Pleasant Rd (40.32545, -76.526855)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Centre",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Centre County",
+   "places": [
+    {
+     "place": "State College",
+     "records": 1,
+     "undecided": 0,
+     "example": "Centre WISP SCDC1: 2038 Sandy Dr (40.785908, -77.90064)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

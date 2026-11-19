@@ -1,0 +1,341 @@
+{
+ "state": "IL",
+ "records": 41,
+ "undecided": 30,
+ "stateOfficialsBundled": [
+  {
+   "name": "JB Pritzker",
+   "title": "Governor",
+   "url": "https://gov.illinois.gov/about/the-governor.html"
+  },
+  {
+   "name": "Juliana Stratton",
+   "title": "Lieutenant Governor",
+   "url": "https://ltgov.illinois.gov/about.html"
+  },
+  {
+   "name": "Doug P. Scott",
+   "title": "Chairman, Illinois Commerce Commission",
+   "url": "https://icc.illinois.gov/about/commissioners/Scott"
+  },
+  {
+   "name": "James Jennings",
+   "title": "Director, Illinois Environmental Protection Agency",
+   "url": "https://epa.illinois.gov/about-us/introduction/director.html"
+  },
+  {
+   "name": "Kristin Richards",
+   "title": "Director, Illinois Department of Commerce and Economic Opportunity",
+   "url": "https://dceo.illinois.gov/aboutdceo/dceo-leadership.html"
+  },
+  {
+   "name": "Brian Granahan",
+   "title": "Director, Illinois Power Agency",
+   "url": "https://ipa.illinois.gov/contact-us.html"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Cook",
+   "records": 15,
+   "undecided": 10,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Elk Grove Village",
+     "records": 8,
+     "undecided": 6,
+     "example": "Aligned: 50 Northwest Point Blvd (42.03374, -87.9824)",
+     "bundled": false
+    },
+    {
+     "place": "Chicago",
+     "records": 2,
+     "undecided": 2,
+     "example": "300 West Adams Data Center: 300 W Adams St (41.879948, -87.635544)",
+     "bundled": false
+    },
+    {
+     "place": "Northlake",
+     "records": 2,
+     "undecided": 1,
+     "example": "ORD-01 Data Center: 505 Northwest Ave (41.91402, -87.9177)",
+     "bundled": false
+    },
+    {
+     "place": "Robbins",
+     "records": 1,
+     "undecided": 1,
+     "example": "Robbins Incinerator Data Center: 13400 S Kedzie Ave (41.649864, -87.70105)",
+     "bundled": false
+    },
+    {
+     "place": "Barrington Hills",
+     "records": 1,
+     "undecided": 0,
+     "example": "Barrington Hills Data Center: Pond Gate Dr & Penny Rd (42.102898, -88.228096)",
+     "bundled": false
+    },
+    {
+     "place": "Dundee",
+     "records": 1,
+     "undecided": 0,
+     "example": "Karis Data Center: 4800 W Higgins Rd (42.07725, -88.19533)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "DuPage",
+   "records": 6,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Aurora",
+     "records": 2,
+     "undecided": 1,
+     "example": "Edged Data Center: 2835 Bilter Road (41.80707, -88.24102)",
+     "bundled": false
+    },
+    {
+     "place": "Lisle",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cloud Centers Data Center: 711 Ogden Avenue (41.801693, -88.06276)",
+     "bundled": false
+    },
+    {
+     "place": "Lombard",
+     "records": 1,
+     "undecided": 1,
+     "example": "CyrusOne Data Center: 1850 Springer Dr (41.84915, -88.0291)",
+     "bundled": false
+    },
+    {
+     "place": "Naperville",
+     "records": 2,
+     "undecided": 1,
+     "example": "Karis Critical Data Center: 1960 Lucent Lane (41.81113, -88.1191)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Will",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jackson Twp/ Joliet",
+     "records": 1,
+     "undecided": 1,
+     "example": "Joliet Technology Center: S Rowell Rd & W Bernhard Rd (41.465225, -88.06284)",
+     "bundled": false
+    },
+    {
+     "place": "New Lenox",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure: South Gougar Road & West Haven Avenue (41.51055, -87.969)",
+     "bundled": false
+    },
+    {
+     "place": "Braidwood/ Braceville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Western Hospitality Partners Data Center: near Interstate 55 and Reed Rd (41.256397, -88.2417)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "DeKalb",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "DeKalb",
+     "records": 3,
+     "undecided": 2,
+     "example": "DKL Meta Data Center: 2002 E Gurler Rd (41.89183, -88.7238)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Madison",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Alton",
+     "records": 1,
+     "undecided": 1,
+     "example": "TerraWatt Data Center: 5 Cut St/ Riverbend Technology Center (38.88492, -90.14592)",
+     "bundled": false
+    },
+    {
+     "place": "Troy",
+     "records": 1,
+     "undecided": 1,
+     "example": "Troy Cloverleaf Data Center: between Collinsville and Formosa Rds (38.725338, -89.909645)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Grundy",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Minooka",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure: Ridge Road & Holt Road (41.45592, -88.2842)",
+     "bundled": false
+    },
+    {
+     "place": "Morris",
+     "records": 1,
+     "undecided": 1,
+     "example": "Tract Morris Data Center: Morris Technology Park, 7659-7471 County Rd 2000 E (41.39786, -88.37636)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kendall",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Yorkville",
+     "records": 2,
+     "undecided": 2,
+     "example": "CyrusOne Data Center: 11709 Faxon Rd (41.6759, -88.4834)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Effingham",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Effingham",
+     "records": 1,
+     "undecided": 1,
+     "example": "Gail Technology Data Center: 15244 E. 1700th Avenue (39.16273, -88.518654)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lake",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Grayslake",
+     "records": 1,
+     "undecided": 1,
+     "example": "T5 Grayslake Data Center: 30907 North Alleghany Rd (42.313198, -88.04308)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Logan",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Latham/ Laenna Twp",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hut8 Data Center: Hwy 121 (39.97475, -89.19171)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Christian",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Palmer",
+     "records": 1,
+     "undecided": 1,
+     "example": "Eagle Rock Data Center:  E 1100 North Road, west of N 900 East Road, north of County Road 1000 North, and east of N 800 East Road (39.504627, -89.37614)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kane",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "South Elgin",
+     "records": 1,
+     "undecided": 1,
+     "example": "Whiterose Partners LLC Data Center: 33W 304 Kenyon Rd (42.00265, -88.269684)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Sangamon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Waverly/ Talkington Twp",
+     "records": 1,
+     "undecided": 1,
+     "example": "CyrusOne: 13251-13627 Thayer Rd (39.54828, -89.89837)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tazewell",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Groveland Twp",
+     "records": 1,
+     "undecided": 0,
+     "example": "Western Hospitality Partners Data Center: Lutticken Farm,  between IL Hwy 98 and Sheridan Rd (40.59457, -89.590225)",
+     "bundled": false
+    },
+    {
+     "place": "North Pekin",
+     "records": 1,
+     "undecided": 0,
+     "example": "North Pekin Data Center: 1224 Edgewater Dr (40.602745, -89.629776)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

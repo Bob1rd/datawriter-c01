@@ -1,0 +1,1556 @@
+{
+ "state": "TX",
+ "records": 230,
+ "undecided": 159,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Bexar",
+   "records": 26,
+   "undecided": 14,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "San Antonio",
+     "records": 24,
+     "undecided": 12,
+     "example": "Amazon San Antonio Data Center: 1535 NW Crossroads (29.450628, -98.637535)",
+     "bundled": false
+    },
+    {
+     "place": "Elmendorf",
+     "records": 1,
+     "undecided": 1,
+     "example": "Bitter Blue Data Center: 12807 Donop Rd (29.292835, -98.38842)",
+     "bundled": false
+    },
+    {
+     "place": "Van Ormy/ San Antonio",
+     "records": 1,
+     "undecided": 1,
+     "example": "Black Mountain Power Data Center: Watson Rd (29.270124, -98.57086)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dallas",
+   "records": 27,
+   "undecided": 13,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lancaster",
+     "records": 6,
+     "undecided": 5,
+     "example": "Digital Bridge Data Center: unknown location (32.57545, -96.6995)",
+     "bundled": false
+    },
+    {
+     "place": "Dallas",
+     "records": 8,
+     "undecided": 3,
+     "example": "Centersquare Dallas/Fort Worth Data Center: 11830 Webb Chapel Rd #200 (32.91178, -96.8711)",
+     "bundled": false
+    },
+    {
+     "place": "Garland",
+     "records": 3,
+     "undecided": 2,
+     "example": "Digital Realty DFW37: 1502-05 Ferris Rd (32.975216, -96.65113)",
+     "bundled": false
+    },
+    {
+     "place": "Irving",
+     "records": 4,
+     "undecided": 2,
+     "example": "CoreSite Data Center DA1: 2701 E. Grauwyler (32.831276, -96.903534)",
+     "bundled": false
+    },
+    {
+     "place": "Richardson",
+     "records": 5,
+     "undecided": 1,
+     "example": "365 Data Centers - Richardson: 1001 East Campbell Rd (32.97615, -96.7073)",
+     "bundled": false
+    },
+    {
+     "place": "Mesquite",
+     "records": 1,
+     "undecided": 0,
+     "example": "Colovore Data Center DFW01: 200 Long Creek Rd (32.768143, -96.57164)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Williamson",
+   "records": 14,
+   "undecided": 11,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hutto",
+     "records": 6,
+     "undecided": 5,
+     "example": "Colovore Data Center AUS01/ Project Raptor: 2401 Innovation Blvd (30.545383, -97.57354)",
+     "bundled": false
+    },
+    {
+     "place": "Taylor",
+     "records": 3,
+     "undecided": 3,
+     "example": "Blueprint Projects: 1601 Martin Luther King Jr. Drive (30.56745, -97.38766)",
+     "bundled": false
+    },
+    {
+     "place": "Georgetown",
+     "records": 2,
+     "undecided": 1,
+     "example": "Blueprint Project: 1201 Westinghouse Rd (30.584257, -97.672676)",
+     "bundled": false
+    },
+    {
+     "place": "Jarrell",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jarrell Data Center: FM 487 (30.81534, -97.6328)",
+     "bundled": false
+    },
+    {
+     "place": "Round Rock",
+     "records": 2,
+     "undecided": 1,
+     "example": "Sabey Data Center: 1300 Louis Henna Blvd (30.48796, -97.6468)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ellis",
+   "records": 13,
+   "undecided": 11,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Venus",
+     "records": 6,
+     "undecided": 6,
+     "example": "Midlothian 1 Data Center: Farm-to-Market 157 (32.4049, -97.0522)",
+     "bundled": false
+    },
+    {
+     "place": "Midlothian",
+     "records": 2,
+     "undecided": 2,
+     "example": "AREP PowerHouse Grand Prairie: 881 Miller Rd (32.47629, -97.0691)",
+     "bundled": false
+    },
+    {
+     "place": "Red Oak",
+     "records": 4,
+     "undecided": 2,
+     "example": "Databank Red Oak Campus (DFW9, DFW10, DFW11, and DFW12): Batchler Rd and Stainback Rd (32.53618, -96.734024)",
+     "bundled": false
+    },
+    {
+     "place": "Ferris",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cawley Partners: near Hwy 45, between Ellis and Dallas Cos. (32.53902, -96.6347)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tarrant",
+   "records": 9,
+   "undecided": 7,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fort Worth",
+     "records": 7,
+     "undecided": 5,
+     "example": "Black Mountain Data Center: near 7600 Anglin Dr (32.64334, -97.25621)",
+     "bundled": false
+    },
+    {
+     "place": "Keller",
+     "records": 1,
+     "undecided": 1,
+     "example": "Powerhouse Data Center: 13580 Denton Hwy (32.974518, -97.24286)",
+     "bundled": false
+    },
+    {
+     "place": "Westlake",
+     "records": 1,
+     "undecided": 1,
+     "example": "PowerHouse Data Center (DAL130): 13572 N Main St/ 13580 Denton Highway (32.973953, -97.24414)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Medina",
+   "records": 6,
+   "undecided": 6,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Castroville",
+     "records": 2,
+     "undecided": 2,
+     "example": "CyrusOne Castroville: 3397 US Highway 90 West (29.349766, -98.951096)",
+     "bundled": false
+    },
+    {
+     "place": "San Antonio",
+     "records": 2,
+     "undecided": 2,
+     "example": "SAT 80-82 Data Center Campus: 8844 FM1957 (Potranco Rd) (29.43363, -98.8263)",
+     "bundled": false
+    },
+    {
+     "place": "Lytle",
+     "records": 1,
+     "undecided": 1,
+     "example": "North East Data Center LLC: TX-132 & Co Rd 683 (29.219524, -98.82438)",
+     "bundled": false
+    },
+    {
+     "place": "Medina/ Castroville",
+     "records": 1,
+     "undecided": 1,
+     "example": "SAT 93 and SAT94: County Rd 381 (29.424786, -98.81255)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Nueces",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Robstown",
+     "records": 2,
+     "undecided": 2,
+     "example": "Beacon Point Data Center: Nueces County (near Robstown) (27.7903, -97.67)",
+     "bundled": false
+    },
+    {
+     "place": "Bishop",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Gladys (Soluna):  (27.58049, -97.6401)",
+     "bundled": false
+    },
+    {
+     "place": "Corpus Christi",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hut 8 Beacon Point Data Center: near Callicoatte Rd (27.844814, -97.6115)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Milam",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rockdale",
+     "records": 2,
+     "undecided": 2,
+     "example": "Bitdeer AI: 3291 Charles Martin Hall Rd (30.569382, -97.07353)",
+     "bundled": false
+    },
+    {
+     "place": "Burlington",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Freebird: 2700 County Rd 133 (31.007189, -97.00925)",
+     "bundled": false
+    },
+    {
+     "place": "Milam County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Milam County Data Center:  (30.99355, -97.0035)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bastrop",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cedar Creek",
+     "records": 4,
+     "undecided": 4,
+     "example": "EdgeConneX AUS01: 6752 FM535 (30.00341, -97.43179)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "McLennan",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "McGregor",
+     "records": 2,
+     "undecided": 2,
+     "example": "Galaxy Digital Data Center: Judith Dr (31.414452, -97.40335)",
+     "bundled": false
+    },
+    {
+     "place": "Lacy Lakeview",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lacy Lakeview Data Center: just west of Elm Mott (31.66293, -97.110344)",
+     "bundled": false
+    },
+    {
+     "place": "Riesel",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cipher Data Center: near Sandy Creek Power Plant (31.47631, -96.96844)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Caldwell",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Maxwell",
+     "records": 2,
+     "undecided": 2,
+     "example": "Edged Austin: 11255 Hwy 142 (29.86609, -97.8132)",
+     "bundled": false
+    },
+    {
+     "place": "Lockhart",
+     "records": 1,
+     "undecided": 1,
+     "example": "Tract Data Centers: Caldwell Technology Park. near 2859 FM2720 (29.91816, -97.7668)",
+     "bundled": false
+    },
+    {
+     "place": "Uhland",
+     "records": 1,
+     "undecided": 1,
+     "example": "PowerHouse Data Centers: Caldwell Valley Technology Park, Farm to Market Road 2720 (29.919367, -97.772064)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cameron",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Harlingen",
+     "records": 1,
+     "undecided": 1,
+     "example": "Eneus Energy: Near Valley International Airport (26.226423, -97.63307)",
+     "bundled": false
+    },
+    {
+     "place": "near Rio Hondo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Ellen:  (26.2517, -97.4894)",
+     "bundled": false
+    },
+    {
+     "place": "near Santa Rosa",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Rosa:  (26.2419, -97.8223)",
+     "bundled": false
+    },
+    {
+     "place": "Brownsville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Brownsville Data Center: 7480 Padre Island Hwy (25.94286, -97.42249)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Childress",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Childress",
+     "records": 3,
+     "undecided": 2,
+     "example": "Childress Data Center: 620 FM1033 (34.383278, -100.056885)",
+     "bundled": false
+    },
+    {
+     "place": "near Childress",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Fei:  (34.37431, -100.094)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "El Paso",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "El Paso",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta Project Seafox: 7001 Stan Roberts Sr Ave (31.98718, -106.369095)",
+     "bundled": false
+    },
+    {
+     "place": "Fort Bliss",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fort Bliss Data Center: Fort Bliss army base (31.82617, -106.4042)",
+     "bundled": false
+    },
+    {
+     "place": "Socorro",
+     "records": 1,
+     "undecided": 1,
+     "example": "Oppidan Data Center: 9879 N Loop Drive (31.67769, -106.289)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Pecos",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fort Stockton",
+     "records": 2,
+     "undecided": 2,
+     "example": "Amazon Data Center: 6000 TX-18 (31.05237, -102.88877)",
+     "bundled": false
+    },
+    {
+     "place": "Pecos County",
+     "records": 1,
+     "undecided": 1,
+     "example": "GW Ranch Project: 6000 Texas State Highway 18 (31.147247, -102.89146)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hill",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hill County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Aquilla: Abbott Holding Data Center: Along I-35 corridor, 1 miles from schools, adjacent to Lake Aquilla (31.96484, -97.123825)",
+     "bundled": false
+    },
+    {
+     "place": "Hillsboro",
+     "records": 1,
+     "undecided": 1,
+     "example": "Provident Data Center: 1000 Airport Blvd (32.08659, -97.09979)",
+     "bundled": false
+    },
+    {
+     "place": "Hubbard",
+     "records": 1,
+     "undecided": 1,
+     "example": "Nexus Data Center: Apex DFW HB1 and HB2: 357 HCR 3372 (31.823338, -96.74779)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Travis",
+   "records": 6,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Mustang Ridge",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Mockingbird:  (30.05179, -97.6772)",
+     "bundled": false
+    },
+    {
+     "place": "Pflugerville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Skybox Austin Data Center Campus: 600 New Meister Ln / 2515 S Kenney Fort Blvd (30.48241, -97.6246)",
+     "bundled": false
+    },
+    {
+     "place": "Austin",
+     "records": 4,
+     "undecided": 0,
+     "example": "Data Foundry 01: 4100 Smith School Rd (30.1991, -97.7134)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Denton",
+   "records": 5,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Denton",
+     "records": 2,
+     "undecided": 1,
+     "example": "Denton Data Center: 8171 Jim Christal Rd (33.21948, -97.2129)",
+     "bundled": false
+    },
+    {
+     "place": "Fort Worth",
+     "records": 1,
+     "undecided": 1,
+     "example": "Colovore Data Center DFW02: 14700 Heritage Pkwy (32.998272, -97.29837)",
+     "bundled": false
+    },
+    {
+     "place": "Lewisville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Digital Realty Data Center: 2501 State Hwy 121 #400D (32.9994, -96.9996)",
+     "bundled": false
+    },
+    {
+     "place": "Roanoke",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cornerstone Southwest Data Center: 931 Litsey Rd (33.00576, -97.2459)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bell",
+   "records": 4,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Temple",
+     "records": 3,
+     "undecided": 2,
+     "example": "Rowan AUS01: 1601 Bob White Rd (31.06445, -97.2875)",
+     "bundled": false
+    },
+    {
+     "place": "Killen",
+     "records": 1,
+     "undecided": 0,
+     "example": "Onmine Data Center: 6509 S. Fort Hood St (31.062225, -97.76623)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hale",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Abernathy",
+     "records": 2,
+     "undecided": 2,
+     "example": "Google Abernathy Data Center:  (33.8333, -101.85482)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Reeves",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Between Odessa and Pecos",
+     "records": 1,
+     "undecided": 1,
+     "example": "PowerBridge/LandBridge: Close to Waha Gas Hub (31.316566, -103.10906)",
+     "bundled": false
+    },
+    {
+     "place": "Pecos",
+     "records": 1,
+     "undecided": 1,
+     "example": "Core Scientific: 1939 Farm to Market 2119 (31.533497, -103.80071)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Haskell",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Haskell",
+     "records": 1,
+     "undecided": 1,
+     "example": "Journey 1A and 2A Data Centers: 1362 Red Creek Rd (33.13765, -99.56995)",
+     "bundled": false
+    },
+    {
+     "place": "Lueders",
+     "records": 1,
+     "undecided": 1,
+     "example": "Data Center THM1A: Bean Rd (32.98045, -99.5673)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Angelina",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lufkin",
+     "records": 2,
+     "undecided": 2,
+     "example": "HyperDataGrid Data Center: Ben Dunn Rd and Hwy 103 (31.378511, -94.87004)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Guadalupe",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Marion",
+     "records": 1,
+     "undecided": 1,
+     "example": "Legacy Data Center: 1000 Bolton Rd (29.520437, -98.154655)",
+     "bundled": false
+    },
+    {
+     "place": "Zorn",
+     "records": 1,
+     "undecided": 1,
+     "example": "Palomino Alpha Data Center: Highway 123 (approx. 0.3 miles southwest of the intersection of FM 1979 and N State Highway 123) (29.74312, -97.98925)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Willacy",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "near Lyford",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Hedy:  (26.32319, -97.585)",
+     "bundled": false
+    },
+    {
+     "place": "Santa Monica",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Kati 1 and 2: WC County Line Rd & FM 1420 (26.37778, -97.5874)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hunt",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Quinlan",
+     "records": 1,
+     "undecided": 1,
+     "example": "Core Scientific Hunt County Data Center: 4642 County Road 3508 (32.988132, -96.08421)",
+     "bundled": false
+    },
+    {
+     "place": "Royse City",
+     "records": 1,
+     "undecided": 1,
+     "example": "BT Gateway Data Center: 4989 Co Rd 2656 (33.01387, -96.29096)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Collin",
+   "records": 11,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Plano",
+     "records": 7,
+     "undecided": 1,
+     "example": "Aligned DFW Plano Data Center Campus: 2800 Summit Avenue (33.00918, -96.6745)",
+     "bundled": false
+    },
+    {
+     "place": "Allen",
+     "records": 2,
+     "undecided": 0,
+     "example": "Centersquare Allen DFW2 Data Center: 800 Guardians Way (33.09598, -96.6816)",
+     "bundled": false
+    },
+    {
+     "place": "Dallas",
+     "records": 1,
+     "undecided": 0,
+     "example": "Flexential Dallas - Richardson Data Center: 3010 Waterview Pkwy (32.99478, -96.7526)",
+     "bundled": false
+    },
+    {
+     "place": "McKinney",
+     "records": 1,
+     "undecided": 0,
+     "example": "Experian McKinney Data Center: 3400 S Stonebridge Dr (33.17172, -96.7252)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Harris",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Houston",
+     "records": 2,
+     "undecided": 1,
+     "example": "CyrusOne LLC - Houston West III Data Center: 1003 Corporate Centre Dr (29.84402, -95.5609)",
+     "bundled": false
+    },
+    {
+     "place": "Katy",
+     "records": 1,
+     "undecided": 0,
+     "example": "Houston One Data Center: 22000 Franz Rd (29.803122, -95.75579)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Brazos",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bryan",
+     "records": 1,
+     "undecided": 1,
+     "example": "Research and AI Compute Center (RACC): 3100 TX-47 (30.642149, -96.47028)",
+     "bundled": false
+    },
+    {
+     "place": "College Station",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Aggie: Midtown Business Park (30.56981, -96.2592)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hood",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Tolar",
+     "records": 1,
+     "undecided": 1,
+     "example": "Comanche Circle Data Centers: near Comanche Peak Nuclear Power Plant (32.312485, -97.827065)",
+     "bundled": false
+    },
+    {
+     "place": "Granbury",
+     "records": 1,
+     "undecided": 0,
+     "example": "MARA Bitcoin Mining Data Center: 2001 Mitchell Bend Hwy (32.341797, -97.731636)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bowie",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "New Boston",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Big Pine: 107 Chapel Lane, TexAmericas Center (33.462067, -94.3338)",
+     "bundled": false
+    },
+    {
+     "place": "Texarkana",
+     "records": 1,
+     "undecided": 0,
+     "example": "Texarkana Data center: 507 Olive St (33.4248, -94.044)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hays",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "New Braunfels",
+     "records": 1,
+     "undecided": 1,
+     "example": "CloudBurst Data Center: 2955 Francis Harris Lane (29.76201, -97.9909)",
+     "bundled": false
+    },
+    {
+     "place": "San Marcos",
+     "records": 1,
+     "undecided": 0,
+     "example": "San Marcos Data Center: 904 Francis Harris Ln (29.79031, -97.9952)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wilbarger",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Oklaunion",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Rise 1A and Project Rise 2A: FM 2897 (34.118053, -99.1521)",
+     "bundled": false
+    },
+    {
+     "place": "Vernon",
+     "records": 1,
+     "undecided": 0,
+     "example": "Rowdy Data Center:  (34.08236, -99.1772)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Briscoe",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Silverton",
+     "records": 2,
+     "undecided": 1,
+     "example": "Project Dorothy 1A and 1B: 9985 Co Rd F (34.39186, -101.315926)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Shackelford",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Abilene",
+     "records": 1,
+     "undecided": 1,
+     "example": "Frontier Vantage Data Center: Intersection Hwy 351 and Hwy 604 (32.55212, -99.5651)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dickens",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Afton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Helios Data Center: 984 Co Rd 112 (33.77858, -100.86909)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Carson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Amarillo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fermi America HyperGrid/ Project Matador: near Pantex Plant, and Hwy 60 (35.28762, -101.554)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Grimes",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Anderson",
+     "records": 1,
+     "undecided": 1,
+     "example": "TeraFab Chip Manufacturing Facility (not data center): near Gibbons Creek Rd and Gibbons Creek Reservoir (30.61365, -96.03896)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Austin",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Austin County",
+     "records": 1,
+     "undecided": 1,
+     "example": "CleanSpark Sealy Data Center: 3 miles outside of Sealy (29.884085, -96.219376)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wharton",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Boling",
+     "records": 1,
+     "undecided": 1,
+     "example": "AWS Project Eagle: between the FM 1301 and FM 442 (29.264883, -95.951324)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Brazoria",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Brazoria County",
+     "records": 1,
+     "undecided": 1,
+     "example": "CleanSpark Data Center: Unknown (29.182318, -95.47511)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Washington",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Brenham",
+     "records": 1,
+     "undecided": 1,
+     "example": "Viridien Data Center: 2602 Longwood Drive (30.140465, -96.40983)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Armstrong",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Claude",
+     "records": 1,
+     "undecided": 1,
+     "example": "Goodnight Campus/Project Llano: 10001 Lima Rd (35.018444, -101.311516)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Navarro",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Corsicana",
+     "records": 1,
+     "undecided": 1,
+     "example": "Riot Platforms: 6980 Farm to Market Rd 709 (31.963621, -96.521034)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Coryell",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Coryell",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fort Hood Data Center: Fort Hood (31.155802, -97.80226)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Freestone",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fairfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "CyrusOne Fairfield: adjacent to Freestone Energy Center, 1366 FM488 (31.893915, -96.11786)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Floyd",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Floydada",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon/ Floydada Data Center: 1120 County Road 312 (Floyada Country Club Golf Course) (33.883636, -101.37104)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Glasscock",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Glasscock County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lone Star Project:  (31.788517, -101.581985)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Young",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Graham",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Saltworks: Betw FM 61 and 209, south of Lake Graham (33.116802, -98.64048)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kent",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jayton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Hyper - Spur Building 1: Country Rd 233 and P2390 (33.323254, -100.94391)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Liberty",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Liberty",
+     "records": 1,
+     "undecided": 1,
+     "example": "BaRupOn Data Center: Near Hwy 90/ Liberty American Multi-Sourced Power and Innovation Hub (LAMP) (30.04849, -94.67973)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lubbock",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lubbock",
+     "records": 1,
+     "undecided": 1,
+     "example": "Texas Solarworks LLC: E Municipal Dr (33.62028, -101.7919)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Leon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Marquez",
+     "records": 1,
+     "undecided": 1,
+     "example": "Kahla Project: near Long Hollow Rd (31.319128, -96.26737)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Matagorda",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Matagora County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Matagorda County Data Centers:  (28.74159, -95.9322)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Roberts",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Miami",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Pumpkin 2A: 8830 Co. Rd 21 (35.691273, -100.6382)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Midland",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Midland County",
+     "records": 1,
+     "undecided": 1,
+     "example": "FO Permian Partners and HiVolt Energy Data Center: 30 minutes SE of Midland (31.76912, -101.898)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ector",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Odessa",
+     "records": 1,
+     "undecided": 1,
+     "example": "Texas Critical Data Centers: adjacent to Vistra Generating plant, 2200 I‑20 East (31.839325, -102.33004)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Gray",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pampa",
+     "records": 1,
+     "undecided": 1,
+     "example": "APR Energy Data Center: Unknown location (35.54431, -101.004)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lamar",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Paris",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Annie: near 4210 Old Bonham Rd (33.65263, -95.6048)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tom Green",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "San Angelo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Emergent Data Center: South of US-67, West of City Farm Road (31.52764, -100.33235)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hopkins",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sulphur Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "MSB Global Services Matrix Data Center:  (33.08515, -95.546)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fisher",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sweetwater",
+     "records": 1,
+     "undecided": 1,
+     "example": "IREN Sweetwater Hub: Fisher County (32.533386, -100.40961)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kaufman",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Talty",
+     "records": 1,
+     "undecided": 1,
+     "example": "Flexential Data Center: Outskirts of town (32.713158, -96.38066)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Johnson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Venus",
+     "records": 1,
+     "undecided": 1,
+     "example": "Midlothian 6 Data Center: Farm-to-Market 157 (32.3797, -97.0997)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Victoria",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Victoria",
+     "records": 1,
+     "undecided": 1,
+     "example": "Crusoe/ Blue Energy Data Center: Port of Victoria (28.689142, -96.96172)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bosque",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Whitney",
+     "records": 1,
+     "undecided": 1,
+     "example": "CyrusOne: DFW10: adjacent to Thad Hill Energy Center (31.860664, -97.35856)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Willis",
+     "records": 1,
+     "undecided": 1,
+     "example": "Willis Data Center: 606 TX-75 (30.43083, -95.4817)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Winkler",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Wink",
+     "records": 1,
+     "undecided": 1,
+     "example": "Black Pearl Data Center: 11786 Co Rd 209 (31.694809, -103.08312)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Taylor",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Abilene",
+     "records": 1,
+     "undecided": 0,
+     "example": "Open AI/ SoftBank Stargate Data Center (Lancium Clean Campus): 5502 Spinks Rd (32.50204, -99.7907)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Potter",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Amarillo",
+     "records": 1,
+     "undecided": 0,
+     "example": "AIG Amarillo Data Center: 2401 S Osage St (35.18739, -101.812)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mitchell",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Colorado City",
+     "records": 1,
+     "undecided": 0,
+     "example": "Barber Lake Data Center: 951 Co Rd 204 (32.396473, -100.91535)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Canadian",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "El Reno",
+     "records": 1,
+     "undecided": 0,
+     "example": "Athlon Blockchain Technology: 801 Jensen Rd W (35.492172, -97.962364)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hidalgo",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "McAllen",
+     "records": 1,
+     "undecided": 0,
+     "example": "Chase Tower McAllen Data Center: 200 S 10th St (26.20193, -98.2316)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ward",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pyote",
+     "records": 1,
+     "undecided": 0,
+     "example": "Pyote Data Center: Near intersection of I-20 and FM 1927 (31.52544, -103.117)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fort Bend",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sugar Land",
+     "records": 1,
+     "undecided": 0,
+     "example": "Sugar Land Data Center: 8306 Hwy 90 Alt (29.62003, -95.6306)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Henderson",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Trinidad",
+     "records": 1,
+     "undecided": 0,
+     "example": "Diode Ventures Data Center: Hwy 274/ Key Ranch Rd (32.205753, -96.11986)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Smith",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Tyler",
+     "records": 1,
+     "undecided": 0,
+     "example": "Vulcan Core LLC Bitcoin: 1105 W. Erwin St (32.35096, -95.31266)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

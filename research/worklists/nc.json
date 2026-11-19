@@ -1,0 +1,383 @@
+{
+ "state": "NC",
+ "records": 32,
+ "undecided": 17,
+ "stateOfficialsBundled": [
+  {
+   "name": "Josh Stein",
+   "title": "Governor",
+   "url": "https://governor.nc.gov/josh-stein"
+  },
+  {
+   "name": "Rachel Hunt",
+   "title": "Lieutenant Governor",
+   "url": "https://ltgov.nc.gov/about/rachel-hunt"
+  },
+  {
+   "name": "William M. Brawley",
+   "title": "Chairman",
+   "url": "https://ncuc.gov/Overview/commissioners.html"
+  },
+  {
+   "name": "D. Reid Wilson",
+   "title": "Secretary of Environmental Quality",
+   "url": "https://www.deq.nc.gov/about/leadership/d-reid-wilson"
+  },
+  {
+   "name": "Lee Lilley",
+   "title": "Secretary of Commerce",
+   "url": "https://www.commerce.nc.gov/about-us/commerce-leadership/secretary-commerce-lee-lilley"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Catawba",
+   "records": 6,
+   "undecided": 5,
+   "bundledAs": "Catawba County",
+   "places": [
+    {
+     "place": "Newton",
+     "records": 2,
+     "undecided": 2,
+     "example": "Newton Data Center: Hickory Lincolnton Hwy (35.60278, -81.3073)",
+     "bundled": false
+    },
+    {
+     "place": "Conover",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Agate: 100 Northern Dr NW (35.73274, -81.2088)",
+     "bundled": false
+    },
+    {
+     "place": "Maiden",
+     "records": 2,
+     "undecided": 1,
+     "example": "Apple Maiden Data Center: 5977 Startown Rd (35.58726, -81.2595)",
+     "bundled": true
+    },
+    {
+     "place": "near Pringle",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Pine: Tate Blvd (35.71945, -81.2758)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wake",
+   "records": 4,
+   "undecided": 1,
+   "bundledAs": "Wake County",
+   "places": [
+    {
+     "place": "Raleigh",
+     "records": 1,
+     "undecided": 1,
+     "example": "American Tower Edge Data Center: 6011 Chapel Hill Rd (35.78814, -78.7265)",
+     "bundled": true
+    },
+    {
+     "place": "Garner",
+     "records": 1,
+     "undecided": 0,
+     "example": "Jones Sausage Road Data Center: 3101 Jones Sausage Rd (35.736412, -78.57026)",
+     "bundled": false
+    },
+    {
+     "place": "New Hill",
+     "records": 1,
+     "undecided": 0,
+     "example": "New Hill Digital Campus: Old US Hwy 1, adjacent to the Shearon Harris Nuclear Plant (35.667305, -78.95606)",
+     "bundled": true
+    },
+    {
+     "place": "Research Triangle Park",
+     "records": 1,
+     "undecided": 0,
+     "example": "Apple Reserch Triangle Park Data Center: along Little Drive (35.850254, -78.87698)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mecklenburg",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "Mecklenburg County",
+   "places": [
+    {
+     "place": "Charlotte",
+     "records": 2,
+     "undecided": 1,
+     "example": "CLT10 Data Center: 113 N Myers St (35.2219, -80.8356)",
+     "bundled": true
+    },
+    {
+     "place": "Matthews",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Accelerate: East John St (35.10738, -80.71056)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Guilford",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Guilford County",
+   "places": [
+    {
+     "place": "Greensboro",
+     "records": 1,
+     "undecided": 1,
+     "example": "DC Blox: High Point: 4156 Sheraton Ct (36.05276, -79.9516)",
+     "bundled": true
+    },
+    {
+     "place": "High Point",
+     "records": 1,
+     "undecided": 0,
+     "example": "Crexi Cryptomine: 200 Mandustry St (35.92155, -80.041664)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Rockingham",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Rockingham County",
+   "places": [
+    {
+     "place": "Madison",
+     "records": 2,
+     "undecided": 1,
+     "example": "Enovum Data Center: 805 Island Dr (36.40271, -79.9882)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Iredell",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Iredell County",
+   "places": [
+    {
+     "place": "Statesville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Compass Data Center: Stamey Farm Rd (35.77436, -80.9749)",
+     "bundled": true
+    },
+    {
+     "place": "Mooresville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Tract Data Center: Mooresville Technology Park, Patterson Farm Rd (35.51575, -80.7532)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Cumberland",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Cumberland County",
+   "places": [
+    {
+     "place": "Fort Bragg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fort Bragg Data Center:  (35.155334, -79.022064)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Richmond",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Richmond County",
+   "places": [
+    {
+     "place": "Hamlet",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Hamlet Data Center: 1761 Airport Road (34.82899, -79.72932)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Caldwell",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Caldwell County",
+   "places": [
+    {
+     "place": "Lenoir",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Lenoir Data Center: 708 Lynhaven Dr (35.89313, -81.5461)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Person",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Person County",
+   "places": [
+    {
+     "place": "Roxboro",
+     "records": 1,
+     "undecided": 1,
+     "example": "Person County Mega Site: Edwin Robertson Rd (36.479218, -78.9898)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Forsyth",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Forsyth County",
+   "places": [
+    {
+     "place": "Rural Hall",
+     "records": 1,
+     "undecided": 1,
+     "example": "Drox Group Data Center: 8084 Glade St (36.24073, -80.30469)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Lee",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sanford",
+     "records": 1,
+     "undecided": 1,
+     "example": "Deep River Data AI Data Center: Near Lee/ Chatham County Line, south of Rt 421 (35.53914, -79.25537)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Yadkin",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Yadkinville",
+     "records": 1,
+     "undecided": 1,
+     "example": "WhiteFiber Data Centers, NC-2 and NC-3 : 601 E Main St (36.13893, -80.6504)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Buncombe",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Asheville",
+     "records": 1,
+     "undecided": 0,
+     "example": "DartPoints Data Center: 100 Technology Dr, STE C (35.48821, -82.5582)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Rutherford",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Rutherford County",
+   "places": [
+    {
+     "place": "Forest City",
+     "records": 1,
+     "undecided": 0,
+     "example": "Facebook Forest City Data Center: 480 Social Circle (35.31632, -81.8251)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Vance",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Henderson",
+     "records": 1,
+     "undecided": 0,
+     "example": "Natelli Investments Data Center: US-158 Business, between Pine Meadow Trail and Horseshoe Bend Rd (36.30721, -78.47415)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cleveland",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Cleveland County",
+   "places": [
+    {
+     "place": "Kings Mountain",
+     "records": 1,
+     "undecided": 0,
+     "example": "T5 Data Center: 335 Countryside Rd (35.25142, -81.397)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Edgecombe",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Edgecombe County",
+   "places": [
+    {
+     "place": "Tarboro",
+     "records": 1,
+     "undecided": 0,
+     "example": "Kingsboro Data Center Project: Kingsboro Business Park between Rocky Mount and Tarboro (35.905323, -77.58731)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Stokes",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Stokes County",
+   "places": [
+    {
+     "place": "Walnut Cove",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Delta: North and south of Hwy 311 (36.324413, -80.09938)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

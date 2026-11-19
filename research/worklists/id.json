@@ -1,0 +1,54 @@
+{
+ "state": "ID",
+ "records": 4,
+ "undecided": 3,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Ada",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Kuna",
+     "records": 2,
+     "undecided": 2,
+     "example": "Diode Ventures: S Locust Grove and Barker Rds/ Gemstone Technology Park (43.45075, -116.36337)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bonneville",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Idaho Falls",
+     "records": 1,
+     "undecided": 1,
+     "example": "Deep Atomic Data Center: Idaho National Laboratory (43.51967, -112.04594)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bannock",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pocatello",
+     "records": 1,
+     "undecided": 0,
+     "example": "Lex Developments Data Center: Hoku Way (42.89649, -112.49562)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

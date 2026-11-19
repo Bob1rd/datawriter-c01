@@ -1,4 +1,4 @@
-// Styles for the in-page panel. They live inside a shadow root, so they never touch the tracker's own styles.
+// Styles for the panel. They live inside a shadow root, so they never touch the host page's own styles.
 const DCF_CSS = `
 :host {
   --green: #4b7a4e;
@@ -147,12 +147,11 @@ h2 { margin: 8px 0 6px; font-size: 24px; line-height: 1.15; font-weight: 750; le
 /* Stage colors (one system everywhere: chips, hero band, nearby dots, stage card). Red = decision pending. */
 .ph-proposed { background: #ffe3e3; border-color: #c62828; color: #8e1a1a; }
 .ph-preliminary { background: #fff1d6; border-color: #e08a00; color: #7a4a00; }
-.ph-delayed { background: #f3e5f5; border-color: #8e24aa; color: #5a1470; }
+.ph-suspended { background: #f3e5f5; border-color: #8e24aa; color: #5a1470; }
 .ph-expansion { background: #ffe9d6; border-color: #ef6c00; color: #8a3300; }
-.ph-construction { background: #efe7e4; border-color: #6d4c41; color: #4e342e; }
+.ph-approved { background: #efe7e4; border-color: #6d4c41; color: #4e342e; }
 .ph-operational { background: #e1f1e2; border-color: #2e7d32; color: #1b5e20; }
-.ph-withdrawn { background: #eceff1; border-color: #607d8b; color: #37474f; }
-.ph-rejected, .ph-retired { background: #eceff1; border-color: #455a64; color: #263238; }
+.ph-cancelled { background: #eceff1; border-color: #607d8b; color: #37474f; }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; background: var(--stage, #9e9e9e); flex: none; }
 .stage { margin: 0 16px 12px; padding: 10px 12px; border-radius: 6px; border: 1px solid var(--stage); background: var(--stage-bg); color: var(--stage-ink); }
 :host(.dark) .stage { background: color-mix(in srgb, var(--stage) 18%, var(--card)); color: var(--ink); }
@@ -171,7 +170,7 @@ h2 { margin: 8px 0 6px; font-size: 24px; line-height: 1.15; font-weight: 750; le
 .gap { margin: 12px 16px 0; padding: 10px 12px; border-radius: 6px; background: #fff8e1; border: 1px solid #e6b422; color: #5c4300; font-size: 13.5px; line-height: 1.45; }
 :host(.dark) .gap { background: #2b2410; border-color: #a8861f; color: #ffe39a; }
 :host(.dark) .chip { filter: brightness(.9) saturate(.9); }
-:host(.dark) .ph-rejected, :host(.dark) .ph-withdrawn, :host(.dark) .ph-retired { background: #2a2a2a; border-color: #444; color: #ddd; }
+:host(.dark) .ph-cancelled { background: #2a2a2a; border-color: #444; color: #ddd; }
 
 .pic { margin: 6px 16px 0; }
 .views { display: flex; gap: 4px; margin-bottom: 6px; }
@@ -470,6 +469,41 @@ ol.near .sub { font-size: 12.5px; color: var(--muted); }
 .body[data-win=high] .leaders li .why { color: #a32d2d; }
 :host(.dark) .body[data-win=high] .dist .dnum, :host(.dark) .body[data-win=high] .starbox .sh, :host(.dark) .body[data-win=high] .leaders li .why { color: #ff8a80; }
 :host(.dark) .body[data-win=high] .starbox, :host(.dark) .body[data-win=high] .leaders li.star { border-color: #e24b4a; }
+
+/* ---------- the extension's own page: the panel fills the tab ---------- */
+.drawer.solo { transform: none; transition: none; box-shadow: none; }
+.drawer.solo .top .x, .drawer.solo .top .full-btn { display: none; }
+
+/* ---------- local action, local rules, victories ---------- */
+.action .actions { margin: 10px 0 0; }
+.action .summary { margin: 8px 0 0; }
+.chip.act { background: #fff1d6; border-color: #e08a00; color: #7a4a00; }
+.chip.won, .wonmark { color: #1b5e20; }
+.chip.won { background: #e1f1e2; border-color: #2e7d32; }
+.victory { margin: 12px 16px 0; padding: 12px 14px; border-radius: 8px; background: #e8f5e9; border: 1px solid #2e7d32; color: #12391a; font-size: 14px; }
+.victory .vh { font-weight: 750; font-size: 15px; }
+.victory .vk { font-weight: 650; margin-top: 2px; }
+.victory p { margin: 6px 0 0; }
+.victory .fine { color: #2f5a33; }
+:host(.dark) .victory { background: #13261a; border-color: #2f6b35; color: #bfe6c1; }
+:host(.dark) .victory .fine { color: #9fd6a3; }
+ul.rules { list-style: none; margin: 8px 0 0; padding: 0; }
+.rule { padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.rule:first-child { border-top: 0; padding-top: 0; }
+.rule .lvl { font-size: 12.5px; color: var(--muted); }
+.rule .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.rule .links { margin-top: 4px; }
+.chip.rs-active { background: #e1f1e2; border-color: #2e7d32; color: #1b5e20; }
+.chip.rs-pending { background: #fff1d6; border-color: #e08a00; color: #7a4a00; }
+ol.winlist { list-style: none; margin: 0; padding: 0; }
+.wins .win { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; }
+.wins .win .mi { flex: none; min-width: 52px; font-weight: 700; color: var(--green-deep); }
+.wins .win .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.wins .win .links { margin-top: 4px; align-items: center; }
+.wins .win .more { margin-top: 0; }
+:host(.dark) .wins .win .mi { color: #9fd6a3; }
+.incoming { margin: 6px 0 0 4px; }
+.until { font-size: 12px; color: var(--muted); white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) { .drawer, .launch, .meter span { transition: none; } .spinner { animation-duration: 2s; } .alt.fresh li { animation: none; } }
 `;

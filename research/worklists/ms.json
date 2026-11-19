@@ -1,0 +1,189 @@
+{
+ "state": "MS",
+ "records": 10,
+ "undecided": 9,
+ "stateOfficialsBundled": [
+  {
+   "name": "Tate Reeves",
+   "title": "Governor of Mississippi",
+   "url": "https://governorreeves.ms.gov/"
+  },
+  {
+   "name": "Delbert Hosemann",
+   "title": "Lieutenant Governor of Mississippi (President of the Senate)",
+   "url": "https://ltgovhosemann.ms.gov/"
+  },
+  {
+   "name": "Lynn Fitch",
+   "title": "Attorney General of Mississippi",
+   "url": "https://attorneygenerallynnfitch.com/"
+  },
+  {
+   "name": "Michael Watson",
+   "title": "Secretary of State of Mississippi",
+   "url": "https://www.sos.ms.gov/"
+  },
+  {
+   "name": "Chris Brown",
+   "title": "Northern District Commissioner, Mississippi Public Service Commission",
+   "url": "https://www.psc.ms.gov/north/commissioner"
+  },
+  {
+   "name": "De'Keither Stamps",
+   "title": "Central District Commissioner, Mississippi Public Service Commission",
+   "url": "https://www.psc.ms.gov/central/commissioner"
+  },
+  {
+   "name": "Wayne Carr",
+   "title": "Southern District Commissioner, Mississippi Public Service Commission",
+   "url": "https://www.psc.ms.gov/south/commissioner"
+  },
+  {
+   "name": "PJ Waldrop",
+   "title": "Executive Director, Mississippi Development Authority",
+   "url": "https://mississippi.org/about/leadership/"
+  },
+  {
+   "name": "Jason White",
+   "title": "Speaker of the House",
+   "url": "https://www.legislature.ms.gov/"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Madison",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Madison County",
+   "places": [
+    {
+     "place": "Madison",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Atlas:  (32.49415, -90.1675)",
+     "bundled": false
+    },
+    {
+     "place": "Ridgeland",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Ridgeland: west of Highland Colony Pkwy (32.41277, -90.190216)",
+     "bundled": true
+    },
+    {
+     "place": "Canton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Amazon Madison Mega Site: 1600 West Peace St (32.595337, -90.09618)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Rankin",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Rankin County",
+   "places": [
+    {
+     "place": "Brandon",
+     "records": 1,
+     "undecided": 1,
+     "example": "AVAIO Digital: East Metropolitan Center Business and Industrial Park (32.26581, -90.015)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Coahoma",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Coahoma County",
+   "places": [
+    {
+     "place": "Clarksville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Clarksville Data Center: Between E. Tallahachie St and Sunflower River (34.148582, -90.541466)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hinds",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Hinds County",
+   "places": [
+    {
+     "place": "Clinton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Clinton Data Center: 1001 Industrial Park Dr (32.34915, -90.36636)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "DeSoto",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "DeSoto County",
+   "places": [
+    {
+     "place": "Southaven",
+     "records": 1,
+     "undecided": 1,
+     "example": "xAI: 2400 Stateline Rd (34.992947, -90.03358)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Oktibbeha",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Oktibbeha County",
+   "places": [
+    {
+     "place": "Starkville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Starkville Crypto Mine: near 498 Industrial Park Rd (33.43533, -88.83601)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jefferson Davis",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sumrall/ Bassfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "Big Woods Technology Park: Gum Swamp/Sumrall Rd (31.499382, -89.61303)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Warren",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Warren County",
+   "places": [
+    {
+     "place": "Vicksburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Steamboat:  (32.256226, -90.9371)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

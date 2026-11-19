@@ -1,0 +1,809 @@
+{
+  "checked": "2026-11-18",
+  "columns": {
+    "population": {
+      "source": "U.S. Census Bureau, Vintage 2025 state population estimates, resident population on 1 July 2025 (POPESTIMATE2025 in NST-EST2025-ALLDATA)",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv"
+    },
+    "electricityMwh": {
+      "source": "EIA State Electricity Profiles, data for 2024 (released 10 November 2025): Total retail sales (MWh), read from Table 1 of each state's page and cross-checked against the summary table on the index page",
+      "url": "https://www.eia.gov/electricity/state/",
+      "statePages": "https://www.eia.gov/electricity/state/<state>/ (e.g. https://www.eia.gov/electricity/state/texas/)"
+    },
+    "co2LbPerMwh": {
+      "source": "EIA State Electricity Profiles, data for 2024, Table 1 (2024 Summary statistics) on each state's page: Carbon dioxide (lbs/MWh)",
+      "url": "https://www.eia.gov/electricity/state/",
+      "statePages": "https://www.eia.gov/electricity/state/<state>/ (e.g. https://www.eia.gov/electricity/state/texas/)"
+    },
+    "co2Year": {
+      "source": "Data year printed in the caption of Table 1 on each EIA state page (\"Table 1. 2024 Summary statistics\")",
+      "url": "https://www.eia.gov/electricity/state/"
+    },
+    "teacherSalary": {
+      "source": "NEA, Rankings of the States 2025 and Estimates of School Statistics 2026 (August 2026 update), Table B-6, Average Salaries of Public School Teachers, 2024-25 column; cross-checked against the table on NEA's Teacher Pay page. US average $74,495. NEA marks CT, DC, MT and RI as NEA estimates.",
+      "url": "https://www.nea.org/sites/default/files/2026-08/2026-rankings-and-estimates-report-august-update.pdf",
+      "page": "https://www.nea.org/resource-library/educator-pay-and-student-spending-how-does-your-state-rank/teacher"
+    },
+    "pupilsPerTeacher": {
+      "source": "NCES Common Core of Data, Table 2: operating public schools and districts, student membership, teachers, and pupil/teacher ratio, by state, school year 2023-24. US 15.2.",
+      "url": "https://nces.ed.gov/ccd/tables/202324_summary_2.asp"
+    },
+    "perPupil": {
+      "source": "U.S. Census Bureau, Annual Survey of School System Finances, FY2024 summary tables, Table 8: per pupil current spending, total, rounded to whole dollars (same figures as Table 20, 2024 PPCS). US $17,619.",
+      "url": "https://www2.census.gov/programs-surveys/school-finances/tables/2024/secondary-education-finance/elsec24_sumtables.xlsx"
+    },
+    "farmAcres": {
+      "source": "USDA NASS, 2022 Census of Agriculture, Volume 1, Chapter 2, Table 1 (State Summary Highlights: 2022): Average size of farm, acres; cross-checked against Table 8 and against land in farms divided by farms. The District of Columbia is not in the Census of Agriculture state tables, so DC is null.",
+      "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_US_State_Level/st99_2_001_001.pdf"
+    },
+    "demonym": {
+      "source": "For the 18 new states: U.S. Government Publishing Office Style Manual (2016), rule 5.23, forms for natives of the States, except Louisiana, where the manual prints \"Louisianian\" and the more common \"Louisianan\" is given here (not taken from a source read today; pick one). Existing rows repeat the registry's demonym unchanged.",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016-7.pdf"
+    }
+  },
+  "states": {
+    "TX": {
+      "name": "Texas",
+      "demonym": "Texan",
+      "population": 31709821,
+      "electricityMwh": 505431317,
+      "co2LbPerMwh": 823,
+      "co2Year": 2024,
+      "teacherSalary": 63749,
+      "pupilsPerTeacher": 14.7,
+      "perPupil": 12895,
+      "farmAcres": 544
+    },
+    "CA": {
+      "name": "California",
+      "demonym": "Californian",
+      "population": 39355309,
+      "electricityMwh": 245717145,
+      "co2LbPerMwh": 407,
+      "co2Year": 2024,
+      "teacherSalary": 103552,
+      "pupilsPerTeacher": 21.8,
+      "perPupil": 20791,
+      "farmAcres": 383
+    },
+    "AZ": {
+      "name": "Arizona",
+      "demonym": "Arizonan",
+      "population": 7623818,
+      "electricityMwh": 90843288,
+      "co2LbPerMwh": 634,
+      "co2Year": 2024,
+      "teacherSalary": 64291,
+      "pupilsPerTeacher": 22.7,
+      "perPupil": 12003,
+      "farmAcres": 1528
+    },
+    "NV": {
+      "name": "Nevada",
+      "demonym": "Nevadan",
+      "population": 3282188,
+      "electricityMwh": 40664639,
+      "co2LbPerMwh": 631,
+      "co2Year": 2024,
+      "teacherSalary": 74812,
+      "pupilsPerTeacher": 21.3,
+      "perPupil": 14812,
+      "farmAcres": 1889
+    },
+    "UT": {
+      "name": "Utah",
+      "demonym": "Utahn",
+      "population": 3538904,
+      "electricityMwh": 34688083,
+      "co2LbPerMwh": 1322,
+      "co2Year": 2024,
+      "teacherSalary": 72882,
+      "pupilsPerTeacher": 20.6,
+      "perPupil": 11347,
+      "farmAcres": 604
+    },
+    "LA": {
+      "name": "Louisiana",
+      "demonym": "Louisianan",
+      "population": 4618189,
+      "electricityMwh": 95356829,
+      "co2LbPerMwh": 927,
+      "co2Year": 2024,
+      "teacherSalary": 56785,
+      "pupilsPerTeacher": 14.5,
+      "perPupil": 15581,
+      "farmAcres": 319
+    },
+    "OR": {
+      "name": "Oregon",
+      "demonym": "Oregonian",
+      "population": 4273586,
+      "electricityMwh": 59680701,
+      "co2LbPerMwh": 352,
+      "co2Year": 2024,
+      "teacherSalary": 81657,
+      "pupilsPerTeacher": 17.6,
+      "perPupil": 18083,
+      "farmAcres": 430
+    },
+    "WA": {
+      "name": "Washington",
+      "demonym": "Washingtonian",
+      "population": 8001020,
+      "electricityMwh": 89981629,
+      "co2LbPerMwh": 249,
+      "co2Year": 2024,
+      "teacherSalary": 96589,
+      "pupilsPerTeacher": 17.5,
+      "perPupil": 18564,
+      "farmAcres": 432
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "demonym": "Wisconsinite",
+      "population": 5972787,
+      "electricityMwh": 68291424,
+      "co2LbPerMwh": 1090,
+      "co2Year": 2024,
+      "teacherSalary": 67794,
+      "pupilsPerTeacher": 13.7,
+      "perPupil": 15952,
+      "farmAcres": 236
+    },
+    "KS": {
+      "name": "Kansas",
+      "demonym": "Kansan",
+      "population": 2977220,
+      "electricityMwh": 41258210,
+      "co2LbPerMwh": 680,
+      "co2Year": 2024,
+      "teacherSalary": 61470,
+      "pupilsPerTeacher": 13.0,
+      "perPupil": 15558,
+      "farmAcres": 804
+    },
+    "CO": {
+      "name": "Colorado",
+      "demonym": "Coloradan",
+      "population": 6012561,
+      "electricityMwh": 56842904,
+      "co2LbPerMwh": 958,
+      "co2Year": 2024,
+      "teacherSalary": 72781,
+      "pupilsPerTeacher": 16.1,
+      "perPupil": 15908,
+      "farmAcres": 838
+    },
+    "MN": {
+      "name": "Minnesota",
+      "demonym": "Minnesotan",
+      "population": 5830405,
+      "electricityMwh": 64562108,
+      "co2LbPerMwh": 766,
+      "co2Year": 2024,
+      "teacherSalary": 76234,
+      "pupilsPerTeacher": 14.7,
+      "perPupil": 17098,
+      "farmAcres": 388
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "demonym": "Oklahoman",
+      "population": 4123288,
+      "electricityMwh": 72083773,
+      "co2LbPerMwh": 673,
+      "co2Year": 2024,
+      "teacherSalary": 61931,
+      "pupilsPerTeacher": 16.3,
+      "perPupil": 12162,
+      "farmAcres": 467
+    },
+    "WY": {
+      "name": "Wyoming",
+      "demonym": "Wyomingite",
+      "population": 588753,
+      "electricityMwh": 17216901,
+      "co2LbPerMwh": 1724,
+      "co2Year": 2024,
+      "teacherSalary": 65668,
+      "pupilsPerTeacher": 12.2,
+      "perPupil": 20521,
+      "farmAcres": 2729
+    },
+    "ID": {
+      "name": "Idaho",
+      "demonym": "Idahoan",
+      "population": 2029733,
+      "electricityMwh": 26369555,
+      "co2LbPerMwh": 382,
+      "co2Year": 2024,
+      "teacherSalary": 62786,
+      "pupilsPerTeacher": 17.6,
+      "perPupil": 11060,
+      "farmAcres": 505
+    },
+    "MT": {
+      "name": "Montana",
+      "demonym": "Montanan",
+      "population": 1144694,
+      "electricityMwh": 15567013,
+      "co2LbPerMwh": 969,
+      "co2Year": 2024,
+      "teacherSalary": 59305,
+      "pupilsPerTeacher": 13.8,
+      "perPupil": 13656,
+      "farmAcres": 2374
+    },
+    "NE": {
+      "name": "Nebraska",
+      "demonym": "Nebraskan",
+      "population": 2018006,
+      "electricityMwh": 35191045,
+      "co2LbPerMwh": 1082,
+      "co2Year": 2024,
+      "teacherSalary": 63326,
+      "pupilsPerTeacher": 13.7,
+      "perPupil": 16147,
+      "farmAcres": 989
+    },
+    "NM": {
+      "name": "New Mexico",
+      "demonym": "New Mexican",
+      "population": 2125498,
+      "electricityMwh": 30296354,
+      "co2LbPerMwh": 743,
+      "co2Year": 2024,
+      "teacherSalary": 69736,
+      "pupilsPerTeacher": 14.4,
+      "perPupil": 17664,
+      "farmAcres": 1865
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "demonym": "Pennsylvanian",
+      "population": 13059432,
+      "electricityMwh": 142146514,
+      "co2LbPerMwh": 659,
+      "co2Year": 2024,
+      "teacherSalary": 79078,
+      "pupilsPerTeacher": 13.1,
+      "perPupil": 21091,
+      "farmAcres": 144
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "demonym": "DC resident",
+      "population": 693645,
+      "electricityMwh": 10142915,
+      "co2LbPerMwh": 937,
+      "co2Year": 2024,
+      "teacherSalary": 95077,
+      "pupilsPerTeacher": 11.1,
+      "perPupil": 31529,
+      "farmAcres": null
+    },
+    "MD": {
+      "name": "Maryland",
+      "demonym": "Marylander",
+      "population": 6265347,
+      "electricityMwh": 59018688,
+      "co2LbPerMwh": 604,
+      "co2Year": 2024,
+      "teacherSalary": 87409,
+      "pupilsPerTeacher": 14.2,
+      "perPupil": 20208,
+      "farmAcres": 158
+    },
+    "VA": {
+      "name": "Virginia",
+      "demonym": "Virginian",
+      "population": 8880107,
+      "electricityMwh": 138044772,
+      "co2LbPerMwh": 631,
+      "co2Year": 2024,
+      "teacherSalary": 69254,
+      "pupilsPerTeacher": 13.4,
+      "perPupil": 17104,
+      "farmAcres": 187
+    },
+    "NY": {
+      "name": "New York",
+      "demonym": "New Yorker",
+      "population": 20002427,
+      "electricityMwh": 140497501,
+      "co2LbPerMwh": 537,
+      "co2Year": 2024,
+      "teacherSalary": 98655,
+      "pupilsPerTeacher": 11.6,
+      "perPupil": 31918,
+      "farmAcres": 212
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "demonym": "New Jerseyan",
+      "population": 9548215,
+      "electricityMwh": 73531424,
+      "co2LbPerMwh": 507,
+      "co2Year": 2024,
+      "teacherSalary": 84974,
+      "pupilsPerTeacher": 11.8,
+      "perPupil": 27234,
+      "farmAcres": 71
+    },
+    "NC": {
+      "name": "North Carolina",
+      "demonym": "North Carolinian",
+      "population": 11197968,
+      "electricityMwh": 136904526,
+      "co2LbPerMwh": 670,
+      "co2Year": 2024,
+      "teacherSalary": 60323,
+      "pupilsPerTeacher": 15.3,
+      "perPupil": 12995,
+      "farmAcres": 190
+    },
+    "MO": {
+      "name": "Missouri",
+      "demonym": "Missourian",
+      "population": 6270541,
+      "electricityMwh": 77776034,
+      "co2LbPerMwh": 1456,
+      "co2Year": 2024,
+      "teacherSalary": 57366,
+      "pupilsPerTeacher": 12.8,
+      "perPupil": 14241,
+      "farmAcres": 308
+    },
+    "IL": {
+      "name": "Illinois",
+      "demonym": "Illinoisan",
+      "population": 12719141,
+      "electricityMwh": 133226907,
+      "co2LbPerMwh": 510,
+      "co2Year": 2024,
+      "teacherSalary": 78495,
+      "pupilsPerTeacher": 13.5,
+      "perPupil": 21776,
+      "farmAcres": 370
+    },
+    "CT": {
+      "name": "Connecticut",
+      "demonym": "Connecticut resident",
+      "population": 3688496,
+      "electricityMwh": 27351355,
+      "co2LbPerMwh": 541,
+      "co2Year": 2024,
+      "teacherSalary": 89593,
+      "pupilsPerTeacher": 11.9,
+      "perPupil": 26316,
+      "farmAcres": 74
+    },
+    "DE": {
+      "name": "Delaware",
+      "demonym": "Delawarean",
+      "population": 1059952,
+      "electricityMwh": 11373916,
+      "co2LbPerMwh": 1126,
+      "co2Year": 2024,
+      "teacherSalary": 76570,
+      "pupilsPerTeacher": 14.3,
+      "perPupil": 22201,
+      "farmAcres": 242
+    },
+    "ME": {
+      "name": "Maine",
+      "demonym": "Mainer",
+      "population": 1414874,
+      "electricityMwh": 11341591,
+      "co2LbPerMwh": 487,
+      "co2Year": 2024,
+      "teacherSalary": 65621,
+      "pupilsPerTeacher": 11.3,
+      "perPupil": 19962,
+      "farmAcres": 174
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "demonym": "Massachusetts resident",
+      "population": 7154084,
+      "electricityMwh": 49418575,
+      "co2LbPerMwh": 936,
+      "co2Year": 2024,
+      "teacherSalary": 93554,
+      "pupilsPerTeacher": 11.8,
+      "perPupil": 24429,
+      "farmAcres": 66
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "demonym": "Rhode Islander",
+      "population": 1114521,
+      "electricityMwh": 7414247,
+      "co2LbPerMwh": 828,
+      "co2Year": 2024,
+      "teacherSalary": 85772,
+      "pupilsPerTeacher": 12.7,
+      "perPupil": 22110,
+      "farmAcres": 56
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "demonym": "New Hampshire resident",
+      "population": 1415342,
+      "electricityMwh": 10913961,
+      "co2LbPerMwh": 280,
+      "co2Year": 2024,
+      "teacherSalary": 69432,
+      "pupilsPerTeacher": 11.5,
+      "perPupil": 22978,
+      "farmAcres": 106
+    },
+    "GA": {
+      "name": "Georgia",
+      "demonym": "Georgian",
+      "population": 11302748,
+      "electricityMwh": 150003965,
+      "co2LbPerMwh": 672,
+      "co2Year": 2024,
+      "teacherSalary": 71524,
+      "pupilsPerTeacher": 14.2,
+      "perPupil": 15833,
+      "farmAcres": 253
+    },
+    "SC": {
+      "name": "South Carolina",
+      "demonym": "South Carolinian",
+      "population": 5570274,
+      "electricityMwh": 83961428,
+      "co2LbPerMwh": 589,
+      "co2Year": 2024,
+      "teacherSalary": 64050,
+      "pupilsPerTeacher": 13.9,
+      "perPupil": 15060,
+      "farmAcres": 201
+    },
+    "FL": {
+      "name": "Florida",
+      "demonym": "Floridian",
+      "population": 23462518,
+      "electricityMwh": 255095458,
+      "co2LbPerMwh": 765,
+      "co2Year": 2024,
+      "teacherSalary": 56663,
+      "pupilsPerTeacher": 18.4,
+      "perPupil": 12693,
+      "farmAcres": 217
+    },
+    "OH": {
+      "name": "Ohio",
+      "demonym": "Ohioan",
+      "population": 11900510,
+      "electricityMwh": 153707376,
+      "co2LbPerMwh": 1005,
+      "co2Year": 2024,
+      "teacherSalary": 70586,
+      "pupilsPerTeacher": 16.6,
+      "perPupil": 17257,
+      "farmAcres": 180
+    },
+    "IN": {
+      "name": "Indiana",
+      "demonym": "Hoosier",
+      "population": 6973333,
+      "electricityMwh": 99219607,
+      "co2LbPerMwh": 1393,
+      "co2Year": 2024,
+      "teacherSalary": 61661,
+      "pupilsPerTeacher": 15.3,
+      "perPupil": 13622,
+      "farmAcres": 272
+    },
+    "MI": {
+      "name": "Michigan",
+      "demonym": "Michigander",
+      "population": 10127884,
+      "electricityMwh": 98991014,
+      "co2LbPerMwh": 957,
+      "co2Year": 2024,
+      "teacherSalary": 71023,
+      "pupilsPerTeacher": 16.6,
+      "perPupil": 18314,
+      "farmAcres": 208
+    },
+    "IA": {
+      "name": "Iowa",
+      "demonym": "Iowan",
+      "population": 3238387,
+      "electricityMwh": 54930422,
+      "co2LbPerMwh": 699,
+      "co2Year": 2024,
+      "teacherSalary": 65312,
+      "pupilsPerTeacher": 14.1,
+      "perPupil": 14369,
+      "farmAcres": 345
+    },
+    "KY": {
+      "name": "Kentucky",
+      "demonym": "Kentuckian",
+      "population": 4606864,
+      "electricityMwh": 74405871,
+      "co2LbPerMwh": 1744,
+      "co2Year": 2024,
+      "teacherSalary": 60594,
+      "pupilsPerTeacher": 15.3,
+      "perPupil": 14596,
+      "farmAcres": 179
+    },
+    "AL": {
+      "name": "Alabama",
+      "demonym": "Alabamian",
+      "population": 5193088,
+      "electricityMwh": 87522932,
+      "co2LbPerMwh": 747,
+      "co2Year": 2024,
+      "teacherSalary": 62985,
+      "pupilsPerTeacher": 17.5,
+      "perPupil": 13627,
+      "farmAcres": 231
+    },
+    "TN": {
+      "name": "Tennessee",
+      "demonym": "Tennessean",
+      "population": 7315076,
+      "electricityMwh": 102962435,
+      "co2LbPerMwh": 804,
+      "co2Year": 2024,
+      "teacherSalary": 61222,
+      "pupilsPerTeacher": 15.1,
+      "perPupil": 12882,
+      "farmAcres": 170
+    },
+    "WV": {
+      "name": "West Virginia",
+      "demonym": "West Virginian",
+      "population": 1766147,
+      "electricityMwh": 32990570,
+      "co2LbPerMwh": 1912,
+      "co2Year": 2024,
+      "teacherSalary": 58099,
+      "pupilsPerTeacher": 13.2,
+      "perPupil": 15640,
+      "farmAcres": 156
+    },
+    "MS": {
+      "name": "Mississippi",
+      "demonym": "Mississippian",
+      "population": 2954160,
+      "electricityMwh": 48684612,
+      "co2LbPerMwh": 794,
+      "co2Year": 2024,
+      "teacherSalary": 54975,
+      "pupilsPerTeacher": 13.0,
+      "perPupil": 12324,
+      "farmAcres": 328
+    },
+    "ND": {
+      "name": "North Dakota",
+      "demonym": "North Dakotan",
+      "population": 799358,
+      "electricityMwh": 29769698,
+      "co2LbPerMwh": 1424,
+      "co2Year": 2024,
+      "teacherSalary": 60704,
+      "pupilsPerTeacher": 12.3,
+      "perPupil": 17102,
+      "farmAcres": 1537
+    },
+    "AR": {
+      "name": "Arkansas",
+      "demonym": "Arkansan",
+      "population": 3114791,
+      "electricityMwh": 49895812,
+      "co2LbPerMwh": 960,
+      "co2Year": 2024,
+      "teacherSalary": 59193,
+      "pupilsPerTeacher": 12.5,
+      "perPupil": 13873,
+      "farmAcres": 363
+    },
+    "SD": {
+      "name": "South Dakota",
+      "demonym": "South Dakotan",
+      "population": 935094,
+      "electricityMwh": 13637204,
+      "co2LbPerMwh": 318,
+      "co2Year": 2024,
+      "teacherSalary": 58486,
+      "pupilsPerTeacher": 13.7,
+      "perPupil": 12828,
+      "farmAcres": 1495
+    },
+    "AK": {
+      "name": "Alaska",
+      "demonym": "Alaskan",
+      "population": 737270,
+      "electricityMwh": 6046503,
+      "co2LbPerMwh": 1196,
+      "co2Year": 2024,
+      "teacherSalary": 81450,
+      "pupilsPerTeacher": 18.2,
+      "perPupil": 21004,
+      "farmAcres": 742
+    },
+    "HI": {
+      "name": "Hawaii",
+      "demonym": "Hawaii resident",
+      "population": 1432820,
+      "electricityMwh": 8952134,
+      "co2LbPerMwh": 1426,
+      "co2Year": 2024,
+      "teacherSalary": 75860,
+      "pupilsPerTeacher": 14.0,
+      "perPupil": 23878,
+      "farmAcres": 160
+    }
+  },
+  "newStates": [
+    "TX",
+    "CA",
+    "AZ",
+    "NV",
+    "UT",
+    "LA",
+    "OR",
+    "WA",
+    "WI",
+    "KS",
+    "CO",
+    "MN",
+    "OK",
+    "WY",
+    "ID",
+    "MT",
+    "NE",
+    "NM"
+  ],
+  "filledExisting": {
+    "PA": [
+      "electricityMwh"
+    ],
+    "DC": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil"
+    ],
+    "MD": [
+      "electricityMwh"
+    ],
+    "VA": [
+      "electricityMwh",
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ],
+    "NY": [
+      "electricityMwh"
+    ],
+    "NJ": [
+      "electricityMwh"
+    ],
+    "NC": [
+      "perPupil"
+    ],
+    "MO": [
+      "pupilsPerTeacher",
+      "perPupil"
+    ],
+    "IL": [
+      "perPupil"
+    ],
+    "DE": [
+      "pupilsPerTeacher",
+      "perPupil"
+    ],
+    "ME": [
+      "perPupil"
+    ],
+    "MA": [
+      "perPupil"
+    ],
+    "RI": [
+      "perPupil"
+    ],
+    "NH": [
+      "perPupil"
+    ],
+    "GA": [
+      "teacherSalary",
+      "perPupil",
+      "farmAcres"
+    ],
+    "SC": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil"
+    ],
+    "FL": [
+      "pupilsPerTeacher",
+      "perPupil"
+    ],
+    "OH": [
+      "perPupil"
+    ],
+    "IN": [
+      "perPupil"
+    ],
+    "IA": [
+      "teacherSalary",
+      "perPupil",
+      "farmAcres"
+    ],
+    "KY": [
+      "perPupil",
+      "farmAcres"
+    ],
+    "TN": [
+      "teacherSalary",
+      "perPupil"
+    ],
+    "WV": [
+      "teacherSalary",
+      "perPupil",
+      "farmAcres"
+    ],
+    "MS": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ],
+    "ND": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ],
+    "AR": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ],
+    "SD": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ],
+    "AK": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ],
+    "HI": [
+      "teacherSalary",
+      "pupilsPerTeacher",
+      "perPupil",
+      "farmAcres"
+    ]
+  },
+  "discrepancies": [
+    {
+      "state": "IL",
+      "column": "pupilsPerTeacher",
+      "registry": 14.6,
+      "source": 13.5,
+      "note": "NCES CCD 2023-24 Table 2 gives 13.5 (1,846,264 students / 136,492 teachers). 14.6 is the fall 2019 value for Illinois in NCES Digest table 208.40, so the registry value looks like an older vintage."
+    },
+    {
+      "state": "KY",
+      "column": "teacherSalary",
+      "registry": 58325,
+      "source": 60594,
+      "note": "NEA Table B-6 gives 60,594 for 2024-25. 58,325 is Kentucky's 2023-24 (revised) figure in the same table, so the registry value is the prior year."
+    }
+  ],
+  "consistency": "Every non-null value in the 32 existing registry rows was re-read from the same source and compared by script, not only two per column. Matches: population 32 of 32; electricityMwh 27 of 27; co2LbPerMwh 32 of 32 (all 2024); teacherSalary 18 of 19; pupilsPerTeacher 19 of 20; perPupil 7 of 7 (after rounding to whole dollars); farmAcres 20 of 20. Ohio: population 11,900,510, electricity 153,707,376 MWh, CO2 1,005 lb/MWh, teacher salary $70,586, 16.6 pupils per teacher and 180 farm acres all match. Virginia: population 8,880,107 and CO2 631 lb/MWh match; its other columns were null in the registry and are filled here. Two registry values differ from the named vintage and are listed under discrepancies: Illinois pupilsPerTeacher (registry 14.6, NCES 2023-24 gives 13.5) and Kentucky teacherSalary (registry 58,325 is NEA's 2023-24 figure; 2024-25 is 60,594). The rows in this file carry the source values for the vintages in docs/sources.md. No source's current edition has moved past the registry's vintage: the EIA profiles still show data for 2024, NEA's current report (August 2026 update, revised for Florida and Tennessee) gives the same 2024-25 salaries as the registry, and the US benchmarks in docs/sources.md (74,495; 15.2; 17,619) match the sources. Only null: DC farmAcres (not published). Vermont is in neither the registry nor the list of new states and is not included."
+}

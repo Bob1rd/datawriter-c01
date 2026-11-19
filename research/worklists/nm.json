@@ -1,0 +1,121 @@
+{
+ "state": "NM",
+ "records": 10,
+ "undecided": 3,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Doña Ana",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Santa Teresa",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Jupiter: adj to Pete V Domenici Hwy (31.81646, -106.678)",
+     "bundled": false
+    },
+    {
+     "place": "Las Cruces",
+     "records": 1,
+     "undecided": 0,
+     "example": "Aerospace Data Facility Southwest: 12400 NASA Rd (32.49551, -106.614)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lea County",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lea County",
+     "records": 1,
+     "undecided": 1,
+     "example": "New Era Energy & Digital Data Center: Near powerlines and energy sources (32.882626, -103.42699)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Chaves",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Roswell",
+     "records": 1,
+     "undecided": 1,
+     "example": "Zenith Volts Data Center:  (33.38971, -104.536)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bernalillo",
+   "records": 3,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Albuquerque",
+     "records": 3,
+     "undecided": 0,
+     "example": "bigbyte.cc Corp. Data Center: 123 Central Ave NW (35.08452, -106.649)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lea",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hobbs",
+     "records": 1,
+     "undecided": 0,
+     "example": "Hobbs Data Center: 320 N Shipp St (32.70361, -103.137)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Colfax",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Raton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Atterix Raton Digital Hub: 1235 S 2nd St (36.881203, -104.43824)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Socorro",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Socorro",
+     "records": 1,
+     "undecided": 0,
+     "example": "Green Data Center: West of Socorro Peak, north of Hwy 60 (34.077454, -107.02448)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

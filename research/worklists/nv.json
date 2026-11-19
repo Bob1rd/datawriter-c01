@@ -1,0 +1,104 @@
+{
+ "state": "NV",
+ "records": 18,
+ "undecided": 13,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Clark",
+   "records": 8,
+   "undecided": 5,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Las Vegas",
+     "records": 5,
+     "undecided": 3,
+     "example": "Novva Data Center: 6115 Nicco Way (36.2705, -115.048)",
+     "bundled": false
+    },
+    {
+     "place": "Henderson",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Henderson NV Data Center: Warm Springs Road / Southlands Business Park (36.039524, -114.98172)",
+     "bundled": false
+    },
+    {
+     "place": "Moapa",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jet.AI: Curocee Rd (36.688816, -114.62739)",
+     "bundled": false
+    },
+    {
+     "place": "Boulder City",
+     "records": 1,
+     "undecided": 0,
+     "example": "Townsite Solar 2 LLC (same as Clearway project that is now canceled?): West of US-95, south of I-11 (35.951614, -114.91385)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Storey",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sparks",
+     "records": 3,
+     "undecided": 3,
+     "example": "NV11–NV14 Data Center Campus: 100 Electric Ave (39.55287, -119.474)",
+     "bundled": false
+    },
+    {
+     "place": "Silver Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Tract Data Center: USA Parkway (39.47083, -119.40618)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Washoe",
+   "records": 5,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Reno",
+     "records": 4,
+     "undecided": 3,
+     "example": "Centra: 265 Keystone Ave (39.525772, -119.82659)",
+     "bundled": false
+    },
+    {
+     "place": "Sparks",
+     "records": 1,
+     "undecided": 0,
+     "example": "Apple Data Center: 21905 Reno Technology Pkwy E (39.56298, -119.551)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lyon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Silver Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Tract Data Center: off Alt-95 (39.42805, -119.232)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

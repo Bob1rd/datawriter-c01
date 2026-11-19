@@ -1,0 +1,145 @@
+{
+ "state": "ND",
+ "records": 7,
+ "undecided": 4,
+ "stateOfficialsBundled": [
+  {
+   "name": "Kelly Armstrong",
+   "title": "Governor of North Dakota",
+   "url": "https://www.governor.nd.gov/governor-kelly-armstrong"
+  },
+  {
+   "name": "Michelle Strinden",
+   "title": "Lieutenant Governor of North Dakota",
+   "url": "https://www.governor.nd.gov/lt-governor-michelle-strinden"
+  },
+  {
+   "name": "Drew H. Wrigley",
+   "title": "Attorney General of North Dakota",
+   "url": "https://attorneygeneral.nd.gov/attorney-generals-office/attorney-general-drew-h-wrigley/"
+  },
+  {
+   "name": "Randy Christmann",
+   "title": "Chair, North Dakota Public Service Commission",
+   "url": "https://www.psc.nd.gov/commission"
+  },
+  {
+   "name": "Sheri Haugen-Hoffart",
+   "title": "Commissioner, North Dakota Public Service Commission",
+   "url": "https://www.psc.nd.gov/commission"
+  },
+  {
+   "name": "Jill Kringstad",
+   "title": "Commissioner, North Dakota Public Service Commission",
+   "url": "https://www.psc.nd.gov/commission"
+  },
+  {
+   "name": "Chris Schilken",
+   "title": "Commissioner, North Dakota Department of Commerce",
+   "url": "https://www.commerce.nd.gov/contact-us/commerce-team-members"
+  },
+  {
+   "name": "David Hogue",
+   "title": "Senate Majority Leader, North Dakota Legislative Assembly",
+   "url": "https://ndlegis.gov/biography/david-hogue"
+  },
+  {
+   "name": "Mike Lefor",
+   "title": "House Majority Leader, North Dakota Legislative Assembly",
+   "url": "https://ndlegis.gov/biography/mike-lefor"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Burleigh",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Burleigh County",
+   "places": [
+    {
+     "place": "Bismarck",
+     "records": 1,
+     "undecided": 1,
+     "example": "Aurum Capital Ventures: E. Main Ave (46.81102, -100.721)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Dickey",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Dickey County",
+   "places": [
+    {
+     "place": "Ellendale",
+     "records": 1,
+     "undecided": 1,
+     "example": "Applied Digital: Polaris Forge 1: 9685 87th Ave SE (46.01259, -98.5707)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "(none)",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Epping",
+     "records": 1,
+     "undecided": 1,
+     "example": "Nixxy-Tachyon 9 Data Center: Williams County within the Williston Basin (48.25607, -103.31802)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cass",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Cass County",
+   "places": [
+    {
+     "place": "Harwood",
+     "records": 1,
+     "undecided": 1,
+     "example": "Applied Digital: Polaris Forge 2: Cass County, outside Fargo (46.97181, -96.8542)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Williams",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "Williams County",
+   "places": [
+    {
+     "place": "Williston",
+     "records": 2,
+     "undecided": 0,
+     "example": "Atlas Power: near 5000-5068 143rd Ave NW (48.1455, -103.77432)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Stutsman",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jamestown",
+     "records": 1,
+     "undecided": 0,
+     "example": "CoreWeave/ Applied Digital: 2671 HWY 20 SE (47.02708, -98.6796)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

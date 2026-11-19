@@ -1,0 +1,128 @@
+{
+ "state": "KS",
+ "records": 11,
+ "undecided": 9,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Johnson",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "DeSoto",
+     "records": 3,
+     "undecided": 3,
+     "example": "Digital Realty Data Center: W 103rd St & Lexington Ave (38.945038, -94.99129)",
+     "bundled": false
+    },
+    {
+     "place": "Edgerton",
+     "records": 1,
+     "undecided": 1,
+     "example": "DAMAC Data Center: 32880 W 191st St (38.783928, -94.966125)",
+     "bundled": false
+    },
+    {
+     "place": "Spring Hill",
+     "records": 1,
+     "undecided": 0,
+     "example": "Colossus Data Center: 191st St. and Renner Rd (38.781784, -94.77902)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lyon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Emporia",
+     "records": 1,
+     "undecided": 1,
+     "example": "Flint Hills Digital Campus: Hwy 150 (38.411648, -96.250404)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wyandotte",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Kansas City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Red Wolf Properties: 13037 Parallel Pkwy (39.12852, -94.8801)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Miami",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Osawatomie",
+     "records": 1,
+     "undecided": 1,
+     "example": "Alcove Development Data Center: Betw Hwy 169, 335th St., and Osawatomie Rd (38.516045, -94.931076)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Labette",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Parsons",
+     "records": 1,
+     "undecided": 1,
+     "example": "HyperDataGrid Data Center: East of Hwy 59 (37.382133, -95.25672)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Leavenworth",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Tonganoxie",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Bluestem (pre-proposal): 15258 222nd St (39.07509, -95.0887)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ogle",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rochelle",
+     "records": 1,
+     "undecided": 0,
+     "example": "LFF Industrial: S Steward Rd (41.899555, -89.04816)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "state": "KY",
+ "records": 20,
+ "undecided": 15,
+ "stateOfficialsBundled": [
+  {
+   "name": "Andy Beshear",
+   "title": "Governor of Kentucky",
+   "url": "https://governor.ky.gov"
+  },
+  {
+   "name": "Jacqueline Coleman",
+   "title": "Lieutenant Governor of Kentucky",
+   "url": "https://governor.ky.gov/about/lt-governor-jacqueline-coleman"
+  },
+  {
+   "name": "Angie C. Hatton",
+   "title": "Chair, Kentucky Public Service Commission",
+   "url": "https://psc.ky.gov/Home/Commissioners"
+  },
+  {
+   "name": "John Lyons",
+   "title": "Secretary, Energy and Environment Cabinet",
+   "url": "https://eec.ky.gov/About/Secretarys-Office/Pages/default.aspx"
+  },
+  {
+   "name": "Jeff Noel",
+   "title": "Secretary, Cabinet for Economic Development",
+   "url": "https://newkentuckyhome.ky.gov/Home/Staff"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "McCracken",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "McCracken County",
+   "places": [
+    {
+     "place": "Paducah",
+     "records": 2,
+     "undecided": 2,
+     "example": "Riot 1: 5600 Commerce Dr (37.08831, -88.70305)",
+     "bundled": true
+    },
+    {
+     "place": "Kevil",
+     "records": 1,
+     "undecided": 1,
+     "example": "Brookfield Data Center: 5600 Hobbs Rd/ Kentucky Gaseous Diffusion Plant (37.10882, -88.81249)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Boyd",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Boyd County",
+   "places": [
+    {
+     "place": "Ashland",
+     "records": 1,
+     "undecided": 1,
+     "example": "Muskie Data Campus Data Center: Technology Dr (38.399708, -82.79701)",
+     "bundled": false
+    },
+    {
+     "place": "Westwood",
+     "records": 1,
+     "undecided": 1,
+     "example": "Rubix Data Center: Armco Rd/ Former AK Steel plant (38.501713, -82.67014)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Mercer",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Mercer County",
+   "places": [
+    {
+     "place": "Harrodsburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mercer County Data Center: Bailey Pike and Handy Pike (37.769886, -84.77884)",
+     "bundled": true
+    },
+    {
+     "place": "Harrodsburg/ Burgin",
+     "records": 1,
+     "undecided": 1,
+     "example": "Panattoni Data Center \"Project Bluegrass\": near Bailey Pike (37.76741, -84.781586)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Oldham",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Oldham County",
+   "places": [
+    {
+     "place": "La Grange",
+     "records": 2,
+     "undecided": 1,
+     "example": "Project Lincoln: OC Data Center: 3557 KY-53 (38.444557, -85.397995)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Carroll",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Carollton",
+     "records": 1,
+     "undecided": 1,
+     "example": "PowerHouse Data Centers: Green Bottom Rd (38.634716, -85.12583)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Simpson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Simpson County",
+   "places": [
+    {
+     "place": "Franklin",
+     "records": 1,
+     "undecided": 1,
+     "example": "TenKey LandCo: Steele Rd, Gateway 65 Industrial Park (36.66604, -86.57219)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Hancock",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Hancock County",
+   "places": [
+    {
+     "place": "Hawesville",
+     "records": 1,
+     "undecided": 1,
+     "example": "TeraWulf Data Center: 1627 State Rte 3543 (37.941345, -86.78807)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Christian",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Christian County",
+   "places": [
+    {
+     "place": "Hopkinsville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sphere 3D Data Center: N. Campbell St (36.870472, -87.48014)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Letcher",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Letcher County",
+   "places": [
+    {
+     "place": "Jenkins",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jenkins KY Data Center (pre-proposal): 999 Gateway Industrial Park Dr (37.163635, -82.65718)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jefferson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Jefferson County",
+   "places": [
+    {
+     "place": "Louisville",
+     "records": 1,
+     "undecided": 1,
+     "example": "PowerHouse Data Centers: 6001 Camp Ground Rd (38.19817, -85.8509)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Mason",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Mason County",
+   "places": [
+    {
+     "place": "Maysville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fortune 500/ Meta Data Center: Big Pond Rd, Valley Pike, Germantown Rd (38.663574, -83.86959)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Barren",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Barren County",
+   "places": [
+    {
+     "place": "Cave City",
+     "records": 1,
+     "undecided": 0,
+     "example": "Kentucky Industrial Alliance LLC Data Center: 2001 Doyle Ave (37.131542, -85.97648)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Meade",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Meade County",
+   "places": [
+    {
+     "place": "Ekron",
+     "records": 1,
+     "undecided": 0,
+     "example": "Ekron Data Center: 25025 Joe Prather Hwy (37.90755, -86.10922)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Fayette",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Fayette County",
+   "places": [
+    {
+     "place": "Lexington",
+     "records": 1,
+     "undecided": 0,
+     "example": "Lexington Data center: 151 Martin Luther King Blvd (38.04255, -84.4997)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Calloway",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Murray",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Sophie:  (36.61113, -88.3167)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

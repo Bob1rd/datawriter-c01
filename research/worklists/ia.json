@@ -1,0 +1,269 @@
+{
+ "state": "IA",
+ "records": 24,
+ "undecided": 19,
+ "stateOfficialsBundled": [
+  {
+   "name": "Kim Reynolds",
+   "title": "Governor of Iowa",
+   "url": "https://governor.iowa.gov/meet-governor-kim-reynolds"
+  },
+  {
+   "name": "Chris Cournoyer",
+   "title": "Lieutenant Governor of Iowa",
+   "url": "https://governor.iowa.gov/meet-governor-kim-reynolds/meet-lieutenant-governor-chris-cournoyer"
+  },
+  {
+   "name": "Sarah M. Martz",
+   "title": "Chair, Iowa Utilities Commission",
+   "url": "https://iuc.iowa.gov/about/commissioners"
+  },
+  {
+   "name": "Kayla Lyon",
+   "title": "Director, Iowa Department of Natural Resources",
+   "url": "https://www.iowadnr.gov/about/mission-vision-leadership"
+  },
+  {
+   "name": "Debi Durham",
+   "title": "Director, Iowa Economic Development Authority (also Director, Iowa Finance Authority)",
+   "url": "https://opportunityiowa.gov/about/boards/debi-durham"
+  },
+  {
+   "name": "Lanny Zieman",
+   "title": "Consumer Advocate, Office of Consumer Advocate (Iowa Attorney General's office)",
+   "url": "https://www.iowaattorneygeneral.gov/for-consumers/office-of-consumer-advocate-utilities/about-consumer-advocate-mark-schuling"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Polk",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "Polk County",
+   "places": [
+    {
+     "place": "West Des Moines",
+     "records": 3,
+     "undecided": 2,
+     "example": "DSM14: 3655 SE Soteria Ave (41.51406, -93.7142)",
+     "bundled": true
+    },
+    {
+     "place": "Ankeny",
+     "records": 1,
+     "undecided": 1,
+     "example": "Edged DSM01-1 Data Center: 9100 SE Four Mile Dr (41.65646, -93.5616)",
+     "bundled": true
+    },
+    {
+     "place": "Des Moines",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure: U.S. Highway 65 & Iowa Highway 5 (41.57011, -93.5839)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Dallas",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "Dallas County",
+   "places": [
+    {
+     "place": "Waukee",
+     "records": 1,
+     "undecided": 1,
+     "example": "IA01 Data Center: 390 N Alice's Road (41.6204, -93.854)",
+     "bundled": true
+    },
+    {
+     "place": "West Des Moines",
+     "records": 2,
+     "undecided": 1,
+     "example": "Project Ginger West: 11100 Booneville Rd (41.5346, -93.8656)",
+     "bundled": true
+    },
+    {
+     "place": "Woodward",
+     "records": 1,
+     "undecided": 1,
+     "example": "Microsoft Data Center: Woodward Eco Business Park (41.83262, -93.924934)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dubuque",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Dubuque County",
+   "places": [
+    {
+     "place": "Cascade",
+     "records": 1,
+     "undecided": 1,
+     "example": "Simple Mining: Cascade Industrial Park (42.2922, -91.0185)",
+     "bundled": true
+    },
+    {
+     "place": "Dubuque",
+     "records": 2,
+     "undecided": 1,
+     "example": "Dubuque Data Center: 3501 Digital Dr (42.44434, -90.679)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Linn",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Linn County",
+   "places": [
+    {
+     "place": "Cedar Rapids",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cedar Rapids Google Data Center: 5420 Edgewood Rd SW (41.90651, -91.7155)",
+     "bundled": true
+    },
+    {
+     "place": "Fairfax",
+     "records": 1,
+     "undecided": 1,
+     "example": "QTS Fairfax Data Center: 3400 76th Ave SW (41.89881, -91.7211)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Pottawattamie",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Pottawattamie County",
+   "places": [
+    {
+     "place": "Council Bluffs",
+     "records": 2,
+     "undecided": 1,
+     "example": "Council Bluffs Google Data Center: 1430 Veterans Memorial Hwy (41.22147, -95.864914)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Warren",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Warren County",
+   "places": [
+    {
+     "place": "Norwalk",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project West: South of Delaware St, west of Rt 28 (41.458225, -93.70044)",
+     "bundled": true
+    },
+    {
+     "place": "Cumming",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Osmium: 5855 SW Kerry St (41.49686, -93.7887)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Adair",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Adair County",
+   "places": [
+    {
+     "place": "Adair",
+     "records": 1,
+     "undecided": 1,
+     "example": "Applied Digital: 1260 Fallow Ave (41.46419, -94.6051)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Boone",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Boone",
+     "records": 1,
+     "undecided": 1,
+     "example": "LightEdge Data Center: 1920 Lakewood Dr (42.032692, -93.865456)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Black Hawk",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Black Hawk County",
+   "places": [
+    {
+     "place": "Cedar Falls",
+     "records": 1,
+     "undecided": 1,
+     "example": "Simple Mining: Viking Rd and S. Union Rd (42.480602, -92.48979)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Madison",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Madison County",
+   "places": [
+    {
+     "place": "Cumming",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Ruthenium: near 3320 110th St (41.49467, -93.8046)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Clinton",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Delmar",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jackson County Data Center: off Hwy 61 (42.02969, -90.659424)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Woodbury",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Woodbury County",
+   "places": [
+    {
+     "place": "Salix",
+     "records": 1,
+     "undecided": 1,
+     "example": "MidAmerican Data Center: 260th Street, between Charles Ave and Old Highway 75 (42.330082, -96.272316)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

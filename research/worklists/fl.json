@@ -1,0 +1,189 @@
+{
+ "state": "FL",
+ "records": 11,
+ "undecided": 6,
+ "stateOfficialsBundled": [
+  {
+   "name": "Ron DeSantis",
+   "title": "Governor of Florida",
+   "url": "https://flgov.com/eog/leadership/people/ron-desantis"
+  },
+  {
+   "name": "Jay Collins",
+   "title": "Lieutenant Governor of Florida",
+   "url": "https://flgov.com/eog/leadership/people/jay-collins"
+  },
+  {
+   "name": "Gabriella Passidomo Smith",
+   "title": "Chairman, Florida Public Service Commission",
+   "url": "https://floridapsc.com/meet-the-commissioners"
+  },
+  {
+   "name": "Alexis A. Lambert",
+   "title": "Secretary, Florida Department of Environmental Protection",
+   "url": "https://floridadep.gov/sec"
+  },
+  {
+   "name": "J. Alex Kelly",
+   "title": "Secretary, Florida Department of Commerce (FloridaCommerce)",
+   "url": "https://www.floridajobs.org/"
+  },
+  {
+   "name": "Walt Trierweiler",
+   "title": "Public Counsel, Florida Office of Public Counsel",
+   "url": "https://www.floridaopc.gov/Pages/About.aspx"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Polk",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fort Meade",
+     "records": 1,
+     "undecided": 1,
+     "example": "Fort Meade Data Center: Co Rd 700 (27.79178, -81.8185)",
+     "bundled": false
+    },
+    {
+     "place": "Lakeland",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Swan: 923 Wilkinson Rd (28.03012, -82.00534)",
+     "bundled": false
+    },
+    {
+     "place": "Haines City",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cielo Haines City Data Center: Marion Rd (28.077297, -81.57323)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Duval",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jacksonville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Jacksonville Data Center: 7025 Skinner Parkway (30.24973, -81.57614)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Orange",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Maitland",
+     "records": 1,
+     "undecided": 1,
+     "example": "HostDime Data Center: 1 Innovative Pl (28.6146, -81.3857)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Miami-Dade",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Miami",
+     "records": 1,
+     "undecided": 1,
+     "example": "Iron Mountain Data Center: 12300 NW 32nd Ave (25.88661, -80.2539)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hillsborough",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Tampa",
+     "records": 1,
+     "undecided": 1,
+     "example": "H5 Data Center: 655 North Franklin St (27.949583, -82.45849)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "St. Lucie",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fort Pierce",
+     "records": 1,
+     "undecided": 0,
+     "example": "Sentinel Grove Technology Park/ Project Jarvis: Minute Maid Rd & Orange Ave (27.45444, -80.55799)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Citrus",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hernando",
+     "records": 1,
+     "undecided": 0,
+     "example": "Hernando Deltona Data Center: between N Lecanto Hwy and N Florida Ave (28.954117, -82.405014)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Palm Beach",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Loxahatchee",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Tango: near 20125 Southern Blvd (26.694838, -80.37178)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Okeechobee",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Okeechobee",
+     "records": 1,
+     "undecided": 0,
+     "example": "Okee-One: 7200 US-441 (27.307442, -80.82401)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "state": "ID",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Brad Little",
+        "title": "Governor",
+        "url": "https://gov.idaho.gov/",
+        "email": "governor@gov.idaho.gov",
+        "role": "Appoints the Public Utilities Commission and the agency directors, and signs or vetoes state laws on data centers."
+      },
+      {
+        "name": "Scott Bedke",
+        "title": "Lieutenant Governor",
+        "url": "https://lgo.idaho.gov/",
+        "role": "Presides over the state Senate, where data center and energy bills are voted on, and acts as governor when the governor is away."
+      },
+      {
+        "name": "Edward Lodge",
+        "title": "President, Idaho Public Utilities Commission",
+        "url": "https://puc.idaho.gov/Home/Commissioners",
+        "role": "Votes on electric utility rates and special contracts for large loads such as data centers."
+      },
+      {
+        "name": "John R. Hammond, Jr.",
+        "title": "Commissioner, Idaho Public Utilities Commission",
+        "url": "https://puc.idaho.gov/Home/Commissioners",
+        "role": "Votes on electric utility rates and special contracts for large loads such as data centers."
+      },
+      {
+        "name": "Dayn Hardie",
+        "title": "Commissioner, Idaho Public Utilities Commission",
+        "url": "https://puc.idaho.gov/Home/Commissioners",
+        "role": "Votes on electric utility rates and special contracts for large loads such as data centers."
+      },
+      {
+        "name": "Jess Byrne",
+        "title": "Director, Idaho Department of Environmental Quality",
+        "url": "https://www.deq.idaho.gov/about-us/",
+        "role": "Leads the agency that issues air and water quality permits for data centers and their backup generators."
+      },
+      {
+        "name": "Tom Kealey",
+        "title": "Director, Idaho Department of Commerce",
+        "url": "https://gov.idaho.gov/cabinet/",
+        "role": "Leads the state's economic development agency, which recruits large projects such as data centers and administers business incentives."
+      }
+    ],
+    "note": "3 November 2026 election: statewide offices were on the ballot, but the Secretary of State's VoteIdaho site labels the 3 November 2026 general election results \"Unofficial Results\" as read on 19 November 2026 (the May primary is labelled \"Official Results\"). The state board of canvassers must meet within 21 days after the general election (Idaho Code 34-1211). No winners are added and no end dates are set until the canvass is posted; re-check the governor and lieutenant governor then. The Public Utilities Commission, DEQ director and Commerce director are appointed, not elected. Commerce: commerce.idaho.gov refused the request (HTTP 403), so the director's name was read on the Governor's cabinet page. No state energy facility siting board was found for Idaho.",
+    "contact": {
+      "email": "governor@gov.idaho.gov",
+      "form": "https://gov.idaho.gov/contact/contact-us/",
+      "phone": "(208) 334-2100",
+      "address": "Office of the Governor, State Capitol, PO Box 83720, Boise, ID 83720",
+      "label": "the Governor's office"
+    },
+    "contactNote": "Read on gov.idaho.gov/contact/. The Public Utilities Commission's own contact details on its page: P.O. Box 83720, Boise, ID 83720-0074; phone 208.334.0300."
+  },
+  "registry": {
+    "tip": "In Idaho the board of county commissioners decides land use outside city limits, and the city council decides inside a city{here}. A planning and zoning commission usually hears the application first.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": ["https://idcounties.org/research-data/counties/", "Find county officials (Idaho Association of Counties)"],
+    "election": "County commissioner seats are filled at each even-year general election (Idaho Code 31-703), most recently 3 November 2026; city councils are next elected in November 2027 (Idaho Code 50-405).",
+    "tipSource": "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH65/SECT67-6504/ (Idaho Code 67-6503 and 67-6504, Local Land Use Planning Act)"
+  },
+  "sources": [
+    "https://gov.idaho.gov/",
+    "https://gov.idaho.gov/contact/",
+    "https://gov.idaho.gov/cabinet/",
+    "https://lgo.idaho.gov/",
+    "https://puc.idaho.gov/",
+    "https://puc.idaho.gov/Home/Commissioners",
+    "https://www.deq.idaho.gov/about-us/",
+    "https://voteidaho.gov/",
+    "https://voteidaho.gov/election-results/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH12/SECT34-1211/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH65/SECT67-6503/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH65/SECT67-6504/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title31/T31CH7/SECT31-703/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title50/T50CH4/SECT50-405/",
+    "https://idcounties.org/"
+  ]
+}

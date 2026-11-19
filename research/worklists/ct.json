@@ -1,0 +1,84 @@
+{
+ "state": "CT",
+ "records": 4,
+ "undecided": 3,
+ "stateOfficialsBundled": [
+  {
+   "name": "Ned Lamont",
+   "title": "Governor of Connecticut",
+   "url": "https://portal.ct.gov/governor"
+  },
+  {
+   "name": "Susan Bysiewicz",
+   "title": "Lieutenant Governor of Connecticut",
+   "url": "https://portal.ct.gov/ltgovernor"
+  },
+  {
+   "name": "Thomas Wiehl",
+   "title": "Chair, Public Utilities Regulatory Authority",
+   "url": "https://portal.ct.gov/pura"
+  },
+  {
+   "name": "Emma Cimino",
+   "title": "Acting Commissioner, Department of Energy and Environmental Protection",
+   "url": "https://portal.ct.gov/deep/about/commissioner/acting-commissioner-emma-cimino"
+  },
+  {
+   "name": "Daniel H. O'Keefe",
+   "title": "Commissioner, Department of Economic and Community Development",
+   "url": "https://portal.ct.gov/decd"
+  },
+  {
+   "name": "John Morissette",
+   "title": "Vice Chair (Chair seat vacant), Connecticut Siting Council",
+   "url": "https://portal.ct.gov/CSC/Membership/Membership/Council-Membership---Energy"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Hartford",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bloomfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "Atlas Capital Group: 132 Griffin Rd N (41.88474, -72.7435)",
+     "bundled": false
+    },
+    {
+     "place": "Bristol",
+     "records": 1,
+     "undecided": 1,
+     "example": "Bristol Technology Center: 234 Riverside Ave (41.669926, -72.93476)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "New London",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bozrah",
+     "records": 1,
+     "undecided": 1,
+     "example": "GotSpace Data Center: Bozrah St (41.5586, -72.1706)",
+     "bundled": false
+    },
+    {
+     "place": "Waterford",
+     "records": 1,
+     "undecided": 0,
+     "example": "NE Edge Groton Data Center: adjacent to Millstone Nuclear Power Station (41.31387, -72.1673)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

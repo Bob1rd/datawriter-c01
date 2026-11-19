@@ -1,0 +1,362 @@
+{
+ "state": "NY",
+ "records": 36,
+ "undecided": 16,
+ "stateOfficialsBundled": [
+  {
+   "name": "Kathy Hochul",
+   "title": "Governor",
+   "url": "https://www.governor.ny.gov/about-governor-hochul"
+  },
+  {
+   "name": "Antonio Delgado",
+   "title": "Lieutenant Governor",
+   "url": "https://www.governor.ny.gov/lt-governor-antonio-delgado"
+  },
+  {
+   "name": "Rory M. Christian",
+   "title": "Chair and CEO",
+   "url": "https://dps.ny.gov/dps-commissioners"
+  },
+  {
+   "name": "Amanda Lefton",
+   "title": "Commissioner",
+   "url": "https://dec.ny.gov/about/commissioner-and-executive-team"
+  },
+  {
+   "name": "Hope Knight",
+   "title": "President, CEO and Commissioner",
+   "url": "https://esd.ny.gov/about-us/leadership"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "St. Lawrence",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "St. Lawrence County",
+   "places": [
+    {
+     "place": "Massena",
+     "records": 5,
+     "undecided": 4,
+     "example": "Former Alcoa East Plant Data Center: 194 Co Rd 45 (44.98277, -74.751915)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Niagara",
+   "records": 5,
+   "undecided": 2,
+   "bundledAs": "Niagara County",
+   "places": [
+    {
+     "place": "Barker",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lake Mariner Data Center: 7725 Lake Rd (43.35908, -78.6068)",
+     "bundled": true
+    },
+    {
+     "place": "Niagara Falls",
+     "records": 2,
+     "undecided": 1,
+     "example": "BlockFusion aka North East Data Center LLC: 5380 Frontier Ave. (43.083187, -79.00317)",
+     "bundled": true
+    },
+    {
+     "place": "Lockport",
+     "records": 1,
+     "undecided": 0,
+     "example": "H5 Data Center: 5365 Crown Dr and 5319 Enterprise Dr (43.169827, -78.74797)",
+     "bundled": false
+    },
+    {
+     "place": "North Tonawanda",
+     "records": 1,
+     "undecided": 0,
+     "example": "North Tonawanda Data Center: 1070 Erie Ave (43.06086, -78.85376)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Erie",
+   "records": 4,
+   "undecided": 1,
+   "bundledAs": "Erie County",
+   "places": [
+    {
+     "place": "Niagara Falls",
+     "records": 1,
+     "undecided": 1,
+     "example": "9Lives Data Center: 3807 Highland Ave (43.12389, -79.04118)",
+     "bundled": true
+    },
+    {
+     "place": "Buffalo",
+     "records": 2,
+     "undecided": 0,
+     "example": "H5 Data Centers Buffalo:  350 Main Street, 18th/19th Floors, Suite 102 (42.88409, -78.875725)",
+     "bundled": true
+    },
+    {
+     "place": "Tonawanda",
+     "records": 1,
+     "undecided": 0,
+     "example": "Riverview Innovation & Technology Campus: 3800-3875 River Rd (42.978775, -78.93396)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Dutchess",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Dutchess County",
+   "places": [
+    {
+     "place": "Poughkeepsie",
+     "records": 1,
+     "undecided": 1,
+     "example": "IBM Quantum Data Center: 2455 South Road (Route 9) (41.660404, -73.93994)",
+     "bundled": true
+    },
+    {
+     "place": "Hopewell Junction",
+     "records": 1,
+     "undecided": 0,
+     "example": "Treetop Development Project: near 7 Donovan Dr (41.523403, -73.81024)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Genesee",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Genesee County",
+   "places": [
+    {
+     "place": "Alabama",
+     "records": 1,
+     "undecided": 1,
+     "example": "STAMP Data Center \"Project Double Reed\": 1249 Stamp Dr (43.08677, -78.3978)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Albany",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Albany County",
+   "places": [
+    {
+     "place": "Albany",
+     "records": 1,
+     "undecided": 1,
+     "example": "Kenwood Commons: 100 Kenwood Rd (42.628124, -73.77215)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Schuyler",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Schuyler County",
+   "places": [
+    {
+     "place": "Beaver Dams",
+     "records": 1,
+     "undecided": 1,
+     "example": "Camp Monterey Data Center: 2150 Evergreen Hill Rd (42.337475, -77.019035)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Westchester",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Westchester County",
+   "places": [
+    {
+     "place": "Buchanan",
+     "records": 1,
+     "undecided": 1,
+     "example": "Holtec Decommissioning International Data Center: 450 Broadway (41.265106, -73.9493)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Herkimer",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Herkimer County",
+   "places": [
+    {
+     "place": "Ilion",
+     "records": 1,
+     "undecided": 1,
+     "example": "Former Remington Gun Factory Data Center: 14 Hoefler Ave (43.01354, -75.033745)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Tompkins",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Tompkins County",
+   "places": [
+    {
+     "place": "Lansing",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lake Hawkeye Data Center: Miliken Station Rd (42.60211, -76.635)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Onondaga",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Onondaga County",
+   "places": [
+    {
+     "place": "Lysander",
+     "records": 1,
+     "undecided": 1,
+     "example": "Ranalli Super DC, LLC Data Center: Hencle Blvd and Rt 48 (43.18687, -76.35703)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Suffolk",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Suffolk County",
+   "places": [
+    {
+     "place": "Yaphank",
+     "records": 1,
+     "undecided": 1,
+     "example": "Brookhaven Logistics Center: 1001 Expressway Dr N (40.82991, -72.94618)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "New York",
+   "records": 4,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "New York",
+     "records": 4,
+     "undecided": 0,
+     "example": "LGA1: 60 Hudson Street Suite #1903 (40.717728, -74.00832)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Rockland",
+   "records": 3,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Orangeburg",
+     "records": 3,
+     "undecided": 0,
+     "example": "Bloomberg-RDC 8/ Sentinel NY-1: 155 Corporate Dr (41.03556, -73.9866)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kings",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Brooklyn",
+     "records": 1,
+     "undecided": 0,
+     "example": "DataVerge/ Industry City Data Center: 882 3rd Avenue (40.65775, -74.004974)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Yates",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Dresden",
+     "records": 1,
+     "undecided": 0,
+     "example": "Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility): 590 Plant Rd (42.67687, -76.94491)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Broome",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Endicott",
+     "records": 1,
+     "undecided": 0,
+     "example": "Global AI: 1701 North St (42.104294, -76.04444)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Otsego",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Otsego County",
+   "places": [
+    {
+     "place": "Oneonta",
+     "records": 1,
+     "undecided": 0,
+     "example": "Oneonta Data Center: 357 County Highway 9 (42.45303, -75.1168)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Richmond",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Staten Island",
+     "records": 1,
+     "undecided": 0,
+     "example": "Telehouse: Teleport: 7 Teleport Dr (40.60713, -74.174934)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

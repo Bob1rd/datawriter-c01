@@ -1,0 +1,149 @@
+{
+ "state": "OK",
+ "records": 14,
+ "undecided": 8,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Wagoner",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Broken Arrow",
+     "records": 1,
+     "undecided": 1,
+     "example": "Broken Arrow Data Center: Creek Tpke and Hwy 51 (36.03942, -95.74154)",
+     "bundled": false
+    },
+    {
+     "place": "Cartoosa",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Anthem: E 11th St (36.14817, -95.7338)",
+     "bundled": false
+    },
+    {
+     "place": "Porter",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Atlas: 6192 State Highway 51B (35.89665, -95.60666)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Oklahoma",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Luther",
+     "records": 1,
+     "undecided": 1,
+     "example": "Luther Data Center: NE 206th St corridor (35.684746, -97.21583)",
+     "bundled": false
+    },
+    {
+     "place": "Oklahoma City",
+     "records": 2,
+     "undecided": 0,
+     "example": "Cerebras Systems Data Center: 600 NW 62nd St (35.53575, -97.5223)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tulsa",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Owasso",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Project Clydesdale: SW of E 86th St N and Sheridan Ave (36.27376, -95.90849)",
+     "bundled": false
+    },
+    {
+     "place": "Tulsa",
+     "records": 2,
+     "undecided": 0,
+     "example": "Cherokee Data Center: 7400 N Lakewood Ave (36.26277, -95.9097)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mayes",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pryor",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lambda Data Center: MidAmerica Industrial Park (36.246696, -95.286156)",
+     "bundled": false
+    },
+    {
+     "place": "Lusta",
+     "records": 1,
+     "undecided": 0,
+     "example": "Google Pryor Data Center: 4581 Webb St (36.240967, -95.33059)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Rogers",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Claremore",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Mustang: Claremore Industrial Park (36.343464, -95.60581)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Canadian",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Piedmont",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cloverleaf Data Center/Project Open Sky: Azalea Road NW, Richland Road NW, and Moffat Road NW (35.72121, -97.787)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Osage",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sand Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Spring: 5615 OK-97 (36.24621, -96.10993)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

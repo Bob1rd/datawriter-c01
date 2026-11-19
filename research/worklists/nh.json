@@ -1,0 +1,70 @@
+{
+ "state": "NH",
+ "records": 2,
+ "undecided": 0,
+ "stateOfficialsBundled": [
+  {
+   "name": "Kelly Ayotte",
+   "title": "Governor of New Hampshire",
+   "url": "https://www.governor.nh.gov/"
+  },
+  {
+   "name": "Sharon Carson",
+   "title": "President of the Senate, New Hampshire State Senate",
+   "url": "https://gc.nh.gov/senate/members/webpages/district14.aspx"
+  },
+  {
+   "name": "Christopher J. Ellms Jr.",
+   "title": "Chairman, Public Utilities Commission (also chairs the Site Evaluation Committee)",
+   "url": "https://www.puc.nh.gov/about-us/commissioners-and-staff"
+  },
+  {
+   "name": "Robert R. Scott",
+   "title": "Commissioner, Department of Environmental Services",
+   "url": "https://www.des.nh.gov/about/leadership"
+  },
+  {
+   "name": "Lucy Lange",
+   "title": "Commissioner, Department of Business and Economic Affairs",
+   "url": "https://www.nheconomy.com/About-Us/Meet-the-Staff/Lucy-Lange"
+  },
+  {
+   "name": "Jared S. Chicoine",
+   "title": "Commissioner, Department of Energy",
+   "url": "https://www.energy.nh.gov/about-us"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Hillsborough",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bedford",
+     "records": 1,
+     "undecided": 0,
+     "example": "First Light Data Center: 8 Commerce Dr (42.928246, -71.46393)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Rockingham",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Rockingham County",
+   "places": [
+    {
+     "place": "Nottingham",
+     "records": 1,
+     "undecided": 0,
+     "example": "Nottingham Data Center: 145 Old Turnpike Rd (43.17961, -71.10022)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

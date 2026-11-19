@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "__MSG_manifest_name__",
-  "version": "0.5.1",
-  "version_name": "Beta 0.5",
+  "version": "0.1.0",
+  "version_name": "c.01",
   "author": "CU Amnesty International",
   "description": "__MSG_manifest_description__",
   "default_locale": "en",
@@ -22,7 +22,7 @@
   },
   "commands": {
     "_execute_action": {
-      "suggested_key": { "default": "Alt+Shift+D" },
+      "suggested_key": { "default": "Alt+Shift+F" },
       "description": "__MSG_manifest_command_open__"
     }
   },
@@ -31,20 +31,20 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://trackdatacenters.com/*"],
-      "js": ["i18n.js", "states.js", "finder.js", "perspectives.js", "letter.js", "panel-css.js", "panel.js"],
+      "matches": ["https://experience.arcgis.com/experience/5a4d072ad01449bba5698a80103fb909*"],
+      "js": ["i18n.js", "states.js", "finder.js", "tracker.js", "perspectives.js", "letter.js", "panel-css.js", "panel.js"],
       "run_at": "document_idle"
     }
   ],
   "web_accessible_resources": [
     {
       "resources": ["data/*.js", "data/leaders/*.js", "data/photos/*.js", "about.html", "icons/icon-48.png"],
-      "matches": ["https://trackdatacenters.com/*"]
+      "matches": ["https://experience.arcgis.com/*"]
     }
   ],
-  "permissions": ["storage", "scripting", "unlimitedStorage"],
+  "permissions": ["storage", "unlimitedStorage"],
   "host_permissions": [
-    "https://trackdatacenters.com/*",
+    "https://services.arcgis.com/*",
     "https://api.zippopotam.us/*"
   ]
 }

@@ -1,0 +1,103 @@
+{
+  "state": "AZ",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Katie Hobbs",
+        "title": "Governor",
+        "url": "https://azgovernor.gov/governor/meet-governor-katie-hobbs",
+        "role": "Signs or vetoes state bills on data center tax breaks, water and energy, and appoints state agency directors."
+      },
+      {
+        "name": "Nick Myers",
+        "title": "Chair, Arizona Corporation Commission",
+        "url": "https://www.azcc.gov/",
+        "role": "One of five elected commissioners who set electric rates and vote on power plant and transmission line certificates for the utilities that serve data centers."
+      },
+      {
+        "name": "Rachel Walden",
+        "title": "Vice Chair, Arizona Corporation Commission",
+        "url": "https://www.azcc.gov/",
+        "role": "One of five elected commissioners who set electric rates and vote on power plant and transmission line certificates for the utilities that serve data centers."
+      },
+      {
+        "name": "Lea Márquez Peterson",
+        "title": "Commissioner, Arizona Corporation Commission",
+        "url": "https://www.azcc.gov/",
+        "role": "One of five elected commissioners who set electric rates and vote on power plant and transmission line certificates for the utilities that serve data centers."
+      },
+      {
+        "name": "Kevin Thompson",
+        "title": "Commissioner, Arizona Corporation Commission",
+        "url": "https://www.azcc.gov/",
+        "role": "One of five elected commissioners who set electric rates and vote on power plant and transmission line certificates for the utilities that serve data centers."
+      },
+      {
+        "name": "René Lopez",
+        "title": "Commissioner, Arizona Corporation Commission",
+        "url": "https://www.azcc.gov/",
+        "role": "One of five elected commissioners who set electric rates and vote on power plant and transmission line certificates for the utilities that serve data centers."
+      },
+      {
+        "name": "Sandra Watson",
+        "title": "President and CEO, Arizona Commerce Authority",
+        "url": "https://azgovernor.gov/office-arizona-governor/news/2026/11/arizona-submits-application-nasa-host-us-space-academy",
+        "role": "Leads the state economic development agency that recruits large projects, including data centers, and manages incentives."
+      },
+      {
+        "name": "Adam Stafford",
+        "title": "Chair, Arizona Power Plant and Transmission Line Siting Committee",
+        "url": "https://www.azcc.gov/arizona-power-plant/membership",
+        "role": "Chairs the committee that holds hearings on power plants of 100 megawatts or more and high-voltage lines, and recommends certificates to the Corporation Commission."
+      }
+    ],
+    "note": "ELECTION RESULT NOT OFFICIAL AND NOT READ, WINNERS NOT ADDED. The Governor (with, for the first time, a Lieutenant Governor on a joint ticket: Arizona Constitution Art. 5, s. 1) and Corporation Commission seats were on the 3 November 2026 ballot. The state canvass is held on the third Monday after the general election, 23 November 2026 (A.R.S. s. 16-648), so nothing is official yet. The Secretary of State sites (azsos.gov, apps.azsos.gov, results.arizona.vote) answered every request with a bot check (HTTP 403), so neither the candidates nor any vote totals were read; no incumbent has been given \"until\". New terms for the Governor and Lieutenant Governor begin on the first Monday of January, 4 January 2027 (Art. 5, s. 1); Corporation Commission terms are four years and also turn over on the first Monday in January (Art. 15, s. 1). The commissioner biographies show that Nick Myers (elected 2022) and Kevin Thompson (sworn in January 2023 to a four-year term) hold the two seats whose terms end in January 2027; whether they were re-elected is not known. No Lieutenant Governor is listed because no official page read names one in office today; the first one takes office with the Governor in January 2027. The Director of the Arizona Department of Environmental Quality is left out: azdeq.gov and az.gov answered with a bot check (HTTP 403) and no Governor's release from October 2025 to November 2026 names the director. azcommerce.com was blocked the same way; the Commerce Authority head was read in the Governor's release of 16 November 2026. No email is recorded for the siting committee chair: the page publishes only a staff contact for the Office of the Chairman (Tod.Brewer@azag.gov, phone (602) 542-7663, 15 S. 15th Ave, Phoenix, AZ 85007). Party labels are omitted because the pages read do not state them.",
+    "contact": {
+      "form": "https://azgovernor.gov/office-arizona-governor/form/contact-governor-hobbs",
+      "phone": "602-542-4331",
+      "address": "Office of the Governor, 1700 W. Washington St., Phoenix, AZ 85007",
+      "label": "the Office of the Governor"
+    },
+    "contactNote": "Read on https://azgovernor.gov/office-arizona-governor/form/contact-governor-hobbs. The site prints an email address but hides it behind email protection, so it was not recorded. The form address carries the current Governor's name and will change if the office changes hands."
+  },
+  "registry": {
+    "tip": "In Arizona the rezoning decision for a data center is made by the city or town council if the site is inside a city or town{here}, or by the county board of supervisors on unincorporated land. The planning and zoning commission holds a hearing and makes a recommendation, but the elected body casts the vote.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": [
+      "https://www.countysupervisors.org/county-profiles",
+      "Find county supervisors (County Supervisors Association of Arizona, county profiles)"
+    ],
+    "election": "County supervisors are elected at the presidential-year general election and take office the following 1 January, so county boards next change in January 2029 after the November 2028 election (A.R.S. s. 11-211); city and town councils follow their own schedules.",
+    "tipSource": "https://www.azleg.gov/ars/11/00813.htm (A.R.S. s. 11-813 and s. 11-814: the county commission recommends and the board of supervisors acts on zoning and rezonings); https://www.azleg.gov/ars/9/00462-01.htm (A.R.S. s. 9-462.01: the legislative body of a municipality adopts zoning)"
+  },
+  "sources": [
+    "https://azgovernor.gov/",
+    "https://azgovernor.gov/governor/meet-governor-katie-hobbs",
+    "https://azgovernor.gov/office-arizona-governor/form/contact-governor-hobbs",
+    "https://azgovernor.gov/news-releases",
+    "https://azgovernor.gov/office-arizona-governor/news/2026/11/arizona-submits-application-nasa-host-us-space-academy",
+    "https://www.azcc.gov/",
+    "https://www.azcc.gov/nick-myers/biography",
+    "https://www.azcc.gov/Rachel-Walden/biography",
+    "https://www.azcc.gov/lmarquezpeterson/biography",
+    "https://www.azcc.gov/kevin-thompson/biography",
+    "https://www.azcc.gov/Rene-Lopez/biography",
+    "https://www.azcc.gov/arizona-power-plant",
+    "https://www.azcc.gov/arizona-power-plant/membership",
+    "https://www.azleg.gov/const/5/1.htm",
+    "https://www.azleg.gov/const/15/1.htm",
+    "https://www.azleg.gov/ars/16/00648.htm",
+    "https://www.azleg.gov/ars/16/00211.htm",
+    "https://www.azleg.gov/ars/11/00211.htm",
+    "https://www.azleg.gov/ars/11/00813.htm",
+    "https://www.azleg.gov/ars/11/00814.htm",
+    "https://www.azleg.gov/ars/9/00462-01.htm",
+    "https://www.azleg.gov/ars/9/00462-04.htm",
+    "https://www.azleg.gov/ars/40/00360-01.htm",
+    "https://www.azleg.gov/ars/40/00360-07.htm",
+    "https://www.countysupervisors.org/counties",
+    "https://www.countysupervisors.org/county-profiles"
+  ]
+}

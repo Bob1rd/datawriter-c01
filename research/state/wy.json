@@ -1,0 +1,98 @@
+{
+  "state": "WY",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Mark Gordon",
+        "title": "Governor",
+        "url": "https://www.wyo.gov/state-government/elected-officials",
+        "role": "Appoints the Public Service Commission, the Industrial Siting Council and the agency directors, and signs or vetoes state laws on data centers.",
+        "until": "2027-01-04"
+      },
+      {
+        "name": "Eric Barlow",
+        "title": "Governor",
+        "party": "R",
+        "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+        "role": "Appoints the Public Service Commission, the Industrial Siting Council and the agency directors, and signs or vetoes state laws on data centers.",
+        "from": "2027-01-04"
+      },
+      {
+        "name": "Mike Robinson",
+        "title": "Chairman, Wyoming Public Service Commission",
+        "url": "https://psc.wyo.gov/about-us/commissioners",
+        "email": "wyoming_psc@wyo.gov",
+        "role": "Votes on electric utility rates, service contracts and new power facilities needed to serve large loads such as data centers."
+      },
+      {
+        "name": "Chris Petrie",
+        "title": "Deputy Chairman, Wyoming Public Service Commission",
+        "url": "https://psc.wyo.gov/about-us/commissioners",
+        "email": "wyoming_psc@wyo.gov",
+        "role": "Votes on electric utility rates, service contracts and new power facilities needed to serve large loads such as data centers."
+      },
+      {
+        "name": "Chris Boswell",
+        "title": "Commissioner, Wyoming Public Service Commission",
+        "url": "https://psc.wyo.gov/about-us/commissioners",
+        "email": "wyoming_psc@wyo.gov",
+        "role": "Votes on electric utility rates, service contracts and new power facilities needed to serve large loads such as data centers."
+      },
+      {
+        "name": "Nancy Vehr",
+        "title": "Interim Director, Wyoming Department of Environmental Quality",
+        "url": "https://deq.wyoming.gov/about/meet-the-director/",
+        "role": "Leads the agency that issues air and water permits for data centers and their backup generators, and that houses the Industrial Siting Division."
+      },
+      {
+        "name": "Josh Dorrell",
+        "title": "Chief Executive Officer, Wyoming Business Council",
+        "url": "https://wyomingbusiness.org/about/team/",
+        "role": "Leads the state's economic development agency, which recruits and supports large projects such as data centers."
+      },
+      {
+        "name": "Dusty Spomer",
+        "title": "Chairman, Wyoming Industrial Siting Council",
+        "party": "R",
+        "url": "https://deq.wyoming.gov/industrial-siting-2/council/",
+        "role": "Chairs the council that decides state industrial siting permits for very large industrial facilities."
+      }
+    ],
+    "note": "Wyoming has no lieutenant governor; the secretary of state acts as governor in a vacancy (Wyo. Const. art. 4, s. 6), so no lieutenant governor is listed. 3 November 2026 election: the governorship was on the ballot. The Secretary of State's Official Statewide Candidates Summary shows Eric Barlow (R) 128,496, Rebecca Bextel (C) 31,444, Kenneth R. Casner (D) 27,472; the State Canvassing Board canvassed and certified the returns on 10 November 2026 (minutes posted on the results page). Start date: Wyo. Const. art. 6, s. 17, state officers elected at a general election enter upon their duties on the first Monday in January next following the election, or as soon thereafter as may be possible, which is 4 January 2027. The Public Service Commission, the DEQ director, the Business Council CEO and the Industrial Siting Council are appointed, not elected. The PSC page gives Commissioner Boswell's term as expiring 1 March 2027 and the Industrial Siting Council page lists two member terms expiring March 2027; no successors were read, so no end dates are set. DEQ: Nancy Vehr is Interim Director, appointed October 2026 per the DEQ page.",
+    "contact": {
+      "form": "https://governor.wyo.gov/contact",
+      "phone": "(307) 777-7434",
+      "address": "State Capitol, 200 West 24th Street, Cheyenne, WY 82002",
+      "label": "the Governor's office"
+    },
+    "contactNote": "governor.wyo.gov is a script-rendered site whose text could not be read with a plain fetch (only its title, \"Wyoming Governor Mark Gordon\"). The governor's phone, address and contact-page link were read on the Wyoming Oil and Gas Conservation Commission's page, which lists the governor as its chairman. No governor's email address is published on the pages read."
+  },
+  "registry": {
+    "tip": "In Wyoming the board of county commissioners decides zoning and land use in unincorporated areas; inside an incorporated city or town{here} the city or town council decides. Very large industrial projects may also need a permit from the state Industrial Siting Council.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": ["https://www.wyo-wcca.org/county-explorer", "Find county officials (Wyoming County Commissioners Association county explorer)"],
+    "election": "County commissioners elected on 3 November 2026 take office on 4 January 2027 (W.S. 18-3-101); county and most municipal seats are next on the ballot at the November 2028 general election.",
+    "tipSource": "https://wyoleg.gov/statutes/compress/title18.pdf (W.S. 18-5-201 and 18-5-202: county commissioners regulate land use in the unincorporated area; the planning and zoning commission prepares and certifies plans to the board)"
+  },
+  "sources": [
+    "https://governor.wyo.gov/",
+    "https://governor.wyo.gov/contact",
+    "https://www.wyo.gov/state-government/elected-officials",
+    "https://wogcc.wyo.gov/about-us/commission",
+    "https://psc.wyo.gov/about-us/commissioners",
+    "https://psc.wyo.gov/about-us/contact-us",
+    "https://deq.wyoming.gov/about/meet-the-director/",
+    "https://deq.wyoming.gov/industrial-siting-2/council/",
+    "https://wyomingbusiness.org/about/team/",
+    "https://sos.wyo.gov/Elections/",
+    "https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx",
+    "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+    "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf",
+    "https://wyoleg.gov/statutes/compress/title97.pdf",
+    "https://wyoleg.gov/statutes/compress/title18.pdf",
+    "https://wyoleg.gov/statutes/compress/title22.pdf",
+    "https://www.wyo-wcca.org/"
+  ]
+}

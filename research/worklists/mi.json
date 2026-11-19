@@ -1,0 +1,323 @@
+{
+ "state": "MI",
+ "records": 26,
+ "undecided": 18,
+ "stateOfficialsBundled": [
+  {
+   "name": "Gretchen Whitmer",
+   "title": "Governor of Michigan",
+   "url": "https://www.michigan.gov/whitmer"
+  },
+  {
+   "name": "Garlin Gilchrist II",
+   "title": "Lieutenant Governor of Michigan",
+   "url": "https://www.michigan.gov/ltgov"
+  },
+  {
+   "name": "Dan Scripps",
+   "title": "Chair, Michigan Public Service Commission",
+   "url": "https://www.michigan.gov/mpsc/about/commissioners/dan-scripps"
+  },
+  {
+   "name": "Phillip Roos",
+   "title": "Director, Department of Environment, Great Lakes, and Energy (EGLE)",
+   "url": "https://www.michigan.gov/egle/about/team/roos-phillip"
+  },
+  {
+   "name": "Quentin L. Messer, Jr.",
+   "title": "CEO, Michigan Economic Development Corporation (MEDC)",
+   "url": "https://www.michiganbusiness.org/about-medc/medc-leadership/"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Kent",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "Kent County",
+   "places": [
+    {
+     "place": "Caledonia",
+     "records": 2,
+     "undecided": 2,
+     "example": "Microsoft Caledonia Data Center: 4100 68th St SE (42.839203, -85.56194)",
+     "bundled": true
+    },
+    {
+     "place": "Cedar Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Peninsula: near US-131 and 17 Mile Rd (43.207657, -85.595345)",
+     "bundled": true
+    },
+    {
+     "place": "Grand Rapids",
+     "records": 1,
+     "undecided": 1,
+     "example": "Microsoft Grand Rapids Data Center: 7174 Patterson Ave SE (42.85125, -85.54604)",
+     "bundled": false
+    },
+    {
+     "place": "Lowell",
+     "records": 1,
+     "undecided": 0,
+     "example": "Lowell Covenant Business Park Data Center: 4714-4400 Bancroft Ave SE (42.880783, -85.376175)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Washtenaw",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "Washtenaw County",
+   "places": [
+    {
+     "place": "Augusta Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Thor Equities Data Center: Between Milan-Oakville Rd and Arkona Rds (42.091705, -83.63743)",
+     "bundled": false
+    },
+    {
+     "place": "Saline",
+     "records": 1,
+     "undecided": 1,
+     "example": "Related Digital/The Barn: NW side of US-12, near Willow Rd (42.112755, -83.88956)",
+     "bundled": false
+    },
+    {
+     "place": "Ypsilanti",
+     "records": 1,
+     "undecided": 1,
+     "example": "University of Michigan Los Alamos Data Center: 10221 Textile Road (42.20446, -83.5551)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Oakland",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "Oakland County",
+   "places": [
+    {
+     "place": "Farmington Hills",
+     "records": 1,
+     "undecided": 1,
+     "example": "Southfield Data Center: Inkster Road between 11 Mile and 696 (42.488056, -83.31892)",
+     "bundled": false
+    },
+    {
+     "place": "New Hudson",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lyon Township Data Center/ Project Flex: 29134-29282 Milford Rd (42.50185, -83.61119)",
+     "bundled": false
+    },
+    {
+     "place": "Rochester",
+     "records": 1,
+     "undecided": 1,
+     "example": "Oakland University Data Center: 253 Pioneer Dr (42.67439, -83.20664)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Wayne",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Wayne County",
+   "places": [
+    {
+     "place": "Belleville",
+     "records": 1,
+     "undecided": 1,
+     "example": "US Signal Data Center: 9275 Haggerty Road (42.23536, -83.4441)",
+     "bundled": true
+    },
+    {
+     "place": "Van Buren Charter Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Panattoni Project Cannoli: along I-94 from Haggerty to Hannan Roads (42.22704, -83.43421)",
+     "bundled": false
+    },
+    {
+     "place": "Allen Park",
+     "records": 1,
+     "undecided": 0,
+     "example": "Solstice Data Center: Enterprise Drive (42.268654, -83.208176)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Kalamazoo",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Kalamazoo County",
+   "places": [
+    {
+     "place": "Kalamazoo",
+     "records": 2,
+     "undecided": 1,
+     "example": "Harbor Farmz Data Center: 2839 Full Circle Dr (42.262714, -85.54166)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Charlevoix",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Charlevoix County",
+   "places": [
+    {
+     "place": "Charlevoix",
+     "records": 1,
+     "undecided": 1,
+     "example": "Charlevoix Big Rock Data Center and Small Modular Nuclear (pre-proposal): Big Rock Point, west of Rt 31 (45.359146, -85.19614)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Allegan",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Allegan County",
+   "places": [
+    {
+     "place": "Dorr",
+     "records": 1,
+     "undecided": 1,
+     "example": "Microsoft Dorr Data Center: near 144th Ave and Hwy 131 (42.737343, -85.68578)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Isabella",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Isabella County",
+   "places": [
+    {
+     "place": "Lower Peninsula",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lower Peninsula Data Center: Lower Peninsula (43.66056, -84.6665)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Calhoun",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Marshall",
+     "records": 1,
+     "undecided": 1,
+     "example": "Alterra Development Corporation Data Center: Brooks Industrial Park (42.239025, -84.955826)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Macomb",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Macomb County",
+   "places": [
+    {
+     "place": "Washington Township",
+     "records": 1,
+     "undecided": 1,
+     "example": "Washington Township Data Center: on the south side of 32 Mile Road, between M-53 and Powell Road (42.80183, -82.99235)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cass",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Dowagiac",
+     "records": 1,
+     "undecided": 0,
+     "example": "Hyperscale Data Michigan Data Center: 415 East Prairie Ronde Street (41.992455, -86.098976)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Monroe",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Monroe County",
+   "places": [
+    {
+     "place": "Dundee",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cloverleaf Infrastructure Data Center: 15398 Day Rd (41.997276, -83.66742)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Livingston",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Livingston County",
+   "places": [
+    {
+     "place": "Fowlerville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Howell Data Center: 5781 Grand River Ave (42.655422, -84.02875)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kalkaska",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Kalkaska County",
+   "places": [
+    {
+     "place": "Kalkaska Township",
+     "records": 1,
+     "undecided": 0,
+     "example": "Kalkaska Data Center: Island Lake and South River Rds (44.728703, -85.216324)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ingham",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Ingham County",
+   "places": [
+    {
+     "place": "Lansing",
+     "records": 1,
+     "undecided": 0,
+     "example": "Deep Green Data Center: 229 S Cedar St (42.731003, -84.545654)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "state": "MO",
+ "records": 35,
+ "undecided": 25,
+ "stateOfficialsBundled": [
+  {
+   "name": "Mike Kehoe",
+   "title": "Governor",
+   "url": "https://governor.mo.gov/about"
+  },
+  {
+   "name": "David Wasinger",
+   "title": "Lieutenant Governor",
+   "url": "https://ltgov.mo.gov/"
+  },
+  {
+   "name": "Kayla Hahn",
+   "title": "Chair, Missouri Public Service Commission",
+   "url": "https://psc.mo.gov/Commissioners/Kayla_Hahn"
+  },
+  {
+   "name": "Jake Buxton",
+   "title": "Director, Missouri Department of Natural Resources",
+   "url": "https://dnr.mo.gov/about-us/meet-director-executive-staff"
+  },
+  {
+   "name": "Michelle Hataway",
+   "title": "Director, Missouri Department of Economic Development",
+   "url": "https://ded.mo.gov/about"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Clay",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "Clay County",
+   "places": [
+    {
+     "place": "Kansas City",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Micah: NE corner I-435 and Hwy 169/ Rocky Branch Creek Technology Park (39.31801, -94.5773)",
+     "bundled": true
+    },
+    {
+     "place": "Liberty",
+     "records": 2,
+     "undecided": 2,
+     "example": "Metrobloks data center: 2515 Old Hughes Rd (39.207073, -94.45517)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jackson",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "Jackson County",
+   "places": [
+    {
+     "place": "Independence",
+     "records": 2,
+     "undecided": 2,
+     "example": "Nebius Data Center: 2501 E Necessary Rd (39.073467, -94.332855)",
+     "bundled": true
+    },
+    {
+     "place": "Kansas City",
+     "records": 2,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure:  (39.01764, -94.5668)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "St. Louis",
+   "records": 6,
+   "undecided": 2,
+   "bundledAs": "St. Louis County",
+   "places": [
+    {
+     "place": "St Louis",
+     "records": 1,
+     "undecided": 1,
+     "example": "Armory Innovation Data Center: 3728 Market St (38.631683, -90.239525)",
+     "bundled": true
+    },
+    {
+     "place": "St. Louis",
+     "records": 5,
+     "undecided": 1,
+     "example": "1831 Chestnut Condominium Data Center: 1831 Chestnut St (38.630444, -90.20682)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jasper",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Jasper County",
+   "places": [
+    {
+     "place": "Joplin",
+     "records": 1,
+     "undecided": 1,
+     "example": "Wildwood Ranch Data Center: W 20th St (37.06882, -94.60008)",
+     "bundled": true
+    },
+    {
+     "place": "Sarcoxie",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sarcoxie Data Center: County Rd 20, near the Liberty Energy Park near Fir Road and County Road 30 (37.13561, -94.09406)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Webster",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Webster County",
+   "places": [
+    {
+     "place": "Marshfield",
+     "records": 2,
+     "undecided": 2,
+     "example": "Lumon Solutions Data Center: Rifle Range Rd (37.366604, -92.883446)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Montgomery County",
+   "places": [
+    {
+     "place": "New Florence",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Green: Lands west of Fairview and Ellis Rds (38.905663, -91.41777)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "St. Charles",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "St. Charles County",
+   "places": [
+    {
+     "place": "St. Charles",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Cumulus: Elm Point Ave (38.81535, -90.5454)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Franklin",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "Franklin County",
+   "places": [
+    {
+     "place": "Villa Ridge",
+     "records": 1,
+     "undecided": 1,
+     "example": "Provident Data Center/Gateway Digital Campus: near 409 Nova Pl and Robertsville Rd (38.480186, -90.8453)",
+     "bundled": true
+    },
+    {
+     "place": "Pacific",
+     "records": 2,
+     "undecided": 0,
+     "example": "Beltline Energy Data Center: Hwy O and Phelan Rd (38.434277, -90.751595)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Platte",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Platte County",
+   "places": [
+    {
+     "place": "Kansas City",
+     "records": 2,
+     "undecided": 1,
+     "example": "Meta Data Kansas City Center: 1800 NW 128 St (39.32488, -94.6011)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Boone",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Boone County",
+   "places": [
+    {
+     "place": "Columbia",
+     "records": 1,
+     "undecided": 1,
+     "example": "Columbia Data Center: 3815 N Hinkson Creek Rd (38.989983, -92.2809)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jefferson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Jefferson County",
+   "places": [
+    {
+     "place": "Festus",
+     "records": 1,
+     "undecided": 1,
+     "example": "Festus Data Center: Old England Rd & US-67 (38.19273, -90.41881)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Nodaway",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Nodaway County",
+   "places": [
+    {
+     "place": "Maryville",
+     "records": 1,
+     "undecided": 1,
+     "example": "ReLoad Data Center: Southern Nodaway County, possibly off Galaxy Rd (40.255207, -94.97283)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Randolph",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Randolph County",
+   "places": [
+    {
+     "place": "Moberly",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Tiger Zou: 5223 State Hwy AA (39.345898, -92.44693)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Callaway",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Unknown (Northern Callaway Co)",
+     "records": 1,
+     "undecided": 1,
+     "example": "Crusoe Data Center: unknown (39.012173, -91.884415)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Warren",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Warren County",
+   "places": [
+    {
+     "place": "Warrenton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Crusoe Data Center: 22151 NW Service Rd (38.82724, -91.1765)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Cass",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Cass County",
+   "places": [
+    {
+     "place": "Peculiar",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Harper: Harper Road Technology Park, 203rd St and Harper St (38.74797, -94.4821)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Buchanan",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Buchanan County",
+   "places": [
+    {
+     "place": "St. Joseph",
+     "records": 1,
+     "undecided": 0,
+     "example": "STJ Data Center: 6321 Pickett Rd (39.74402, -94.75865)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

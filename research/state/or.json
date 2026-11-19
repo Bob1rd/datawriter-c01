@@ -1,0 +1,43 @@
+{
+  "state": "OR",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      { "name": "Tina Kotek", "title": "Governor", "url": "https://www.oregon.gov/gov/Pages/index.aspx", "email": "", "role": "Signs or vetoes state laws and tax breaks for data centers and appoints the utility commissioners, agency directors and siting council members." },
+      { "name": "Letha Tawney", "title": "Chair, Oregon Public Utility Commission", "url": "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx", "email": "", "role": "Votes on electric rates and on how utilities charge large loads such as data centers." },
+      { "name": "Les Perkins", "title": "Commissioner, Oregon Public Utility Commission", "url": "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx", "email": "", "role": "Votes on electric rates and on how utilities charge large loads such as data centers." },
+      { "name": "Karin Power", "title": "Commissioner, Oregon Public Utility Commission", "url": "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx", "email": "", "role": "Votes on electric rates and on how utilities charge large loads such as data centers." },
+      { "name": "Leah Feldon", "title": "Director, Oregon Department of Environmental Quality", "url": "https://www.oregon.gov/deq/about-us/Pages/teamwork.aspx", "email": "", "role": "Heads the agency that issues air and water quality permits, including for a data center's backup generators." },
+      { "name": "Sophorn Cheang", "title": "Director, Business Oregon", "url": "https://www.oregon.gov/biz/aboutus/Pages/default.aspx", "email": "business.oregon@oregon.gov", "role": "Heads the state economic development agency that works with companies locating in Oregon." },
+      { "name": "Cindy Condon", "title": "Chair, Oregon Energy Facility Siting Council", "url": "https://www.oregon.gov/energy/facilities/Documents/General/EFSC-members.pdf", "email": "energy.siting@oregon.gov", "role": "Chairs the council that approves large power plants and transmission lines, including those built to supply data centers." }
+    ],
+    "note": "Oregon has no lieutenant governor. 3 November 2026 election: the governor was on the ballot; none of the other offices listed is elected. The Secretary of State's elections page says the November results will be certified on 10 December 2026, so they are not official yet and no governor-elect is recorded. The Secretary of State's live results site (results.oregonvotes.gov) refused automated access, so it could not be read to see whether Governor Kotek was re-elected; she carries no end date for now. Re-check after 10 December 2026. The Oregon Constitution (Art. V, s. 7) leaves the start of the governor's term to be set by law; the statute fixing the date was not read, so no start date is cited. The emails given are office mailboxes published on the pages cited (Business Oregon's 'Contact Our Director' address; the Department of Energy's facility siting team), not personal addresses. The Public Utility Commission page publishes no commissioner emails.",
+    "contact": { "email": "", "form": "https://www.oregon.gov/gov/Pages/share-your-opinion.aspx", "phone": "503-378-4582", "address": "Office of the Governor, 900 Court Street, Suite 254, Salem, OR 97301-4047", "label": "the Governor's office" },
+    "contactNote": "The Governor's office publishes a web form, not an email address."
+  },
+  "registry": {
+    "tip": "In Oregon the county governing body (the board of commissioners or county court) adopts the zoning for land outside cities, and the city council does inside a city{here}. Individual permits are often decided first by a planning commission or hearings officer, and can be appealed to the governing body.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": ["https://sos.oregon.gov/blue-book/government/Pages/local-county.aspx", "Find county governments (Oregon Blue Book, Secretary of State)"],
+    "election": "County officers elected on 3 November 2026 take office on the first Monday of January, 4 January 2027 (ORS 204.020), once results are certified on 10 December 2026; check the city for its council's dates.",
+    "tipSource": "https://www.oregonlegislature.gov/bills_laws/ors/ors215.html (ORS 215.050, 215.406, 215.416; cities: ORS chapter 227)"
+  },
+  "sources": [
+    "https://www.oregon.gov/gov/Pages/index.aspx",
+    "https://www.oregon.gov/gov/pages/contact-us.aspx",
+    "https://www.oregon.gov/gov/Pages/share-your-opinion.aspx",
+    "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx",
+    "https://www.oregon.gov/deq/about-us/Pages/teamwork.aspx",
+    "https://www.oregon.gov/biz/aboutus/Pages/default.aspx",
+    "https://www.oregon.gov/energy/facilities/Pages/About-the-Council.aspx",
+    "https://www.oregon.gov/energy/facilities/Documents/General/EFSC-members.pdf",
+    "https://sos.oregon.gov/elections/Pages/default.aspx",
+    "https://sos.oregon.gov/elections/pages/historical-data.aspx",
+    "https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors215.html",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors227.html",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors204.html",
+    "https://sos.oregon.gov/blue-book/government/Pages/local-county.aspx"
+  ]
+}

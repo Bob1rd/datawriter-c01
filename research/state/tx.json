@@ -1,0 +1,108 @@
+{
+  "state": "TX",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Greg Abbott",
+        "title": "Governor",
+        "party": "R",
+        "url": "https://gov.texas.gov/",
+        "role": "Signs or vetoes state bills on data centers, power and water, and appoints the PUC and TCEQ commissioners."
+      },
+      {
+        "name": "Dan Patrick",
+        "title": "Lieutenant Governor",
+        "party": "R",
+        "url": "https://www.ltgov.texas.gov/",
+        "role": "Presides over the Texas Senate and steers which bills, including data center and grid bills, reach a vote."
+      },
+      {
+        "name": "Thomas J. Gleeson",
+        "title": "Chairman, Public Utility Commission of Texas",
+        "url": "https://www.puc.texas.gov/agency/about/commissioners/",
+        "role": "One of five PUC commissioners who oversee ERCOT and the electric utilities, and approve the transmission lines that serve data centers."
+      },
+      {
+        "name": "Kathleen Jackson",
+        "title": "Commissioner, Public Utility Commission of Texas",
+        "url": "https://www.puc.texas.gov/agency/about/commissioners/",
+        "role": "One of five PUC commissioners who oversee ERCOT and the electric utilities, and approve the transmission lines that serve data centers."
+      },
+      {
+        "name": "Courtney K. Hjaltman",
+        "title": "Commissioner, Public Utility Commission of Texas",
+        "url": "https://www.puc.texas.gov/agency/about/commissioners/",
+        "role": "One of five PUC commissioners who oversee ERCOT and the electric utilities, and approve the transmission lines that serve data centers."
+      },
+      {
+        "name": "Morgan Johnson",
+        "title": "Commissioner, Public Utility Commission of Texas",
+        "url": "https://www.puc.texas.gov/agency/about/commissioners/",
+        "role": "One of five PUC commissioners who oversee ERCOT and the electric utilities, and approve the transmission lines that serve data centers."
+      },
+      {
+        "name": "Patrick Rhode",
+        "title": "Commissioner, Public Utility Commission of Texas",
+        "url": "https://www.puc.texas.gov/agency/about/commissioners/",
+        "role": "One of five PUC commissioners who oversee ERCOT and the electric utilities, and approve the transmission lines that serve data centers."
+      },
+      {
+        "name": "Brooke T. Paup",
+        "title": "Chairwoman, Texas Commission on Environmental Quality",
+        "url": "https://www.tceq.texas.gov/agency/organization/commissioner.html",
+        "role": "Chairs the three-member commission that makes final decisions on contested air and water permits, including those for data center generators."
+      },
+      {
+        "name": "Adriana Cruz",
+        "title": "Executive Director, Texas Economic Development & Tourism Office (Office of the Governor)",
+        "url": "https://gov.texas.gov/business/page/staff-directory",
+        "role": "Leads the state office that recruits large projects, including data centers, and manages state incentive programs."
+      }
+    ],
+    "note": "ELECTION RESULT NOT OFFICIAL, WINNERS NOT ADDED. Governor and Lieutenant Governor were on the 3 November 2026 ballot. The Secretary of State results site still marks the 2026 November General Election as not official (last updated 4 November 2026, no official canvass report posted, read 19 November 2026). Its unofficial returns show both incumbents behind: Governor - Gina Hinojosa (DEM) 5,230,789 (52.80%), Greg Abbott (REP, incumbent) 4,524,527 (45.67%); Lieutenant Governor - Vikki Goodwin (DEM) 5,083,581 (51.73%), Dan Patrick (REP, incumbent) 4,484,652 (45.63%). By law the returns for these two offices are canvassed by the Legislature and the result is declared by the Speaker of the House in the first week of the session (Election Code s. 67.011; Texas Constitution Art. IV, s. 3), so there is no official result before January 2027. The Legislature convenes on the second Tuesday in January of odd years, 12 January 2027 (Government Code s. 301.001), and the Governor is installed on the first Tuesday after the Legislature organizes, or as soon after as practicable, which points to 19 January 2027 (Art. IV, s. 4; the Lieutenant Governor serves the same term, Art. IV, s. 16). This file must be updated once the result is declared: if the unofficial result stands, Abbott and Patrick need \"until\" and the winners need \"from\" on the installation date. PUC and TCEQ commissioners and the economic development director are appointed by the Governor and were not on the ballot; a new Governor may change them. Texas has no separate energy facility siting board; the PUC regulates transmission. Only the TCEQ chair is listed for the environment agency (the other commissioners are Catarina R. Gonzales and Tonya R. Miller). Party labels are from the Secretary of State results listing.",
+    "contact": {
+      "form": "https://gov.texas.gov/apps/contact/opinion",
+      "phone": "(512) 463-2000",
+      "address": "Office of the Governor, P.O. Box 12428, Austin, Texas 78711-2428",
+      "label": "the Office of the Governor"
+    },
+    "contactNote": "Read on https://gov.texas.gov/contact. Opinion hotline (512) 463-1782; Texas callers (800) 843-5789. The office says it prefers contact through the website form. No public email address is published."
+  },
+  "registry": {
+    "tip": "In Texas, zoning is a city power: if the site is inside city limits{here}, the city council decides the zoning after its zoning commission reports. Outside city limits, counties generally have no zoning power, and state law gives it only in a few listed areas, so the county commissioners court does not vote on zoning there.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": [
+      "https://www.county.org/county-information-map",
+      "Find county officials (Texas Association of Counties, county information map)"
+    ],
+    "election": "County judges and commissioners elected on 3 November 2026 take office on 1 January 2027 (Government Code s. 601.003) for four-year terms (Texas Constitution Art. V, s. 18); city councils change on each city's own election schedule.",
+    "tipSource": "https://tcss.legis.texas.gov/resources/LG/htm/LG.211.htm (Local Government Code ch. 211: the governing body of a municipality adopts zoning; ch. 231 gives counties zoning power only in listed special areas such as Padre Island and around certain lakes: https://tcss.legis.texas.gov/resources/LG/htm/LG.231.htm)"
+  },
+  "sources": [
+    "https://gov.texas.gov/",
+    "https://gov.texas.gov/contact",
+    "https://www.ltgov.texas.gov/",
+    "https://www.ltgov.texas.gov/contact/",
+    "https://www.puc.texas.gov/agency/about/commissioners/",
+    "https://www.puc.texas.gov/agency/about/mission/",
+    "https://www.tceq.texas.gov/agency/organization/commissioner.html",
+    "https://gov.texas.gov/business/page/staff-directory",
+    "https://www.sos.state.tx.us/elections/index.shtml",
+    "https://www.sos.state.tx.us/elections/laws/2026-november-general-election.shtml",
+    "https://www.sos.state.tx.us/about/newsreleases/index.shtml",
+    "https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml",
+    "https://goelect.txelections.civixapps.com/ivis-enr-ui/races",
+    "https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/electionConstants",
+    "https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815",
+    "https://tcss.legis.texas.gov/resources/EL/htm/EL.67.htm",
+    "https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm",
+    "https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm",
+    "https://tcss.legis.texas.gov/resources/GV/htm/GV.301.htm",
+    "https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm",
+    "https://tcss.legis.texas.gov/resources/LG/htm/LG.211.htm",
+    "https://tcss.legis.texas.gov/resources/LG/htm/LG.231.htm",
+    "https://www.county.org/county-information-map"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+ "state": "AL",
+ "records": 14,
+ "undecided": 9,
+ "stateOfficialsBundled": [
+  {
+   "name": "Kay Ivey",
+   "title": "Governor of Alabama",
+   "url": "https://governor.alabama.gov/"
+  },
+  {
+   "name": "Will Ainsworth",
+   "title": "Lieutenant Governor of Alabama",
+   "url": "https://ltgov.alabama.gov/"
+  },
+  {
+   "name": "Cynthia Lee Almond",
+   "title": "President, Alabama Public Service Commission",
+   "url": "https://psc.alabama.gov/commissioner-cynthia-lee-almond-president/"
+  },
+  {
+   "name": "Edward F. Poolos",
+   "title": "Director, Alabama Department of Environmental Management",
+   "url": "https://adem.alabama.gov/contact-adem"
+  },
+  {
+   "name": "Ellen McNair",
+   "title": "Secretary of Commerce, Alabama Department of Commerce",
+   "url": "https://www.madeinalabama.com/resources/staff-directory/"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Jefferson",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Jefferson County",
+   "places": [
+    {
+     "place": "Bessemer",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Marvel: Red Ridge on Rock Mountain Lake Rd and Old Lawnstown Road (33.342, -87.0341)",
+     "bundled": true
+    },
+    {
+     "place": "Birmingham",
+     "records": 2,
+     "undecided": 1,
+     "example": "BHM01 Nebius Data Center: 201 Milan Parkway (33.42746, -86.88143)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Mobile",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Mobile County",
+   "places": [
+    {
+     "place": "Mount Vernon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Beacon Data Center: between Highway 43 and Shepard House Rd (31.12417, -88.03166)",
+     "bundled": true
+    },
+    {
+     "place": "Pritchard",
+     "records": 1,
+     "undecided": 1,
+     "example": "Edged Data Center \"Project Gateway\": 214 Telegraph Rd (30.737095, -88.06651)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Madison",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Redstone Arsenal",
+     "records": 1,
+     "undecided": 1,
+     "example": "US Space Command Data Center: Redstone Arsenal Army Base (34.648544, -86.655075)",
+     "bundled": false
+    },
+    {
+     "place": "Huntsville",
+     "records": 2,
+     "undecided": 0,
+     "example": "DC Blox: 333 Diamond Dr NW (34.71003, -86.693)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tuscaloosa",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Brookwood",
+     "records": 1,
+     "undecided": 1,
+     "example": "Applied Digital Delta Forge 2: north of 17490 Brookwood Parkway (33.223476, -87.27922)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Talladega",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Talladega County",
+   "places": [
+    {
+     "place": "Childersburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Western Hospitality Partners Data Center: Childersburg Industrial Park (33.340885, -86.336205)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Montgomery County",
+   "places": [
+    {
+     "place": "Montgomery",
+     "records": 1,
+     "undecided": 1,
+     "example": "Montgomery Meta Data Center: 1125 Hyundai Blvd (32.27604, -86.3287)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Shleby",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Wilsonville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Wilsonville Data Center: Shelby County Highway 61 (33.257, -86.495)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Jackson",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bridgeport",
+     "records": 1,
+     "undecided": 0,
+     "example": "Google Data Center: 48809 Alabama 277 (34.92019, -85.7446)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Morgan",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Morgan County",
+   "places": [
+    {
+     "place": "Somerville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Voltcore Bitcoin Mine: Union Rd, near intersection Hwy 36 and 67 (34.449276, -86.76024)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

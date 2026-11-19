@@ -1,0 +1,150 @@
+{
+ "state": "UT",
+ "records": 14,
+ "undecided": 13,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Millard",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Delta",
+     "records": 3,
+     "undecided": 3,
+     "example": "BluSky AI: near Intermountain Power Plant (39.50757, -112.601)",
+     "bundled": false
+    },
+    {
+     "place": "Millard County",
+     "records": 1,
+     "undecided": 1,
+     "example": "Joule Power AI Data Center Campus: 11000 N McCornick Road (39.199276, -112.37303)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Utah",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Eagle Mountain",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta Eagle Mountain Data Center: 1275 N Community Cir (40.26618, -112.0166)",
+     "bundled": false
+    },
+    {
+     "place": "Santaquin",
+     "records": 1,
+     "undecided": 1,
+     "example": "Summit Ridge Data Center: 15372 S. Ridge Farms Rd (39.946636, -111.80722)",
+     "bundled": false
+    },
+    {
+     "place": "Provo",
+     "records": 1,
+     "undecided": 0,
+     "example": "Provo Data Center: 1507 S 180 E (40.214104, -111.65521)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Box Elder",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Snowville",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Stratos Eastern: Hansel Valley Rd (41.786148, -112.64388)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Iron",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cedar City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Antelope Data Center: West Antelope Springs Rd (37.795376, -113.37061)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Tooele",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Dugway",
+     "records": 1,
+     "undecided": 1,
+     "example": "Dugway Proving Ground Data Center: near Starks Rd (40.218567, -112.74486)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Beaver",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Milford",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Data Center: E Jon Cristian Dr (38.498005, -112.91599)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Carbon",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "near Price",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Beehive:  (39.61103, -110.69218)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Salt Lake",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "West Jordan",
+     "records": 1,
+     "undecided": 1,
+     "example": "SLC Data Center Campus, SLC-01, 02, 03: 3333 9000 S (40.58617, -111.97)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

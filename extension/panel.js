@@ -1,16 +1,16 @@
-// In-page panel for trackdatacenters.com: type a ZIP, see the nearest tracked data center in a covered state.
-// Runs as a content script, so data requests come from the tracker's own page, the same way its map loads them.
+// The panel: type a ZIP, see the nearest tracked data center, the officials who decide and a letter to send.
+// The same code runs in two places: as the extension's own page (app.html), and as a side drawer on
+// FracTracker's tracker page. The tracker's data is a public service, so neither needs the other.
 (() => {
   if (window.__dcfPanel) return;
   window.__dcfPanel = true;
 
-  const DATA_URL = (cursor) => `/api/data/data-centers?limit=500&cursor=${cursor}&fields=complete`;
-  // The cache holds the tracker's whole download; coverage is applied when ranking, so the key only
-  // changes when the stored shape does.
-  const CACHE_KEY = 'dcfCacheV3';
-  const OLD_CACHE_KEYS = ['dcfCache', 'dcfCacheV2'];
+  // The cache holds the tracker's whole download, already cleaned by tracker.js.
+  const CACHE_KEY = 'dcfC1Cache';
   const PREFS_KEY = 'dcfPrefs';
   const PENDING_KEY = 'dcfPending';
+  // True on the extension's own page; false in the drawer on the tracker's page.
+  const SOLO = window.__dcfSolo === true || /^(chrome|moz)-extension:$/.test(location.protocol);
   const CACHE_MS = 30 * 60 * 1000;
   const NEARBY_COUNT = 6; // "Closest" list at first
   const NEARBY_MAX = 15; // after "Show more"
@@ -75,7 +75,8 @@
   const NO_LEADERS = { state: null, counties: {}, munis: {}, asOf: '' };
   async function leadersFor(stateName) {
     const abbr = DCF.STATE_ABBR[stateName];
-    if (!abbr) return NO_LEADERS;
+    const info = DCF.stateInfo(stateName);
+    if (!abbr || (info && info.officials === false)) return NO_LEADERS;
     const m = await mod(`leaders/${abbr.toLowerCase()}`);
     return { state: m.STATE || null, counties: m.COUNTIES || {}, munis: m.MUNIS || {}, asOf: m.AS_OF || '' };
   }
@@ -91,36 +92,23 @@
     return m < 1 ? t('panel.just_now') : m === 1 ? t('panel.one_minute_ago') : t('panel.minutes_ago', { m });
   };
 
+  // A small stable number from a record id, to vary what is shown between projects.
+  const idHash = (id) => [...String(id)].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 9973, 7);
+
   // ---------- data ----------
 
-  let dataCache = null; // { ts, rows }
-
-  async function fetchAllDataCenters() {
-    const rows = [];
-    let cursor = 0;
-    for (let page = 0; page < 20; page++) {
-      const res = await fetch(DATA_URL(cursor), { headers: { 'X-App-Request': '1' }, credentials: 'same-origin' });
-      if (!res.ok) throw new Error(t('panel.http_error', { status: res.status }));
-      const body = await res.json();
-      const batch = Array.isArray(body.data) ? body.data : [];
-      rows.push(...batch);
-      if (body.nextCursor == null || !batch.length) break;
-      cursor = body.nextCursor;
-    }
-    // Keep every state: rankByDistance applies coverage, so a later coverage change never needs a cache reset.
-    return rows.filter((r) => r && typeof r === 'object');
-  }
+  let dataCache = null; // { ts, rows, wins }
 
   async function loadData(force = false) {
     if (!force && dataCache && Date.now() - dataCache.ts < CACHE_MS) return dataCache;
     if (!force) {
       const saved = await store.get(CACHE_KEY);
-      if (saved && Array.isArray(saved.rows) && Date.now() - saved.ts < CACHE_MS) return (dataCache = saved);
+      if (saved && Array.isArray(saved.rows) && Date.now() - saved.ts < CACHE_MS) return (dataCache = { wins: [], ...saved });
     }
-    const rows = await fetchAllDataCenters();
-    dataCache = { ts: Date.now(), rows };
+    let got;
+    try { got = await DCF_TRACKER.load(); } catch (err) { throw new Error(t('panel.http_error', { status: err && err.message ? err.message : '' })); }
+    dataCache = { ts: Date.now(), rows: got.rows, wins: got.wins };
     await store.set(CACHE_KEY, dataCache);
-    for (const key of OLD_CACHE_KEYS) store.remove(key);
     return dataCache;
   }
 
@@ -138,11 +126,7 @@
   }
 
   const outsideHint = () => t('panel.outside_hint');
-  const LISTED = DCF.STATES.filter((s) => s.listed !== false);
-  const STATE_STRIP = LISTED.map((s) => s.abbr).join(' · ');
-  const STATE_COUNT = DCF.STATES.filter((s) => s.abbr !== 'DC').length;
-  const stateNames = LISTED.map((s) => (s.abbr === 'DC' ? 'DC' : s.name));
-  const idleText = () => t('panel.idle_text', { states: stateNames.slice(0, -1).join(', '), last: stateNames[stateNames.length - 1] });
+  const idleText = () => t('panel.idle_text');
 
   // ---------- shell ----------
 
@@ -163,7 +147,7 @@
   const shellLaunch = () => html`<button class="launch" type="button" title="${t('panel.launch_title')}">${raw(PIN)}<span>${t('panel.launch_label')}</span></button>`;
   const shellHeader = () => html`<header class="top">
         ${raw(RACK)}
-        <div><div class="t" id="dcf-title">${t('panel.drawer_title')}</div><div class="s" title="${STATE_STRIP}">${t('panel.drawer_sub', { count: STATE_COUNT })}</div></div>
+        <div><div class="t" id="dcf-title">${t('panel.drawer_title')}</div><div class="s">${t('panel.drawer_sub', { publisher: DCF_TRACKER.PUBLISHER })}</div></div>
         <select class="lang" aria-label="${t('panel.language')}">${DCF_I18N.langs.map((code) => html`<option value="${code}" ${code === DCF_I18N.lang ? 'selected' : ''}>${DCF_I18N.NAMES[code]}</option>`)}</select>
         <button class="full-btn" type="button" aria-label="${t('panel.full_screen')}" title="${t('panel.full_screen')}" aria-pressed="false">⤢</button>
         <button class="x" type="button" aria-label="${t('panel.close_panel')}">×</button>
@@ -301,9 +285,14 @@
 
   renderShell();
 
-  // Follow the tracker's own light/dark switch.
-  const syncTheme = () => host.classList.toggle('dark', document.documentElement.dataset.theme === 'dark');
+  // Follow the reader's light or dark setting. A page that sets data-theme itself is followed instead.
+  const darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  const syncTheme = () => {
+    const page = document.documentElement.dataset.theme;
+    host.classList.toggle('dark', page ? page === 'dark' : SOLO && !!darkQuery && darkQuery.matches);
+  };
   syncTheme();
+  if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener('change', syncTheme);
   new MutationObserver(syncTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
   function openDrawer() {
@@ -311,8 +300,7 @@
     launch.hidden = true;
     mod('zips'); // warm up the ZIP table so the as-you-type hint is instant
     setTimeout(() => input.focus(), 50);
-    focusedKey = '';
-    if (state.ranked.length) focusMap();
+    if (!SOLO && !state.ranked.length) followSelection();
     showTour();
   }
 
@@ -345,6 +333,7 @@
     setTimeout(() => tour.querySelector('button').focus(), 60);
   }
   function closeDrawer() {
+    if (SOLO) return; // the extension's own page is the panel: there is nothing behind it to go back to
     drawer.classList.remove('open');
     launch.hidden = false;
     launch.focus();
@@ -360,8 +349,6 @@
     drawer.classList.toggle('full', on);
     syncFullBtn(on);
     if (save) savePrefs();
-    focusedKey = ''; // the map may have moved meanwhile, so the next sidebar view refocuses it
-    if (!on) focusMap(); // back in sidebar mode, show the chosen project on the tracker's map again
   }
   const isFull = () => drawer.classList.contains('full');
 
@@ -377,47 +364,39 @@
     toastTimer = setTimeout(() => el.classList.remove('show'), isError ? 7000 : 2200);
   }
 
-  // In sidebar mode, fly the tracker's own map to the chosen project (open = also open its card there).
-  let focusedKey = '';
-  async function focusMap(open = false) {
-    if (!hasChrome || !chrome.runtime || !chrome.runtime.sendMessage) return;
-    if (!drawer.classList.contains('open') || (isFull() && !open)) return;
+  // The link to the tracker's own map is drawn from the cached record at once, then corrected in place:
+  // the tracker reissues its record numbers whenever it reloads its layer.
+  async function refreshMapLink() {
     const hit = state.ranked[state.idx];
-    if (!hit || !Number.isFinite(hit.site.lat) || !Number.isFinite(hit.site.lon)) return;
-    const key = `${hit.rec.id}#${hit.site.lat},${hit.site.lon}`;
-    if (!open && key === focusedKey) return;
-    focusedKey = key;
-    // The tracker's map only holds the projects of the state page that is open. If the project is in
-    // another state, switch the page to that state first and carry this search along.
-    const pageState = (location.pathname.match(/^\/usa\/([^/]+)/) || [])[1] || '';
-    const info = DCF.stateInfo(hit.rec.state) || {};
-    const wantState = info.trackerPage || '';
-    if (pageState && !wantState && info.name) {
-      // Registered, with projects in the API, but the tracker has no page for the state yet (Iowa in Oct 2026).
-      toast(t('panel.toast_no_map_page', { state: hit.rec.state, project: hit.rec.name }));
-      return;
-    }
-    if (pageState && wantState && pageState !== wantState && state.noNavFor !== hit.rec.id) {
-      toast(t('panel.toast_switching', { state: hit.rec.state }));
-      try {
-        await chrome.runtime.sendMessage({ type: 'dcf-goto-state', page: wantState, zip: state.origin.zip, query: state.origin.zip ? input.value : hit.rec.name, idx: state.idx, navFor: hit.rec.id });
-      } catch (err) {
-        toast(t('panel.toast_switch_failed', { error: err && err.message ? err.message : err }), true);
-      }
-      return;
-    }
-    let res = null;
+    const a = body.querySelector('a[data-map-link]');
+    if (!hit || !a) return;
     try {
-      res = await chrome.runtime.sendMessage({ type: 'dcf-map-focus', lat: hit.site.lat, lon: hit.site.lon, zoom: 13, id: hit.rec.id, open });
-    } catch (err) {
-      focusedKey = '';
-      toast(t('panel.toast_no_background', { error: err && err.message ? err.message : err }), true);
-      return;
-    }
-    if (!res) { focusedKey = ''; toast(t('panel.toast_no_answer'), true); return; }
-    if (res.ok === false) { focusedKey = ''; toast(t('panel.toast_map_failed', { error: res.error || t('panel.unknown_error') }), true); return; }
-    toast(open && res.opened ? t('panel.toast_opened', { project: hit.rec.name }) : t('panel.toast_map_moved', { project: hit.rec.name, filtered: open && !res.opened ? t('panel.toast_marker_filtered') : '' }));
+      const oid = await DCF_TRACKER.objectId(hit.rec.id);
+      if (oid != null && state.ranked[state.idx] === hit && a.isConnected) { hit.rec.objectId = oid; a.href = DCF_TRACKER.mapLink(hit.rec, oid); }
+    } catch { /* the link drawn from the cache stays */ }
   }
+
+  // On the tracker's own page: when the reader selects a project on its map, the page address names that
+  // record. Show the same project here, unless a letter is open.
+  let followed = null;
+  function selectedObjectId() {
+    let hash = '';
+    try { hash = decodeURIComponent(location.hash || ''); } catch { return null; }
+    const m = hash.match(/data_s=id:[^&]*?:(\d+)/);
+    return m ? Number(m[1]) : null;
+  }
+  async function followSelection() {
+    const oid = selectedObjectId();
+    if (oid == null || oid === followed || !drawer.classList.contains('open') || !composer.hidden) return;
+    followed = oid;
+    try { await loadData(); } catch { return; }
+    const rec = dataCache.rows.find((r) => r.objectId === oid);
+    const cur = state.ranked[state.idx];
+    if (rec && !(cur && cur.rec.id === rec.id)) { input.value = rec.name; pickProject(rec); }
+  }
+  // Experience Builder changes the address without a hashchange event, so the address is also polled.
+  if (!SOLO) { window.addEventListener('hashchange', followSelection); setInterval(followSelection, 1500); }
+
   root.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     if (!sugList.hidden) { showSuggestions([]); return; } // first Escape closes the town list, the next the drawer
@@ -781,7 +760,7 @@
       if (jobsC) lines.push(tx('panel.jobs_construction_line', {}, { n: html`<b>${DCF.count(jobsC)}</b>` }));
       cards.push(figure('jobs', t('panel.jobs_card'), DCF.count(jobsL), jobsL === 1 ? t('panel.jobs_unit_one') : t('panel.jobs_unit_many'), lines,
         html`<div class="fnote">${t('panel.jobs_note')}</div>`));
-    } else missing.push(t('panel.missing_jobs'));
+    }
 
     // Announcement to planned opening.
     const tl = DCF.timeline(rec);
@@ -822,7 +801,7 @@
     const facts = dykFacts();
     const keys = DYK.filter((k) => facts[k]);
     if (!keys.length) return '';
-    const i = ((state.dykOffset || 0) + Math.abs(Number(rec.id) || 0)) % keys.length;
+    const i = ((state.dykOffset || 0) + idHash(rec.id)) % keys.length;
     return html`<section class="dyk" data-i="${i}">
       <h3>${t('panel.dyk_heading')}</h3>
       <p>${facts[keys[i]]}</p>
@@ -879,13 +858,17 @@
     const rows = [
       [t('panel.fact_status'), DCF.phaseLabel(rec.phase)],
       [t('panel.fact_record_type'), rec.type && rec.type !== 'Data Center' ? rec.type : ''],
+      [t('panel.fact_size_class'), rec.sizeRank || ''],
+      [t('panel.fact_purpose'), rec.purpose || ''],
       [t('panel.fact_focus'), (Array.isArray(rec.niche) ? rec.niche : []).map((n) => DCF.label(DCF.NICHES, n)).join(', ')],
       [t('panel.fact_announced'), DCF.fmtDate(rec.dateAnnounced)],
-      [t('panel.fact_expected_online'), online],
+      [t('panel.fact_expected_online'), rec.onlineText && !/^\d{4}$/.test(rec.onlineText) ? rec.onlineText : online],
       [t('panel.fact_power_source'), power],
       [t('panel.fact_onsite_plant'), btm || yesNo(rec.btmPower, t('panel.planned_btm'), '')],
       [t('panel.fact_substation'), yesNo(rec.dedicatedSubstation, t('panel.planned'), t('panel.not_mentioned'))],
-      [t('panel.fact_generators'), DCF.range(gens.min, gens.max, DCF.count)],
+      [t('panel.fact_generators'), DCF.range(gens.min, gens.max, DCF.count) || rec.generatorsText || ''],
+      [t('panel.fact_buildings_note'), rec.buildingsText || ''],
+      [t('panel.fact_cost_note'), rec.costText || ''],
       [t('panel.fact_cooling'), cooling],
       [t('panel.fact_water_use'), water],
       [t('panel.fact_jobs'), jobs],
@@ -895,6 +878,7 @@
       [t('panel.fact_address'), hit.site.address || rec.address],
       [t('panel.fact_sites'), Array.isArray(rec.sites) && rec.sites.length > 1 ? t('panel.sites_showing_closest', { n: rec.sites.length }) : ''],
       [t('panel.fact_accuracy'), DCF.CONFIDENCE[hit.site.locationConfidence || rec.locationConfidence] || ''],
+      [t('panel.fact_added'), DCF.fmtDate(rec.dateAdded)],
       [t('panel.fact_updated'), DCF.fmtDate(rec.dateUpdated)],
     ].filter(([, v]) => v);
     return html`<section class="blk"><h3>${t('panel.key_details')}</h3><dl class="facts">${rows.map(([k, v]) => html`<dt>${k}</dt><dd>${v}</dd>`)}</dl></section>`;
@@ -914,7 +898,9 @@
   };
   function govFor(stateName) {
     const s = DCF.stateInfo(stateName);
-    return s ? { tip: (town) => tipHtml(s.tip, town), directory: s.directory, election: s.election || '', countyLevel: s.countyLevel !== false, planningDecides: !!s.planningDecides } : GENERIC_GOV;
+    if (!s) return GENERIC_GOV;
+    // A state whose who-decides text is not written yet keeps the general wording and the national directory.
+    return { tip: s.tip ? (town) => tipHtml(s.tip, town) : GENERIC_GOV.tip, directory: Array.isArray(s.directory) ? s.directory : GENERIC_GOV.directory, election: s.election || '', countyLevel: s.countyLevel !== false, planningDecides: !!s.planningDecides };
   }
 
   const norm = (s) => String(s || '').toLowerCase().replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
@@ -977,6 +963,17 @@
     return parts.length ? html`<div class="bcontact">${parts}</div>` : '';
   }
 
+  // People may carry from/until dates (YYYY-MM-DD), so a roster changes on the day the seat does.
+  const todayIso = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+  const seated = (list) => { const now = todayIso(); return (Array.isArray(list) ? list : []).filter((p) => p && (!p.from || p.from <= now) && (!p.until || p.until > now)); };
+  // Under a roster that is about to change: who takes a seat, and when.
+  function incomingNote(list) {
+    const now = todayIso();
+    const next = (Array.isArray(list) ? list : []).filter((p) => p && p.from && p.from > now);
+    if (!next.length) return '';
+    return html`<div class="fine incoming">${next.map((p) => html`<div>${tx('panel.incoming', { date: DCF.fmtDate(p.from), title: p.title || '' }, { name: html`<b>${p.name}</b>` })}</div>`)}</div>`;
+  }
+
   // Every person drawn in the current result, so the composer can find them by index.
   let recipients = [];
 
@@ -1035,7 +1032,7 @@
     }
     return html`<li class="${small ? 'sm' : ''} ${sent ? 'sent' : ''}" data-score="${imp.score}" data-why="${imp.why}" data-ridx="${idx}">
       <span class="av"${p.photo ? html` data-photo="${p.photo}"` : ''} aria-hidden="true">${initials(p.name)}</span>
-      <span class="who"><div class="nm">${url ? html`<a href="${url}" target="_blank" rel="noopener">${p.name}</a>` : p.name}</div><div class="ti">${p.title}${p.role ? tx('panel.role_sep', {}, { role: html`<i>${p.role}</i>` }) : ''}</div></span>
+      <span class="who"><div class="nm">${url ? html`<a href="${url}" target="_blank" rel="noopener">${p.name}</a>` : p.name}</div><div class="ti">${p.title}${p.role ? tx('panel.role_sep', {}, { role: html`<i>${p.role}</i>` }) : ''}${p.until && p.until > todayIso() ? html` <span class="until">${t('panel.until', { date: DCF.fmtDate(p.until) })}</span>` : ''}</div></span>
       ${sent ? html`<span class="sentmark" title="${t('panel.you_wrote')}">✓</span>` : ''}
       ${PARTY_NAMES[party] ? html`<span class="party ${party}" title="${t(PARTY_NAMES[party])}">${party}</span>` : ''}
       ${write}
@@ -1110,18 +1107,19 @@
 
   // A board or commission, collapsed unless it is the one that decides.
   function board(b, open, ctx) {
-    const members = Array.isArray(b.members) ? b.members : [];
+    const members = seated(b.members);
     if (!members.length) return '';
     const bctx = { ...ctx, body: b, role: b.role };
     return html`<details class="board" ${open ? 'open' : ''}>
       <summary><b>${b.name}</b> <span class="cnt">${members.length}</span>${b.url ? html` <a href="${safeHref(b.url)}" target="_blank" rel="noopener" class="blink">${t('panel.board_count_link')}</a>` : ''}</summary>
       ${contactLine(b)}
       <ul class="leaders">${members.map((m) => person(m, bctx, true))}</ul>
+      ${incomingNote(b.members)}
     </details>`;
   }
 
   function staffList(list, ctx) {
-    const staff = Array.isArray(list) ? list : [];
+    const staff = seated(list);
     return staff.length ? html`<ul class="leaders staff">${staff.map((m) => person(m, { ...ctx, role: 'staff' }, true))}</ul>` : '';
   }
 
@@ -1174,7 +1172,8 @@
       const cctx = { tier: 'county', place, record: info, role: 'governing', decides: countyDecides };
       tiers.push(tier(isDC ? t('panel.tier_district') : t('panel.tier_county'), placeShown, html`${info.governmentType}${info.seat && !isDC ? t('panel.county_seat', { seat: info.seat }) : ''}${info.website ? html` · <a href="${safeHref(info.website)}" target="_blank" rel="noopener">${t('panel.website_link')}</a>` : ''}`, html`
         ${contactLine(info.contact)}
-        <ul class="leaders">${(info.leaders || []).map((p) => person(p, cctx))}</ul>
+        <ul class="leaders">${seated(info.leaders).map((p) => person(p, cctx))}</ul>
+        ${incomingNote(info.leaders)}
         ${bodies.map((b) => board(b, countyDecides && b.role !== 'planning', cctx))}
         ${staffList(info.staff, cctx)}
         ${info.note ? html`<div class="fine">${info.note}</div>` : ''}
@@ -1190,9 +1189,10 @@
     if (st && Array.isArray(st.leaders) && st.leaders.length) {
       const sctx = { tier: 'state', place: stateName, record: st, role: 'governing' };
       tiers.push(tier(t('panel.tier_state'), stateName, t('panel.state_sub'), html`
-        <details class="board" open><summary><b>${t('panel.state_leaders')}</b> <span class="cnt">${st.leaders.length}</span></summary>
+        <details class="board" open><summary><b>${t('panel.state_leaders')}</b> <span class="cnt">${seated(st.leaders).length}</span></summary>
         ${contactLine(st.contact)}
-        <ul class="leaders">${st.leaders.map((p) => person(p, sctx, true))}</ul></details>
+        <ul class="leaders">${seated(st.leaders).map((p) => person(p, sctx, true))}</ul>
+        ${incomingNote(st.leaders)}</details>
         ${st.note ? html`<div class="fine">${st.note}</div>` : ''}`));
     }
 
@@ -1232,11 +1232,108 @@
     }
   }
 
+  // ---------- local action: what residents and local governments have already done ----------
+
+  // Where FracTracker takes reports of petitions, groups, victories and local rules it has missed.
+  const SUBMIT_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSd3Bfp1rp6MuyRmsUDoGhHbVv-TZiFJlUpm3LffOcU9TLYQcw/viewform';
+  const hostName = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+
+  // The petition and the community groups the tracker records for this project. The links open pages
+  // run by residents. The extension signs nothing and joins nothing.
+  function community(rec) {
+    const c = rec.community;
+    if (!c) return '';
+    const status = c.resistance ? t(`panel.resistance_${c.resistance}`) : c.pushback ? t('panel.resistance_reported') : '';
+    const groups = Array.isArray(c.groups) ? c.groups : [];
+    return html`<section class="blk action">
+      <h3>${t('panel.local_action')}</h3>
+      ${status ? html`<div class="chips"><span class="chip act">${status}</span></div>` : ''}
+      ${c.advocacy ? html`<p class="summary">${c.advocacy}</p>` : ''}
+      ${c.petition || groups.length ? html`<div class="actions">
+        ${c.petition ? html`<a class="btn primary" href="${safeHref(c.petition)}" target="_blank" rel="noopener">${t('panel.sign_petition')}</a>` : ''}
+        ${groups.map((g) => html`<a class="btn" href="${safeHref(g)}" target="_blank" rel="noopener">${t('panel.community_group', { site: hostName(g) })}</a>`)}
+      </div>` : ''}
+      <div class="fine">${t('panel.local_action_note', { publisher: DCF_TRACKER.PUBLISHER })}</div>
+    </section>`;
+  }
+
+  // A victory the tracker has recorded for this project.
+  function victory(rec) {
+    const v = rec.victory;
+    if (!v) return '';
+    const links = Array.isArray(v.links) ? v.links : [];
+    return html`<section class="victory">
+      <div class="vh">${t('panel.victory_heading')}</div>
+      ${v.kind ? html`<div class="vk">${v.kind}</div>` : ''}
+      ${v.narrative ? html`<p>${v.narrative}</p>` : ''}
+      ${links.length ? html`<div class="links">${links.map((u) => html`<a href="${safeHref(u)}" target="_blank" rel="noopener">${hostName(u)} ↗</a>`)}</div>` : ''}
+      <div class="fine">${t('panel.victory_note', { publisher: DCF_TRACKER.PUBLISHER })}</div>
+    </section>`;
+  }
+
+  // The three victories nearest the search, whatever stage their projects are in.
+  function winsNear() {
+    const wins = (dataCache && dataCache.wins) || [];
+    const o = state.origin;
+    if (!wins.length || !o) return '';
+    const list = wins.map((w) => ({ w, miles: DCF.distanceMiles(o.lat, o.lon, w.lat, w.lon) })).sort((a, b) => a.miles - b.miles).slice(0, 3);
+    return html`<section class="blk wins"><h3>${t('panel.wins_heading')}</h3><ol class="winlist">${list.map(({ w, miles }) => html`
+      <li><div class="win"><span class="mi">${t('panel.miles_short', { miles: miles.toFixed(0) })}</span>
+        <span class="nn"><div>${w.name}</div><div class="sub">${[w.city, w.state].filter(Boolean).join(', ')}${w.kind ? html` · ${w.kind}` : ''}</div>
+        ${w.narrative ? html`<div class="sub">${w.narrative}</div>` : ''}
+        <div class="links">${w.recId ? html`<button type="button" class="more" data-act="pick-id" data-id="${w.recId}">${t('panel.wins_view')}</button>` : ''}${(w.links || []).slice(0, 2).map((u) => html`<a href="${safeHref(u)}" target="_blank" rel="noopener">${hostName(u)} ↗</a>`)}</div></span></div></li>`)}</ol>
+      <div class="fine">${t('panel.wins_note', { n: wins.length, publisher: DCF_TRACKER.PUBLISHER })}</div></section>`;
+  }
+
+  // Moratoriums, bans and zoning restrictions whose area covers the site. They are read from the
+  // tracker's restrictions layer once per project, after the result is drawn, and kept on the record so
+  // the letter can cite them.
+  const RULE_KINDS = ['moratorium', 'ban', 'zoning_restriction', 'curative_amendment'];
+  const RULE_STATUSES = ['active', 'pending', 'defeated', 'cancelled', 'expired'];
+  const RULE_LEVELS = ['municipality', 'county', 'tribal', 'state'];
+  function ruleLine(r) {
+    const kind = t(`panel.rule_kind_${RULE_KINDS.includes(r.category) ? r.category : 'other'}`);
+    const status = RULE_STATUSES.includes(r.status) ? r.status : 'unknown';
+    const dates = [r.from ? t('panel.rule_from', { date: DCF.fmtDate(r.from) }) : '', r.to ? t('panel.rule_to', { date: DCF.fmtDate(r.to) }) : ''].filter(Boolean).join(' ');
+    return html`<li class="rule">
+      <div><b>${r.name}</b> <span class="lvl">${t(`panel.rule_level_${RULE_LEVELS.includes(r.level) ? r.level : 'other'}`)}</span></div>
+      <div><span class="chip rs-${status}">${t(`panel.rule_status_${status}`)}</span> ${kind}${dates ? html` · ${dates}` : ''}</div>
+      ${r.notes ? html`<div class="sub">${r.notes}</div>` : ''}
+      ${r.sources.length ? html`<div class="links">${r.sources.slice(0, 3).map((src) => html`<a href="${safeHref(src.id)}" target="_blank" rel="noopener">${src.text} ↗</a>`)}</div>` : ''}
+    </li>`;
+  }
+  // rec.rules: undefined while loading, null when the request failed, else the list.
+  function rulesBlock(rec) {
+    const rules = rec.rules;
+    const inner = rules === undefined
+      ? html`<div class="fine">${t('panel.rules_loading')}</div>`
+      : rules === null
+        ? html`<div class="fine">${t('panel.rules_failed')}</div>`
+        : rules.length
+          ? html`<ul class="plain rules">${rules.map(ruleLine)}</ul>`
+          : html`<div class="fine">${t('panel.rules_none', { publisher: DCF_TRACKER.PUBLISHER })}</div>`;
+    return html`<section class="blk rules-blk">
+      <h3>${t('panel.rules_heading')}</h3>
+      ${inner}
+      <div class="fine">${tx('panel.rules_note', { publisher: DCF_TRACKER.PUBLISHER }, { form: html`<a href="${SUBMIT_FORM}" target="_blank" rel="noopener">${t('panel.rules_tell')}</a>` })}</div>
+    </section>`;
+  }
+  async function fillRules(hit) {
+    const { rec, site } = hit;
+    if (Array.isArray(rec.rules)) return;
+    let rules = null;
+    try { rules = await DCF_TRACKER.rulesAt(site.lat, site.lon); } catch { rules = null; }
+    rec.rules = rules;
+    const cur = state.ranked[state.idx];
+    const el = body.querySelector('section.rules-blk');
+    if (cur && cur.rec === rec && el) replaceWith(el, rulesBlock(rec));
+  }
+
   function companies(rec) {
     const groups = rec.stakeholders && typeof rec.stakeholders === 'object' ? rec.stakeholders : {};
     const chips = [];
     for (const [code, names] of Object.entries(groups)) {
-      for (const name of Array.isArray(names) ? names : []) chips.push(html`<span class="chip">${tx('panel.company_role_chip', { role: DCF.ROLES[code] || code }, { name: html`<b>${name}</b>` })}</span>`);
+      for (const name of Array.isArray(names) ? names : []) chips.push(html`<span class="chip">${tx('panel.company_role_chip', { role: DCF.ROLES[code] ? t(DCF.ROLES[code]) : code }, { name: html`<b>${name}</b>` })}</span>`);
     }
     if (!chips.length && Array.isArray(rec.companies)) rec.companies.forEach((n) => chips.push(html`<span class="chip"><b>${n}</b></span>`));
     if (!chips.length) return '';
@@ -1275,7 +1372,7 @@
     const rest = Math.min(NEARBY_MAX, state.ranked.length) - list.length;
     return html`<section class="blk near-blk"><h3>${t('panel.closest_to', { origin: originLabel() })}</h3><ol class="near">${list.map((h, i) => html`
       <li><button type="button" data-pick="${i}" aria-current="${String(i === state.idx)}"><span class="mi">${t('panel.miles_short', { miles: h.miles.toFixed(1) })}</span>
-        <span class="nn"><div>${h.rec.name}</div><div class="sub"><span class="dot" style="background: ${DCF.stageInfo(h.rec.phase).color}"></span>${t('panel.sug_phase_place', { phase: DCF.phaseLabel(h.rec.phase), place: DCF.placeLine(h.site.municipality || h.rec.municipality) })}</div></span></button></li>`)}</ol>
+        <span class="nn"><div>${h.rec.name}${h.rec.victory ? html` <span class="wonmark" title="${t('panel.victory_chip')}">★</span>` : ''}</div><div class="sub"><span class="dot" style="background: ${DCF.stageInfo(h.rec.phase).color}"></span>${t('panel.sug_phase_place', { phase: DCF.phaseLabel(h.rec.phase), place: DCF.placeLine(h.site.municipality || h.rec.municipality) })}</div></span></button></li>`)}</ol>
       ${rest > 0 ? html`<button class="more" type="button" data-act="near-more">${t('panel.show_more', { n: rest })}</button>` : ''}
       <div class="fine">${t('panel.not_the_project')}</div></section>`;
   }
@@ -1300,42 +1397,17 @@
     </section>`;
   }
 
-  // Why the tracker may show nothing near the searched ZIP: not covered, not yet reported, or far away.
+  // Why the nearest project may be far away: the tracker lists only what has surfaced publicly.
   function coverageNote(hit) {
     const origin = state.origin || {};
     const originState = origin.state ? (DCF.stateName(origin.state) || origin.state) : '';
-    if (!originState) return '';
-    const rows = (dataCache && dataCache.rows) || [];
-    const inState = rows.filter((r) => r.state === originState).length;
-    const covered = DCF.COVERED_STATES.has(originState);
-    const reg = DCF.stateInfo(originState);
+    if (!originState || state.idx > 0 || hit.miles <= 40) return '';
+    const inState = ((dataCache && dataCache.rows) || []).filter((r) => r.state === originState).length;
     const sameState = hit.rec.state === originState;
-    const far = hit.miles > 40;
     const projects = inState === 1 ? t('panel.project_one') : t('panel.project_many');
-    if (sameState && !far) {
-      // The tracker's API lists the state's projects but it has no map page for the state yet (Iowa in Oct 2026).
-      if (covered && reg && !reg.trackerPage && inState > 0) {
-        return html`<section class="gap"><b>${t('panel.gap_no_map_lead', { state: originState })}</b>${t('panel.gap_no_map', { n: inState, projects, state: originState })}</section>`;
-      }
-      return '';
-    }
-    // The gap banner describes the nearest project; a project chosen by name or from the nearby list is not it.
-    if (state.idx > 0) return '';
-    let why;
-    if (inState === 0 && covered) {
-      const page = reg && reg.trackerPage ? t('panel.gap_page_soon', { state: originState }) : t('panel.gap_no_page', { state: originState });
-      why = tx('panel.gap_none_recorded', { page, state: originState }, { lead: html`<b>${t('panel.gap_none_recorded_lead', { state: originState })}</b>` });
-    } else if (inState === 0) {
-      why = tx('panel.gap_not_covered', {}, { state: html`<b>${originState}</b>` });
-    } else if (!covered) {
-      // The count phrase is bold when the translation keeps it in one piece.
-      const text = t('panel.gap_not_researched', { n: inState, projects, state: originState });
-      const phrase = `${inState} ${projects} in ${originState}`;
-      const [head, ...rest] = text.split(phrase);
-      why = rest.length ? html`${head}<b>${phrase}</b>${rest.join(phrase)}` : html`${text}`;
-    } else {
-      why = html`${t('panel.gap_far', { origin: originLabel(), state: originState, n: inState, projects })}`;
-    }
+    const why = inState === 0
+      ? tx('panel.gap_none_recorded', { state: originState }, { lead: html`<b>${t('panel.gap_none_recorded_lead', { state: originState })}</b>` })
+      : html`${t('panel.gap_far', { origin: originLabel(), state: originState, n: inState, projects })}`;
     return html`<section class="gap"><b>${t('panel.gap_lead', { inState: sameState ? '' : t('panel.in_state', { state: originState }) })}</b>${tx('panel.gap_nearest', { miles: hit.miles.toFixed(0), inState: sameState ? '' : t('panel.in_state', { state: hit.rec.state }) }, { why })}</section>`;
   }
 
@@ -1355,8 +1427,6 @@
     const muni = site.municipality || rec.municipality || {};
     const county = (muni.counties || [])[0] || '';
     const town = (muni.towns || [])[0] || '';
-    const pageSlug = rec.stateSlug || (DCF.stateInfo(rec.state) || {}).trackerPage || '';
-    const profile = rec.slug && pageSlug ? `/usa/${encodeURIComponent(pageSlug)}/data-centers/${encodeURIComponent(rec.slug)}` : '';
     const gmaps = `https://www.google.com/maps/search/?api=1&query=${site.lat},${site.lon}`;
     const stage = DCF.stageInfo(rec.phase);
     setHTML(body, html`
@@ -1370,12 +1440,14 @@
         <div class="chips">${phaseChip(rec.phase)}${(rec.niche || []).map((n) => html`<span class="chip">${DCF.label(DCF.NICHES, n)}</span>`)}${rec.type && rec.type !== 'Data Center' ? html`<span class="chip">${rec.type}</span>` : ''}</div>
       </div>
       <div class="cta" hidden></div>
+      ${victory(rec)}
       ${stageBlock(rec.phase)}
       ${picture(hit)}
       ${mediaBlock(rec)}
       ${numbers(rec)}
       ${didYouKnow(rec)}
-      ${paragraphs(rec.info)}
+      ${community(rec)}
+      ${rulesBlock(rec)}
       ${leadership(L, rec.state, county, town)}
       ${facts(rec, hit)}
       ${companies(rec)}
@@ -1383,13 +1455,13 @@
       ${notes(rec)}
       ${sources(rec)}
       <div class="actions">
-        ${hasChrome ? html`<button type="button" class="btn primary" data-act="map-open">${t('panel.show_on_map')}</button>` : ''}
-        ${profile ? html`<a class="btn ${hasChrome ? '' : 'primary'}" href="${profile}" target="_blank" rel="noopener">${t('panel.full_profile')}</a>` : ''}
+        <a class="btn primary" data-map-link href="${DCF_TRACKER.mapLink(rec)}" target="_blank" rel="noopener">${t('panel.show_on_map')}</a>
         <a class="btn" href="${gmaps}" target="_blank" rel="noopener">${t('panel.open_google_maps')}</a>
       </div>
       ${nearby()}
+      ${winsNear()}
       <div class="foot">
-        ${t('panel.foot_data', { ago: minutesAgo(dataCache.ts) })}<button type="button" data-act="refresh">${t('panel.refresh')}</button><br>
+        ${tx('panel.foot_data', { ago: minutesAgo(dataCache.ts) }, { tracker: html`<a href="${DCF_TRACKER.EXPERIENCE}" target="_blank" rel="noopener">${DCF_TRACKER.NAME}</a>`, publisher: html`<a href="${DCF_TRACKER.HOME}" target="_blank" rel="noopener">${DCF_TRACKER.PUBLISHER}</a>` })}<button type="button" data-act="refresh">${t('panel.refresh')}</button><br>
         ${t('panel.foot_zip')}<br>
         ${t('panel.foot_comparisons')}<br>
         ${t('panel.foot_credit')}${hasChrome && chrome.runtime && chrome.runtime.getURL ? html` · <a href="${chrome.runtime.getURL('about.html')}" target="_blank" rel="noopener">${t('panel.about_link')}</a>` : ''}
@@ -1402,7 +1474,8 @@
     body.scrollTop = 0;
     markImpact();
     fillPhotos();
-    focusMap();
+    refreshMapLink();
+    fillRules(hit);
   }
 
   function showRenderError(err) {
@@ -1445,9 +1518,9 @@
       const next = replaceWith(btn.closest('.alt'), altBlock(kind));
       next.classList.add('fresh');
       next.querySelector('.shuffle').focus();
-    } else if (act === 'map-open') {
-      if (isFull()) setFull(false);
-      focusMap(true);
+    } else if (act === 'pick-id') {
+      const rec = dataCache.rows.find((r) => r.id === btn.dataset.id);
+      if (rec) pickProject(rec);
     } else if (act === 'all-sources') {
       state.showAllSources = true;
       const y = body.scrollTop;
@@ -1576,7 +1649,8 @@
     const hit = currentHit();
     if (!hit) return true;
     if (!o) return false; // no ZIP given: never claim to be a constituent
-    const strip = (s) => norm(s).replace(/ (county|city|borough|township|town|village)$/, '');
+    // The writer's county arrives in the interface language ("Condado de Lackawanna"); the roster's is English.
+    const strip = (s) => norm(s).replace(/^(city|town|village|borough|township) of /, '').replace(/^(condado|ciudad|parroquia) de /, '').replace(/ (county|parish|city|borough|township|town|village)$/, '');
     const same = (a, b) => !!a && !!b && strip(a) === strip(b);
     const sameState = (DCF.stateName(o.state) || o.state) === hit.rec.state;
     if (r.tier === 'state') return sameState;
@@ -1661,7 +1735,7 @@
   // When to check back, for the reminder offered after a letter. A dated pending approval on the
   // tracker's record wins; otherwise the project's stage sets the interval, since most records carry no
   // dated approval. Unknown stages fall to 30 days. The reminder links the municipal or county website.
-  const REMIND_DAYS = { proposed: 14, preliminary: 30, delayed: 45, expansion: 21, construction: 60, operational: 90, withdrawn: 60, rejected: 90, retired: 0 };
+  const REMIND_DAYS = { proposed: 14, preliminary: 30, approved: 45, expansion: 21, operational: 90, suspended: 60, cancelled: 0 };
   const ymd = (d) => `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
   function calendarLink(title, dayStart, details) {
     const dayEnd = new Date(dayStart); dayEnd.setDate(dayEnd.getDate() + 1);
@@ -1674,7 +1748,7 @@
     if (pending) {
       const [y, m, d] = pending.iso.split('-').map(Number);
       const text = `${DCF.label(DCF.APPROVAL_TYPES, pending.type)}${pending.body ? t('panel.by_body', { body: pending.body }) : ''}`;
-      return { kind: 'decision', date: DCF.fmtDate(pending.date), text, site, calendar: calendarLink(t('panel.calendar_decision_title', { project: rec.name }), new Date(y, m - 1, d), t('panel.calendar_decision_details', { text, siteLine, url: 'https://trackdatacenters.com' })) };
+      return { kind: 'decision', date: DCF.fmtDate(pending.date), text, site, calendar: calendarLink(t('panel.calendar_decision_title', { project: rec.name }), new Date(y, m - 1, d), t('panel.calendar_decision_details', { text, siteLine, url: DCF_TRACKER.EXPERIENCE })) };
     }
     const key = String(rec.phase || '').toLowerCase();
     const days = key in REMIND_DAYS ? REMIND_DAYS[key] : 30;
@@ -1682,7 +1756,7 @@
     const s = DCF.stageInfo(rec.phase);
     const when = new Date(); when.setDate(when.getDate() + days);
     const date = DCF.fmtDate(`${when.getFullYear()}-${when.getMonth() + 1}-${when.getDate()}`);
-    return { kind: 'stage', date, days, text: t('panel.stage_label_short', { label: s.label, short: s.short }), site, calendar: calendarLink(t('panel.calendar_check_title', { project: rec.name }), when, t('panel.calendar_check_details', { label: s.label, note: s.note, siteLine, url: 'https://trackdatacenters.com' })) };
+    return { kind: 'stage', date, days, text: t('panel.stage_label_short', { label: s.label, short: s.short }), site, calendar: calendarLink(t('panel.calendar_check_title', { project: rec.name }), when, t('panel.calendar_check_details', { label: s.label, note: s.note, siteLine, url: DCF_TRACKER.EXPERIENCE })) };
   }
 
   // A link whose letter is too long for its method is marked copy-first: the click copies the letter,
@@ -1704,7 +1778,10 @@
   function sliderStop(key, i) {
     const order = DCF_LETTER[SLIDERS[key].order];
     const k = order[Math.max(0, Math.min(order.length - 1, Number(i) || 0))];
-    return { key: k, index: order.indexOf(k), ...DCF_LETTER[SLIDERS[key].table][k] };
+    // The tone's captions follow the project's stage (letter.js: toneCaption).
+    const hit = key === 'tone' ? currentHit() : null;
+    const cap = hit ? DCF_LETTER.toneCaption(k, hit.rec.phase) : DCF_LETTER[SLIDERS[key].table][k];
+    return { key: k, index: order.indexOf(k), label: cap.label, short: cap.short };
   }
   function slider(key) {
     const order = DCF_LETTER[SLIDERS[key].order];
@@ -1713,7 +1790,7 @@
     return html`<div class="slide">
       <label class="sl" for="${id}">${t(SLIDERS[key].label)}</label>
       <input type="range" id="${id}" data-slider="${key}" min="0" max="${order.length - 1}" step="1" value="${cur.index}" aria-valuetext="${t('panel.slider_valuetext', { label: cur.label, short: cur.short })}">
-      <div class="stops" aria-hidden="true">${order.map((k, j) => html`<button type="button" class="stop${j === cur.index ? ' on' : ''}" data-stop="${key}" data-value="${j}" tabindex="-1">${DCF_LETTER[SLIDERS[key].table][k].label}</button>`)}</div>
+      <div class="stops" aria-hidden="true">${order.map((k, j) => html`<button type="button" class="stop${j === cur.index ? ' on' : ''}" data-stop="${key}" data-value="${j}" tabindex="-1">${sliderStop(key, j).label}</button>`)}</div>
       <div class="sv" id="${id}-v">${cur.short}</div>
     </div>`;
   }
@@ -2141,14 +2218,25 @@
     const p = prefs || {};
     if (p.zip) input.value = p.zip;
     inactiveBox.checked = !!p.includeInactive;
-    if (p.full) setFull(true, { save: false });
+    if (SOLO) { drawer.classList.add('solo', 'full'); openDrawer(); }
+    else if (p.full) setFull(true, { save: false });
     setStatus('idle', idleText());
     await checkPending();
   })();
 
   if (hasChrome && chrome.runtime && chrome.runtime.onMessage) {
     chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
-      if (msg && msg.type === 'dcf-pending') { checkPending(); sendResponse({ ok: true }); }
+      if (!msg || msg.type !== 'dcf-pending') return;
+      // The popup has left a search in storage. On the extension's own page, bring this tab forward too.
+      checkPending();
+      if (SOLO && chrome.tabs && chrome.tabs.getCurrent) {
+        chrome.tabs.getCurrent((tab) => {
+          if (!tab) return;
+          chrome.tabs.update(tab.id, { active: true });
+          if (chrome.windows && tab.windowId != null) chrome.windows.update(tab.windowId, { focused: true });
+        });
+      }
+      sendResponse({ ok: true });
     });
   }
   // The popup can change the language, or set or clear the home ZIP, while a tracker page is open.

@@ -1,0 +1,207 @@
+{
+ "state": "WV",
+ "records": 12,
+ "undecided": 12,
+ "stateOfficialsBundled": [
+  {
+   "name": "Patrick Morrisey",
+   "title": "Governor of West Virginia",
+   "url": "https://governor.wv.gov/about/governor-wv"
+  },
+  {
+   "name": "Randy E. Smith",
+   "title": "President of the West Virginia Senate (District 14)",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith"
+  },
+  {
+   "name": "Charlotte R. Lane",
+   "title": "Chairman, Public Service Commission of West Virginia",
+   "url": "https://www.psc.state.wv.us/Bios/default.htm"
+  },
+  {
+   "name": "Harold D. Ward",
+   "title": "Cabinet Secretary, West Virginia Department of Environmental Protection",
+   "url": "https://dep.wv.gov/About/Pages/default.aspx"
+  },
+  {
+   "name": "Matthew Herridge",
+   "title": "Secretary of Commerce, West Virginia Department of Commerce",
+   "url": "https://governor.wv.gov/article/governor-morrisey-announces-cabinet-secretaries-departments-commerce-transportation-tourism"
+  },
+  {
+   "name": "Todd Hooker",
+   "title": "Acting Executive Director, Division of Economic Development (West Virginia Department of …",
+   "url": "https://westvirginia.gov/connect-with-us/meet-the-team/"
+  },
+  {
+   "name": "Chris Morris",
+   "title": "Director, West Virginia Data Economy Office (Division of Economic Development)",
+   "url": "https://westvirginia.gov/connect-with-us/meet-the-team/"
+  },
+  {
+   "name": "Todd Johnston",
+   "title": "Energy, Infrastructure, and Competitiveness Director (Deputy Chief of Staff), Office of t…",
+   "url": "https://governor.wv.gov/article/governor-morrisey-announces-energy-infrastructure-and-competitiveness-director"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Marion",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Marion County",
+   "places": [
+    {
+     "place": "Fairmont",
+     "records": 2,
+     "undecided": 2,
+     "example": "Hog Lick Aggregates: Hoglick Hollow Run (39.420273, -80.213455)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Mingo",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Mingo County",
+   "places": [
+    {
+     "place": "Holden",
+     "records": 1,
+     "undecided": 1,
+     "example": "Adams Fork Harless Data Center: Off Twentytwo Mine Rd (37.75417, -82.1179)",
+     "bundled": false
+    },
+    {
+     "place": "Wharncliffe",
+     "records": 1,
+     "undecided": 1,
+     "example": "Adams Fork Wharncliffe Data Center: 2002 Twisted Gun Rd (37.59904, -81.9545)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Putnam",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Putnam County",
+   "places": [
+    {
+     "place": "Buffalo",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Buffalo Data Center: Charleston Rd (38.635235, -81.96641)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Tucker",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Tucker County",
+   "places": [
+    {
+     "place": "Davis",
+     "records": 1,
+     "undecided": 1,
+     "example": "Ridgeline Microgrid: Off of US-48, near the City of Thomas (39.13851, -79.4867)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Cabell",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Cabell County",
+   "places": [
+    {
+     "place": "Huntington",
+     "records": 1,
+     "undecided": 1,
+     "example": "Alpha Technologies Data Center: 1125 6th Ave (38.41845, -82.4386)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jefferson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Jefferson County",
+   "places": [
+    {
+     "place": "Kearneysville",
+     "records": 1,
+     "undecided": 1,
+     "example": "QTS Kearneysville Data Center: between Route 115 and CSX railroad (39.33659, -77.85235)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Berkeley",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Berkeley County",
+   "places": [
+    {
+     "place": "Martinsburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Penzance Management: near Bedington and Berkeley Station Rds (39.526875, -77.89455)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Monongalia",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Monongalia County",
+   "places": [
+    {
+     "place": "Morgantown",
+     "records": 1,
+     "undecided": 1,
+     "example": "NETL’s Computational Science & Engineering Center: 3610 Collins Ferry Rd (39.67102, -79.975006)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Mason",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Mason County",
+   "places": [
+    {
+     "place": "Point Pleasant",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mountaineer Gigasystem/ Monarch Cloud Campus: Airport Rd and Hwy 62 (38.9132, -82.1103)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Ohio",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Ohio County",
+   "places": [
+    {
+     "place": "Wheeling",
+     "records": 1,
+     "undecided": 1,
+     "example": "Stokes Data Center: 74 Warwood Ave (40.101234, -80.70349)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "state": "DE",
+ "records": 3,
+ "undecided": 2,
+ "stateOfficialsBundled": [
+  {
+   "name": "Matt Meyer",
+   "title": "Governor of Delaware",
+   "url": "https://governor.delaware.gov/"
+  },
+  {
+   "name": "Kyle Evans Gay",
+   "title": "Lieutenant Governor of Delaware",
+   "url": "https://ltgov.delaware.gov/"
+  },
+  {
+   "name": "Harold Gray",
+   "title": "Chair, Delaware Public Service Commission",
+   "url": "https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/"
+  },
+  {
+   "name": "Greg Patterson",
+   "title": "Secretary, Department of Natural Resources and Environmental Control (DNREC)",
+   "url": "https://dnrec.delaware.gov/greg-patterson/"
+  },
+  {
+   "name": "David Edgell",
+   "title": "State Planning Director (State Planning Coordinator), Office of State Planning Coordinati…",
+   "url": "https://stateplanning.delaware.gov/"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "New Castle",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "New Castle County",
+   "places": [
+    {
+     "place": "Middletown",
+     "records": 1,
+     "undecided": 1,
+     "example": "Frightland Data Center: northeasterly Corner of Port Penn Road and Dupont Parkway (39.52704, -75.64808)",
+     "bundled": false
+    },
+    {
+     "place": "Newark",
+     "records": 1,
+     "undecided": 1,
+     "example": "The Newark Project: terminus of White Clay Center Drive (39.683014, -75.7245)",
+     "bundled": true
+    },
+    {
+     "place": "New Castle",
+     "records": 1,
+     "undecided": 0,
+     "example": "Starwood Digital Ventures/ Project Washington: Governor Lea Rd (39.60745, -75.6397)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

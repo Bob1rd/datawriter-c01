@@ -1,0 +1,986 @@
+{
+ "state": "VA",
+ "records": 466,
+ "undecided": 270,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Loudoun",
+   "records": 192,
+   "undecided": 84,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sterling",
+     "records": 81,
+     "undecided": 35,
+     "example": "Aligned Data Centers Ashburn Campus - Building IAD-01: 22580 RELOCATION DR (38.993076, -77.43411)",
+     "bundled": false
+    },
+    {
+     "place": "Ashburn",
+     "records": 71,
+     "undecided": 25,
+     "example": "ACC11 Digital Realty: Corner of Gresham and Waxpool (39.014893, -77.46363)",
+     "bundled": false
+    },
+    {
+     "place": "Leesburg",
+     "records": 20,
+     "undecided": 15,
+     "example": "Cochran Mill Road: 42277 COCHRAN MILL RD (39.074635, -77.51654)",
+     "bundled": false
+    },
+    {
+     "place": "Dulles",
+     "records": 8,
+     "undecided": 3,
+     "example": "DIGITAL LOUDOUN IV: 22125 BRODERICK DR (39.005142, -77.451195)",
+     "bundled": false
+    },
+    {
+     "place": "South Riding",
+     "records": 3,
+     "undecided": 2,
+     "example": "Amazon AWS IAD - H&M Property Campus: 25500 MEADOWDALE DR (38.92111, -77.4863)",
+     "bundled": false
+    },
+    {
+     "place": "ALDIE",
+     "records": 2,
+     "undecided": 1,
+     "example": "Allegro North Campus: 41567 BRIARFIELD LN (38.95632, -77.54516)",
+     "bundled": false
+    },
+    {
+     "place": "ASHBURN",
+     "records": 1,
+     "undecided": 1,
+     "example": "Brambleton Business Campus Data Center: 42842 ARCOLA BLVD (38.95391, -77.51837)",
+     "bundled": false
+    },
+    {
+     "place": "STERLING",
+     "records": 1,
+     "undecided": 1,
+     "example": "108 Carpenter Drive Data Center: 108 CARPENTER DR (38.99123, -77.42243)",
+     "bundled": false
+    },
+    {
+     "place": "Stone Ridge",
+     "records": 3,
+     "undecided": 1,
+     "example": "Amazon AWS IAD - 42090 Reeds Farm Ln Data Center: 42090 REEDS FARM LN (38.944927, -77.549866)",
+     "bundled": false
+    },
+    {
+     "place": "Aldie",
+     "records": 1,
+     "undecided": 0,
+     "example": "Amazon AWS IAD - Quail Campus: 24244 QUAIL RIDGE LN (38.94905, -77.56043)",
+     "bundled": false
+    },
+    {
+     "place": "Chantily",
+     "records": 1,
+     "undecided": 0,
+     "example": "AWS IAD61-IAD63 South Riding: 25316 PREDICTION LN (38.916767, -77.4938)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Prince William",
+   "records": 89,
+   "undecided": 52,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Manassas",
+     "records": 61,
+     "undecided": 33,
+     "example": "Airport Gateway Commerce Center: 10850 Airman Ave (38.72144, -77.49643)",
+     "bundled": false
+    },
+    {
+     "place": "Gainesville",
+     "records": 12,
+     "undecided": 9,
+     "example": "COPT DC 19 LLC: 8170 BETHLEHEM RD (38.779423, -77.54248)",
+     "bundled": false
+    },
+    {
+     "place": "Bristow",
+     "records": 10,
+     "undecided": 8,
+     "example": "Bristow Campus: 11480 NOKESVILLE RD (38.73797, -77.54125)",
+     "bundled": false
+    },
+    {
+     "place": "Bull Run",
+     "records": 1,
+     "undecided": 1,
+     "example": "Compton Property SUP: 8750 RIXLEW LN (38.775803, -77.51027)",
+     "bundled": false
+    },
+    {
+     "place": "Innovation",
+     "records": 1,
+     "undecided": 1,
+     "example": "Iron Mountain VA-4: 10680 UNIVERSITY BLVD (38.75263, -77.5165)",
+     "bundled": false
+    },
+    {
+     "place": "Buckhall",
+     "records": 1,
+     "undecided": 0,
+     "example": "MANUCHEHR VENTURES LLC: 10900 AIRMAN AVE (38.715088, -77.49477)",
+     "bundled": false
+    },
+    {
+     "place": "Catharpin",
+     "records": 1,
+     "undecided": 0,
+     "example": "Dulles Cloud South Data Center: Betw Logmill Rd, Sudley Rd, Sanders Ln (38.863514, -77.57885)",
+     "bundled": false
+    },
+    {
+     "place": "Haymarket",
+     "records": 2,
+     "undecided": 0,
+     "example": "Amazon AWS IAD55: 15395 JOHN MARSHALL HWY (38.815174, -77.64868)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Spotsylvania",
+   "records": 15,
+   "undecided": 15,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fredericksburg",
+     "records": 12,
+     "undecided": 12,
+     "example": "Amazon AWS IAD450 - Cosner Tech Campus: 4049 Massaponax Church Rd, (38.19853, -77.475)",
+     "bundled": false
+    },
+    {
+     "place": "Spotsylvania",
+     "records": 1,
+     "undecided": 1,
+     "example": "Gateway Commerce Center: 5654 Hickory Ridge RD (38.165024, -77.529495)",
+     "bundled": false
+    },
+    {
+     "place": "Spotsylvania Courthouse",
+     "records": 1,
+     "undecided": 1,
+     "example": "SpotsyTech Campus: West of I-95, east of N Roxbury Mill Rd (38.159935, -77.51494)",
+     "bundled": false
+    },
+    {
+     "place": "Woodford",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mattameade Tech Campus- Caroline : 6009 Mallard Road, Woodford, VA 22580 (38.12168, -77.504196)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Caroline",
+   "records": 13,
+   "undecided": 13,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ruther Glen",
+     "records": 10,
+     "undecided": 10,
+     "example": "ADP Ladysmith Data Hub: 18577 GREEN RD (38.00433, -77.50445)",
+     "bundled": false
+    },
+    {
+     "place": "(none)",
+     "records": 2,
+     "undecided": 2,
+     "example": "Bull Church Data Center: Bull Church Road, east of I-95 near the Ladysmith interchange (38.009125, -77.49331)",
+     "bundled": false
+    },
+    {
+     "place": "Woodford",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mattameade Tech Campus - Spotsylvania: Stonewall Jackson Road just east of the Mudd Tavern (38.114647, -77.49115)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fairfax",
+   "records": 30,
+   "undecided": 12,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Chantilly",
+     "records": 7,
+     "undecided": 5,
+     "example": "Amazon Web Services Mallory: 14501 AVION PKWY (38.904926, -77.45381)",
+     "bundled": false
+    },
+    {
+     "place": "Alexandria",
+     "records": 1,
+     "undecided": 1,
+     "example": "Plaza 500: 6295 Edsall Rd (38.802273, -77.142525)",
+     "bundled": false
+    },
+    {
+     "place": "Falls Church",
+     "records": 3,
+     "undecided": 1,
+     "example": "Data center: 8132 US-29 (38.846428, -77.36562)",
+     "bundled": false
+    },
+    {
+     "place": "Herndon",
+     "records": 2,
+     "undecided": 1,
+     "example": "Equinix Washinton (DC97): 460 SPRINGPARK PL (38.96167, -77.37743)",
+     "bundled": false
+    },
+    {
+     "place": "Oak Hill",
+     "records": 1,
+     "undecided": 1,
+     "example": "Perspecta Datacenter Campus: 13600 EDS DR (38.923347, -77.426834)",
+     "bundled": false
+    },
+    {
+     "place": "Reston",
+     "records": 5,
+     "undecided": 1,
+     "example": "Coresite 12100 SV & 12098 SV: 12379 A SUNRISE VALLEY DR (38.948456, -77.371704)",
+     "bundled": false
+    },
+    {
+     "place": "Springfield",
+     "records": 2,
+     "undecided": 1,
+     "example": "AWS Loisdale Station: 7961 Loisdale Rd (38.742268, -77.186424)",
+     "bundled": false
+    },
+    {
+     "place": "Vienna",
+     "records": 1,
+     "undecided": 1,
+     "example": "Tysons Enterprise West: 7980 and 7990 Quantum Dr (38.909004, -77.2205)",
+     "bundled": false
+    },
+    {
+     "place": "Chantily",
+     "records": 3,
+     "undecided": 0,
+     "example": "AWS Westfax A: 4101 WESTFAX DR (38.897987, -77.454025)",
+     "bundled": false
+    },
+    {
+     "place": "Fairfax",
+     "records": 2,
+     "undecided": 0,
+     "example": "BIT HOLDINGS FIFTY-FOUR: 12902 FEDERAL SYSTEMS PARK DR (38.860844, -77.39341)",
+     "bundled": false
+    },
+    {
+     "place": "McLean",
+     "records": 1,
+     "undecided": 0,
+     "example": "Roosevelt Building: 1755 OLD MEADOW RD (38.919983, -77.211754)",
+     "bundled": false
+    },
+    {
+     "place": "Ruther Glen",
+     "records": 1,
+     "undecided": 0,
+     "example": "Valo Park: 7950 JONES BRANCH DR (38.932384, -77.21859)",
+     "bundled": false
+    },
+    {
+     "place": "Tysons",
+     "records": 1,
+     "undecided": 0,
+     "example": "ELIAS DC ASSETS: 1764 A OLD MEADOW LN (38.91998, -77.21348)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Stafford",
+   "records": 13,
+   "undecided": 12,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fredericksburg",
+     "records": 7,
+     "undecided": 6,
+     "example": "Blaisdell Property Data Center: Old Forge Drive (38.33172, -77.48733)",
+     "bundled": false
+    },
+    {
+     "place": "Stafford",
+     "records": 6,
+     "undecided": 6,
+     "example": "Accokeek Center: RT 1/Interstate 95 South of Rappahannock Regional Jail (38.403713, -77.427)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fauquier",
+   "records": 12,
+   "undecided": 11,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Remington",
+     "records": 5,
+     "undecided": 5,
+     "example": "Convergent Technology Park: James Madison St (38.546986, -77.80626)",
+     "bundled": false
+    },
+    {
+     "place": "Warrenton",
+     "records": 4,
+     "undecided": 4,
+     "example": "CyrusOne Vint Hill Data Center: Vint Hill Pkwy (38.75228, -77.67349)",
+     "bundled": false
+    },
+    {
+     "place": "Catlett",
+     "records": 3,
+     "undecided": 2,
+     "example": "Catlett Data Center Park: 3154 GASKINS LN (38.661777, -77.63222)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Culpeper",
+   "records": 11,
+   "undecided": 9,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Culpeper",
+     "records": 10,
+     "undecided": 8,
+     "example": "Cielo Digital Infrastructure:  (38.466785, -77.96353)",
+     "bundled": false
+    },
+    {
+     "place": "Stevensburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Marvell Developments: 20420 GERMANNA HWY (38.435802, -77.87576)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Chesterfield",
+   "records": 11,
+   "undecided": 8,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Chester",
+     "records": 6,
+     "undecided": 3,
+     "example": "Chesterfield Google Data Center: 2700 Bermuda Hundred Rd (37.34593, -77.3102)",
+     "bundled": false
+    },
+    {
+     "place": "Moseley",
+     "records": 3,
+     "undecided": 3,
+     "example": "Project Skye: 4200 Moseley R (37.44824, -77.781)",
+     "bundled": false
+    },
+    {
+     "place": "Midlothian",
+     "records": 2,
+     "undecided": 2,
+     "example": "Project Loch: 751 WATKINS CENTRE PKWY (37.499065, -77.69161)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mecklenburg",
+   "records": 8,
+   "undecided": 7,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "South Hill",
+     "records": 3,
+     "undecided": 3,
+     "example": "Hillcrest Data Center: 49 COUNTRY LANE (36.70315, -78.12708)",
+     "bundled": false
+    },
+    {
+     "place": "Boydton",
+     "records": 3,
+     "undecided": 2,
+     "example": "Microsoft Azure: 101 Herbert Drive (36.69652, -78.36116)",
+     "bundled": false
+    },
+    {
+     "place": "Chase City",
+     "records": 1,
+     "undecided": 1,
+     "example": "LYH03 Bailey – Microsoft: 313-A HIGH STREET (36.780624, -78.467834)",
+     "bundled": false
+    },
+    {
+     "place": "Clarksville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Clarksville Data Center Campus: Commerce Dr (36.63564, -78.5181)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hanover",
+   "records": 8,
+   "undecided": 5,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ashland",
+     "records": 6,
+     "undecided": 5,
+     "example": "Hanover-Ashland Data Center: 13058 Mount Hermon Road (37.75563, -77.449936)",
+     "bundled": false
+    },
+    {
+     "place": "Glen Allen",
+     "records": 2,
+     "undecided": 0,
+     "example": "Hunter Hawking Data Center: 15201 Ashland Rd (37.71385, -77.6231)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Louisa",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Louisa",
+     "records": 2,
+     "undecided": 2,
+     "example": "Amazon Data Center: Hwy 33 (37.98242, -77.9511)",
+     "bundled": false
+    },
+    {
+     "place": "Louisa County",
+     "records": 2,
+     "undecided": 1,
+     "example": "Amazon Louisa County Data Center: between Kennon and School Bus Rds (38.00263, -77.94)",
+     "bundled": false
+    },
+    {
+     "place": "Mineral",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lake Anna Tech Campus: Intersection of Haley Dr and Kentucky Springs Rd (38.04825, -77.80991)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Petersburg",
+   "records": 4,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Petersburg",
+     "records": 4,
+     "undecided": 4,
+     "example": "Menlo Equities MD-VA3 Data Center: 2255 Jamestown Dr (37.21294, -77.36116)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Henrico",
+   "records": 15,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sandston",
+     "records": 7,
+     "undecided": 2,
+     "example": "Atlantic Crossing: 2801 OLD WILLIAMSBURG RD (37.504288, -77.26043)",
+     "bundled": false
+    },
+    {
+     "place": "Richmond",
+     "records": 5,
+     "undecided": 1,
+     "example": "Azalea: 5209 WILKINSON RD (37.604717, -77.423416)",
+     "bundled": false
+    },
+    {
+     "place": "Glen Allen",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cavalier Innsbrook Data Center: 4551 COX RD (37.660877, -77.57392)",
+     "bundled": false
+    },
+    {
+     "place": "Henrico",
+     "records": 2,
+     "undecided": 0,
+     "example": "EdgeConneX Richmond - EDCRIC01: 1450 E PARHAM RD (37.63892, -77.46779)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "King George",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "(none)",
+     "records": 1,
+     "undecided": 1,
+     "example": "Green Energy Ventures Data Center: Graves Corner Northwest of the intersection of Bloomsbury Road and Kings HWY (38.256557, -77.29122)",
+     "bundled": false
+    },
+    {
+     "place": "Fredericksburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Oasis Data Center: Dahlgren West, north side of James Madison Parkway (38.30967, -77.1084)",
+     "bundled": false
+    },
+    {
+     "place": "King George",
+     "records": 2,
+     "undecided": 1,
+     "example": "Amazon King George Data Center: 10900 Birchwood Dr (38.266403, -77.317726)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Botetourt",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Daleville",
+     "records": 2,
+     "undecided": 2,
+     "example": "Greenfield: INTERNATIONAL PKWY (37.441696, -79.9127)",
+     "bundled": false
+    },
+    {
+     "place": "Troutville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Botetourt County Data Center Campus: south of Storelea Dr (37.44555, -79.9223)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Roanoke",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Roanoke",
+     "records": 2,
+     "undecided": 2,
+     "example": "Google Data Center: Wood Haven Technology Park/ Innovation Dr (37.33541, -80.00394)",
+     "bundled": false
+    },
+    {
+     "place": "Salem",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Botetourt County Data Center Campus.: Glenmary Dr (37.2685, -80.1678)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Pittsylvania",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Danville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Stack Data Center: 6100 Berry Hill Rd/ Berry Hill Southern Virginia Megasite (36.5541, -79.59838)",
+     "bundled": false
+    },
+    {
+     "place": "Gretna",
+     "records": 1,
+     "undecided": 1,
+     "example": "Gretna Data Center: 6321 Rockford School Rd (36.98035, -79.35187)",
+     "bundled": false
+    },
+    {
+     "place": "Chatham",
+     "records": 1,
+     "undecided": 0,
+     "example": "Pittsylvania County Data Center: Chalk Level Rd near Mill Creek Rd (36.84796, -79.370255)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fredericksburg",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Fredericksburg",
+     "records": 3,
+     "undecided": 2,
+     "example": "Neon Project at Celebrate Virginia South: 3050 GORDON W SHELTON (38.318707, -77.51735)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Goochland",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Henrico",
+     "records": 1,
+     "undecided": 1,
+     "example": "Tuckahoe Technology Park Data Centers: between Hockett Rd and Hwy 288 (37.61871, -77.680115)",
+     "bundled": false
+    },
+    {
+     "place": "Kents Store",
+     "records": 1,
+     "undecided": 1,
+     "example": "EdgeCore Data Center: 5735 State Rte 653 (37.88311, -78.0388)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Manassas",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Manassas",
+     "records": 2,
+     "undecided": 2,
+     "example": "Amazon AWS IAD104 Data Center:  (38.733845, -77.51592)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Virginia Beach",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Virginia Beach",
+     "records": 2,
+     "undecided": 2,
+     "example": "Globalinx Virginia Beach: 1632 Corporate Landing Pkwy (36.783707, -76.00894)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Scott",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Duffield",
+     "records": 2,
+     "undecided": 1,
+     "example": "Duffield Premier Data Center Site: 158 Advanced Technology Dr (36.712566, -82.802505)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Appomattox",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Appomattox",
+     "records": 1,
+     "undecided": 1,
+     "example": "Avaio Digital Partners: 1296 CONFEDERATE BLVD (37.355537, -78.82243)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Greensville",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Emporia",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mid-Atlantic Advanced Manufacturing Center: 1781 Greensville County Cir (36.736736, -77.514694)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Prince Edward",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Farmville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Heartland Innovative Technology (HIT) Park: 230 KELLY LANE (37.288517, -78.35012)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Harrisonburg",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Harrisonburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "DBT Data Cyber Integration Center: 139 TYCO ST (38.462486, -78.8568)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hopewell",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hopewell",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hopewell Data Center: 701 S 6th Ave (37.2963, -77.28919)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Orange",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Locust Grove",
+     "records": 1,
+     "undecided": 1,
+     "example": "Wilderness Crossing: 4447 GERMANNA HWY (38.33316, -77.73109)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Powhatan",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Midlothian",
+     "records": 1,
+     "undecided": 1,
+     "example": "Province Group @Powhatan Technology Park: 1318 PAGE RD (37.50839, -77.73239)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Franklin",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rocky Mount",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Data Center: Summit View Business Park \"Project Flash\": east and west of Brick Church Rd (37.07742, -79.9252)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Surry",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rushmere",
+     "records": 1,
+     "undecided": 1,
+     "example": "Green Energy Center: HOG ISLAND ROAD (37.152023, -76.685074)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Shenandoah",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Strasburg",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Tallmadge: north of 671 Borden Mowery Dr (39.012093, -78.35856)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wise",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Wise",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mineral Gap Data Center: 5978 WINDSWEPT BLVD (36.978065, -82.52703)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Blacksburg",
+     "records": 1,
+     "undecided": 0,
+     "example": "Brush Mountain Blacksburg: 2200 KRAFT DR STE 2025 (37.203728, -80.4118)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Charles City",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Charles City",
+     "records": 1,
+     "undecided": 0,
+     "example": "Diode Ventures Data Center: 2043 State Rte 622 (37.46036, -77.1559)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Campbell",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lynchburg",
+     "records": 1,
+     "undecided": 0,
+     "example": "Cabin Field Road Data Center: Cabin Field Rd and Richmond Hwy (37.3761, -79.0327)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Frederick",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "MIddletown",
+     "records": 1,
+     "undecided": 0,
+     "example": "Middletown Data Center: 8209 Valley Pike (39.01765, -78.29093)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Norfolk",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Norfolk",
+     "records": 1,
+     "undecided": 0,
+     "example": "EdgeConneX Norfolk: 3800 VILLAGE AVENUE (36.86186, -76.235344)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

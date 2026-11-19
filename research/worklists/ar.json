@@ -1,0 +1,160 @@
+{
+ "state": "AR",
+ "records": 8,
+ "undecided": 6,
+ "stateOfficialsBundled": [
+  {
+   "name": "Sarah Huckabee Sanders",
+   "title": "Governor of Arkansas",
+   "url": "https://governor.arkansas.gov/"
+  },
+  {
+   "name": "Leslie Rutledge",
+   "title": "Lieutenant Governor of Arkansas",
+   "url": "https://ltgovernor.arkansas.gov/"
+  },
+  {
+   "name": "Tim Griffin",
+   "title": "Attorney General of Arkansas",
+   "url": "https://arkansasag.gov/"
+  },
+  {
+   "name": "Doyle Webb",
+   "title": "Chairman, Arkansas Public Service Commission",
+   "url": "https://apsc.arkansas.gov/commission-info/"
+  },
+  {
+   "name": "Katie Anderson",
+   "title": "Commissioner, Arkansas Public Service Commission",
+   "url": "https://apsc.arkansas.gov/commission-info/"
+  },
+  {
+   "name": "Justin Tate",
+   "title": "Commissioner, Arkansas Public Service Commission",
+   "url": "https://apsc.arkansas.gov/commission-info/"
+  },
+  {
+   "name": "Clint O'Neal",
+   "title": "Executive Director, Arkansas Economic Development Commission",
+   "url": "https://www.arkansasedc.com/employee-detail/clint-o-neal"
+  },
+  {
+   "name": "Bart Hester",
+   "title": "President Pro Tempore of the Arkansas Senate",
+   "url": "https://senate.arkansas.gov/senators/396/"
+  },
+  {
+   "name": "Brian S. Evans",
+   "title": "Speaker of the Arkansas House of Representatives",
+   "url": "https://www.arkansashouse.org/representatives/meet-the-speaker/"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Pulaski",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Pulaski County",
+   "places": [
+    {
+     "place": "Little Rock",
+     "records": 2,
+     "undecided": 2,
+     "example": "Little Rock Port Data Center \"Project Boar\": Little Rock Port (34.71681, -92.1737)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Johnson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Johnson County",
+   "places": [
+    {
+     "place": "Clarksville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Clarksville Data Center ARK1: Taylor Rd, north of Interstate 40 (35.454384, -93.44725)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Faulkner",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Faulkner County",
+   "places": [
+    {
+     "place": "Mayflower/ Conway",
+     "records": 1,
+     "undecided": 1,
+     "example": "ForgeLight Ventures Data Center: Lollie Rd (35.01258, -92.55369)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Grant",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Grant County",
+   "places": [
+    {
+     "place": "Sheridan",
+     "records": 1,
+     "undecided": 1,
+     "example": "Grant County Data Center: Just outside the city limits of Sheridan, Arkansas, in rural Grant County. (34.3065, -92.4045)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Crittenden",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Crittenden County",
+   "places": [
+    {
+     "place": "West Memphis/Proctor",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Project Pyramid: Bollinger Rd (35.11835, -90.2123)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Boone",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Harrison",
+     "records": 1,
+     "undecided": 0,
+     "example": "Harrison Data Center: Graham Street 202 (36.21472, -93.0786)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Pope",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Russellville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Brightspeed Data Center: 214 S Denver Ave (35.27746, -93.1372)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

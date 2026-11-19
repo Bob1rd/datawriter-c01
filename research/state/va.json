@@ -1,0 +1,92 @@
+{
+  "state": "VA",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Abigail D. Spanberger",
+        "title": "Governor",
+        "url": "https://www.governor.virginia.gov/",
+        "email": "Abigail.Spanberger@governor.virginia.gov",
+        "role": "Signs or vetoes state bills on data center taxes, energy and siting, and appoints the heads of state agencies such as DEQ."
+      },
+      {
+        "name": "Ghazala F. Hashmi",
+        "title": "Lieutenant Governor",
+        "url": "https://www.ltgov.virginia.gov/",
+        "email": "Ltgov43@ltgov.virginia.gov",
+        "role": "Presides over the Senate of Virginia and can break tie votes on bills, including data center legislation."
+      },
+      {
+        "name": "Kelsey A. Bagot",
+        "title": "Chair, State Corporation Commission",
+        "url": "https://www.scc.virginia.gov/about-the-scc/about-the-commissioners/",
+        "role": "One of three SCC judges who decide the power lines, power plants and electric rates that serve data centers."
+      },
+      {
+        "name": "Jehmal T. Hudson",
+        "title": "Commissioner, State Corporation Commission",
+        "url": "https://www.scc.virginia.gov/about-the-scc/about-the-commissioners/",
+        "role": "One of three SCC judges who decide the power lines, power plants and electric rates that serve data centers."
+      },
+      {
+        "name": "Samuel T. Towell",
+        "title": "Commissioner, State Corporation Commission",
+        "url": "https://www.scc.virginia.gov/about-the-scc/about-the-commissioners/",
+        "role": "One of three SCC judges who decide the power lines, power plants and electric rates that serve data centers."
+      },
+      {
+        "name": "Michael S. Rolband",
+        "title": "Director, Virginia Department of Environmental Quality",
+        "url": "https://dlas.virginia.gov/liaisonmanual.pdf",
+        "email": "michael.rolband@deq.virginia.gov",
+        "role": "Heads the agency that issues air permits for backup generators and water permits for data center sites."
+      },
+      {
+        "name": "Jason El Koubi",
+        "title": "President and CEO, Virginia Economic Development Partnership",
+        "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1124740-en.html",
+        "role": "Leads the state authority that recruits large projects, including data centers, and manages state incentive offers."
+      }
+    ],
+    "note": "No office listed here was on the 3 November 2026 ballot. The Governor and Lieutenant Governor were sworn in on 17 January 2026 (ltgov.virginia.gov) for four-year terms (Constitution of Virginia, Art. V, s. 1); SCC commissioners are elected by the General Assembly for six-year terms (SCC commissioners page). The Virginia Department of Elections site (elections.virginia.gov) refused the connection (HTTP 403), so the 2026 ballot was not read there. The SCC chair rotates among the three commissioners each 1 February (SCC page), so the \"Chair\" title should be rechecked on 1 February 2027. deq.virginia.gov and vedp.org both refused the connection (HTTP 403): the DEQ Director was read in the Division of Legislative Automated Systems liaison manual dated 1 September 2026 (listed there as \"Mike Rolband, Director\") and in the Governor's release of February 2026 (\"Michael S. Rolband\"); the VEDP President and CEO was read in the same manual and in the Governor's release of 13 October 2026. Virginia has no separate energy facility siting board; the SCC reviews transmission line applications itself. Party labels are omitted because the pages read do not state them.",
+    "contact": {
+      "email": "Abigail.Spanberger@governor.virginia.gov",
+      "phone": "804-786-2211",
+      "address": "Commonwealth of Virginia, Constituent Services, P.O. Box 1475, Richmond, VA 23218",
+      "label": "the Governor's Office of Constituent Services"
+    },
+    "contactNote": "Read on https://www.governor.virginia.gov/constituent-services/ (open Mon-Fri 9:00am-5:00pm; physical address 1111 East Broad Street, Richmond, VA 23219). No general contact form is published; the contact page links only a scheduling request form."
+  },
+  "registry": {
+    "tip": "In Virginia the zoning decision for a data center is made by the county board of supervisors, or by the city or town council if the site is inside a city or town{here}. The local planning commission holds a hearing and makes a recommendation, but the elected governing body casts the vote.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": [
+      "https://www.vaco.org/virginia-counties/",
+      "Find county officials (Virginia Association of Counties, county pages)"
+    ],
+    "election": "County boards of supervisors are elected every four years in November, next in November 2027 (Code of Virginia s. 24.2-218); city and town councils are elected on the schedule set by each charter (s. 24.2-222).",
+    "tipSource": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2285/ (Code of Virginia s. 15.2-2285: the planning commission recommends and the governing body adopts zoning; see also s. 15.2-2280)"
+  },
+  "sources": [
+    "https://www.governor.virginia.gov/",
+    "https://www.governor.virginia.gov/constituent-services/",
+    "https://www.governor.virginia.gov/constituent-services/contact-the-governors-office/",
+    "https://www.governor.virginia.gov/cabinet/",
+    "https://www.ltgov.virginia.gov/",
+    "https://www.scc.virginia.gov/about-the-scc/about-the-commissioners/",
+    "https://www.scc.virginia.gov/",
+    "https://dlas.virginia.gov/liaisonmanual.pdf",
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/february-releases/name-1112731-en.html",
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1124740-en.html",
+    "https://www.virginia.gov/agencies/department-of-environmental-quality/",
+    "https://www.virginia.gov/agencies/virginia-economic-development-partnership/",
+    "https://law.lis.virginia.gov/constitution/article5/section1/",
+    "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2280/",
+    "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2285/",
+    "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-218/",
+    "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222/",
+    "https://www.vaco.org/virginia-counties/"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+ "state": "LA",
+ "records": 14,
+ "undecided": 12,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Caddo",
+   "records": 4,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Shreveport",
+     "records": 3,
+     "undecided": 2,
+     "example": "AWS Data Center: Resilient Technology Park, near 6800-6898 Monique Rene Ave,  (32.453197, -93.90417)",
+     "bundled": false
+    },
+    {
+     "place": "Blanchard",
+     "records": 1,
+     "undecided": 1,
+     "example": "State Line Project Data Center campus: North of Blanchard, near Hwy 1 (32.656498, -93.904144)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "West Feliciana",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "St. Francisville",
+     "records": 1,
+     "undecided": 1,
+     "example": "River Bend Data Center Campus: near River Bend Rd, West Feliciana Parish (30.764305, -91.337296)",
+     "bundled": false
+    },
+    {
+     "place": "West Feliciana Parish",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hut 8 River Bend Campus: 2552 LA-964 (30.7163, -91.31701)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Bossier",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bossier Parish",
+     "records": 1,
+     "undecided": 1,
+     "example": "TXLAAR LLC Data Center: Hwy 3 (32.725018, -93.72789)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Rapides",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Boyce",
+     "records": 1,
+     "undecided": 1,
+     "example": "Applied Digital Delta Forge 1: James Rd & LA-121 (31.391571, -92.69422)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Livingston",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Denham Springs",
+     "records": 1,
+     "undecided": 1,
+     "example": "Juban Holdings W Colyell Creek Data Center: 26860 Kelli Dr (30.45735, -90.87746)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Calcasieu",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lake Charles",
+     "records": 1,
+     "undecided": 1,
+     "example": "Azimuth Moss Bluff: 2483-2561 Coffey Rd (30.354427, -93.24771)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Ascension",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "McCall",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Cayman Data Center: near RiverPlex MegaPark (30.128439, -91.0484)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Richland",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rayville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta RPL-10X Hyperion/Project Sucre: Burn Rd (32.50788, -91.6349)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "East Feliciana",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "St. Francisville",
+     "records": 1,
+     "undecided": 1,
+     "example": "River Bend Campus: off Louisiana Highway 964 (30.751701, -91.27455)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Orleans",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "New Orleans East",
+     "records": 1,
+     "undecided": 0,
+     "example": "MS Solar Grid Data: Interstate 10 and Read Blvd (30.037401, -89.97886)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "state": "TN",
+ "records": 12,
+ "undecided": 8,
+ "stateOfficialsBundled": [
+  {
+   "name": "Bill Lee",
+   "title": "Governor of Tennessee, Office of the Governor",
+   "url": "https://www.tn.gov/governor.html"
+  },
+  {
+   "name": "Randy McNally",
+   "title": "Lieutenant Governor and Speaker of the Senate, Tennessee General Assembly (Senate)",
+   "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S5&ga=114"
+  },
+  {
+   "name": "David Jones",
+   "title": "Chairman, Tennessee Public Utility Commission",
+   "url": "https://www.tn.gov/tpuc.html"
+  },
+  {
+   "name": "David W. Salyers, P.E., P.G.",
+   "title": "Commissioner, Tennessee Department of Environment and Conservation (TDEC)",
+   "url": "https://www.tn.gov/environment/about-tdec/leadership.html"
+  },
+  {
+   "name": "Stuart C. McWhorter",
+   "title": "Commissioner, Tennessee Department of Economic and Community Development (TNECD); Deputy …",
+   "url": "https://tnecd.com/staff/stuart-mcwhorter/"
+  },
+  {
+   "name": "Don Moul",
+   "title": "President and CEO, Tennessee Valley Authority",
+   "url": "https://www.tva.com/about-tva/our-leadership"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Davidson",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "Davidson County",
+   "places": [
+    {
+     "place": "Nashville",
+     "records": 3,
+     "undecided": 3,
+     "example": "DC Blox Data Center: 648 Grassmere Park (36.090492, -86.74721)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Hamilton",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Hamilton County",
+   "places": [
+    {
+     "place": "Chattanooga",
+     "records": 2,
+     "undecided": 1,
+     "example": "DC Blox: 807 E 16th St (35.03158, -85.2973)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Montgomery County",
+   "places": [
+    {
+     "place": "Clarksville",
+     "records": 2,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure:  (36.57269, -87.3423)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Shelby",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Shelby County",
+   "places": [
+    {
+     "place": "Memphis",
+     "records": 2,
+     "undecided": 1,
+     "example": "xAI Colossus 1: 3231 Riverport Rd/ Paul Lowry Rd (35.05983, -90.1562)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Coffee",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Coffee County",
+   "places": [
+    {
+     "place": "Manchester",
+     "records": 1,
+     "undecided": 1,
+     "example": "Arnold Air Force Base Data Center:  (35.37539, -86.07293)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Warren",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Warren County",
+   "places": [
+    {
+     "place": "McMinnville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Hixson Data Center: possibly Bybee Branch Rd (35.718937, -85.83887)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Sumner",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Sumner County",
+   "places": [
+    {
+     "place": "Gallatin",
+     "records": 1,
+     "undecided": 0,
+     "example": "Gallatin Data Center: One Meta Lp (36.41011, -86.3724)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

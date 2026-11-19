@@ -1,0 +1,183 @@
+{
+ "state": "MD",
+ "records": 15,
+ "undecided": 10,
+ "stateOfficialsBundled": [
+  {
+   "name": "Wes Moore",
+   "title": "Governor",
+   "url": "https://governor.maryland.gov/"
+  },
+  {
+   "name": "Aruna Miller",
+   "title": "Lieutenant Governor",
+   "url": "https://governor.maryland.gov/ltgovernor/"
+  },
+  {
+   "name": "Kumar P. Barve",
+   "title": "Chair",
+   "url": "https://psc.maryland.gov/the-commission/chair-kumar-p-barve"
+  },
+  {
+   "name": "Serena McIlwain",
+   "title": "Secretary of the Environment",
+   "url": "https://governor.maryland.gov/leadership/cabinet/serena-c-mcllwain"
+  },
+  {
+   "name": "Harry Coker Jr.",
+   "title": "Secretary of Commerce",
+   "url": "https://governor.maryland.gov/leadership/cabinet/harry-coker-jr"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Baltimore",
+   "records": 4,
+   "undecided": 2,
+   "bundledAs": "Baltimore County",
+   "places": [
+    {
+     "place": "Baltimore Peninsula/ Port Covington",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mag Partners Data Centers:  (39.26509, -76.6127)",
+     "bundled": false
+    },
+    {
+     "place": "Woodlawn",
+     "records": 1,
+     "undecided": 1,
+     "example": "Security Land and Development LLC Data Center:  (39.319317, -76.74747)",
+     "bundled": false
+    },
+    {
+     "place": "Baltimore",
+     "records": 1,
+     "undecided": 0,
+     "example": "Tidepoint: 1050 Hull Street, Suite 150 (39.27421, -76.5911)",
+     "bundled": false
+    },
+    {
+     "place": "Owings Mills",
+     "records": 1,
+     "undecided": 0,
+     "example": "BWI1: 11155 Red Run Blvd #200 (39.42716, -76.8118)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Frederick",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Frederick County",
+   "places": [
+    {
+     "place": "Frederick",
+     "records": 2,
+     "undecided": 2,
+     "example": "Aligned IAD-06: Near 5601 Manor Woods Rd (39.33511, -77.46484)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Charles",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Charles County",
+   "places": [
+    {
+     "place": "Newburg",
+     "records": 2,
+     "undecided": 2,
+     "example": "Morgantown Data Center: 12620 Crain Highway  (38.3596, -76.9757)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Montgomery",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Montgomery County",
+   "places": [
+    {
+     "place": "Dickerson",
+     "records": 1,
+     "undecided": 1,
+     "example": "Dickerson Data Centers: 21200 Martinsburg Rd (39.209373, -77.46454)",
+     "bundled": false
+    },
+    {
+     "place": "Silver Spring",
+     "records": 1,
+     "undecided": 0,
+     "example": "Prosperity Drive Data Center: 12401 Prosperity Dr (39.05859, -76.9644)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Calvert",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Calvert County",
+   "places": [
+    {
+     "place": "Lusby",
+     "records": 2,
+     "undecided": 1,
+     "example": "Amazon Lusby Data Center: Adjacent to Calvert Cliffs Nuclear Power Plant. 1650 Calvert Cliffs Pkwy (38.424877, -76.455)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Howard",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Howard County",
+   "places": [
+    {
+     "place": "Laurel",
+     "records": 1,
+     "undecided": 1,
+     "example": "Eternal Rings Data Center: 9800 S Eternal Rings Dr (39.133514, -76.85197)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Anne Arundel",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Anne Arundel County",
+   "places": [
+    {
+     "place": "Severn",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sandy Farms Data Center: 7665 Sandy Farm Rd (39.14969, -76.679955)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Prince George's",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Prince George's County",
+   "places": [
+    {
+     "place": "Hyattsville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Brightseat Tech Park Data Center: site of former Landover Mall (38.91977, -76.8565)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

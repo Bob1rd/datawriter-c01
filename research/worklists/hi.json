@@ -1,0 +1,75 @@
+{
+ "state": "HI",
+ "records": 1,
+ "undecided": 1,
+ "stateOfficialsBundled": [
+  {
+   "name": "Josh Green, M.D.",
+   "title": "Governor of Hawaii",
+   "url": "https://governor.hawaii.gov/"
+  },
+  {
+   "name": "Sylvia Luke",
+   "title": "Lieutenant Governor of Hawaii",
+   "url": "https://ltgov.hawaii.gov/lg-luke/"
+  },
+  {
+   "name": "Anne E. Lopez",
+   "title": "Attorney General, State of Hawaii",
+   "url": "https://ag.hawaii.gov/"
+  },
+  {
+   "name": "Jon S. Itomura",
+   "title": "Chair, Hawaii Public Utilities Commission",
+   "url": "https://puc.hawaii.gov/about/commissioners/"
+  },
+  {
+   "name": "Naomi U. Kuwaye",
+   "title": "Commissioner, Hawaii Public Utilities Commission",
+   "url": "https://puc.hawaii.gov/about/commissioners/"
+  },
+  {
+   "name": "Colin A. Yost",
+   "title": "Commissioner, Hawaii Public Utilities Commission",
+   "url": "https://puc.hawaii.gov/about/commissioners/"
+  },
+  {
+   "name": "James Kunane Tokioka",
+   "title": "Director, Department of Business, Economic Development and Tourism (DBEDT)",
+   "url": "https://dbedt.hawaii.gov/overview/director"
+  },
+  {
+   "name": "Brian Lee",
+   "title": "Chair, State Land Use Commission",
+   "url": "https://luc.hawaii.gov/about/members/"
+  },
+  {
+   "name": "Ronald D. Kouchi",
+   "title": "President of the Hawaii State Senate",
+   "url": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=192&year=2026"
+  },
+  {
+   "name": "Nadine K. Nakamura",
+   "title": "Speaker of the Hawaii House of Representatives",
+   "url": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=100&year=2026"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Honolulu",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Honolulu County",
+   "places": [
+    {
+     "place": "Mililani",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mililani Technology Park: 100 Kahelu Ave (21.480452, -158.02138)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

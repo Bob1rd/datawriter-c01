@@ -1,0 +1,180 @@
+{
+ "state": "WA",
+ "records": 22,
+ "undecided": 5,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "King",
+   "records": 9,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Seattle",
+     "records": 7,
+     "undecided": 2,
+     "example": "Digital Fortress Seattle Data Center: 12101 Tukwila International Blvd (47.49397, -122.294)",
+     "bundled": false
+    },
+    {
+     "place": "Kent",
+     "records": 1,
+     "undecided": 0,
+     "example": "Equinix Data Center: 6906 S 204th St (47.42195, -122.247)",
+     "bundled": false
+    },
+    {
+     "place": "Tukwila",
+     "records": 1,
+     "undecided": 0,
+     "example": "Csquare Seattle SEA2-A Data Center: 6101 S 180th St (47.44046, -122.256)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Grant",
+   "records": 4,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Moses Lake",
+     "records": 1,
+     "undecided": 1,
+     "example": "Keel Infrastucture Grant Node Data Center: 7906 Randolph Rd NE (47.19689, -119.293205)",
+     "bundled": false
+    },
+    {
+     "place": "Quincy",
+     "records": 3,
+     "undecided": 0,
+     "example": "CyrusOne Quincy: 1025 D St NW (47.24391, -119.87)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Kittitas",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cle Elum",
+     "records": 1,
+     "undecided": 1,
+     "example": "Blue Fern Data Center: off Saddleback Dr (47.200222, -120.970375)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Benton",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Richland",
+     "records": 1,
+     "undecided": 1,
+     "example": "Atlas Agro: 2100 Horn Rapids Rd (46.355118, -119.3108)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Snohomish",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lynnwood",
+     "records": 2,
+     "undecided": 0,
+     "example": "Csquare Seattle Data Center: 17300 Hwy 99 (47.84165, -122.302)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Douglas",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "East Wenatchee",
+     "records": 1,
+     "undecided": 0,
+     "example": "Sabey Data Centers - Columbia: 4405 Grant Rd (47.4067, -120.187)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Spokane",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Liberty Lake",
+     "records": 1,
+     "undecided": 0,
+     "example": "TierPoint - Spokane Data Center (SPO03): 23017 E Mission Ave (47.67205, -117.096)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Chelan",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Malaga",
+     "records": 1,
+     "undecided": 0,
+     "example": "Microsoft Malaga Campus: 5375 Malaga Alcoa Hwy (47.3591, -120.159)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Thurston",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Olympia",
+     "records": 1,
+     "undecided": 0,
+     "example": "State Data Center: 1500 Jefferson St SE (47.03483, -122.895)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Jefferson",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Port Hadlock-Irondale",
+     "records": 1,
+     "undecided": 0,
+     "example": "North Olympic Peninsula Data Centers: 213 W Patison St B (48.04007, -122.785)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

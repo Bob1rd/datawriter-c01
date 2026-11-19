@@ -1,0 +1,39 @@
+{
+ "state": "WY",
+ "records": 6,
+ "undecided": 5,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Laramie",
+   "records": 5,
+   "undecided": 4,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cheyenne",
+     "records": 5,
+     "undecided": 4,
+     "example": "Meta Data Center: High Plains Business Park (41.08515, -104.833)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Uinta",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Evanston",
+     "records": 1,
+     "undecided": 1,
+     "example": "Wyoming Hyperscale Whitebox: north face of Aspen Mountain (41.18535, -110.7719)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

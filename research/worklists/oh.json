@@ -1,0 +1,648 @@
+{
+ "state": "OH",
+ "records": 67,
+ "undecided": 40,
+ "stateOfficialsBundled": [
+  {
+   "name": "Mike DeWine",
+   "title": "Governor of Ohio",
+   "url": "https://governor.ohio.gov/administration/governor/governor"
+  },
+  {
+   "name": "Jim Tressel",
+   "title": "Lieutenant Governor of Ohio",
+   "url": "https://governor.ohio.gov/administration/lt-governor/lt-governor-jim-tressel"
+  },
+  {
+   "name": "Jenifer French",
+   "title": "Chair, Public Utilities Commission of Ohio (PUCO)",
+   "url": "https://puco.ohio.gov/about-us/commissioner-bios/jenifer-french"
+  },
+  {
+   "name": "Jenifer French",
+   "title": "Chair, Ohio Power Siting Board (OPSB), who is the PUCO Chair",
+   "url": "https://opsb.ohio.gov/about-us/board-members/jenifer-french"
+  },
+  {
+   "name": "John Logue",
+   "title": "Director, Ohio Environmental Protection Agency (Ohio EPA)",
+   "url": "https://epa.ohio.gov/about/administrative-leadership/01-john-logue"
+  },
+  {
+   "name": "Lydia Mihalik",
+   "title": "Director, Ohio Department of Development",
+   "url": "https://development.ohio.gov/about-us/leadership/director-development"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Licking",
+   "records": 9,
+   "undecided": 8,
+   "bundledAs": "Licking County",
+   "places": [
+    {
+     "place": "Johnstown",
+     "records": 7,
+     "undecided": 6,
+     "example": "CyrusOne COL-1: 12181 Jug St  (40.09545, -82.7181)",
+     "bundled": true
+    },
+    {
+     "place": "Pataskala",
+     "records": 2,
+     "undecided": 2,
+     "example": "Aligned Data Center: corner OH-16 and Mink St SW (39.99121, -82.726845)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Butler",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "Butler County",
+   "places": [
+    {
+     "place": "Hamilton",
+     "records": 2,
+     "undecided": 2,
+     "example": "AWS Data Center: Betw Wayne Madison and Hawkins Rds (39.442387, -84.486824)",
+     "bundled": true
+    },
+    {
+     "place": "Trenton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Mila: Kennel Rd Corridor (39.455215, -84.45998)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Franklin",
+   "records": 12,
+   "undecided": 2,
+   "bundledAs": "Franklin County",
+   "places": [
+    {
+     "place": "Hilliard",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Hilliard Data Center: 5109 Hayden Run Rd (40.06241, -83.1344)",
+     "bundled": false
+    },
+    {
+     "place": "New Albany",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google New Albany Data Center: 4632 Babbitt Rd (likely Beech Rd) (40.058273, -82.766945)",
+     "bundled": true
+    },
+    {
+     "place": "Columbus",
+     "records": 6,
+     "undecided": 0,
+     "example": "COL 1 (Cologix) Data Center: 535 Scherers Ct (40.11592, -83.0025)",
+     "bundled": false
+    },
+    {
+     "place": "Dublin",
+     "records": 2,
+     "undecided": 0,
+     "example": "CMH2: 5700 Innovation Dr (40.09205, -83.1436)",
+     "bundled": false
+    },
+    {
+     "place": "Eaton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Microsoft Columbus Data Center:  (39.96418, -83.0171)",
+     "bundled": false
+    },
+    {
+     "place": "Upper Arlington",
+     "records": 1,
+     "undecided": 0,
+     "example": "CMH1: 5000 Arlington Centre Blvd Building One, Arlington Centre Blvd (40.05789, -83.0785)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Lucas",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "Lucas County",
+   "places": [
+    {
+     "place": "Oregon",
+     "records": 1,
+     "undecided": 1,
+     "example": "Oregon Data Center: Corduroy and N. Wynn Rds (41.66384, -83.4237)",
+     "bundled": false
+    },
+    {
+     "place": "Waterville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Waterville Data Center Land Advertisement:  (41.498295, -83.75243)",
+     "bundled": true
+    },
+    {
+     "place": "Monclova Township",
+     "records": 1,
+     "undecided": 0,
+     "example": "Monclova Data Center:  (41.546165, -83.71574)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Fairfield",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "Fairfield County",
+   "places": [
+    {
+     "place": "Lancaster",
+     "records": 1,
+     "undecided": 1,
+     "example": "Lancaster Data Center: 105 Whiley Rd. (39.72647, -82.6823)",
+     "bundled": true
+    },
+    {
+     "place": "Millersport",
+     "records": 1,
+     "undecided": 1,
+     "example": "OH2 Data Center: State Routes 204 and 37/ 11894-11998 Lancaster-Newark Rd NE (39.89945, -82.5619)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Cuyahoga",
+   "records": 4,
+   "undecided": 1,
+   "bundledAs": "Cuyahoga County",
+   "places": [
+    {
+     "place": "Cleveland",
+     "records": 4,
+     "undecided": 1,
+     "example": "CLE1: 15166 Neo Pkwy (41.42835, -81.574)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Delaware",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "Delaware County",
+   "places": [
+    {
+     "place": "Lewis Center",
+     "records": 2,
+     "undecided": 1,
+     "example": "CMH3: 281 E. Powell Rd (40.15455, -83.0143)",
+     "bundled": true
+    },
+    {
+     "place": "Galena",
+     "records": 1,
+     "undecided": 0,
+     "example": "Amazon Sunbury Data Center: 11793 Vans Valley Rd (40.21813, -82.8478)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Pickaway",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "Pickaway County",
+   "places": [
+    {
+     "place": "Ashville",
+     "records": 1,
+     "undecided": 1,
+     "example": "EdgeConneX Ashville Data Center: Btwn Rt 752 and Weigand Rd (39.733818, -82.97449)",
+     "bundled": true
+    },
+    {
+     "place": "Muhlenberg",
+     "records": 1,
+     "undecided": 0,
+     "example": "Pacifico Data Center: London Rd (39.697655, -83.11986)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hamilton",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cincinnati",
+     "records": 2,
+     "undecided": 1,
+     "example": "DartPoints Data Center: 302 W. Third St. (39.09831, -84.5179)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Adams",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Adams County",
+   "places": [
+    {
+     "place": "Aberdeen",
+     "records": 1,
+     "undecided": 1,
+     "example": "Aberdeen Data Center: Former Dayton Power and Light Stuart landfill, 745 US-52 (38.638145, -83.69277)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Lorain",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Lorain County",
+   "places": [
+    {
+     "place": "Amherst",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cervenka Development Partners Data Center (pre-proposal): 100-300 Nordson Dr (41.391575, -82.21306)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Wood",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Wood County",
+   "places": [
+    {
+     "place": "Bowling Green",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta Bowling Green Data Center/ Project Accordion: 20750 Midstar Dr (41.45447, -83.6489)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Coshocton",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Conesville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Aligned Data Center: Conesville Industrial Park, 47201 Co Rd 273 (40.18911, -81.8728)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Scioto",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Scioto County",
+   "places": [
+    {
+     "place": "Franklin Furnace",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Dazzler: Franklin Furnace Area (38.6067, -82.839195)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Monroe",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Monroe County",
+   "places": [
+    {
+     "place": "Hannibal",
+     "records": 1,
+     "undecided": 1,
+     "example": "Mara Holdings: Long Ridge Energy Station, 43840 OH-7 (39.704994, -80.8452)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Lawrence",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Lawrence County",
+   "places": [
+    {
+     "place": "Ironton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Ravel Data Center: 1476 County Rd 1A (38.56767, -82.782684)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Allen",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Allen County",
+   "places": [
+    {
+     "place": "Lima",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project BOSC: 1108 W Bluelick Rd (40.80032, -84.11909)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Guernsey",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Lore City",
+     "records": 1,
+     "undecided": 1,
+     "example": "Guernsey County Data Center: near Cadiz Rd, likely (40.11321, -81.391945)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Portage",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Mantua",
+     "records": 1,
+     "undecided": 1,
+     "example": "Bitdeer Technologies Data Center: 3960-4350 Township Hwy 213, (41.250813, -81.24765)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Union",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Union County",
+   "places": [
+    {
+     "place": "Marysville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Cosmos: 14684 Industrial Pkwy (40.2203, -83.3259)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Pike",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Pike County",
+   "places": [
+    {
+     "place": "Piketon",
+     "records": 1,
+     "undecided": 1,
+     "example": "SoftBank Data Center/PORTS Technology Campus: Former Portsmouth Gaseous Diffusion Site (39.01315, -83.00055)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Miami",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Miami County",
+   "places": [
+    {
+     "place": "Piqua",
+     "records": 1,
+     "undecided": 1,
+     "example": "J5 LLC Data Center: Farrington and Washington Rds (40.10546, -84.259926)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Erie",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sandusky",
+     "records": 1,
+     "undecided": 1,
+     "example": "Aligned NEO-01: 2509 Hayes Avenue (41.43093, -82.7172)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Shelby",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Shelby County",
+   "places": [
+    {
+     "place": "Sidney",
+     "records": 1,
+     "undecided": 1,
+     "example": "Amazon Project Galaxy: North side of West Millcreek Rd (40.26942, -84.19626)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Jefferson",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Jefferson County",
+   "places": [
+    {
+     "place": "Stratton",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sammis Power Plant Data Center: OH-7 (40.528168, -80.62949)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Champaign",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Champaign County",
+   "places": [
+    {
+     "place": "Urbana",
+     "records": 1,
+     "undecided": 1,
+     "example": "Urbana Technology Hub: Lewis B Moore Dr (40.08692, -83.77341)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Trumbull",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Trumbull County",
+   "places": [
+    {
+     "place": "Warren",
+     "records": 1,
+     "undecided": 1,
+     "example": "Stargate Data Center: 2369 Ellsworth Bailey Rd (41.15324, -80.8803)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Mahoning",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "Mahoning County",
+   "places": [
+    {
+     "place": "Youngstown",
+     "records": 1,
+     "undecided": 1,
+     "example": "Valor Energy Data Center: 1911 Logan Ave (41.126553, -80.637405)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Summit",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Akron",
+     "records": 1,
+     "undecided": 0,
+     "example": "Viking Data Centers: 428 Seiberling St (41.050426, -81.4743)",
+     "bundled": false
+    },
+    {
+     "place": "Barberton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Triton: 3700 Limestone Dr (41.014168, -81.6502)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Stark",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "Stark County",
+   "places": [
+    {
+     "place": "Canton",
+     "records": 1,
+     "undecided": 0,
+     "example": "Canton Data Center: 4726 Hills and Dales Rd NW (40.8489, -81.4408)",
+     "bundled": false
+    },
+    {
+     "place": "Massillon",
+     "records": 1,
+     "undecided": 0,
+     "example": "Bitdeer Crypto Mine: 1115 Industrial Ave SW (40.772533, -81.53784)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Preble",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Preble County",
+   "places": [
+    {
+     "place": "Eaton",
+     "records": 1,
+     "undecided": 0,
+     "example": "PRSM Data Center: Off Orphans Rd, South of I-70 (39.8307, -84.7197)",
+     "bundled": true
+    }
+   ]
+  },
+  {
+   "county": "Fayette",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Jeffersonville",
+     "records": 1,
+     "undecided": 0,
+     "example": "Amazon Jeffersonville Data Center: along Interstate 71 between State Route 729 and U.S. 35 (39.62815, -83.57187)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Darke",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "New Albany",
+     "records": 1,
+     "undecided": 0,
+     "example": "New Albany Meta Data Center/Prometheus: 1 Community Cir (40.06873, -82.75027)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Clinton",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "Clinton County",
+   "places": [
+    {
+     "place": "Wilmington",
+     "records": 1,
+     "undecided": 0,
+     "example": "Wilmington Data Center: 1488 US-68 (39.42304, -83.845474)",
+     "bundled": true
+    }
+   ]
+  }
+ ]
+}

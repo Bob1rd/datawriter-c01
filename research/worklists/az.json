@@ -1,0 +1,139 @@
+{
+ "state": "AZ",
+ "records": 31,
+ "undecided": 20,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Maricopa",
+   "records": 26,
+   "undecided": 15,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Goodyear",
+     "records": 4,
+     "undecided": 4,
+     "example": "Compass Data Center: 850 S Bullard Ave (33.44123, -112.377)",
+     "bundled": false
+    },
+    {
+     "place": "Mesa",
+     "records": 7,
+     "undecided": 4,
+     "example": "Apple Data Center: 3740 S Signal Butte Rd (33.3471, -111.604)",
+     "bundled": false
+    },
+    {
+     "place": "Waddell",
+     "records": 2,
+     "undecided": 2,
+     "example": "Aligned Data Centers Waddell Campus: 8785-8907 N. Reems Road (33.57577, -112.45042)",
+     "bundled": false
+    },
+    {
+     "place": "Buckeye",
+     "records": 1,
+     "undecided": 1,
+     "example": "Maricopa Data Center: 2833rd Ave and W Patterson Rd (33.192265, -112.67318)",
+     "bundled": false
+    },
+    {
+     "place": "Phoenix",
+     "records": 6,
+     "undecided": 1,
+     "example": "Aligned Data Center: 2500 W Union Hills Dr (33.65898, -112.111)",
+     "bundled": false
+    },
+    {
+     "place": "Phoeniz",
+     "records": 1,
+     "undecided": 1,
+     "example": "MD-PHX1 Data Center: 4801–4811 East Thistle Landing Drive (33.31197, -111.97816)",
+     "bundled": false
+    },
+    {
+     "place": "Tolleson",
+     "records": 1,
+     "undecided": 1,
+     "example": "Prime Data Center: 3700 S Avondale Blvd (33.41237, -112.30683)",
+     "bundled": false
+    },
+    {
+     "place": "Tonopah",
+     "records": 1,
+     "undecided": 1,
+     "example": "Arizona Land Consulting Co.: near 33511 Indian School Rd (33.49648, -112.775)",
+     "bundled": false
+    },
+    {
+     "place": "Chandler",
+     "records": 2,
+     "undecided": 0,
+     "example": "Chandler Data Center: Queen Creek and Dobson roads (33.25702, -111.88438)",
+     "bundled": false
+    },
+    {
+     "place": "Laveen, Phoenix",
+     "records": 1,
+     "undecided": 0,
+     "example": "Vintage Partners: Lower Buckeye Road and the Loop 202 (33.421955, -112.19218)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Pima",
+   "records": 3,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Tucson",
+     "records": 2,
+     "undecided": 2,
+     "example": "Data center: Davis-Monthan Air Force Base: South Alvernon Way and East Escalante Road (32.164318, -110.86484)",
+     "bundled": false
+    },
+    {
+     "place": "Marana",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Blue Marana: 14990 W Hardin Rd (32.4929, -111.28652)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Coconino",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Page",
+     "records": 1,
+     "undecided": 1,
+     "example": "Page Data Center: Near Horseshoe Bend (36.898376, -111.483154)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Pinal",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Red Rock",
+     "records": 1,
+     "undecided": 1,
+     "example": "Vermaland Data Center: near Hwy 10 (32.55145, -111.452)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

@@ -24,10 +24,21 @@ const DCF_LETTER = (() => {
   const DETAIL_ORDER = ['brief', 'standard', 'full'];
   const LIST_MAX = { brief: 3, standard: 4, full: Infinity };
 
-  // Once a project is being built or is running, the zoning vote is behind us: the asks turn to
-  // permits, rates, enforcement and expansions. Withdrawn or rejected projects are spoken of in the past.
-  const LATE = new Set(['construction', 'operational', 'expansion']);
-  const PAST = new Set(['withdrawn', 'rejected', 'retired']);
+  // Once a project is approved, being built or running, the zoning vote is behind us: the letter objects
+  // to the terms it was allowed on, and the asks turn to permits, rates, enforcement and expansions.
+  // A cancelled project is spoken of in the past. A suspended one gets a letter that welcomes the pause
+  // and asks that the project not return on the same terms.
+  const LATE = new Set(['approved', 'operational', 'expansion']);
+  const PAST = new Set(['cancelled']);
+  const WON = new Set(['suspended']);
+  // The tone slider's captions follow the stage: "Oppose" means a no vote for a proposal, an objection
+  // once the project is approved, and a welcome for a pause. A stage with no caption of its own uses the plain one.
+  function toneCaption(key, phase) {
+    const p = String(phase || '').toLowerCase();
+    const variant = WON.has(p) ? '_won' : LATE.has(p) ? '_late' : PAST.has(p) ? '_past' : '';
+    const pick = (part) => { const own = `letter.tone_${key}${variant}_${part}`; const s = t(own); return s === own ? t(`letter.tone_${key}_${part}`) : s; };
+    return { label: pick('label'), short: pick('short') };
+  }
 
   // How to address someone, from their title. Specific titles come before the general ones they contain.
   const MR_MS = 'letter.hon_mr_ms';
@@ -215,13 +226,24 @@ const DCF_LETTER = (() => {
     const top = mw.max || mw.min;
     const phase = String(rec.phase || '').toLowerCase();
     const late = LATE.has(phase);
-    const past = PAST.has(phase);
+    const won = WON.has(phase);
+    const past = PAST.has(phase) || won;
+    // A moratorium or ban the tracker records over the site, still in force or still pending.
+    const todayIso = new Date().toISOString().slice(0, 10);
+    const rule = (Array.isArray(rec.rules) ? rec.rules : []).find((r) => r && (r.status === 'active' || r.status === 'pending') && (r.category === 'moratorium' || r.category === 'ban') && (!r.to || r.to >= todayIso));
+    const ruleKind = rule ? L(`letter.rule_kind_${rule.category}`) : '';
+    const community = rec.community || {};
     const waterRow = (Array.isArray(rec.waterUse) ? rec.waterUse : []).find((w) => w && w.amount != null && w.unit);
     // DCF.metric only keeps max when it is a number above min, so a single figure stands alone.
     const rangeTo = (r) => (r.max ? L('letter.range_to', { min: n(r.min), max: n(r.max) }) : n(r.min));
     return {
-      town, county, project, dev, where, mw, acres, gens, top, phase, late, past, rangeTo,
-      verb: phase === 'operational' ? L('letter.verb_operates') : phase === 'expansion' ? L('letter.verb_is_expanding') : phase === 'construction' ? L('letter.verb_is_building') : past ? L('letter.verb_proposed_to_build') : L('letter.verb_proposes_to_build'),
+      town, county, project, dev, where, mw, acres, gens, top, phase, late, past, won, rangeTo,
+      verb: phase === 'operational' ? L('letter.verb_operates') : phase === 'expansion' ? L('letter.verb_is_expanding') : phase === 'approved' ? L('letter.verb_has_approval') : past ? L('letter.verb_proposed_to_build') : L('letter.verb_proposes_to_build'),
+      // What is already on record locally: a rule over the site, and residents' own organizing.
+      rule: !rule ? '' : rule.status === 'active'
+        ? L('letter.rule_active', { name: rule.name, kind: ruleKind, since: rule.from ? L('letter.rule_since', { date: DCF.fmtDate(rule.from) }) : '' })
+        : L('letter.rule_pending', { name: rule.name, kind: ruleKind }),
+      local: community.petition ? L('letter.local_petition') : community.pushback || community.resistance === 'organized' ? L('letter.local_pushback') : '',
       homes: top ? DCF.powerCompare(top, rec.state).homes : '',
       gensText: gens.min ? rangeTo(gens) : '',
       water: waterRow ? L('letter.fact_water', { amount: DCF.friendly(waterRow.amount), unit: waterRow.unit, ofType: waterRow.type ? L('letter.fact_water_type', { type: waterRow.type }) : '' }) : '',
@@ -254,7 +276,7 @@ const DCF_LETTER = (() => {
     const brief = detail === 'brief';
     const full = detail === 'full';
     const f = facts(rec, hit, L);
-    const { town, county, project, dev, where, acres, gens, top, late, past, verb } = f;
+    const { town, county, project, dev, where, acres, gens, top, late, past, won, verb } = f;
     const today = new Date();
     const date = L('letter.date', { month: L(`letter.month_${today.getMonth() + 1}`), day: today.getDate(), year: today.getFullYear() });
     const p = ctx.person;
@@ -283,7 +305,7 @@ const DCF_LETTER = (() => {
     const promised = f.jobsC ? L('letter.promised_known', { n: n(f.jobsC) }) : L('letter.promised');
 
     const about = L('letter.about', { project, dev, verb, where });
-    const opening = {
+    const opening = won ? `${L('letter.opening_thanks', { who, about })} ${L(`letter.thanks_then_${tone}`)}` : {
       oppose: late
         ? L('letter.opening_oppose_late', { who, about })
         : past
@@ -303,6 +325,9 @@ const DCF_LETTER = (() => {
       ? [date, ``, L('letter.to_officials_copied'), ``, opening]
       : [date, ``, `${honorable(p, ctx) ? L('letter.the_honorable') : ''}${p.name}`, ctx.place ? L('letter.address_title_place', { title: p.title, place: ctx.place }) : `${p.title}`, ...(ctx.address ? [ctx.address] : []), ``, salutation(p, lang), ``, opening];
     if (personal) head.push(``, personal);
+    // The rule over the site is named at every length; residents' organizing from the standard length up.
+    const onRecord = [f.rule, brief ? '' : f.local].filter(Boolean).join(' ');
+    if (onRecord) head.push(``, onRecord);
 
     // Nothing is rewritten between the detail stops; sentences and list items are only left out.
     let middle;
@@ -314,8 +339,8 @@ const DCF_LETTER = (() => {
     const benefits = L('letter.benefits', { land, jobs, abate });
     if (tone === 'oppose') {
       list = asks(ctx, f, L);
-      listIntro = L('letter.intro_urge');
-      closing = L('letter.closing_oppose', { stand });
+      listIntro = won ? L('letter.intro_keep') : L('letter.intro_urge');
+      closing = won ? L('letter.closing_thanks', { stand }) : L('letter.closing_oppose', { stand });
       const p1 = L('letter.p1_oppose', { rights, power, water, noise });
       const p2 = L('letter.p2_oppose', { benefits });
       const p3 = L('letter.p3_oppose', { promised });
@@ -357,7 +382,7 @@ const DCF_LETTER = (() => {
     ];
     const inTown = town ? L('letter.in_town', { town }) : '';
     const subject = {
-      oppose: late ? L('letter.subject_oppose_late', { project, inTown }) : past ? L('letter.subject_oppose_past', { project, inTown }) : L('letter.subject_oppose', { project, inTown }),
+      oppose: won ? L('letter.subject_thanks', { project, inTown }) : late ? L('letter.subject_oppose_late', { project, inTown }) : past ? L('letter.subject_oppose_past', { project, inTown }) : L('letter.subject_oppose', { project, inTown }),
       questions: L('letter.subject_questions', { project, inTown }),
       conditions: L('letter.subject_conditions', { project, inTown }),
     }[tone];
@@ -374,13 +399,15 @@ const DCF_LETTER = (() => {
     const tone = TONES[opts.tone] ? opts.tone : 'oppose';
     const me = you.name ? L('letter.call_my_name', { name: you.name }) : L('letter.call_my_name_blank');
     const from = you.town ? L('letter.call_i_live_in', { town: you.town }) : (ctx.originPlace ? L('letter.call_i_live_in', { town: ctx.originPlace }) : '');
-    const stage = f.phase === 'operational' ? L('letter.call_stage_operating') : f.phase === 'expansion' ? L('letter.call_stage_expanded') : f.late ? L('letter.call_stage_built') : L('letter.call_stage_proposed');
+    const stage = f.phase === 'operational' ? L('letter.call_stage_operating') : f.phase === 'expansion' ? L('letter.call_stage_expanded') : f.phase === 'approved' ? L('letter.call_stage_approved') : f.won ? L('letter.call_stage_suspended') : f.phase === 'cancelled' ? L('letter.call_stage_cancelled') : L('letter.call_stage_proposed');
     const what = L('letter.call_what', { project: f.project, stage, inTown: f.town ? L('letter.in_town', { town: f.town }) : '' });
     const official = shortAddress(ctx.person, lang);
     const ask = {
-      oppose: f.late
-        ? L('letter.call_ask_oppose_late', { official })
-        : L('letter.call_ask_oppose', { official }),
+      oppose: f.won
+        ? L('letter.call_ask_thanks', { official })
+        : f.late
+          ? L('letter.call_ask_oppose_late', { official })
+          : L('letter.call_ask_oppose', { official }),
       questions: L('letter.call_ask_questions', { vote: f.late ? L('letter.further_approval') : L('letter.vote') }),
       conditions: L('letter.call_ask_conditions'),
     }[tone];
@@ -389,5 +416,5 @@ const DCF_LETTER = (() => {
     return { call, voicemail };
   }
 
-  return { build, salutation, honorific, titled, shortAddress, nextPending, callScript, TONES, TONE_ORDER, DETAILS, DETAIL_ORDER };
+  return { build, salutation, honorific, titled, shortAddress, nextPending, callScript, toneCaption, TONES, TONE_ORDER, DETAILS, DETAIL_ORDER };
 })();

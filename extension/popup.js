@@ -1,4 +1,4 @@
-// Toolbar popup: take a ZIP code or "Town, ST" and hand the ZIP to the panel on trackdatacenters.com.
+// Toolbar popup: take a ZIP code or "Town, ST" and hand the ZIP to the panel page (app.html).
 // The ZIP table (1.7 MB) is imported on demand so the popup paints at once; it is prefetched right after.
 let zipsPromise = null;
 const zips = () => {
@@ -12,7 +12,6 @@ const hint = document.getElementById('hint');
 const recentBox = document.getElementById('recent');
 const sugList = document.getElementById('sug');
 
-document.getElementById('states').textContent = DCF_STATES.states.filter((s) => s.listed !== false).map((s) => s.abbr).join(' · ');
 function setBy() {
   document.getElementById('by').textContent = t('popup.by_version', { version: chrome.runtime.getManifest().version_name });
 }
@@ -157,7 +156,7 @@ function applyLanguage() {
 
 // Home ZIP: where the writer lives, so letters sign from there and say "as your constituent" only to
 // that town's, county's and state's officials, whatever ZIP is searched. Bundled ZIPs only here; the
-// panel on the tracker can look up any other ZIP. The listener is attached at once, so a submit before
+// panel can look up any other ZIP. The listener is attached at once, so a submit before
 // the ZIP table has loaded cannot fall through to the form's native submission and reload the popup.
 const homeForm = document.getElementById('home');
 const homeInput = document.getElementById('homezip');

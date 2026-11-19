@@ -1,0 +1,157 @@
+{
+ "state": "MN",
+ "records": 15,
+ "undecided": 8,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Dakota",
+   "records": 5,
+   "undecided": 3,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Cannon Falls",
+     "records": 1,
+     "undecided": 1,
+     "example": "TRACT Data Center: betw Rochester Blvd and Hwy 52 (44.53196, -92.9268)",
+     "bundled": false
+    },
+    {
+     "place": "Eagan",
+     "records": 2,
+     "undecided": 1,
+     "example": "DataBank Data Center: 3255 Neil Armstrong Blvd (44.838566, -93.14581)",
+     "bundled": false
+    },
+    {
+     "place": "Farmington",
+     "records": 1,
+     "undecided": 1,
+     "example": "TRACT Data Center: near 2800 220th St W (44.62754, -93.1229)",
+     "bundled": false
+    },
+    {
+     "place": "Apple Valley",
+     "records": 1,
+     "undecided": 0,
+     "example": "Oppidan Data Center: Btwn Pilot Knob Rd, 150th St, and Flagstaff Ave (44.72743, -93.18794)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hennepin",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Minneapolis",
+     "records": 3,
+     "undecided": 2,
+     "example": "Cologix MN3 Minneapolis Data Center: 511 11th Ave S (44.97139, -93.25459)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Chisago",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Chisago",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure:  (45.3618, -92.9186)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Wright",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Monticello",
+     "records": 1,
+     "undecided": 1,
+     "example": "Monitcello Data Center/Project Groundhog: south of 85th Street and east of Highway 25 (45.275093, -93.81535)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Goodhue",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Pine Island",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Skyway: 49199-49821 195th Ave (44.22483, -92.6442)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Sherburne",
+   "records": 2,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Becker",
+     "records": 1,
+     "undecided": 0,
+     "example": "Amazon Becker Data Center:  (45.38527, -93.8805)",
+     "bundled": false
+    },
+    {
+     "place": "Elk River",
+     "records": 1,
+     "undecided": 0,
+     "example": "Irongate Data Center (Swervo): 19178 Industrial Blvd NW (45.318893, -93.58708)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "St. Louis",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hermantown",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Loon: 3688 Co Hwy 13 (46.77741, -92.28186)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Murray",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Reading",
+     "records": 1,
+     "undecided": 0,
+     "example": "Geronimo Power Data Center: Between 190th and 200th St (43.711044, -95.6839)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

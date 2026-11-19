@@ -1,0 +1,97 @@
+{
+ "state": "NE",
+ "records": 9,
+ "undecided": 3,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Lancaster",
+   "records": 3,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hallam",
+     "records": 1,
+     "undecided": 1,
+     "example": "Monolith-Olive Creek Data Center: 27077 SW 42nd St (40.547928, -96.782265)",
+     "bundled": false
+    },
+    {
+     "place": "Lincoln",
+     "records": 2,
+     "undecided": 1,
+     "example": "Google Lincoln Data Center: Near intersection of I-80 and Hwy 77 (40.82278, -96.7574)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Buffalo",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Kearney",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sequitor Edge Data Center: TechoNE Crossing Technology Park (40.726894, -99.042984)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Sarpy",
+   "records": 4,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Bellevue",
+     "records": 1,
+     "undecided": 0,
+     "example": "Bellevue Data Center: 1001 Fort Crook Rd N (41.17724, -95.9248)",
+     "bundled": false
+    },
+    {
+     "place": "La Vista",
+     "records": 1,
+     "undecided": 0,
+     "example": "H5 Data Center: 10917 Harry Watanabe Parkway (41.180862, -96.08503)",
+     "bundled": false
+    },
+    {
+     "place": "Papillion",
+     "records": 1,
+     "undecided": 0,
+     "example": "TierPoint Midlands Data Center: 11425 S 84th St (41.13467, -96.0391)",
+     "bundled": false
+    },
+    {
+     "place": "Springfield",
+     "records": 1,
+     "undecided": 0,
+     "example": "Meta Data Center: 14734 Friend Plz (41.11734, -96.1425)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Douglas",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Omaha",
+     "records": 1,
+     "undecided": 0,
+     "example": "Omaha Data Center: West of Hwy 133 (41.344105, -96.09118)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

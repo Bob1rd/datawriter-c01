@@ -1,0 +1,205 @@
+{
+ "state": "SC",
+ "records": 11,
+ "undecided": 7,
+ "stateOfficialsBundled": [
+  {
+   "name": "Henry Dargan McMaster",
+   "title": "Governor of South Carolina",
+   "url": "https://governor.sc.gov/"
+  },
+  {
+   "name": "Pamela S. Evette",
+   "title": "Lieutenant Governor of South Carolina",
+   "url": "https://governor.sc.gov/lieutenant-governor/pamela-evette"
+  },
+  {
+   "name": "Justin T. Williams",
+   "title": "Chairman, Public Service Commission of South Carolina (District 6)",
+   "url": "https://psc.sc.gov/about-us/commissioners/chair-justin-t-williams"
+  },
+  {
+   "name": "Myra Reece",
+   "title": "Director, South Carolina Department of Environmental Services (SCDES)",
+   "url": "https://www.des.sc.gov/about-scdes/about-us/agency-leadership/myra-reece-director-scdes"
+  },
+  {
+   "name": "Harry M. Lightsey III",
+   "title": "Secretary of Commerce, South Carolina Department of Commerce",
+   "url": "https://www.sccommerce.com/about/leadership-directors/harry-m-lightsey-iii"
+  },
+  {
+   "name": "Nanette S. Edwards",
+   "title": "Executive Director, Office of Regulatory Staff (ORS)",
+   "url": "https://ors.sc.gov/about"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Kershaw",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Camden",
+     "records": 1,
+     "undecided": 1,
+     "example": "Terra Nexus Ventures Data Center: 771 State Rd S-28-331 (34.29839, -80.534)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Cherokee",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Gaffney",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cielo Digital Infrastructure: 000 Ford Rd (35.07913, -81.5961)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Aiken",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Graniteville",
+     "records": 1,
+     "undecided": 1,
+     "example": "Meta Data Center: Sage Mill Industrial Park (33.62525, -81.83863)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Berkeley",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Ridgeville",
+     "records": 1,
+     "undecided": 1,
+     "example": "DC Blox: Camp Hall: 114 Three Point Dr (33.13228, -80.2672)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Dorchester",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "St. George",
+     "records": 1,
+     "undecided": 1,
+     "example": "Google Winding Woods Data Center: US-78 (Winding Woods Commerce Park) (33.168, -80.5438)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Union",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Union",
+     "records": 1,
+     "undecided": 1,
+     "example": "Project Alpaca: Midway Green Industrial Park, 265 Midway Drive (34.709877, -81.664665)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Colleton",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Walterboro",
+     "records": 1,
+     "undecided": 1,
+     "example": "Walterboro Data Center: Near Cooks Hill Rd (32.84068, -80.60291)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Greenville",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Greenville",
+     "records": 1,
+     "undecided": 0,
+     "example": "DC Blox: 33 Global Dr (34.8071, -82.3455)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Marion",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Marion",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Liberty: Industrial Park Rd (34.197998, -79.352036)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Spartanburg",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Moore",
+     "records": 1,
+     "undecided": 0,
+     "example": "Project Spero: 389 Tyger River Industrial Dr/ Tyger River Industrial Park-North (34.85631, -82.00952)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "York",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Rock Hill",
+     "records": 1,
+     "undecided": 0,
+     "example": "York 1 Data Center: 2107 Hands Mill Hwy (35.03438, -81.1071)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

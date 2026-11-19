@@ -1,0 +1,135 @@
+{
+ "state": "CO",
+ "records": 12,
+ "undecided": 8,
+ "stateOfficialsBundled": [],
+ "bundledAsOf": "",
+ "counties": [
+  {
+   "county": "Weld",
+   "records": 2,
+   "undecided": 2,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Hudson",
+     "records": 1,
+     "undecided": 1,
+     "example": "Cielo Hudson Data Center: Weld County Road 132, New Raymer, CO 80742. (40.09549, -104.609)",
+     "bundled": false
+    },
+    {
+     "place": "Windsor",
+     "records": 1,
+     "undecided": 1,
+     "example": "Global AI: 2000 Howard Smith Avenue West (40.458607, -104.87199)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Denver",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Elyria-Swansea (Denver)",
+     "records": 1,
+     "undecided": 1,
+     "example": "CoreSite DE3 Data Center: 4900 Race St (39.785824, -104.962845)",
+     "bundled": false
+    },
+    {
+     "place": "Denver",
+     "records": 2,
+     "undecided": 0,
+     "example": "CoreSite DE1 Data Center: 910 15th Street (39.74566, -104.99561)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Arapahoe",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Aurora",
+     "records": 1,
+     "undecided": 1,
+     "example": "Denver 1 QTS Data Center: 1160 N Gun Club Rd (39.734226, -104.708)",
+     "bundled": false
+    },
+    {
+     "place": "Centennial",
+     "records": 1,
+     "undecided": 0,
+     "example": "DEN1: 7347 S. Revere Parkway Building C (39.58275, -104.841)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "El Paso",
+   "records": 2,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Colorado Springs",
+     "records": 2,
+     "undecided": 1,
+     "example": "Colorado Springs Data Center: 1780 Jet Stream Drive (38.99734, -104.792)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Adams",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Aurora",
+     "records": 1,
+     "undecided": 1,
+     "example": "Vantage Aurora campus (Trident / CO21): E-470 and E. 48th Avenue (adjacent to N. Tibet Road). (39.7919, -104.7024)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Logan",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Sterling",
+     "records": 1,
+     "undecided": 1,
+     "example": "Sterling Data Center: west of C.R. 9, roughly 21 miles northwest of Sterling (40.85, -103.45)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Douglas",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Parker",
+     "records": 1,
+     "undecided": 1,
+     "example": "Flexential Denver - Parker: 15255 Compark BlvdParker, CO 80134 (39.5595, -104.8093)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}

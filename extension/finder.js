@@ -4,19 +4,18 @@ const DCF = (() => {
   const EARTH_MILES = 3958.8;
   const MERC_R = 6378137;
 
-  // Label tables mirror the ones the tracker uses on its own pages.
+  // The tracker's seven statuses, under the stage keys tracker.js gives them.
   const PHASES = {
     preliminary: 'finder.phase_preliminary',
     proposed: 'finder.phase_proposed',
+    approved: 'finder.phase_approved',
     expansion: 'finder.phase_expansion',
-    construction: 'finder.phase_construction',
-    delayed: 'finder.phase_delayed',
     operational: 'finder.phase_operational',
-    withdrawn: 'finder.phase_withdrawn',
-    rejected: 'finder.phase_rejected',
-    retired: 'finder.phase_retired',
+    suspended: 'finder.phase_suspended',
+    cancelled: 'finder.phase_cancelled',
   };
-  const INACTIVE_PHASES = new Set(['withdrawn', 'rejected', 'retired']);
+  // Left out of a search unless the writer asks for them: nothing is pending, so nothing is asked for.
+  const INACTIVE_PHASES = new Set(['suspended', 'cancelled']);
 
   // One color per stage, ordered by how much a letter can still change: red = decision pending.
   // window: how effective public letters are at this stage (high / medium / low).
@@ -30,15 +29,13 @@ const DCF = (() => {
   const STAGES = {
     proposed: stage('proposed', '#c62828', '#ffe3e3', '#8e1a1a', 'high'),
     preliminary: stage('preliminary', '#e08a00', '#fff1d6', '#7a4a00', 'high'),
-    delayed: stage('delayed', '#8e24aa', '#f3e5f5', '#5a1470', 'high'),
+    approved: stage('approved', '#6d4c41', '#efe7e4', '#4e342e', 'medium'),
     expansion: stage('expansion', '#ef6c00', '#ffe9d6', '#8a3300', 'medium'),
-    construction: stage('construction', '#6d4c41', '#efe7e4', '#4e342e', 'low'),
     operational: stage('operational', '#2e7d32', '#e1f1e2', '#1b5e20', 'low'),
-    withdrawn: stage('withdrawn', '#607d8b', '#eceff1', '#37474f', 'medium'),
-    rejected: stage('rejected', '#455a64', '#eceff1', '#263238', 'low'),
-    retired: stage('retired', '#78909c', '#eceff1', '#37474f', 'low'),
+    suspended: stage('suspended', '#8e24aa', '#f3e5f5', '#5a1470', 'medium'),
+    cancelled: stage('cancelled', '#607d8b', '#eceff1', '#37474f', 'low'),
   };
-  const STAGE_ORDER = ['proposed', 'preliminary', 'delayed', 'expansion', 'construction', 'operational', 'withdrawn', 'rejected', 'retired'];
+  const STAGE_ORDER = ['proposed', 'preliminary', 'approved', 'expansion', 'operational', 'suspended', 'cancelled'];
   const WINDOW_LABEL = {
     get high() { return t('finder.window_high'); },
     get medium() { return t('finder.window_medium'); },
@@ -64,7 +61,7 @@ const DCF = (() => {
   const POWER = {
     gas: 'finder.power_gas', coal: 'finder.power_coal', nuclear: 'finder.power_nuclear', diesel: 'finder.power_diesel', hydro: 'finder.power_hydro',
     wind: 'finder.power_wind', solar: 'finder.power_solar', geothermal: 'finder.power_geothermal', biomass: 'finder.power_biomass', fuel_cell: 'finder.power_fuel_cell',
-    grid: 'finder.power_grid', hybrid: 'finder.power_hybrid',
+    grid: 'finder.power_grid', hybrid: 'finder.power_hybrid', battery: 'finder.power_battery', renewable: 'finder.power_renewable',
   };
   const COOLING_SOURCE = { air: 'finder.cooling_air', water: 'finder.cooling_water', hybrid: 'finder.cooling_hybrid' };
   const COOLING_TYPE = { closed: 'finder.cooling_type_closed', open: 'finder.cooling_type_open', fans: 'finder.cooling_type_fans' };
@@ -89,9 +86,8 @@ const DCF = (() => {
   // Cushman & Wakefield, 2026 Data Center Development Cost Guide (Aug 2026).
   const COST_PER_MW = { low: 8.9e6, high: 23.3e6 };
 
-  // Every covered state comes from states.js (generated from tools/states.json): names, figures, routing.
-  // Projects in these states are searched; a state listed there before the tracker has rows for it
-  // (Illinois in October 2026) simply sends its ZIPs to the nearest project in another covered state.
+  // Every state comes from states.js (generated from tools/states.json): names, comparison figures and
+  // the who-decides text.
   const STATES = (typeof DCF_STATES !== 'undefined' ? DCF_STATES : globalThis.DCF_STATES || { states: [] }).states;
   const stateInfo = (name) => STATES.find((s) => s.name === name) || null;
   const DC_AREA = new Set(STATES.filter((s) => s.compare === 'dc').map((s) => s.name));
@@ -175,7 +171,9 @@ const DCF = (() => {
     return [];
   }
 
-  const inCoverage = (rec) => COVERED_STATES.has(rec.state);
+  // Every state the tracker lists is searched. Where officials have not been researched yet, the panel
+  // says so and links the state's directory instead of hiding the project.
+  const inCoverage = (rec) => !!(rec && rec.state);
 
   function rankByDistance(records, lat, lon, { includeInactive = false } = {}) {
     const out = [];
@@ -342,6 +340,9 @@ const DCF = (() => {
     if (state !== 'DC' && state !== 'District of Columbia' && state !== 'Connecticut' && rawCounty) {
       if (/\(city\)$/i.test(rawCounty)) county = t('finder.city_suffix', { name: rawCounty.replace(/\s*\(city\)$/i, '') });
       else if (/^city of /i.test(rawCounty) || /\b(County|Parish|Borough|Census Area|Municipality|City)$/i.test(rawCounty)) county = rawCounty;
+      // Louisiana has parishes. Alaska's boroughs and census areas are listed by bare name, and stay bare.
+      else if (state === 'Louisiana') county = t('finder.parish_suffix', { name: rawCounty });
+      else if (state === 'Alaska') county = rawCounty;
       else county = t('finder.county_suffix', { name: rawCounty });
     }
     return { zip, lat, lon, place, county, state, label: [place, county, state].filter(Boolean).join(', ') };

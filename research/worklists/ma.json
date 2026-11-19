@@ -1,0 +1,99 @@
+{
+ "state": "MA",
+ "records": 5,
+ "undecided": 2,
+ "stateOfficialsBundled": [
+  {
+   "name": "Maura Healey",
+   "title": "Governor of Massachusetts",
+   "url": "https://www.mass.gov/person/maura-healey-governor"
+  },
+  {
+   "name": "Kim Driscoll",
+   "title": "Lieutenant Governor of Massachusetts",
+   "url": "https://www.mass.gov/person/kim-driscoll-lieutenant-governor"
+  },
+  {
+   "name": "Jeremy McDiarmid",
+   "title": "Chair, Department of Public Utilities (DPU) Commission",
+   "url": "https://www.mass.gov/info-details/the-dpu-commission"
+  },
+  {
+   "name": "Rebecca Tepper",
+   "title": "Secretary, Executive Office of Energy and Environmental Affairs (EEA); Chair, Energy Faci…",
+   "url": "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs"
+  },
+  {
+   "name": "Bonnie Heiple",
+   "title": "Commissioner, Massachusetts Department of Environmental Protection (MassDEP)",
+   "url": "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep"
+  },
+  {
+   "name": "Eric Paley",
+   "title": "Secretary, Executive Office of Economic Development (EOED)",
+   "url": "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development"
+  }
+ ],
+ "bundledAsOf": "October 2026",
+ "counties": [
+  {
+   "county": "Middlesex",
+   "records": 3,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Everett",
+     "records": 1,
+     "undecided": 1,
+     "example": "Everett Data Center: Everett Docklands Innovation District (42.39638, -71.05932)",
+     "bundled": false
+    },
+    {
+     "place": "Lowell",
+     "records": 1,
+     "undecided": 0,
+     "example": "Markely Data Center: 1 Markley Way (42.6302, -71.304825)",
+     "bundled": false
+    },
+    {
+     "place": "Medford",
+     "records": 1,
+     "undecided": 0,
+     "example": "Medford Data Center: 1 Cabot Rd (42.40601, -71.0752)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Hampden",
+   "records": 1,
+   "undecided": 1,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Westfield",
+     "records": 1,
+     "undecided": 1,
+     "example": "Servistar Data Center: 199 Servistar Industrial Way (42.15831, -72.74108)",
+     "bundled": false
+    }
+   ]
+  },
+  {
+   "county": "Suffolk",
+   "records": 1,
+   "undecided": 0,
+   "bundledAs": "",
+   "places": [
+    {
+     "place": "Boston",
+     "records": 1,
+     "undecided": 0,
+     "example": "Markely Data Center: 1 Summer St (42.354603, -71.05991)",
+     "bundled": false
+    }
+   ]
+  }
+ ]
+}
