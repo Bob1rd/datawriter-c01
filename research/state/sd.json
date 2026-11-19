@@ -1,0 +1,113 @@
+{
+ "state": "SD",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Larry Rhoden",
+    "title": "Governor of South Dakota",
+    "party": "R",
+    "photo": "sd-state-larry-rhoden",
+    "url": "https://governor.sd.gov/governor/about.aspx",
+    "role": "Chief executive; signs or vetoes data center, energy and tax legislation, appoints agency…"
+   },
+   {
+    "name": "Tony Venhuizen",
+    "title": "Lieutenant Governor of South Dakota (President of the Senate)",
+    "party": "R",
+    "photo": "sd-state-tony-venhuizen",
+    "url": "https://governor.sd.gov/governor/lt-governor.aspx",
+    "role": "Second in line to the governor and presides over the State Senate (casts tie-breaking vot…"
+   },
+   {
+    "name": "Chris Nelson",
+    "title": "Chairman, South Dakota Public Utilities Commission",
+    "party": "R",
+    "photo": "sd-state-chris-nelson",
+    "url": "https://puc.sd.gov/chrisnelsonbio/default.aspx",
+    "role": "Chairs the three-member elected PUC, which regulates electric and gas utilities and pipel…"
+   },
+   {
+    "name": "Kristie Fiegen",
+    "title": "Vice Chairperson, South Dakota Public Utilities Commission",
+    "party": "R",
+    "photo": "sd-state-kristie-fiegen",
+    "url": "https://puc.sd.gov/kristiefiegen/default.aspx",
+    "role": "Votes on PUC rate cases, large-load and data center electric service contracts, and facil…",
+    "until": "2027-01-05"
+   },
+   {
+    "name": "Gary Hanson",
+    "title": "Commissioner, South Dakota Public Utilities Commission",
+    "party": "R",
+    "photo": "sd-state-gary-hanson",
+    "url": "https://puc.sd.gov/garysbio/default.aspx",
+    "role": "Votes on PUC rate cases, large-load and data center electric service contracts, and facil…"
+   },
+   {
+    "name": "Hunter Roberts",
+    "title": "Secretary, South Dakota Department of Agriculture and Natural Resources",
+    "url": "https://danr.sd.gov/AboutDANR/default.aspx",
+    "role": "Heads the department that issues the air quality, water and other environmental permits a data center and its backup generators need."
+   },
+   {
+    "name": "Bill Even",
+    "title": "Commissioner, Governor's Office of Economic Development (GOED)",
+    "photo": "sd-state-bill-even",
+    "url": "https://sdgoed.com/about-sdgoed/",
+    "role": "Leads GOED, which recruits businesses (including data center and large-load developers), …"
+   },
+   {
+    "name": "Marty Jackley",
+    "title": "Attorney General of South Dakota",
+    "party": "R",
+    "photo": "sd-state-marty-jackley",
+    "url": "https://atg.sd.gov/OurOffice/bio.aspx",
+    "role": "State's chief legal officer; advises state officials and certain local officials, enforce…",
+    "until": "2027-01-04"
+   },
+   {
+    "name": "Chris Karr",
+    "title": "President Pro Tempore, South Dakota Senate",
+    "party": "R",
+    "url": "https://sdlegislature.gov/Legislators/Profile/4773/Detail",
+    "role": "Presiding officer of the Senate in the Lieutenant Governor's absence and appoints Senate …",
+    "email": "chris.karr@sdlegislature.gov"
+   },
+   {
+    "name": "Jon Hansen",
+    "title": "Speaker of the House, South Dakota House of Representatives",
+    "party": "R",
+    "url": "https://sdlegislature.gov/Legislators/Profile/4758/Detail",
+    "role": "Presiding officer of the House and assigns bills to committees; prime sponsor (House side…",
+    "email": "jon.hansen@sdlegislature.gov",
+    "until": "2027-01-12"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Everyone listed was read on an official page today and holds the same title; Hunter Roberts (Department of Agriculture and Natural Resources, the state environmental permitting agency) was added. Election of Nov 3, 2026: the Secretary of State's results site (electionresults.sd.gov) is still headed 'Unofficial Results', so no winner has been added. Unofficial returns (671 of 671 precincts) show Governor Larry Rhoden and Lieutenant Governor Tony Venhuizen ahead, 193,334 to 111,161; if that stands they continue and need no dates. Three people in this list were not candidates for their current office and carry end dates. Public Utilities Commissioner Kristie Fiegen: the seat on the ballot is led by Don Haggar, and SDCL 49-1-2 starts the new six-year term on the first Tuesday after the first Monday in January (Jan 5, 2027). Attorney General Marty Jackley: Lance Russell is the only candidate for the office, and SDCL 3-1-2 has state officers take office on the first Monday of January (Jan 4, 2027), or optionally the Saturday before the second Tuesday (Jan 9, 2027); the earlier date is used. House Speaker Jon Hansen was not a candidate for House District 25; the Legislature convenes and elects its officers on the second Tuesday of January (Constitution, Article III, section 7: Jan 12, 2027). Add Haggar and Russell once the state canvass makes the results official. Senate President Pro Tempore Chris Karr leads his District 11 race by 35 votes and the site flags a possible recount; re-check him and the new legislative leaders in January 2027."
+ },
+ "registry": {
+  "election": "South Dakota voted for governor and county commissioners on Nov 3, 2026."
+ },
+ "sources": [
+  "https://governor.sd.gov/governor/about.aspx",
+  "https://governor.sd.gov/governor/lt-governor.aspx",
+  "https://puc.sd.gov/chrisnelsonbio/default.aspx",
+  "https://puc.sd.gov/kristiefiegen/default.aspx",
+  "https://puc.sd.gov/garysbio/default.aspx",
+  "https://danr.sd.gov/AboutDANR/default.aspx",
+  "https://sdgoed.com/about-sdgoed/",
+  "https://atg.sd.gov/OurOffice/bio.aspx",
+  "https://sdlegislature.gov/Legislators/Profile/4773/Detail",
+  "https://sdlegislature.gov/Legislators/Profile/4758/Detail",
+  "https://sdlegislature.gov/api/SessionMembers/Session/71",
+  "https://electionresults.sd.gov/",
+  "https://electionresults.sd.gov/resultsSW.aspx?type=SWR&map=CTY",
+  "https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST",
+  "https://electionresults.sd.gov/ResultsSW.aspx?type=RECOUNT",
+  "https://sdlegislature.gov/api/Statutes/49-1-2.html",
+  "https://sdlegislature.gov/api/Statutes/3-1-2.html",
+  "https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf",
+  "https://sdsos.gov/elections-voting/default.aspx"
+ ]
+}

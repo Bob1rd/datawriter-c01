@@ -1,0 +1,94 @@
+{
+ "state": "CT",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Ned Lamont",
+    "title": "Governor of Connecticut",
+    "party": "D",
+    "photo": "ct-state-ned-lamont",
+    "url": "https://portal.ct.gov/governor",
+    "role": "Appoints the PURA, Siting Council and agency heads (DEEP, DECD) who decide data center po…"
+   },
+   {
+    "name": "Susan Bysiewicz",
+    "title": "Lieutenant Governor of Connecticut",
+    "party": "D",
+    "photo": "ct-state-susan-bysiewicz",
+    "url": "https://portal.ct.gov/lt-governor",
+    "role": "Presides over the State Senate and is the Governor's successor; no direct permitting auth…"
+   },
+   {
+    "name": "Thomas Wiehl",
+    "title": "Chair, Public Utilities Regulatory Authority",
+    "photo": "ct-state-thomas-wiehl",
+    "url": "https://portal.ct.gov/pura",
+    "role": "Leads the five-member PURA that sets electric rates and tariffs, approves utility interco…"
+   },
+   {
+    "name": "David Arconti",
+    "title": "Vice Chairman, Public Utilities Regulatory Authority",
+    "url": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+    "role": "One of five PURA members who vote on electric rates, tariffs and utility service for large loads such as data centers."
+   },
+   {
+    "name": "Janice Beecher",
+    "title": "Commissioner, Public Utilities Regulatory Authority",
+    "url": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+    "role": "One of five PURA members who vote on electric rates, tariffs and utility service for large loads such as data centers."
+   },
+   {
+    "name": "Holly Cheeseman",
+    "title": "Commissioner, Public Utilities Regulatory Authority",
+    "url": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+    "role": "One of five PURA members who vote on electric rates, tariffs and utility service for large loads such as data centers."
+   },
+   {
+    "name": "Everett Smith",
+    "title": "Commissioner, Public Utilities Regulatory Authority",
+    "url": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+    "role": "One of five PURA members who vote on electric rates, tariffs and utility service for large loads such as data centers."
+   },
+   {
+    "name": "Emma Cimino",
+    "title": "Acting Commissioner, Department of Energy and Environmental Protection",
+    "photo": "ct-state-emma-cimino",
+    "url": "https://portal.ct.gov/deep/about/commissioner/acting-commissioner-emma-cimino",
+    "role": "Heads DEEP, which issues air, water and stormwater permits for data centers and backup ge…"
+   },
+   {
+    "name": "Daniel H. O'Keefe",
+    "title": "Commissioner, Department of Economic and Community Development",
+    "photo": "ct-state-daniel-h-o-keefe",
+    "url": "https://portal.ct.gov/decd",
+    "role": "Runs state business incentives, tax credit and grant programs and site-readiness efforts …",
+    "email": "daniel.okeefe@ct.gov"
+   },
+   {
+    "name": "John Morissette",
+    "title": "Vice Chair (Chair seat vacant), Connecticut Siting Council",
+    "photo": "ct-state-john-morissette",
+    "url": "https://portal.ct.gov/CSC/Membership/Membership/Council-Membership---Energy",
+    "role": "The Siting Council rules on certificates of environmental compatibility and public need f…",
+    "email": "siting.council@ct.gov"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Everyone listed was read on CT.gov today and is unchanged; the four other PURA members (Vice Chairman David Arconti, Commissioners Janice Beecher, Holly Cheeseman and Everett Smith) were added from PURA's biographies page. The Lieutenant Governor's page moved to portal.ct.gov/lt-governor (the old address returns an error page). The Siting Council chair seat is still shown as vacant, with John Morissette as Vice Chair. Election of Nov 3, 2026 (governor and lieutenant governor on the ballot): the Secretary of the State's site still labels the results unofficial, so nothing has been added or dated. The unofficial statewide tally read today (169 of 169 towns) shows the incumbents Ned Lamont and Susan Bysiewicz ahead of Ryan Fazio and Matt Corey, about 773,000 votes to 525,000 across party lines. If that stands once the results are official, no seat in this list changes hands; re-check when the Secretary of the State posts official results."
+ },
+ "registry": {
+  "election": "Connecticut towns elected their boards in November 2025; the next municipal elections are November 2027. The state voted for governor on Nov 3, 2026."
+ },
+ "sources": [
+  "https://portal.ct.gov/governor",
+  "https://portal.ct.gov/lt-governor",
+  "https://portal.ct.gov/pura",
+  "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+  "https://portal.ct.gov/deep/about/commissioner/acting-commissioner-emma-cimino",
+  "https://portal.ct.gov/decd",
+  "https://portal.ct.gov/CSC/Membership/Membership/Council-Membership---Energy",
+  "https://portal.ct.gov/sots",
+  "https://portal.ct.gov/sots/election-services/election-results/election-results",
+  "https://ctemspublic.tgstg.net/"
+ ]
+}

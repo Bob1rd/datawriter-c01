@@ -1,0 +1,60 @@
+{
+ "state": "NH",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Kelly Ayotte",
+    "title": "Governor of New Hampshire",
+    "photo": "nh-state-kelly-ayotte",
+    "url": "https://www.governor.nh.gov/",
+    "role": "Appoints (with Executive Council consent) the PUC commissioners, the DES, Energy and Busi…",
+    "email": "governorayotte@governor.nh.gov"
+   },
+   {
+    "name": "Sharon Carson",
+    "title": "President of the Senate, New Hampshire State Senate",
+    "party": "R",
+    "photo": "nh-state-sharon-carson",
+    "url": "https://gc.nh.gov/senate/members/webpages/district14.aspx",
+    "role": "Presides over the 24-member Senate (New Hampshire has no lieutenant governor); the Senate…",
+    "email": "sharon.carson@gc.nh.gov"
+   },
+   {
+    "name": "Christopher J. Ellms Jr.",
+    "title": "Chairman, Public Utilities Commission (also chairs the Site Evaluation Committee)",
+    "url": "https://www.puc.nh.gov/about-us/commissioners-and-staff",
+    "role": "Leads the three-member PUC, which regulates electric, gas and water utilities, sets rates…",
+    "email": "christopher.j.ellmsjr@puc.nh.gov"
+   },
+   {
+    "name": "Robert R. Scott",
+    "title": "Commissioner, Department of Environmental Services",
+    "photo": "nh-state-robert-r-scott",
+    "url": "https://www.des.nh.gov/about/leadership",
+    "role": "Heads NHDES, which issues air, wastewater, wetlands, alteration of terrain and groundwate…",
+    "email": "robert.scott@des.nh.gov"
+   },
+   {
+    "name": "Lucy Lange",
+    "title": "Commissioner, Department of Business and Economic Affairs",
+    "url": "https://www.nheconomy.com/About-Us/Meet-the-Staff/Lucy-Lange",
+    "role": "Runs state business recruitment, incentive, workforce and community development programs …"
+   },
+   {
+    "name": "Jared S. Chicoine",
+    "title": "Commissioner, Department of Energy",
+    "url": "https://www.energy.nh.gov/about-us",
+    "role": "Heads the Department of Energy, which represents the public interest in PUC dockets, admi…",
+    "email": "energy-info@energy.nh.gov"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Only one page could be read today: Business and Economic Affairs Commissioner Lucy Lange (nheconomy.com), unchanged. Not re-verified, kept as bundled in October 2026: Governor Kelly Ayotte, Senate President Sharon Carson, Public Utilities Commission Chairman Christopher J. Ellms Jr., Environmental Services Commissioner Robert R. Scott and Energy Commissioner Jared S. Chicoine. The state's nh.gov sites (governor.nh.gov, puc.nh.gov, des.nh.gov, energy.nh.gov, sos.nh.gov) answered 'Access Denied' to automated reading and the General Court site (gc.nh.gov) returned no reply. For the same reason the other two Public Utilities Commission members could not be added, and the Secretary of State's results for the Nov 3, 2026 election (governor, two-year term, and all 24 Senate seats) were NOT read: no result is recorded and no winner or end date has been added. Whether Ayotte continues after the January 2027 inauguration, and whether Carson remains Senate President when the newly elected Senate organizes in December 2026, must be checked by hand on sos.nh.gov and gc.nh.gov before letters rely on those two names. New Hampshire has no lieutenant governor; the Senate President is next in line."
+ },
+ "registry": {
+  "election": "New Hampshire voted for governor (two-year term) on Nov 3, 2026; town boards are elected at March town meeting."
+ },
+ "sources": [
+  "https://www.nheconomy.com/About-Us/Meet-the-Staff/Lucy-Lange"
+ ]
+}

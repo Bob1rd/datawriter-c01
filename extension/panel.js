@@ -973,6 +973,18 @@
     if (!next.length) return '';
     return html`<div class="fine incoming">${next.map((p) => html`<div>${tx('panel.incoming', { date: DCF.fmtDate(p.from), title: p.title || '' }, { name: html`<b>${p.name}</b>` })}</div>`)}</div>`;
   }
+  // A seat whose holder has left and whose successor is not on file: say so, rather than show nobody.
+  // Results that were not certified when the roster was compiled leave such a gap on the handover day.
+  function lapsedNote(list) {
+    const now = todayIso();
+    const all = Array.isArray(list) ? list : [];
+    const held = new Set(seated(all).map((p) => norm(p.title)));
+    const gone = all.filter((p) => p && p.until && p.until <= now && !held.has(norm(p.title)));
+    const seen = new Set();
+    const lines = gone.filter((p) => !seen.has(norm(p.title)) && seen.add(norm(p.title)));
+    if (!lines.length) return '';
+    return html`<div class="warn">${lines.map((p) => html`<div>${t('panel.lapsed', { title: p.title || '', date: DCF.fmtDate(p.until) })}${safeHref(p.url) ? html` <a href="${safeHref(p.url)}" target="_blank" rel="noopener">${t('panel.website_link')}</a>` : ''}</div>`)}</div>`;
+  }
 
   // Every person drawn in the current result, so the composer can find them by index.
   let recipients = [];
@@ -1114,7 +1126,7 @@
       <summary><b>${b.name}</b> <span class="cnt">${members.length}</span>${b.url ? html` <a href="${safeHref(b.url)}" target="_blank" rel="noopener" class="blink">${t('panel.board_count_link')}</a>` : ''}</summary>
       ${contactLine(b)}
       <ul class="leaders">${members.map((m) => person(m, bctx, true))}</ul>
-      ${incomingNote(b.members)}
+      ${incomingNote(b.members)}${lapsedNote(b.members)}
     </details>`;
   }
 
@@ -1173,7 +1185,7 @@
       tiers.push(tier(isDC ? t('panel.tier_district') : t('panel.tier_county'), placeShown, html`${info.governmentType}${info.seat && !isDC ? t('panel.county_seat', { seat: info.seat }) : ''}${info.website ? html` · <a href="${safeHref(info.website)}" target="_blank" rel="noopener">${t('panel.website_link')}</a>` : ''}`, html`
         ${contactLine(info.contact)}
         <ul class="leaders">${seated(info.leaders).map((p) => person(p, cctx))}</ul>
-        ${incomingNote(info.leaders)}
+        ${incomingNote(info.leaders)}${lapsedNote(info.leaders)}
         ${bodies.map((b) => board(b, countyDecides && b.role !== 'planning', cctx))}
         ${staffList(info.staff, cctx)}
         ${info.note ? html`<div class="fine">${info.note}</div>` : ''}
@@ -1192,7 +1204,7 @@
         <details class="board" open><summary><b>${t('panel.state_leaders')}</b> <span class="cnt">${seated(st.leaders).length}</span></summary>
         ${contactLine(st.contact)}
         <ul class="leaders">${seated(st.leaders).map((p) => person(p, sctx, true))}</ul>
-        ${incomingNote(st.leaders)}</details>
+        ${incomingNote(st.leaders)}${lapsedNote(st.leaders)}</details>
         ${st.note ? html`<details class="rnote"><summary>${t('panel.research_notes')}</summary><div class="fine">${st.note}</div></details>` : ''}`));
     }
 

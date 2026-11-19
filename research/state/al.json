@@ -1,0 +1,107 @@
+{
+  "state": "AL",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Kay Ivey",
+        "title": "Governor of Alabama",
+        "photo": "al-state-kay-ivey",
+        "url": "https://governor.alabama.gov/",
+        "role": "Appoints agency heads and Public Service Commission vacancies, directs state economic dev…",
+        "until": "2027-01-18"
+      },
+      {
+        "name": "Will Ainsworth",
+        "title": "Lieutenant Governor of Alabama",
+        "photo": "al-state-will-ainsworth",
+        "url": "https://ltgov.alabama.gov/",
+        "role": "Presides over the State Senate, is first in line to succeed the Governor, and influences …",
+        "until": "2027-01-18"
+      },
+      {
+        "name": "Cynthia Lee Almond",
+        "title": "President, Alabama Public Service Commission",
+        "photo": "al-state-cynthia-lee-almond",
+        "url": "https://psc.alabama.gov/commissioner-cynthia-lee-almond-president/",
+        "role": "Presides over the three-member elected PSC, which regulates Alabama Power and other inves…"
+      },
+      {
+        "name": "Jeremy H. Oden",
+        "title": "Commissioner, Place 1, Alabama Public Service Commission",
+        "url": "https://psc.alabama.gov/jeremy-h-oden-commissioner-place-1/",
+        "role": "One of the elected PSC members who vote on Alabama Power rates and on new power plants that serve data centers.",
+        "until": "2027-01-18"
+      },
+      {
+        "name": "Chris V. Beeker III",
+        "title": "Commissioner, Place 2, Alabama Public Service Commission",
+        "url": "https://psc.alabama.gov/chris-chip-beeker-commissioner-place-2/",
+        "role": "One of the elected PSC members who vote on Alabama Power rates and on new power plants that serve data centers.",
+        "until": "2027-01-18"
+      },
+      {
+        "name": "Ron Burgess",
+        "title": "Commissioner, Alabama Public Service Commission",
+        "url": "https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/",
+        "role": "Appointed to the expanded seven-member PSC, which votes on Alabama Power rates and on new power plants that serve data centers.",
+        "from": "2027-01-18"
+      },
+      {
+        "name": "Fred Johnson",
+        "title": "Commissioner, Alabama Public Service Commission",
+        "url": "https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/",
+        "role": "Appointed to the expanded seven-member PSC, which votes on Alabama Power rates and on new power plants that serve data centers.",
+        "from": "2027-01-18"
+      },
+      {
+        "name": "Demarcus Joiner",
+        "title": "Commissioner, Alabama Public Service Commission",
+        "url": "https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/",
+        "role": "Appointed to the expanded seven-member PSC, which votes on Alabama Power rates and on new power plants that serve data centers.",
+        "from": "2027-01-18"
+      },
+      {
+        "name": "Quinton T. Ross, Jr.",
+        "title": "Commissioner, Alabama Public Service Commission",
+        "url": "https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/",
+        "role": "Appointed to the expanded seven-member PSC, which votes on Alabama Power rates and on new power plants that serve data centers.",
+        "from": "2027-01-18"
+      },
+      {
+        "name": "Edward F. Poolos",
+        "title": "Director, Alabama Department of Environmental Management",
+        "url": "https://adem.alabama.gov/contact-adem",
+        "role": "Heads ADEM, which issues air permits (including for backup generators), NPDES and stormwa…"
+      },
+      {
+        "name": "Ellen McNair",
+        "title": "Secretary of Commerce, Alabama Department of Commerce",
+        "photo": "al-state-ellen-mcnair",
+        "url": "https://www.madeinalabama.com/resources/staff-directory/",
+        "role": "Leads the Department of Commerce, which negotiates and administers economic development i…",
+        "email": "ellen.mcnair@commerce.alabama.gov"
+      }
+    ],
+    "note": "Checked Nov 19, 2026 on official pages. Alabama voted on Nov 3, 2026 for governor, lieutenant governor and Public Service Commission Places 1 and 2. None of the four current holders (Gov. Kay Ivey, Lt. Gov. Will Ainsworth, Commissioners Jeremy H. Oden and Chris V. Beeker III) was a candidate in those general election contests, so all four seats change hands; each carries until 2027-01-18. The new terms begin on the first Monday after the second Tuesday in January, which is Jan 18, 2027 (Alabama Constitution sec. 116 for governor and lieutenant governor; Code of Alabama 37-1-3(c)(1) for PSC members elected after June 1, 2026). The winners are NOT listed: the Secretary of State offers only 'Unofficial Election Night Results' (all 67 counties; Tommy Tuberville (R) 51.79% over Doug Jones (D) for governor, John Wahl (R) ahead of Phillip Ensler (D) for lieutenant governor, Matt Gentry (R) ahead for PSC Place 1 and Jim Zig Zeigler (R) ahead for PSC Place 2), and its 2026 election page shows no State Canvassing Board certification of the general election yet. Add the winners with from 2027-01-18 once certified. Code of Alabama 37-1-3 (as amended in 2026) expands the PSC to seven members: the Governor's office announced on June 17, 2026 the appointment of Ron Burgess, Fred Johnson, Demarcus Joiner and Quinton T. Ross, Jr., effective Jan 18, 2027; they are listed with from 2027-01-18 on the strength of that release (the PSC site does not list them yet). Cynthia Lee Almond remains PSC President; ADEM Director Edward F. Poolos and Commerce Secretary Ellen McNair are confirmed on their agency pages, but a new governor may replace appointed agency heads in 2027."
+  },
+  "registry": {
+    "election": "Alabama voted for governor and county commissions on Nov 3, 2026 (state results not yet certified on Nov 19, 2026); the new governor takes office Jan 18, 2027."
+  },
+  "sources": [
+    "https://governor.alabama.gov/",
+    "https://ltgov.alabama.gov/",
+    "https://psc.alabama.gov/",
+    "https://psc.alabama.gov/commissioner-cynthia-lee-almond-president/",
+    "https://psc.alabama.gov/jeremy-h-oden-commissioner-place-1/",
+    "https://psc.alabama.gov/chris-chip-beeker-commissioner-place-2/",
+    "https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/",
+    "https://adem.alabama.gov/contact-adem",
+    "https://www.madeinalabama.com/resources/staff-directory/",
+    "https://www.sos.alabama.gov/alabama-votes/voter/election-information/2026",
+    "https://www.sos.alabama.gov/alabama-votes/voter/election-data",
+    "https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305",
+    "https://alison.legislature.state.al.us/code-of-alabama?section=37-1-3",
+    "https://alison.legislature.state.al.us/constitution?section=116"
+  ]
+}

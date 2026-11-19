@@ -738,6 +738,396 @@
     "https://co.caroline.va.us/m/directory/department?did=9",
     "https://co.caroline.va.us/m/directory/department?did=16"
    ]
+  },
+  "Fairfax County": {
+   "seat": "Fairfax",
+   "website": "https://www.fairfaxcounty.gov/",
+   "leadershipPage": "https://www.fairfaxcounty.gov/boardofsupervisors/",
+   "governmentType": "Board of Supervisors (10)",
+   "leaders": [
+    {
+     "name": "Jeffrey C. McKay",
+     "title": "Chairman, At-Large",
+     "email": "chairman@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/chairman"
+    },
+    {
+     "name": "Kathy L. Smith",
+     "title": "Vice-Chairman, Sully District Supervisor",
+     "email": "sully@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/sully/"
+    },
+    {
+     "name": "Rachna Sizemore Heizer",
+     "title": "Braddock District Supervisor",
+     "email": "braddock@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/braddock"
+    },
+    {
+     "name": "James N. Bierman, Jr.",
+     "title": "Dranesville District Supervisor",
+     "email": "dranesville@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/dranesville/"
+    },
+    {
+     "name": "Rodney L. Lusk",
+     "title": "Franconia District Supervisor",
+     "email": "Franconia@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/franconia/"
+    },
+    {
+     "name": "Walter L. Alcorn",
+     "title": "Hunter Mill District Supervisor",
+     "email": "huntermill@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/huntermill/"
+    },
+    {
+     "name": "Andres F. Jimenez",
+     "title": "Mason District Supervisor",
+     "email": "Mason@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/mason/"
+    },
+    {
+     "name": "Daniel G. Storck",
+     "title": "Mount Vernon District Supervisor",
+     "email": "mtvernon@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/mountvernon/"
+    },
+    {
+     "name": "Dalia A. Palchik",
+     "title": "Providence District Supervisor",
+     "email": "providence@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/providence/"
+    },
+    {
+     "name": "Pat Herrity",
+     "title": "Springfield District Supervisor",
+     "email": "springfield@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/springfield/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Fairfax County Planning Commission",
+     "role": "planning",
+     "url": "https://www.fairfaxcounty.gov/planningcommission/",
+     "email": "Plancom@fairfaxcounty.gov",
+     "phone": "703-324-2865",
+     "address": "12000 Government Center Parkway, Suite 552, Fairfax, VA 22035",
+     "members": [
+      {
+       "name": "Phillip Niedzielski-Eichner",
+       "title": "Chair, At-Large"
+      },
+      {
+       "name": "Evelyn S. Spain",
+       "title": "Vice Chair, Sully District"
+      },
+      {
+       "name": "Jeremy Hancock",
+       "title": "Secretary, Providence District"
+      },
+      {
+       "name": "Candice Bennett",
+       "title": "Parliamentarian, At-Large"
+      },
+      {
+       "name": "Timothy Sargeant",
+       "title": "Commissioner, At-Large"
+      },
+      {
+       "name": "Mary Cortina",
+       "title": "Commissioner, Braddock District"
+      },
+      {
+       "name": "Alyssa Batchelor-Causey",
+       "title": "Commissioner, Dranesville District"
+      },
+      {
+       "name": "Chris Landgraf",
+       "title": "Commissioner, Franconia District"
+      },
+      {
+       "name": "Paul Thomas",
+       "title": "Commissioner, Hunter Mill District"
+      },
+      {
+       "name": "Alis Wang",
+       "title": "Commissioner, Mason District"
+      },
+      {
+       "name": "Walter Clarke",
+       "title": "Commissioner, Mount Vernon District"
+      },
+      {
+       "name": "James Thomas",
+       "title": "Commissioner, Springfield District"
+      }
+     ]
+    },
+    {
+     "name": "Fairfax County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.fairfaxcounty.gov/planning-development/board-zoning-appeals/board-members",
+     "email": "bzaclerkmail@fairfaxcounty.gov",
+     "phone": "703-324-1280",
+     "address": "Clerk, Board of Zoning Appeals, 12055 Government Center Pkwy, Suite 801, Fairfax, VA 22035",
+     "members": [
+      {
+       "name": "Karen L. Day",
+       "title": "Chairman"
+      },
+      {
+       "name": "Rebeccah Ballo",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Daniel H. Aminoff",
+       "title": "Secretary"
+      },
+      {
+       "name": "Triston O’Savio",
+       "title": "Member"
+      },
+      {
+       "name": "Sean Peiffer",
+       "title": "Member"
+      },
+      {
+       "name": "Akida Rouzi",
+       "title": "Member"
+      },
+      {
+       "name": "Dallison Veach",
+       "title": "Member"
+      },
+      {
+       "name": "Thomas W. Smith, III",
+       "title": "Alternate Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Bryan Hill",
+     "title": "County Executive",
+     "url": "https://www.fairfaxcounty.gov/countyexec/"
+    },
+    {
+     "name": "Tracy Strunk",
+     "title": "Director, Department of Planning and Development",
+     "url": "https://www.fairfaxcounty.gov/planning-development/"
+    },
+    {
+     "name": "Jill G. Cooper",
+     "title": "Clerk to the Board of Supervisors; Executive Director, Planning Commission",
+     "email": "ClerktotheBOS@fairfaxcounty.gov",
+     "url": "https://www.fairfaxcounty.gov/bosclerk/"
+    }
+   ],
+   "contact": {
+    "email": "ClerktotheBOS@fairfaxcounty.gov",
+    "form": "https://www.fairfaxcounty.gov/contact/MailForm.aspx?agId=2",
+    "phone": "703-324-3151",
+    "address": "12000 Government Center Parkway, Suite 552, Fairfax, VA 22035",
+    "label": "the Clerk to the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "The county board page heads its roster '2024-2027 Board Members'; no supervisor seat was found on the 3 November 2026 ballot. Each supervisor's published address is the district office mailbox shown on the district page. The County Executive and the Director of Planning and Development have no published email address, only web mail forms (County Executive: the form in contact; Planning and Development: https://www.fairfaxcounty.gov/contact/MailForm.aspx?agId=35, phone 703-324-1380). The Town of Herndon, Town of Vienna and Town of Clifton have their own zoning inside their limits; the independent cities of Fairfax, Falls Church and Alexandria are not part of the county.",
+   "sources": [
+    "https://www.fairfaxcounty.gov/boardofsupervisors/",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/members-and-districts",
+    "https://www.fairfaxcounty.gov/chairman",
+    "https://www.fairfaxcounty.gov/sully/",
+    "https://www.fairfaxcounty.gov/braddock",
+    "https://www.fairfaxcounty.gov/dranesville/",
+    "https://www.fairfaxcounty.gov/franconia/",
+    "https://www.fairfaxcounty.gov/huntermill/",
+    "https://www.fairfaxcounty.gov/mason/",
+    "https://www.fairfaxcounty.gov/mountvernon/",
+    "https://www.fairfaxcounty.gov/providence/",
+    "https://www.fairfaxcounty.gov/springfield/",
+    "https://www.fairfaxcounty.gov/bosclerk/",
+    "https://www.fairfaxcounty.gov/planningcommission/",
+    "https://www.fairfaxcounty.gov/planning-development/board-zoning-appeals",
+    "https://www.fairfaxcounty.gov/planning-development/board-zoning-appeals/board-members",
+    "https://www.fairfaxcounty.gov/planning-development/",
+    "https://www.fairfaxcounty.gov/countyexec/"
+   ]
+  },
+  "Stafford County": {
+   "seat": "Stafford",
+   "website": "https://staffordcountyva.gov/",
+   "leadershipPage": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/index.php",
+   "governmentType": "Board of Supervisors (7)",
+   "leaders": [
+    {
+     "name": "Deuntay T. Diggs",
+     "title": "Chairman, George Washington District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/georgewashington.php",
+     "email": "ddiggs@staffordcountyva.gov"
+    },
+    {
+     "name": "Maya P. Guy",
+     "title": "Vice Chairwoman, Aquia District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/aquia.php"
+    },
+    {
+     "name": "Kecia S. Evans",
+     "title": "Falmouth District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/falmouth.php",
+     "email": "ksevans@staffordcountyva.gov"
+    },
+    {
+     "name": "Dr. Pamela Yeung",
+     "title": "Garrisonville District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/garrisonville.php",
+     "email": "pyeung@staffordcountyva.gov"
+    },
+    {
+     "name": "Tinesha Allen",
+     "title": "Griffis-Widewater District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/griffiswidewater.php",
+     "email": "tallen@staffordcountyva.gov"
+    },
+    {
+     "name": "Darrell E. English",
+     "title": "Hartwood District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/hartwood.php",
+     "email": "denglish@staffordcountyva.gov"
+    },
+    {
+     "name": "Crystal Vanuch",
+     "title": "Rock Hill District Supervisor",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/rockhill.php",
+     "email": "cvanuch@staffordcountyva.gov"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Stafford County Planning Commission",
+     "role": "planning",
+     "url": "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/planning_boards___commissions/planning_commission/index.php",
+     "email": "planning@staffordcountyva.gov",
+     "phone": "(540) 658-8668",
+     "address": "Planning and Zoning, 1300 Courthouse Road, Stafford, VA 22554",
+     "members": [
+      {
+       "name": "Kristen Barnes",
+       "title": "Chairman, Rock Hill District",
+       "email": "Kbarnes@staffordcountyva.gov"
+      },
+      {
+       "name": "Kelsey V. Caudill",
+       "title": "Vice Chairman, George Washington District",
+       "email": "kvcaudill@staffordcountyva.gov"
+      },
+      {
+       "name": "Carlos Bratton",
+       "title": "Secretary, Griffis-Widewater District",
+       "email": "cbratton@staffordcountyva.gov"
+      },
+      {
+       "name": "Neil Hamblin",
+       "title": "Commissioner, Garrisonville District",
+       "email": "nhamblin@staffordcountyva.gov"
+      },
+      {
+       "name": "Marcus T. Oats",
+       "title": "Commissioner, Falmouth District",
+       "email": "moats@staffordcountyva.gov"
+      },
+      {
+       "name": "Willie Shelton, Jr.",
+       "title": "Commissioner, Hartwood District",
+       "email": "WShelton@staffordcountyva.gov"
+      },
+      {
+       "name": "Maureen L. Siegmund",
+       "title": "Commissioner, Aquia District",
+       "email": "msiegmund@staffordcountyva.gov"
+      }
+     ]
+    },
+    {
+     "name": "Stafford County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/planning_boards___commissions/board_of_zoning_appeals/index.php",
+     "email": "jbernal@staffordcountyva.gov",
+     "phone": "(540) 658-8668",
+     "address": "Planning and Zoning, 1300 Courthouse Road, Stafford, VA 22554",
+     "members": [
+      {
+       "name": "Abraham Panjshiri",
+       "title": "Chairman, Garrisonville District"
+      },
+      {
+       "name": "Steven Apicella",
+       "title": "Vice Chair, George Washington District"
+      },
+      {
+       "name": "Tylor Underwood",
+       "title": "Secretary, Aquia District"
+      },
+      {
+       "name": "Charles \"Skip\" Causey",
+       "title": "Member, Griffis-Widewater District"
+      },
+      {
+       "name": "Everet Blaisdell",
+       "title": "Member, Hartwood District"
+      },
+      {
+       "name": "Derrick King",
+       "title": "Member, Falmouth District"
+      },
+      {
+       "name": "Nathan Mowery",
+       "title": "Alternate"
+      },
+      {
+       "name": "Tracy Petty",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "William H. Ashton II",
+     "title": "County Administrator",
+     "url": "https://staffordcountyva.gov/government/elected_and_appointed_officials/county_administrator.php"
+    },
+    {
+     "name": "Juan C. Bernal, CZA",
+     "title": "Zoning Administrator",
+     "email": "jbernal@staffordcountyva.gov",
+     "url": "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/planning_boards___commissions/board_of_zoning_appeals/index.php"
+    }
+   ],
+   "contact": {
+    "phone": "(540) 658-8600",
+    "address": "P.O. Box 339, Stafford, VA 22555-0339",
+    "label": "the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "Supervisors' pages give terms of 1/01/24 - 12/31/27 (George Washington, Griffis-Widewater, Rock Hill) and 1/01/26 - 12/31/29 (Aquia, Falmouth, Garrisonville, Hartwood); the board page says elections are held in odd-numbered years, so no seat was on the 3 November 2026 ballot. Supervisor Maya P. Guy's page publishes no email of her own (only her chief of staff's), so none is given; write to the board's P.O. Box. The county publishes no board-wide mailbox; the phone is the county's main number. The County Administrator has a contact form only (phone (540) 658-4541, 1300 Courthouse Road, 3rd Floor). No director of planning and zoning is named on the department pages read; the department mailbox is planning@staffordcountyva.gov. The Board of Zoning Appeals page shows the Rock Hill seat vacant; members' non-county email addresses listed there were not copied, and the Zoning Administrator is given as the BZA contact.",
+   "sources": [
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/index.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/georgewashington.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/aquia.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/falmouth.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/garrisonville.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/griffiswidewater.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/hartwood.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/rockhill.php",
+    "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/planning_boards___commissions/planning_commission/index.php",
+    "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/planning_boards___commissions/board_of_zoning_appeals/index.php",
+    "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/about_us/index.php",
+    "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/index.php",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/county_administrator.php"
+   ]
   }
  },
  "munis": {
@@ -975,6 +1365,125 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.49115&y=38.114647&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
     "https://co.caroline.va.us/286/Board-of-Supervisors"
+   ]
+  },
+  "Fairfax County|Chantilly": {
+   "municipality": "Chantilly (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Chantilly is a postal/community name, not a municipality. The tracker's example address (Amazon Web Services Mallory: 14501 AVION PKWY; 38.904926, -77.45381) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.45381&y=38.904926&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Alexandria": {
+   "municipality": "Alexandria (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Alexandria is a postal/community name, not a municipality. The tracker's example address (Plaza 500: 6295 Edsall Rd; 38.802273, -77.142525) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Decision: this is an Alexandria postal address in Fairfax County (Lincolnia area, Mason District), not the independent City of Alexandria.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.142525&y=38.802273&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Falls Church": {
+   "municipality": "Falls Church (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Falls Church is a postal/community name, not a municipality. The tracker's example address (Data center: 8132 US-29; 38.846428, -77.36562) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Decision: a Falls Church postal address in Fairfax County, not the independent City of Falls Church. All 3 tracker records filed under Fairfax / Falls Church were geocoded and none falls inside the City of Falls Church.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.36562&y=38.846428&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Oak Hill": {
+   "municipality": "Oak Hill (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Oak Hill is a postal/community name, not a municipality. The tracker's example address (Perspecta Datacenter Campus: 13600 EDS DR; 38.923347, -77.426834) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.426834&y=38.923347&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Reston": {
+   "municipality": "Reston (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Reston is a postal/community name, not a municipality. The tracker's example address (Coresite 12100 SV & 12098 SV: 12379 A SUNRISE VALLEY DR; 38.948456, -77.371704) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Reston is a planned community with a homeowners association, not a municipality.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.371704&y=38.948456&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Springfield": {
+   "municipality": "Springfield (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Springfield is a postal/community name, not a municipality. The tracker's example address (AWS Loisdale Station: 7961 Loisdale Rd; 38.742268, -77.186424) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.186424&y=38.742268&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Vienna": {
+   "municipality": "Vienna (unincorporated Fairfax County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Vienna is a postal/community name, not a municipality. The tracker's example address (Tysons Enterprise West: 7980 and 7990 Quantum Dr; 38.909004, -77.2205) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fairfax County, inside no town or city. The Fairfax County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Decision: a Vienna postal address in the Tysons area of Fairfax County (Providence District), outside the incorporated Town of Vienna, so the Vienna Town Council has no say over it.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.2205&y=38.909004&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.fairfaxcounty.gov/boardofsupervisors/"
+   ]
+  },
+  "Fairfax County|Herndon": {
+   "municipality": "Town of Herndon",
+   "type": "town",
+   "website": "https://www.herndon-va.gov/",
+   "bodies": [
+    {
+     "name": "Herndon Town Council",
+     "role": "governing",
+     "members": []
+    },
+    {
+     "name": "Herndon Planning Commission",
+     "role": "planning",
+     "members": []
+    },
+    {
+     "name": "Herndon Board of Zoning Appeals",
+     "role": "zoning",
+     "members": []
+    }
+   ],
+   "confidence": "low",
+   "note": "Herndon is an incorporated town in Fairfax County with its own zoning. The tracker's example address (Equinix Washinton (DC97): 460 SPRINGPARK PL; 38.96167, -77.37743) is inside the town limits per the U.S. Census Bureau geocoder, so the Herndon Town Council decides there. The tracker's other Herndon record, the proposed Renaissance Technology Park at 13850 Park Center Rd, geocodes outside the town in unincorporated Fairfax County, where the Fairfax County Board of Supervisors decides (see the county record). No names or contact details are given: the town's website (www.herndon-va.gov) refused every request from this session (HTTP 403), so the council, planning commission and board of zoning appeals rosters and the town hall address and phone could not be read. The Mayor and all six Town Council seats were on the 3 November 2026 ballot; the Fairfax County Office of Elections still labelled those results UNOFFICIAL on 19 November 2026, so no winners are recorded. Recheck the town site and the certified results before 1 January 2027.",
+   "sources": [
+    "https://www.fairfaxcounty.gov/elections/results",
+    "https://www.fairfaxcounty.gov/elections/sites/elections/files/Assets/Documents/PDF/Nov2026_results_unofficial.pdf",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.37743&y=38.96167&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Stafford County|Fredericksburg": {
+   "municipality": "Fredericksburg (unincorporated Stafford County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Fredericksburg is a postal/community name, not a municipality. The tracker's example address (Blaisdell Property Data Center: Old Forge Drive; 38.33172, -77.48733) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Stafford County, inside no town or city. The Stafford County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Decision: this is a Fredericksburg postal address in Stafford County, not the independent City of Fredericksburg. All 7 tracker records filed under Stafford / Fredericksburg were geocoded and every one falls in unincorporated Stafford County.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.48733&y=38.33172&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/index.php"
+   ]
+  },
+  "Stafford County|Stafford": {
+   "municipality": "Stafford (unincorporated Stafford County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Stafford is a postal/community name, not a municipality. The tracker's example address (Accokeek Center: RT 1/Interstate 95 South of Rappahannock Regional Jail; 38.403713, -77.427) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Stafford County, inside no town or city. The Stafford County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). Stafford (Stafford Courthouse) is the county seat but is not an incorporated town.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.427&y=38.403713&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/index.php"
    ]
   }
  }

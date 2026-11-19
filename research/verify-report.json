@@ -1,0 +1,100 @@
+{
+ "checked": "2026-11-19",
+ "found": 614,
+ "notFound": [],
+ "unread": {
+  "https://ltgov.alaska.gov/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 1
+  },
+  "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx": {
+   "why": "The requested URL returned error: 403",
+   "people": 5
+  },
+  "https://dec.alaska.gov/commish/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.commerce.alaska.gov/web/commissionersoffice": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://voterportal.sos.la.gov/graphical": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://www.mass.gov/person/maura-healey-governor": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/person/kim-driscoll-lieutenant-governor": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/the-dpu-commission": {
+   "why": "The requested URL returned error: 403",
+   "people": 3
+  },
+  "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://psc.mt.gov/About-Us/Commissioners/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 5
+  },
+  "https://gc.nh.gov/senate/members/webpages/district14.aspx": {
+   "why": "Empty reply from server",
+   "people": 1
+  },
+  "https://www.puc.nh.gov/about-us/commissioners-and-staff": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.governor.nh.gov/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.des.nh.gov/about/leadership": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.energy.nh.gov/about-us": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.governor.state.nm.us/our-leadership/": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 2
+  },
+  "https://sdlegislature.gov/Legislators/Profile/4773/Detail": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://sdlegislature.gov/Legislators/Profile/4758/Detail": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.tva.com/about-tva/our-leadership": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.petersburgva.gov/134/City-Managers-Office": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.petersburgva.gov/145/Planning-Community-Development": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  }
+ },
+ "noUrl": 0
+}

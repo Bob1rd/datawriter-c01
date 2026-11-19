@@ -1,0 +1,87 @@
+{
+  "state": "UT",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Spencer J. Cox",
+        "title": "Governor",
+        "url": "https://governor.utah.gov/about-utah-gov-spencer-j-cox/",
+        "role": "Signs or vetoes state bills on data centers, energy and water, and appoints the PSC commissioners and agency heads."
+      },
+      {
+        "name": "Deidre M. Henderson",
+        "title": "Lieutenant Governor",
+        "url": "https://ltgovernor.utah.gov/about-lt-governor-deidre-henderson/",
+        "role": "Next in line to the Governor; her office oversees elections and municipal incorporations and has no direct vote on data center projects."
+      },
+      {
+        "name": "Jerry Fenn",
+        "title": "Chair, Public Service Commission of Utah",
+        "url": "https://psc.utah.gov/commissioners/",
+        "role": "One of three appointed commissioners who regulate Rocky Mountain Power and other utilities, including the rates and service terms for large loads such as data centers."
+      },
+      {
+        "name": "David Clark",
+        "title": "Commissioner, Public Service Commission of Utah",
+        "url": "https://psc.utah.gov/commissioners/",
+        "role": "One of three appointed commissioners who regulate Rocky Mountain Power and other utilities, including the rates and service terms for large loads such as data centers."
+      },
+      {
+        "name": "John S. Harvey",
+        "title": "Commissioner, Public Service Commission of Utah",
+        "url": "https://psc.utah.gov/commissioners/",
+        "role": "One of three appointed commissioners who regulate Rocky Mountain Power and other utilities, including the rates and service terms for large loads such as data centers."
+      },
+      {
+        "name": "Tim Davis",
+        "title": "Commissioner, Utah Department of Environmental Quality",
+        "url": "https://deq.utah.gov/general/leadership",
+        "role": "Heads the department that issues air and water permits, including for data center backup generators."
+      },
+      {
+        "name": "Jefferson Moss",
+        "title": "Executive Director, Utah Governor's Office of Economic Development",
+        "url": "https://business.utah.gov/team/",
+        "role": "Leads the state office that recruits large projects, including data centers, and manages state incentives."
+      }
+    ],
+    "note": "No office listed here was on the 3 November 2026 ballot, so no election results were needed. The Governor and Lieutenant Governor took office on 4 January 2021 (their own pages) and the Governor's site shows him in his second term; terms are four years from the first Monday of January after the election (Utah Constitution Art. VII, s. 1), so the current terms run to January 2029. PSC commissioners are appointed by the Governor and confirmed by the Senate (PSC page). The PSC page says Commissioner David Clark began an additional two-year term on 1 March 2025, so his seat should be rechecked around 1 March 2027. Titles are as printed: the DEQ leadership page calls its head \"Commissioner\" (the Governor's cabinet page lists Tim Davis for the department); the economic development office is named \"Governor's Office of Economic Development\" in the site header and on the cabinet page, while Jefferson Moss's biography on the same site still says \"Governor's Office of Economic Opportunity (GOEO)\". DEQ prints email addresses but hides them behind email protection, so none was recorded. No separate energy facility siting board was found on the pages read. Party labels are omitted because the pages read do not state them.",
+    "contact": {
+      "form": "https://sf.gov.utah.gov/Contact/s/contact-webform",
+      "phone": "801-538-1000",
+      "address": "Office of the Governor, Utah State Capitol, 350 N. State Street, Suite 200, P.O. Box 142220, Salt Lake City, UT 84114-2220",
+      "label": "the Governor's office"
+    },
+    "contactNote": "Read on https://governor.utah.gov/contact/, which asks people to use the constituent services form to send comments. Toll free 800-705-2464. No public email address is published."
+  },
+  "registry": {
+    "tip": "In Utah only the local legislative body can enact zoning: the city or town council if the site is inside a city or town{here}, or the county commission or council on unincorporated land. The planning commission holds a public hearing and makes a recommendation first.",
+    "countyLevel": true,
+    "planningDecides": false,
+    "directory": [
+      "https://www.utahcounties.org/about-pages/county-directory-by-county",
+      "Find county officials (Utah Association of Counties, county directory)"
+    ],
+    "election": "County officers elected on 3 November 2026 take office at noon on the first Monday in January, 4 January 2027 (Utah Code 17-66-202); city and town councils follow the municipal election schedule.",
+    "tipSource": "https://le.utah.gov/xcode/Title17/Chapter79/C17-79-S501_2026050620260506.html (Utah Code 17-79-501 and 17-79-502: only the county legislative body may enact a land use regulation, after the planning commission holds a hearing and recommends; Utah Code 10-20-501 says the same for municipalities: https://le.utah.gov/xcode/Title10/Chapter20/C10-20-S501_2026050620260506.html)"
+  },
+  "sources": [
+    "https://governor.utah.gov/",
+    "https://governor.utah.gov/about-utah-gov-spencer-j-cox/",
+    "https://governor.utah.gov/governors-cabinet/",
+    "https://governor.utah.gov/contact/",
+    "https://ltgovernor.utah.gov/",
+    "https://ltgovernor.utah.gov/about-lt-governor-deidre-henderson/",
+    "https://psc.utah.gov/commissioners/",
+    "https://deq.utah.gov/general/leadership",
+    "https://business.utah.gov/team/",
+    "https://business.utah.gov/about/",
+    "https://le.utah.gov/xcode/ArticleVII/UC_AVII_S1_1800010118000101.html",
+    "https://le.utah.gov/xcode/Title17/Chapter79/C17-79-S501_2026050620260506.html",
+    "https://le.utah.gov/xcode/Title17/Chapter79/C17-79-S502_2026050620260506.html",
+    "https://le.utah.gov/xcode/Title10/Chapter20/C10-20-S501_2026050620260506.html",
+    "https://le.utah.gov/xcode/Title17/Chapter66/C17-66-S202_2025110620251206.html",
+    "https://www.utahcounties.org/about-pages/county-directory-by-county"
+  ]
+}

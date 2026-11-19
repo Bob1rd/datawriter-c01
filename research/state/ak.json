@@ -1,0 +1,95 @@
+{
+ "state": "AK",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Mike Dunleavy",
+    "title": "Governor of Alaska",
+    "photo": "ak-state-mike-dunleavy",
+    "url": "https://gov.alaska.gov/",
+    "role": "Appoints the Attorney General, the Commerce Commissioner and the Regulatory Commission of…",
+    "until": "2026-12-07"
+   },
+   {
+    "name": "Nancy Dahlstrom",
+    "title": "Lieutenant Governor of Alaska",
+    "photo": "ak-state-nancy-dahlstrom",
+    "url": "https://ltgov.alaska.gov/",
+    "role": "Oversees the Division of Elections and state regulations filing, is first in line to succ…",
+    "until": "2026-12-07"
+   },
+   {
+    "name": "John M. Espindola",
+    "title": "Chair, Regulatory Commission of Alaska",
+    "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx",
+    "role": "Chairs the five-member RCA, which regulates investor-owned and cooperative electric, gas,…",
+    "email": "john.espindola@alaska.gov"
+   },
+   {
+    "name": "Steve D. DeVries",
+    "title": "Commissioner, Regulatory Commission of Alaska",
+    "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx",
+    "role": "One of five RCA commissioners deciding utility rate, tariff and certificate cases.",
+    "email": "steven.devries@alaska.gov"
+   },
+   {
+    "name": "Mark A. Johnston",
+    "title": "Commissioner, Regulatory Commission of Alaska",
+    "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx",
+    "role": "One of five RCA commissioners deciding utility rate, tariff and certificate cases.",
+    "email": "mark.johnston@alaska.gov"
+   },
+   {
+    "name": "John C. Springsteen",
+    "title": "Commissioner, Regulatory Commission of Alaska",
+    "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx",
+    "role": "One of five RCA commissioners deciding utility rate, tariff and certificate cases.",
+    "email": "john.springsteen@alaska.gov"
+   },
+   {
+    "name": "Julie C. Vogler",
+    "title": "Commissioner, Regulatory Commission of Alaska",
+    "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx",
+    "role": "One of five RCA commissioners deciding utility rate, tariff and certificate cases.",
+    "email": "julie.vogler@alaska.gov"
+   },
+   {
+    "name": "Randy Bates",
+    "title": "Commissioner, Alaska Department of Environmental Conservation",
+    "url": "https://dec.alaska.gov/commish/",
+    "email": "randy.bates@alaska.gov",
+    "role": "Heads DEC, which issues the air quality, water and wastewater permits a data center and its backup generators need."
+   },
+   {
+    "name": "Julie Sande",
+    "title": "Commissioner, Alaska Department of Commerce, Community, and Economic Development",
+    "photo": "ak-state-julie-sande",
+    "url": "https://www.commerce.alaska.gov/web/commissionersoffice",
+    "role": "Leads DCCED, which houses the Alaska Energy Authority, AIDEA, the Alaska Gasline Developm…",
+    "email": "dcced.commissioner@alaska.gov"
+   },
+   {
+    "name": "Cori Mills",
+    "title": "Acting Attorney General, State of Alaska (Department of Law)",
+    "photo": "ak-state-cori-mills",
+    "url": "https://www.law.alaska.gov/department/about.html",
+    "role": "Chief legal officer of the state; advises state agencies and the Governor, represents the…",
+    "email": "attorney.general@alaska.gov"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Read today and unchanged: Governor Mike Dunleavy (gov.alaska.gov), Acting Attorney General Cori Mills (law.alaska.gov); Environmental Conservation Commissioner Randy Bates was added from dec.alaska.gov. Not re-verified, kept as bundled: Lieutenant Governor Nancy Dahlstrom (ltgov.alaska.gov fails its security certificate check), the five Regulatory Commission of Alaska members John M. Espindola, Steve D. DeVries, Mark A. Johnston, John C. Springsteen and Julie C. Vogler (rca.alaska.gov refuses automated reading) and Commerce Commissioner Julie Sande (commerce.alaska.gov refuses automated reading). Election of Nov 3, 2026: the Division of Elections shows 'Results Status: Unofficial' with a target certification date of Nov 25, so no winner has been added. The unofficial summary of Nov 18 lists four governor/lieutenant governor tickets (Bronson/Church, Kreiss-Tomkins/Johnson, Taylor/English, Wilson/Shower); Kreiss-Tomkins/Johnson has 51.08% of first choices and the race is not among those listed as needing ranked-choice tabulation. Neither Dunleavy nor Dahlstrom is on the ballot, so both carry an end date: the Alaska Constitution, Article III, sections 4 and 7, starts the governor's four-year term at noon on the first Monday in December (Dec 7, 2026) and gives the lieutenant governor the same term. Add the new governor and lieutenant governor once the election is certified. The attorney general and department commissioners are appointed by the governor and may change on or after Dec 7; re-check them then."
+ },
+ "registry": {
+  "election": "Alaska voted for a new governor on Nov 3, 2026, who takes office on Dec 7, 2026; borough assemblies vote in October each year."
+ },
+ "sources": [
+  "https://gov.alaska.gov/",
+  "https://www.law.alaska.gov/department/about.html",
+  "https://dec.alaska.gov/commish/",
+  "https://www.elections.alaska.gov/",
+  "https://www.elections.alaska.gov/election-results/",
+  "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+  "https://akleg.gov/docs/pdf/citizens_guide.pdf"
+ ]
+}

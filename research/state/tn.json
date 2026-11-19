@@ -1,0 +1,116 @@
+{
+  "state": "TN",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Bill Lee",
+        "title": "Governor of Tennessee, Office of the Governor",
+        "url": "https://www.tn.gov/governor.html",
+        "role": "Appoints the TPUC commissioners and the TDEC and ECD commissioners who decide data center…",
+        "until": "2027-01-12"
+      },
+      {
+        "name": "Randy McNally",
+        "title": "Lieutenant Governor and Speaker of the Senate, Tennessee General Assembly (Senate)",
+        "party": "R",
+        "url": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S5&ga=114",
+        "role": "Presides over the State Senate, whose votes and committee referrals control data center, …",
+        "email": "lt.gov.randy.mcnally@capitol.tn.gov",
+        "until": "2027-01-12"
+      },
+      {
+        "name": "Herbert H. Hilliard",
+        "title": "Chairman, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "Clay R. Good",
+        "title": "Vice Chairman, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "David Jones",
+        "title": "Commissioner, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "Kenneth C. Hill",
+        "title": "Commissioner, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "Robin L. Morrison",
+        "title": "Commissioner, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "John Hie",
+        "title": "Commissioner, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "Patsy Hazlewood",
+        "title": "Commissioner, Tennessee Public Utility Commission",
+        "url": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+        "role": "One of seven part-time TPUC commissioners who vote on cases involving investor-owned electric, gas and water utilities.",
+        "email": "contact.tpuc@tn.gov"
+      },
+      {
+        "name": "David W. Salyers, P.E., P.G.",
+        "title": "Commissioner, Tennessee Department of Environment and Conservation (TDEC)",
+        "photo": "tn-state-david-w-salyers-p-e-p-g",
+        "url": "https://www.tn.gov/environment/about-tdec/leadership.html",
+        "role": "Heads TDEC, which issues air, water, stormwater and other permits for data centers and ba…"
+      },
+      {
+        "name": "Stuart C. McWhorter",
+        "title": "Commissioner, Tennessee Department of Economic and Community Development (TNECD); Deputy …",
+        "photo": "tn-state-stuart-c-mcwhorter",
+        "url": "https://tnecd.com/staff/stuart-mcwhorter/",
+        "role": "Runs state business recruitment and incentive programs, including large-project grants, s…",
+        "email": "stuart.mcwhorter@tn.gov"
+      },
+      {
+        "name": "Don Moul",
+        "title": "President and CEO, Tennessee Valley Authority",
+        "url": "https://www.tva.com/about-tva/our-leadership",
+        "role": "Runs TVA, the federal power agency that supplies most Tennessee electricity and decides w…"
+      }
+    ],
+    "note": "Checked Nov 19, 2026 on official pages. Tennessee voted for governor on Nov 3, 2026; Gov. Bill Lee was not on the ballot, so the seat changes hands. The winner is NOT listed: the Secretary of State's site (elections.tn.gov) shows only 'Final Unofficial Results' (95 of 95 counties; Marsha Blackburn (R) ahead of Jerri Green (D)), and no certified November result is posted on sos.tn.gov. DATE CAVEAT: the Tennessee Constitution (Art. II, sec. 8) says the General Assembly meets in organizational session on the second Tuesday in January after the election (Jan 12, 2027), 'at which session, if in order, the Governor shall be inaugurated'; the session may last up to 15 days and the exact inauguration day was not found on an official page. Lee therefore carries until 2027-01-12, the first day of that session; he may in fact serve a few days longer. Set the real date, and add the certified winner with the same from date, when the state announces it. Lt. Gov. Randy McNally is still shown as Lieutenant Governor and Speaker of the Senate on capitol.tn.gov, but he was not a candidate in Senate District 5 on Nov 3 (unofficial results list Jimmy Matlock and David Miller), so the Senate will choose a new Speaker when it organizes; he carries the same until 2027-01-12 with the same caveat, and no successor is known. CORRECTION to the bundled data: the TPUC leadership page and the commission's minutes of Sept 14, 2026 name Herbert H. Hilliard as Chairman and Clay R. Good as Vice Chairman; David Jones is a commissioner (the tpuc.html page footer and his own biography still call him chairman, which is out of date). All seven commissioners are now listed, with the commission's general mailbox. TDEC Commissioner David Salyers and TNECD Commissioner Stuart C. McWhorter are confirmed on their agency pages; a new governor may replace them in 2027. Not re-verified: Don Moul (President and CEO, Tennessee Valley Authority): tva.com refused automated requests (HTTP 403) on Nov 18, 2026, so his entry is kept unchanged from October."
+  },
+  "registry": {
+    "election": "Tennessee voted for governor on Nov 3, 2026 (results still unofficial on Nov 19, 2026); the new governor is inaugurated in January 2027, and county commissions were elected in August 2026."
+  },
+  "sources": [
+    "https://www.tn.gov/governor.html",
+    "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S5&ga=114",
+    "https://www.capitol.tn.gov/senate/speaker.html",
+    "https://www.tn.gov/tpuc.html",
+    "https://www.tn.gov/tpuc/agency/tra-history-and-leadership.html",
+    "https://www.tn.gov/tpuc/agency/tra-history-and-leadership/tra-director-hilliard-bio-page.html",
+    "https://www.tn.gov/tpuc/agency/tra-history-and-leadership/tra-director-david-jones.html",
+    "https://www.tn.gov/tpuc/agency/tra-history-and-leadership/commissioner-clay-r--good.html",
+    "https://www.tn.gov/tpuc/conference-meetings/commissioner-meetings.html",
+    "https://www.tn.gov/content/dam/tn/publicutility/documents/meetings/commissionermeetings/2026/20260914commissionermeeting/20260914_MinutesCommissionerMeeting.pdf",
+    "https://www.tn.gov/environment/about-tdec/leadership.html",
+    "https://tnecd.com/staff/stuart-mcwhorter/",
+    "https://sos.tn.gov/elections/results",
+    "https://elections.tn.gov/categories/governor/offices",
+    "https://elections.tn.gov/categories/general-assembly/offices",
+    "https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  ]
+}

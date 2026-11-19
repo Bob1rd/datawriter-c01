@@ -1,0 +1,73 @@
+{
+ "state": "ME",
+ "checked": "2026-11-19",
+ "STATE": {
+  "leaders": [
+   {
+    "name": "Janet T. Mills",
+    "title": "Governor of Maine",
+    "photo": "me-state-janet-t-mills",
+    "url": "https://www.maine.gov/governor/mills/",
+    "role": "Appoints the Public Utilities Commission and agency heads (DEP, DECD, Department of Energ…",
+    "until": "2027-01-06"
+   },
+   {
+    "name": "Matthea Elisabeth Larsen Daughtry",
+    "title": "President of the Maine Senate",
+    "photo": "me-state-matthea-elisabeth-larsen-daughtry",
+    "url": "https://legislature.maine.gov/senate/office-of-the-president-of-the-senate/9340",
+    "role": "Presides over the Senate, appoints Senate committee members and sets the Senate's legisla…"
+   },
+   {
+    "name": "Patrick J. Scully",
+    "title": "Acting Chair, Maine Public Utilities Commission",
+    "photo": "me-state-patrick-j-scully",
+    "url": "https://www.maine.gov/mpuc/about/commissioners",
+    "role": "Leads the Commission that sets electric rates, approves utility interconnection and trans…"
+   },
+   {
+    "name": "Carolyn C. Gilbert",
+    "title": "Commissioner, Maine Public Utilities Commission",
+    "url": "https://www.maine.gov/mpuc/about/commissioners",
+    "role": "Votes with the Commission on electric rates, utility interconnection and transmission and large-load service that affect data centers."
+   },
+   {
+    "name": "Melanie Loyzim",
+    "title": "Commissioner, Maine Department of Environmental Protection",
+    "photo": "me-state-melanie-loyzim",
+    "url": "https://www.maine.gov/dep/commissioners-office/index.html",
+    "role": "Heads DEP, which issues air emission, stormwater, wetlands and site location of developme…"
+   },
+   {
+    "name": "Michael Duguay",
+    "title": "Commissioner, Maine Department of Economic and Community Development",
+    "photo": "me-state-michael-duguay",
+    "url": "https://www.maine.gov/decd/about/commission",
+    "role": "Runs state business incentive, tax credit (including technology and tax-increment-financi…"
+   },
+   {
+    "name": "Celina Cunningham",
+    "title": "Acting Commissioner, Maine Department of Energy Resources (formerly the Governor's Energy…",
+    "photo": "me-state-celina-cunningham",
+    "url": "https://www.maine.gov/governor/mills/about/cabinet/cunningham",
+    "role": "Leads the cabinet-level agency (successor to the Governor's Energy Office) that sets stat…"
+   }
+  ],
+  "note": "Checked Nov 19, 2026. Everyone listed was read on maine.gov or legislature.maine.gov today and is unchanged. The Public Utilities Commission page lists only two sitting members, Acting Chair Patrick J. Scully and Commissioner Carolyn C. Gilbert (added); the third seat is not shown as filled. Election of Nov 3, 2026: Governor Janet T. Mills was not on the ballot (the Secretary of State's general election candidate list names Rick Bennett, Robert B. Charles and Hannah M. Pingree), so her term ends when her successor is sworn in. Maine Constitution, Article V, Part First, Section 2 sets the Governor's term from the first Wednesday after the first Tuesday of January, which is Jan 6, 2027; Mills carries that end date. The Secretary of State's results page had posted only the ranked-choice tabulation for Congress when read, and no official result for Governor, so the winner is not named or added here; add the new governor once the official tabulation is published. Maine has no lieutenant governor. The new Legislature convenes on Dec 2, 2026 (Constitution, Article IV, Part Third, Section 1) and the Senate chooses its President then; Matthea Daughtry was a candidate for re-election to the Senate, the result was not read, and her listing should be re-checked after Dec 2. The agency heads are appointed and may change with the new administration."
+ },
+ "registry": {
+  "election": "Maine voted for a new governor on Nov 3, 2026, who takes office on Jan 6, 2027; town boards are elected at annual town meetings or in November."
+ },
+ "sources": [
+  "https://www.maine.gov/governor/mills/",
+  "https://legislature.maine.gov/senate/office-of-the-president-of-the-senate/9340",
+  "https://www.maine.gov/mpuc/about/commissioners",
+  "https://www.maine.gov/dep/commissioners-office/index.html",
+  "https://www.maine.gov/decd/about/commission",
+  "https://www.maine.gov/governor/mills/about/cabinet/cunningham",
+  "https://www.maine.gov/sos/elections-voting/election-results-data",
+  "https://www.maine.gov/sos/elections-voting/upcoming-elections",
+  "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/2026%20General%20Candidate%20List%20-%20FINAL.xlsx",
+  "https://legislature.maine.gov/ros/LawsOfMaine/#Const"
+ ]
+}

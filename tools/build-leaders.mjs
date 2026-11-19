@@ -149,7 +149,18 @@ for (const { file, data } of readDir('local')) {
   if (String(data.checked || '') > s.checked) s.checked = String(data.checked);
 }
 
-if (review.length) console.log(`To review by hand (${review.length}):\n  ${review.join('\n  ')}\n`);
+// One line per record and address, however many people share it.
+if (review.length) {
+  const groups = new Map();
+  for (const line of review) {
+    const m = line.match(/^(.*?)(?: \/ [^/]+)?: ((?:source|email at) \S+ .*)$/) || [null, line, ''];
+    const where = line.replace(/ \/ [^/:]+: (source|email at) .*$/, '');
+    const what = (line.match(/: ((?:source|email at) \S+)/) || [null, line])[1];
+    const key = `${where}: ${what}`;
+    groups.set(key, (groups.get(key) || 0) + 1);
+  }
+  console.log(`To review by hand: addresses that are not .gov or .us and not the record's own site (${groups.size}):\n  ${[...groups].map(([k, n]) => `${k}${n > 1 ? ` (${n} people)` : ''}`).join('\n  ')}\n`);
+}
 if (errors.length) { console.error(`Errors (${errors.length}):\n  ${errors.join('\n  ')}`); process.exit(1); }
 if (checkOnly) { console.log(`ok: ${Object.keys(byState).length} states with research files`); process.exit(0); }
 

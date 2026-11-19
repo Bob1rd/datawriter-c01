@@ -1,0 +1,1775 @@
+{
+  "state": "VA",
+  "checked": "2026-11-19",
+  "counties": {
+    "Chesterfield County": {
+      "seat": "Chesterfield",
+      "website": "https://www.chesterfield.gov/",
+      "leadershipPage": "https://www.chesterfield.gov/1218/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (5)",
+      "leaders": [
+        {
+          "name": "Mark S. Miller",
+          "title": "Chair, Midlothian District",
+          "email": "millermark@chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        },
+        {
+          "name": "Kevin Carroll",
+          "title": "Vice Chair, Matoaca District",
+          "email": "CarrollKevin@Chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        },
+        {
+          "name": "Jim Ingle",
+          "title": "Supervisor, Bermuda District",
+          "email": "IngleJ@chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        },
+        {
+          "name": "Jessica Schneider",
+          "title": "Supervisor, Clover Hill District",
+          "email": "schneiderjes@chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        },
+        {
+          "name": "LeQuan M. Hylton",
+          "title": "Supervisor, Dale District",
+          "email": "hyltonl@chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Chesterfield County Planning Commission",
+          "role": "planning",
+          "url": "https://www.chesterfield.gov/1317/Planning-Commission",
+          "email": "planning@chesterfield.gov",
+          "phone": "804-748-1050",
+          "address": "P.O. Box 40, Chesterfield, VA 23832",
+          "members": [
+            {
+              "name": "Elizabeth Hardin",
+              "title": "Chair, Clover Hill District",
+              "email": "hardine@chesterfield.gov"
+            },
+            {
+              "name": "Frank Petroski",
+              "title": "Vice Chair, Midlothian District",
+              "email": "petroskif@chesterfield.gov"
+            },
+            {
+              "name": "Christopher Chapman",
+              "title": "Member, Matoaca District",
+              "email": "ChapmanCh@chesterfield.gov"
+            },
+            {
+              "name": "Gib Sloan",
+              "title": "Member, Bermuda District",
+              "email": "sloang@chesterfield.gov"
+            },
+            {
+              "name": "Charleita Richardson",
+              "title": "Member, Dale District",
+              "email": "richardsonch@chesterfield.gov"
+            }
+          ]
+        },
+        {
+          "name": "Chesterfield County Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.chesterfield.gov/1196/Board-of-Zoning-Appeals",
+          "email": "planning@chesterfield.gov",
+          "phone": "804-748-1050",
+          "address": "P.O. Box 40, Chesterfield, VA 23832",
+          "members": [
+            {
+              "name": "John E. Caperton",
+              "title": "Chair, Clover Hill",
+              "email": "capertonj@chesterfield.gov"
+            },
+            {
+              "name": "Graham C. Daniels",
+              "title": "Vice Chair, Bermuda"
+            },
+            {
+              "name": "J. Michael Janosik",
+              "title": "Member, Dale",
+              "email": "JanosikM@chesterfield.gov"
+            },
+            {
+              "name": "Joseph C. Chandler",
+              "title": "Member, Matoaca",
+              "email": "ChandlerJo@chesterfield.gov"
+            },
+            {
+              "name": "P. Thomas DiStanislao",
+              "title": "Member, Midlothian",
+              "email": "DiStanislaoT@chesterfield.gov"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Kevin A. Catlin",
+          "title": "County Administrator",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        },
+        {
+          "name": "Stephen Donohoe",
+          "title": "Director of Planning",
+          "email": "DonohoeS@chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1317/Planning-Commission"
+        },
+        {
+          "name": "Susan Wilson",
+          "title": "Clerk to the Board of Supervisors",
+          "email": "WilsonSu@chesterfield.gov",
+          "url": "https://www.chesterfield.gov/1218/Board-of-Supervisors"
+        }
+      ],
+      "contact": {
+        "email": "WilsonSu@chesterfield.gov",
+        "phone": "804-748-1200",
+        "address": "P.O. Box 40, Chesterfield, VA 23832",
+        "label": "the Clerk to the Board of Supervisors"
+      },
+      "confidence": "high",
+      "note": "Five supervisors elected by magisterial district; county supervisors were not on the 3 November 2026 general ballot for full terms (next regular election November 2027). The county site reports LeQuan Hylton was sworn in as Dale District supervisor in 2026 and Kevin A. Catlin has been County Administrator since August 2026. The county's site lists a personal (non-county) address for BZA Vice Chair Graham C. Daniels; it is left out here and the Planning Department mailbox is given for the BZA instead. Chesterfield has no incorporated towns: Chester, Moseley and Midlothian are postal communities and the Board of Supervisors decides zoning there.",
+      "sources": [
+        "https://www.chesterfield.gov/1218/Board-of-Supervisors",
+        "https://www.chesterfield.gov/Directory.aspx?DID=162",
+        "https://www.chesterfield.gov/1317/Planning-Commission",
+        "https://www.chesterfield.gov/1196/Board-of-Zoning-Appeals",
+        "https://www.chesterfield.gov/858/Planning"
+      ]
+    },
+    "Mecklenburg County": {
+      "seat": "Boydton",
+      "website": "https://www.mecklenburgva.com/",
+      "leadershipPage": "https://www.mecklenburgva.com/218/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (9)",
+      "leaders": [
+        {
+          "name": "Andy R. Hargrove",
+          "title": "Supervisor, District 1",
+          "email": "andy.hargrove@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "Brenda Blackwell",
+          "title": "Supervisor, District 2",
+          "email": "brenda.blackwell@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "Tom Tanner",
+          "title": "Supervisor, District 3",
+          "email": "tom.tanner@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "Claudia H. Lundy",
+          "title": "Supervisor, District 4",
+          "email": "claudia.lundy@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "Dennis Spence",
+          "title": "Supervisor, District 5",
+          "email": "dennis.spence@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "Sterling Wilkinson",
+          "title": "Supervisor, District 6",
+          "email": "sterling.wilkinson@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "James D. Jennings",
+          "title": "Supervisor, District 7",
+          "email": "james.jennings@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "David A. Brankley",
+          "title": "Supervisor, District 8",
+          "email": "david.brankley@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        },
+        {
+          "name": "Kirk Gravitt",
+          "title": "Supervisor, District 9",
+          "email": "kirk.gravitt@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=30"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Mecklenburg County Planning Commission",
+          "role": "planning",
+          "url": "https://www.mecklenburgva.com/348/Planning-Commission",
+          "phone": "434-738-6191",
+          "address": "P.O. Box 307, Boydton, VA 23917",
+          "members": [
+            {
+              "name": "Jerome Watson",
+              "title": "Member, District 1",
+              "email": "jerome.watson@mecklenburgva.com"
+            },
+            {
+              "name": "Derperdine Webster",
+              "title": "Member, District 2",
+              "email": "derperdine.webster@mecklenburgva.com"
+            },
+            {
+              "name": "Landon Hayes, Jr.",
+              "title": "Member, District 3",
+              "email": "landon.hayes@mecklenburgva.com"
+            },
+            {
+              "name": "Deloris Simmons",
+              "title": "Member, District 4",
+              "email": "deloris.simmons@mecklenburgva.com"
+            },
+            {
+              "name": "Randy Crocker",
+              "title": "Member, District 5",
+              "email": "randy.crocker@mecklenburgva.com"
+            },
+            {
+              "name": "Mark Warren",
+              "title": "Member, District 6",
+              "email": "mark.warren@mecklenburgva.com"
+            },
+            {
+              "name": "Debra Crowder",
+              "title": "Member, District 7",
+              "email": "debra.crowder@mecklenburgva.com"
+            },
+            {
+              "name": "Charles P. Reamy",
+              "title": "Member, District 8",
+              "email": "charles.reamy@mecklenburgva.com"
+            },
+            {
+              "name": "Reginald Arrington",
+              "title": "Member, District 9",
+              "email": "reginald.arrington@mecklenburgva.com"
+            },
+            {
+              "name": "David A. Brankley",
+              "title": "Board of Supervisors member",
+              "email": "david.brankley@mecklenburgva.com"
+            }
+          ]
+        },
+        {
+          "name": "Mecklenburg County Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.mecklenburgva.com/350/Board-of-Zoning-Appeals",
+          "phone": "434-738-6191",
+          "address": "P.O. Box 307, Boydton, VA 23917",
+          "members": [
+            {
+              "name": "Chris Terry",
+              "title": "Member"
+            },
+            {
+              "name": "Keith Carter",
+              "title": "Member"
+            },
+            {
+              "name": "Johnson W. Davis",
+              "title": "Member"
+            },
+            {
+              "name": "J. R. Price",
+              "title": "Member"
+            },
+            {
+              "name": "Jennifer Wilbourne",
+              "title": "Member"
+            },
+            {
+              "name": "Kristen DeJarnette",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Alex Gottschalk",
+          "title": "County Administrator",
+          "email": "alex.gottschalk@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=6"
+        },
+        {
+          "name": "Lucky Carson",
+          "title": "Planning Administrator",
+          "email": "lucky.carson@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=29"
+        },
+        {
+          "name": "Josh Tanner",
+          "title": "Zoning Administrator",
+          "email": "josh.tanner@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=29"
+        },
+        {
+          "name": "Jenny Whittemore",
+          "title": "Clerk/Administrative Operations Manager",
+          "email": "jenny.whittemore@mecklenburgva.com",
+          "url": "https://www.mecklenburgva.com/Directory.aspx?DID=6"
+        }
+      ],
+      "contact": {
+        "email": "jenny.whittemore@mecklenburgva.com",
+        "phone": "434-738-6191",
+        "address": "P.O. Box 307, Boydton, VA 23917",
+        "label": "the County Administrator's Office (clerk to the Board of Supervisors)"
+      },
+      "confidence": "high",
+      "note": "Nine supervisors elected by district to concurrent four-year terms; the registrar's site gives the next Board of Supervisors election as November 2027, so the board was not on the 3 November 2026 ballot. The county pages read do not say who is chairman or vice chairman, so no officer titles are given. The Board of Zoning Appeals page says the board has 5 members but lists 6 names; all 6 are recorded as listed.",
+      "sources": [
+        "https://www.mecklenburgva.com/218/Board-of-Supervisors",
+        "https://www.mecklenburgva.com/Directory.aspx?DID=30",
+        "https://www.mecklenburgva.com/Directory.aspx?DID=6",
+        "https://www.mecklenburgva.com/Directory.aspx?DID=29",
+        "https://www.mecklenburgva.com/348/Planning-Commission",
+        "https://www.mecklenburgva.com/350/Board-of-Zoning-Appeals",
+        "https://www.mecklenburgelections.com/local.html"
+      ]
+    },
+    "Hanover County": {
+      "seat": "Hanover",
+      "website": "https://www.hanovercounty.gov/",
+      "leadershipPage": "https://www.hanovercounty.gov/427/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (7)",
+      "leaders": [
+        {
+          "name": "Sean M. Davis",
+          "title": "Chair, Henry District",
+          "email": "smdavis@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        },
+        {
+          "name": "Jeff S. Stoneman",
+          "title": "Vice Chair, Beaverdam District",
+          "email": "jsstoneman@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        },
+        {
+          "name": "Faye O. Prichard",
+          "title": "Supervisor, Ashland District",
+          "email": "foprichard@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        },
+        {
+          "name": "Danielle Grieshaber Floyd",
+          "title": "Supervisor, Chickahominy District",
+          "email": "dgfloyd@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        },
+        {
+          "name": "F. Michael Herzberg IV",
+          "title": "Supervisor, Cold Harbor District",
+          "email": "fmherzberg@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        },
+        {
+          "name": "Ryan M. Hudson",
+          "title": "Supervisor, Mechanicsville District",
+          "email": "rmhudson@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        },
+        {
+          "name": "Susan P. Dibble",
+          "title": "Supervisor, South Anna District",
+          "email": "spdibble@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/427/Board-of-Supervisors"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Hanover County Planning Commission",
+          "role": "planning",
+          "url": "https://www.hanovercounty.gov/444/Planning-Commission",
+          "email": "planning@hanovercounty.gov",
+          "phone": "804-365-6005",
+          "address": "P.O. Box 470, Hanover, VA 23069",
+          "members": [
+            {
+              "name": "William E. Martin",
+              "title": "Member, Henry District",
+              "email": "wemartin@hanovercounty.gov"
+            },
+            {
+              "name": "Cliff Parker",
+              "title": "Member, Chickahominy District",
+              "email": "clparker@hanovercounty.gov"
+            },
+            {
+              "name": "Fredric I. McGhee, Jr.",
+              "title": "Member, Cold Harbor District",
+              "email": "fimcghee@hanovercounty.gov"
+            },
+            {
+              "name": "Edmonia Iverson",
+              "title": "Member, Beaverdam District",
+              "email": "epiverson@hanovercounty.gov"
+            },
+            {
+              "name": "Larry Leadbetter",
+              "title": "Member, South Anna District",
+              "email": "laleadbetter@hanovercounty.gov"
+            },
+            {
+              "name": "Brett Heizer",
+              "title": "Member, Mechanicsville District",
+              "email": "bheizer@hanovercounty.gov"
+            },
+            {
+              "name": "Alan Abbott",
+              "title": "Member, Ashland District",
+              "email": "acabbott@hanovercounty.gov"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "John A. Budesky",
+          "title": "County Administrator",
+          "email": "ctyadm@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/355/County-Administration"
+        },
+        {
+          "name": "Jo Ann Hunter",
+          "title": "Senior Director of Planning and Community Development",
+          "email": "planning@hanovercounty.gov",
+          "url": "https://www.hanovercounty.gov/194/Planning"
+        }
+      ],
+      "contact": {
+        "email": "ctyadm@hanovercounty.gov",
+        "form": "https://www.hanovercounty.gov/formcenter/County-Administrators-Office-Forms-28/Contact-the-Board-of-Supervisors-117",
+        "phone": "804-365-6005",
+        "address": "7516 County Complex Road, Hanover, VA 23069",
+        "label": "the Board of Supervisors (County Administrator's Office)"
+      },
+      "confidence": "high",
+      "note": "Seven supervisors, one per magisterial district, four-year terms; county supervisors were not on the 3 November 2026 general ballot (Virginia county boards are elected in odd years). The county's pages do not say which planning commissioners are chair and vice chair. The Board of Zoning Appeals is named on the Planning department's boards page but no roster page could be found on the county site, so it is not recorded. Email addresses on the county site are served through Cloudflare's address obfuscation and were decoded from the page itself. The planning mailbox is given for the planning director because the site publishes that address as her contact.",
+      "sources": [
+        "https://www.hanovercounty.gov/427/Board-of-Supervisors",
+        "https://www.hanovercounty.gov/444/Planning-Commission",
+        "https://www.hanovercounty.gov/355/County-Administration",
+        "https://www.hanovercounty.gov/194/Planning",
+        "https://www.hanovercounty.gov/723/Planning-Related-Boards-Commissions"
+      ]
+    },
+    "Louisa County": {
+      "seat": "Louisa",
+      "website": "https://www.louisacounty.gov/",
+      "leadershipPage": "https://www.louisacounty.gov/462/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (7)",
+      "leaders": [
+        {
+          "name": "Duane A. Adams",
+          "title": "Chairman, Mineral District",
+          "email": "LCBS_MD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        },
+        {
+          "name": "Tommy J. Barlow",
+          "title": "Vice Chairman, Mountain Road District",
+          "email": "LCBS_MRD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        },
+        {
+          "name": "Fitzgerald A. Barnes",
+          "title": "Supervisor, Patrick Henry District",
+          "email": "LCBS_PHD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        },
+        {
+          "name": "Rachel Jones",
+          "title": "Supervisor, Green Springs District",
+          "email": "LCBS_GSD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        },
+        {
+          "name": "Christopher McCotter",
+          "title": "Supervisor, Cuckoo District",
+          "email": "LCBS_CD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        },
+        {
+          "name": "R.T. \"Toni\" Williams, Jr.",
+          "title": "Supervisor, Jackson District",
+          "email": "LCBS_JD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        },
+        {
+          "name": "Manning Woodward",
+          "title": "Supervisor, Louisa District",
+          "email": "LCBS_LD@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/462/Board-of-Supervisors"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Louisa County Planning Commission",
+          "role": "planning",
+          "url": "https://www.louisacounty.gov/662/Planning-Commission",
+          "email": "PlanningCommission@louisa.org",
+          "phone": "540-967-3430",
+          "address": "1 Woolfolk Ave, STE 201, Louisa, VA 23093",
+          "members": [
+            {
+              "name": "John Disosway",
+              "title": "Chairman, Mineral District",
+              "email": "JDisosway@louisa.org"
+            },
+            {
+              "name": "Matthew Kersey",
+              "title": "Member, Louisa District",
+              "email": "MKersey@louisa.org"
+            },
+            {
+              "name": "Troy Painting",
+              "title": "Member, Jackson District",
+              "email": "tpainting@louisacounty.gov"
+            },
+            {
+              "name": "C. Ellis Quarles",
+              "title": "Member, Patrick Henry District",
+              "email": "EQuarles@louisa.org"
+            },
+            {
+              "name": "George Goodwin",
+              "title": "Member, Cuckoo District",
+              "email": "GGoodwin@louisa.org"
+            },
+            {
+              "name": "Todd Hicks",
+              "title": "Member, Mountain Road District",
+              "email": "thicks@louisacounty.gov"
+            },
+            {
+              "name": "James Dickerson",
+              "title": "Member, Green Springs District",
+              "email": "JDickerson@louisa.org"
+            },
+            {
+              "name": "Ashley Michael",
+              "title": "Town of Louisa Representative",
+              "email": "amichael@louisatown.org"
+            },
+            {
+              "name": "Tommy Barlow",
+              "title": "Board of Supervisors Liaison Member",
+              "email": "LCBS_MRD@louisacounty.gov"
+            }
+          ]
+        },
+        {
+          "name": "Louisa County Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.louisacounty.gov/631/Board-of-Zoning-Appeals",
+          "phone": "540-967-3430",
+          "address": "1 Woolfolk Ave, STE 201, Louisa, VA 23093",
+          "members": [
+            {
+              "name": "Susan Fletcher",
+              "title": "Chairman"
+            },
+            {
+              "name": "Doug Barmoy",
+              "title": "Member"
+            },
+            {
+              "name": "Kevin McLeod",
+              "title": "Member"
+            },
+            {
+              "name": "Dudley Delbridge",
+              "title": "Member"
+            },
+            {
+              "name": "Juanita Jo Matkins",
+              "title": "Member"
+            },
+            {
+              "name": "Joe Leslie",
+              "title": "Member"
+            },
+            {
+              "name": "Ed Kube",
+              "title": "Alternate Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Christian R. Goodwin",
+          "title": "County Administrator",
+          "email": "Info@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/151/Administration"
+        },
+        {
+          "name": "Linda L. Buckler",
+          "title": "Director of Community Development / Zoning Administrator / Subdivision Agent",
+          "email": "LBuckler@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/Directory.aspx?DID=31"
+        },
+        {
+          "name": "Tom Egeland",
+          "title": "Deputy Director of Community Development / Senior Planner",
+          "email": "TEgeland@louisacounty.gov",
+          "url": "https://www.louisacounty.gov/Directory.aspx?DID=31"
+        }
+      ],
+      "contact": {
+        "email": "Info@louisacounty.gov",
+        "phone": "540-967-3400",
+        "address": "1 Woolfolk Ave, STE 301, Louisa, VA 23093",
+        "label": "County Administration (for the Board of Supervisors)"
+      },
+      "confidence": "high",
+      "note": "Seven supervisors elected by district; the county's page gives every term as ending 31 December 2027 or 2029, so no seat was on the 3 November 2026 ballot. The Planning Commission page shows the Town of Mineral seat as vacant, and the Board of Zoning Appeals page shows two vacancies and still lists alternate Ed Kube although his printed term ended 14 October 2026. The Info@ mailbox is the address the county publishes for the County Administrator. Some planning commissioners' published addresses are at louisa.org, as printed on the county's page.",
+      "sources": [
+        "https://www.louisacounty.gov/462/Board-of-Supervisors",
+        "https://www.louisacounty.gov/662/Planning-Commission",
+        "https://www.louisacounty.gov/631/Board-of-Zoning-Appeals",
+        "https://www.louisacounty.gov/151/Administration",
+        "https://www.louisacounty.gov/Directory.aspx?DID=31"
+      ]
+    },
+    "City of Petersburg": {
+      "seat": "Petersburg",
+      "website": "https://www.petersburgva.gov/",
+      "leadershipPage": "https://www.petersburgva.gov/123/City-Council",
+      "governmentType": "City Council (7, by ward; council-manager)",
+      "leaders": [
+        {
+          "name": "Samuel Parham",
+          "title": "Mayor, Council Member (Ward 3)",
+          "email": "sparham@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/Directory.aspx?EID=28",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Darrin Hill",
+          "title": "Vice Mayor, Council Member (Ward 2)",
+          "email": "dhill@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/123/City-Council"
+        },
+        {
+          "name": "Marlow Jones",
+          "title": "Council Member (Ward 1)",
+          "email": "mjones@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/Directory.aspx?EID=556",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Charlie Cuthbert",
+          "title": "Council Member (Ward 4)",
+          "email": "ccuthbert@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/123/City-Council"
+        },
+        {
+          "name": "W. Howard Myers",
+          "title": "Council Member (Ward 5)",
+          "email": "whowardmyers@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/Directory.aspx?EID=29",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Annette Smith-Lee",
+          "title": "Council Member (Ward 6)",
+          "email": "alee@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/123/City-Council"
+        },
+        {
+          "name": "Arnold Westbrook, Jr.",
+          "title": "Council Member (Ward 7)",
+          "email": "awestbrook@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/Directory.aspx?EID=31",
+          "until": "2027-01-01"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Petersburg Planning Commission",
+          "role": "planning",
+          "url": "https://www.petersburgva.gov/119/Planning-Commission",
+          "phone": "804-733-2308",
+          "address": "135 N. Union St., Suite 304, Petersburg, VA 23803",
+          "members": [
+            {
+              "name": "Marshall Ford",
+              "title": "Chair, At-Large"
+            },
+            {
+              "name": "Alvin Cannon",
+              "title": "Vice-Chair, Ward 1"
+            },
+            {
+              "name": "Dianne Harley",
+              "title": "Member, Ward 2"
+            },
+            {
+              "name": "Tony McDaniel",
+              "title": "Member, Ward 3"
+            },
+            {
+              "name": "Kirsten Katzenbach",
+              "title": "Member, Ward 4"
+            },
+            {
+              "name": "D. Aku Reinhardt",
+              "title": "Member, Ward 5"
+            },
+            {
+              "name": "Thomas S. Hairston",
+              "title": "Member, Ward 6"
+            },
+            {
+              "name": "James Norman",
+              "title": "Member, Ward 7"
+            },
+            {
+              "name": "Fenton Bland",
+              "title": "Member, At-Large"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "John \"March\" Altman, Jr.",
+          "title": "City Manager",
+          "email": "maltman@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/134/City-Managers-Office"
+        },
+        {
+          "name": "Jared Crews",
+          "title": "Director of Planning & Community Development",
+          "email": "jcrews@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/145/Planning-Community-Development"
+        },
+        {
+          "name": "Tangi R. Hill",
+          "title": "Clerk of Council",
+          "email": "thill@petersburg-va.org",
+          "url": "https://www.petersburgva.gov/123/City-Council"
+        }
+      ],
+      "contact": {
+        "email": "thill@petersburg-va.org",
+        "phone": "804-733-2323",
+        "address": "135 North Union Street, Suite 210, Petersburg, VA 23803",
+        "label": "the Clerk of Council"
+      },
+      "confidence": "medium",
+      "note": "Independent city; the City Council decides rezonings and special use permits. The city electoral board's sample ballot shows council seats for Wards 1, 3, 5 and 7 were on the 3 November 2026 ballot (Ward 1: Marlow A. Jones the only printed name; Wards 3, 5 and 7 contested). The Virginia Department of Elections results site refused every request (HTTP 403) on 18 and 19 November 2026 and the city registrar's page posts no results, so no winner is recorded; the four incumbents (Parham, Jones, Myers, Westbrook) carry until 2027-01-01, the day new terms begin (Va. Code § 24.2-222.1) - re-add any who were re-elected. The mayor and vice mayor are chosen by council from its members, so those titles may also change in January 2027. The Planning Commission page lists Alvin Cannon's term as ending 30 September 2026 while still listing him as vice-chair. The Board of Zoning Appeals page publishes no roster, so the BZA is not recorded (contact: Planning and Community Development, 804-733-2308). Email addresses are at petersburg-va.org, as published on the city's site.",
+      "sources": [
+        "https://www.petersburgva.gov/123/City-Council",
+        "https://www.petersburgva.gov/119/Planning-Commission",
+        "https://www.petersburgva.gov/465/Board-of-Zoning-Appeals",
+        "https://www.petersburgva.gov/134/City-Managers-Office",
+        "https://www.petersburgva.gov/145/Planning-Community-Development",
+        "https://www.petersburgva.gov/Directory.aspx?EID=28",
+        "https://www.petersburgva.gov/Directory.aspx?EID=29",
+        "https://www.petersburgva.gov/Directory.aspx?EID=31",
+        "https://www.petersburgva.gov/Directory.aspx?EID=556",
+        "https://www.petersburgva.gov/291/Voter-Registration",
+        "https://www.petersburgva.gov/DocumentCenter/View/9891",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+      ]
+    },
+    "King George County": {
+      "seat": "King George",
+      "website": "https://www.kinggeorgecountyva.gov/",
+      "leadershipPage": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (5: four districts and one at-large)",
+      "leaders": [
+        {
+          "name": "David Sullins",
+          "title": "Chair, At-Large Supervisor",
+          "email": "atlarge@co.kinggeorge.state.va.us",
+          "url": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors"
+        },
+        {
+          "name": "William Davis",
+          "title": "Vice Chair, Dahlgren District Supervisor",
+          "email": "dahlgren@co.kinggeorge.state.va.us",
+          "url": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors"
+        },
+        {
+          "name": "Cathy Binder",
+          "title": "Shiloh District Supervisor",
+          "email": "shiloh@co.kinggeorge.state.va.us",
+          "url": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors"
+        },
+        {
+          "name": "Bryan Metts",
+          "title": "James Monroe District Supervisor",
+          "email": "monroe@co.kinggeorge.state.va.us",
+          "url": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors"
+        },
+        {
+          "name": "Kenneth Stroud",
+          "title": "James Madison District Supervisor",
+          "email": "madison@co.kinggeorge.state.va.us",
+          "url": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "King George County Planning Commission",
+          "role": "planning",
+          "url": "https://www.kinggeorgecountyva.gov/525/Planning-Commission",
+          "form": "https://www.kinggeorgecountyva.gov/FormCenter/Contact-Us-9/Contact-Community-Development-158",
+          "phone": "540-775-7111",
+          "address": "10459 Courthouse Drive, Suite 104, King George, VA 22485",
+          "members": [
+            {
+              "name": "Denise Flatley",
+              "title": "Chair, Shiloh",
+              "email": "denise@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Stanley Palivoda",
+              "title": "Vice Chair, James Monroe",
+              "email": "stanley@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Gary Kendrick",
+              "title": "Member, At-Large",
+              "email": "gary@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Peyton \"Tudy\" Moncure",
+              "title": "Member, James Madison",
+              "email": "peyton@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Roger Kniceley",
+              "title": "Member, James Monroe",
+              "email": "roger@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Mark Jennings",
+              "title": "Member, At-Large",
+              "email": "mark@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Erica McGuinness",
+              "title": "Member, Shiloh",
+              "email": "erica@kinggeorgeplanningcommission.org"
+            },
+            {
+              "name": "Bret Maffett",
+              "title": "Member, Dahlgren",
+              "email": "bret@kinggeorgeplanningcommission.org"
+            }
+          ]
+        },
+        {
+          "name": "King George County Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.kinggeorgecountyva.gov/521/Board-of-Zoning-Appeals-BZA",
+          "form": "https://www.kinggeorgecountyva.gov/FormCenter/Contact-Us-9/Contact-Community-Development-158",
+          "phone": "540-775-7111",
+          "address": "10459 Courthouse Drive, Suite 104, King George, VA 22485",
+          "members": [
+            {
+              "name": "Kevin Buckley",
+              "title": "Member, Dahlgren"
+            },
+            {
+              "name": "Robert Vanatta",
+              "title": "Member, James Madison"
+            },
+            {
+              "name": "Mark Varney",
+              "title": "Member, At-Large"
+            },
+            {
+              "name": "Tony Scaramozzi",
+              "title": "Member, At-Large"
+            },
+            {
+              "name": "Charles Hertenstein",
+              "title": "Member, James Monroe"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Matthew Smolnik",
+          "title": "County Administrator",
+          "url": "https://www.kinggeorgecountyva.gov/180/County-Administrator"
+        },
+        {
+          "name": "Kelli LeDuc",
+          "title": "Community Development Director",
+          "url": "https://www.kinggeorgecountyva.gov/Directory.aspx?DID=38"
+        }
+      ],
+      "contact": {
+        "phone": "540-775-9181",
+        "address": "10459 Courthouse Drive, Suite 200, King George, VA 22485",
+        "label": "County Administration (coordinates Board of Supervisors meetings)"
+      },
+      "confidence": "high",
+      "note": "Five supervisors (four districts, one at-large); the county's page gives every term as ending 31 December 2027 or 2029, so no seat was on the 3 November 2026 ballot. The county publishes one mailbox per supervisor seat (at co.kinggeorge.state.va.us) and planning commissioners' addresses at kinggeorgeplanningcommission.org; both are copied as printed on the county's pages. The Planning Commission page shows one Dahlgren seat vacant; the Board of Zoning Appeals page shows two vacancies and still lists Mark Varney although his printed term ended 20 September 2026. No email address is published for the County Administrator or the Community Development Director (the county offers contact forms). King George County has no incorporated towns.",
+      "sources": [
+        "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
+        "https://www.kinggeorgecountyva.gov/525/Planning-Commission",
+        "https://www.kinggeorgecountyva.gov/521/Board-of-Zoning-Appeals-BZA",
+        "https://www.kinggeorgecountyva.gov/180/County-Administrator",
+        "https://www.kinggeorgecountyva.gov/Directory.aspx?DID=38",
+        "https://www.kinggeorgecountyva.gov/Directory.aspx?DID=12"
+      ]
+    }
+  },
+  "munis": {
+    "Chesterfield County|Chester": {
+      "municipality": "Chester (unincorporated, Chesterfield County)",
+      "type": "unincorporated community",
+      "website": "https://www.chesterfield.gov/",
+      "confidence": "high",
+      "note": "Chester is an unincorporated postal community (the U.S. Census geocoder places the example site in Chesterfield County outside any incorporated place). The Chesterfield County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.chesterfield.gov/1218/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.3102&y=37.34593&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "Chesterfield County|Moseley": {
+      "municipality": "Moseley (unincorporated, Chesterfield County)",
+      "type": "unincorporated community",
+      "website": "https://www.chesterfield.gov/",
+      "confidence": "high",
+      "note": "Moseley is an unincorporated postal community (the U.S. Census geocoder places the example site in Chesterfield County outside any incorporated place). The Chesterfield County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.chesterfield.gov/1218/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.781&y=37.44824&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "Chesterfield County|Midlothian": {
+      "municipality": "Midlothian (unincorporated, Chesterfield County)",
+      "type": "unincorporated community",
+      "website": "https://www.chesterfield.gov/",
+      "confidence": "high",
+      "note": "Midlothian is an unincorporated postal community (the U.S. Census geocoder places the example site in Chesterfield County outside any incorporated place). The Chesterfield County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.chesterfield.gov/1218/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.69161&y=37.499065&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "Mecklenburg County|South Hill": {
+      "municipality": "Town of South Hill",
+      "type": "town",
+      "website": "https://www.southhillva.gov/",
+      "bodies": [
+        {
+          "name": "South Hill Town Council",
+          "role": "governing",
+          "url": "https://www.southhillva.gov/mayor_council/index.php",
+          "email": "southhill@southhillva.org",
+          "phone": "(434) 447-3191",
+          "address": "211 S. Mecklenburg Ave., South Hill, VA 23970",
+          "members": [
+            {
+              "name": "Mike Moody",
+              "title": "Mayor (at large)",
+              "email": "mmoody@southhillva.org"
+            },
+            {
+              "name": "Lillie Feggins-Boone",
+              "title": "Council Member, Ward 1",
+              "email": "lfegginsboone@southhillva.org",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Delores Luster",
+              "title": "Council Member, Ward 1",
+              "email": "dluster@southhillva.org"
+            },
+            {
+              "name": "Randy Crocker",
+              "title": "Council Member, Ward 2",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Ashley C. Hardee",
+              "title": "Council Member, Ward 2",
+              "email": "ahardee@southhillva.org",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Michael Smith",
+              "title": "Council Member, Ward 2",
+              "email": "msmith@southhillva.org",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Jenifer Freeman-Hite",
+              "title": "Council Member, Ward 3",
+              "email": "jfreemanhite@southhillva.org"
+            },
+            {
+              "name": "Gavin Honeycutt",
+              "title": "Council Member, Ward 3",
+              "email": "ghoneycutt@southhillva.org"
+            },
+            {
+              "name": "Carl L. Sasser, Jr.",
+              "title": "Council Member, Ward 3",
+              "email": "csasser@southhillva.org"
+            }
+          ]
+        },
+        {
+          "name": "South Hill Planning Commission",
+          "role": "planning",
+          "url": "https://www.southhillva.gov/boards___commissions.php",
+          "email": "southhill@southhillva.org",
+          "phone": "(434) 447-3191",
+          "address": "211 S. Mecklenburg Ave., South Hill, VA 23970",
+          "members": [
+            {
+              "name": "Stuart Taylor",
+              "title": "Committee leader (as listed by the town)"
+            }
+          ]
+        },
+        {
+          "name": "South Hill Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.southhillva.gov/boards___commissions.php",
+          "email": "southhill@southhillva.org",
+          "phone": "(434) 447-3191",
+          "address": "211 S. Mecklenburg Ave., South Hill, VA 23970",
+          "members": [
+            {
+              "name": "Tommy Zincone",
+              "title": "Committee leader (as listed by the town)"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Keli Reekes",
+          "title": "Town Manager",
+          "url": "https://www.southhillva.gov/town_manager.php"
+        },
+        {
+          "name": "David Hash",
+          "title": "Code Compliance Official (building and zoning)",
+          "url": "https://www.southhillva.gov/code_compliance.php"
+        },
+        {
+          "name": "Leanne Feather",
+          "title": "Administrative Assistant/Clerk of Council",
+          "email": "lpatrick@southhillva.org",
+          "url": "https://www.southhillva.gov/town_clerk/index.php"
+        }
+      ],
+      "contact": {
+        "email": "southhill@southhillva.org",
+        "form": "https://www.southhillva.gov/feedback.php",
+        "phone": "(434) 447-3191",
+        "address": "211 S. Mecklenburg Ave., South Hill, VA 23970",
+        "label": "South Hill Town Hall"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town with its own zoning ordinance; the U.S. Census geocoder places the example site (49 Country Lane) inside the town limits, so the Town Council decides. The council page gives each member's term: Feggins-Boone (Ward 1), Crocker, Hardee and Smith (Ward 2) end 31 December 2026; they carry until 2027-01-01 because the page states the term end and the result could not be read - re-add any who were re-elected. Council seats were on the 3 November 2026 ballot (terms begin 1 January, Va. Code § 24.2-222.1). The Virginia Department of Elections results site refused every request this session (HTTP 403) and the Mecklenburg registrar's site (mecklenburgelections.com) had posted only write-in tally reports, so no winner is recorded. Randy Crocker's listed address is a personal one and is left out. The town publishes only the leader of the Planning Commission and Board of Zoning Appeals, not full rosters.",
+      "sources": [
+        "https://www.southhillva.gov/mayor_council/index.php",
+        "https://www.southhillva.gov/boards___commissions.php",
+        "https://www.southhillva.gov/town_manager.php",
+        "https://www.southhillva.gov/town_clerk/index.php",
+        "https://www.southhillva.gov/code_compliance.php",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.12708&y=36.70315&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
+        "https://www.mecklenburgelections.com/election-results.html"
+      ]
+    },
+    "Mecklenburg County|Boydton": {
+      "municipality": "Town of Boydton",
+      "type": "town",
+      "website": "https://www.boydton.org/",
+      "bodies": [
+        {
+          "name": "Boydton Town Council",
+          "role": "governing",
+          "url": "https://www.boydton.org/town-offices",
+          "form": "https://www.boydton.org/contact",
+          "phone": "(434) 738-6344",
+          "address": "PO Box 62, Boydton, VA 23917",
+          "members": [
+            {
+              "name": "Christopher D. Starke",
+              "title": "Mayor",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Thomas \"Tinker\" Gill",
+              "title": "Vice Mayor"
+            },
+            {
+              "name": "Paul Cherry",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Ronny Worley",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "William Coleman",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "David Crowder",
+              "title": "Council Member"
+            },
+            {
+              "name": "William R. \"Bill\" Thompson",
+              "title": "Council Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Shirley S. Bowen",
+          "title": "Clerk/Treasurer",
+          "url": "https://www.boydton.org/town-offices"
+        }
+      ],
+      "contact": {
+        "form": "https://www.boydton.org/contact",
+        "phone": "(434) 738-6344",
+        "address": "PO Box 62, Boydton, VA 23917",
+        "label": "Boydton Town Hall"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town (county seat). The U.S. Census geocoder places the example site (Microsoft, 101 Herbert Drive) in Mecklenburg County outside the Boydton town limits, so the Mecklenburg County Board of Supervisors decides for that site; the Town Council decides only inside the town. The town's page says the mayor and the seats of Cherry, Worley and Coleman were up for election in November 2026; they carry until 2027-01-01 because the result could not be read - re-add any who were re-elected. Council seats were on the 3 November 2026 ballot (terms begin 1 January, Va. Code § 24.2-222.1). The Virginia Department of Elections results site refused every request this session (HTTP 403) and the Mecklenburg registrar's site (mecklenburgelections.com) had posted only write-in tally reports, so no winner is recorded. No planning commission or board of zoning appeals roster and no email address is published on the town's site.",
+      "sources": [
+        "https://www.boydton.org/town-offices",
+        "https://www.boydton.org/contact",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.36116&y=36.69652&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
+        "https://www.mecklenburgelections.com/election-results.html"
+      ]
+    },
+    "Mecklenburg County|Chase City": {
+      "municipality": "Town of Chase City",
+      "type": "town",
+      "website": "https://chasecity.org/",
+      "bodies": [
+        {
+          "name": "Chase City Town Council",
+          "role": "governing",
+          "url": "https://chasecity.org/the-town/",
+          "email": "cctownmanager@gmail.com",
+          "phone": "(434) 372-5136",
+          "address": "525 North Main Street, Suite A, Chase City, VA 23924",
+          "members": [
+            {
+              "name": "Alden Fahringer",
+              "title": "Mayor"
+            },
+            {
+              "name": "James Bohannon",
+              "title": "Vice Mayor"
+            },
+            {
+              "name": "Brenda Hatcher",
+              "title": "Council Member"
+            },
+            {
+              "name": "Latrisha McCargo",
+              "title": "Council Member"
+            },
+            {
+              "name": "Marshall E. Whitaker",
+              "title": "Council Member"
+            },
+            {
+              "name": "Michelle Wilson",
+              "title": "Council Member"
+            },
+            {
+              "name": "Pauline Keeton",
+              "title": "Council Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Dusty Forbes",
+          "title": "Town Manager",
+          "email": "cctownmanager@gmail.com",
+          "url": "https://chasecity.org/the-town/"
+        }
+      ],
+      "contact": {
+        "email": "cctownmanager@gmail.com",
+        "phone": "(434) 372-5136",
+        "address": "525 North Main Street, Suite A, Chase City, VA 23924",
+        "label": "Chase City Town Hall"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town. The U.S. Census geocoder places the example site (313-A High Street) in Mecklenburg County outside the Chase City town limits, so the Mecklenburg County Board of Supervisors decides for that site; the Town Council decides only inside the town. The town's page gives no terms and no planning commission or board of zoning appeals roster. It could not be confirmed whether any council seat was on the 3 November 2026 ballot: the Virginia Department of Elections results site refused every request this session (HTTP 403), so the roster may change on 1 January 2027.",
+      "sources": [
+        "https://chasecity.org/the-town/",
+        "https://chasecity.org/contact/",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.467834&y=36.780624&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "Mecklenburg County|Clarksville": {
+      "municipality": "Town of Clarksville",
+      "type": "town",
+      "website": "https://clarksvilleva.org/",
+      "bodies": [
+        {
+          "name": "Clarksville Town Council",
+          "role": "governing",
+          "url": "https://clarksvilleva.org/government/mayor-town-council/",
+          "phone": "434-374-8177",
+          "address": "PO Box 1147, Clarksville, VA 23927",
+          "members": [
+            {
+              "name": "Bruce Woerner",
+              "title": "Mayor",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Danny Pittard",
+              "title": "Vice Mayor",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Christopher Clarke",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Rick Buchanan",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Robert Dennis",
+              "title": "Council Member"
+            },
+            {
+              "name": "Pat Charles",
+              "title": "Council Member"
+            },
+            {
+              "name": "Alexander Rawles",
+              "title": "Council Member"
+            }
+          ]
+        },
+        {
+          "name": "Clarksville Planning Commission",
+          "role": "planning",
+          "url": "https://clarksvilleva.org/government/planning/",
+          "phone": "434-374-8177",
+          "address": "PO Box 1147, Clarksville, VA 23927",
+          "members": [
+            {
+              "name": "Todd Jones",
+              "title": "Member"
+            },
+            {
+              "name": "Richard Burnett",
+              "title": "Member"
+            },
+            {
+              "name": "Jeff Jones",
+              "title": "Member (Town Manager)"
+            },
+            {
+              "name": "Larry Chapman",
+              "title": "Member"
+            },
+            {
+              "name": "Lucas Lenhart",
+              "title": "Member"
+            },
+            {
+              "name": "Alexander Rawles",
+              "title": "Member (Town Council)"
+            },
+            {
+              "name": "Leslie Wood",
+              "title": "Member"
+            }
+          ]
+        },
+        {
+          "name": "Clarksville Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://clarksvilleva.org/government/zoning/",
+          "phone": "434-374-8177",
+          "address": "PO Box 1147, Clarksville, VA 23927",
+          "members": [
+            {
+              "name": "Barry Hastings",
+              "title": "Member"
+            },
+            {
+              "name": "Douglas \"Mac\" Booth",
+              "title": "Member"
+            },
+            {
+              "name": "Lise Burnett",
+              "title": "Member"
+            },
+            {
+              "name": "Kevin George",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Jeff Jones",
+          "title": "Town Manager",
+          "url": "https://clarksvilleva.org/government/planning/"
+        }
+      ],
+      "contact": {
+        "phone": "434-374-8177",
+        "address": "PO Box 1147, Clarksville, VA 23927",
+        "label": "Clarksville Town Hall"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town with its own zoning ordinance. The U.S. Census geocoder places the example site (Commerce Dr) in Mecklenburg County outside the Clarksville town limits, so the Mecklenburg County Board of Supervisors decides for that site; the Town Council decides only inside the town. The council page lists the terms of Mayor Woerner, Vice Mayor Pittard, Clarke and Buchanan as expiring 31 December 2026; they carry until 2027-01-01 because the result could not be read - re-add any who were re-elected. Council seats were on the 3 November 2026 ballot (terms begin 1 January, Va. Code § 24.2-222.1). The Virginia Department of Elections results site refused every request this session (HTTP 403) and the Mecklenburg registrar's site (mecklenburgelections.com) had posted only write-in tally reports, so no winner is recorded. The planning commission and BZA pages show officer headings (chairman, vice chairman, secretary) in a layout that does not say clearly which name holds which office, so members are listed without officer titles; several listed terms (January and July 2026, July 2025) had already passed when read. No email address is published.",
+      "sources": [
+        "https://clarksvilleva.org/government/mayor-town-council/",
+        "https://clarksvilleva.org/government/planning/",
+        "https://clarksvilleva.org/government/zoning/",
+        "https://clarksvilleva.org/government/",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.5181&y=36.63564&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
+        "https://www.mecklenburgelections.com/election-results.html"
+      ]
+    },
+    "Hanover County|Ashland": {
+      "municipality": "Town of Ashland",
+      "type": "town",
+      "website": "https://www.ashlandva.gov/",
+      "bodies": [
+        {
+          "name": "Ashland Town Council",
+          "role": "governing",
+          "url": "https://www.ashlandva.gov/91/Ashland-Town-Council",
+          "phone": "(804) 798-9219",
+          "address": "121 Thompson Street / P.O. Box 1600, Ashland, VA 23005",
+          "members": [
+            {
+              "name": "Steve Trivett",
+              "title": "Mayor",
+              "email": "strivett@ashlandva.gov"
+            },
+            {
+              "name": "Daniel McGraw",
+              "title": "Vice Mayor",
+              "email": "dmcgraw@ashlandva.gov"
+            },
+            {
+              "name": "Anita Barnhart",
+              "title": "Council Member",
+              "email": "abarnhart@ashlandva.gov"
+            },
+            {
+              "name": "Pamela Sopall",
+              "title": "Council Member",
+              "email": "psopall@ashlandva.gov"
+            },
+            {
+              "name": "Drew Molloy",
+              "title": "Council Member",
+              "email": "dmolloy@ashlandva.gov"
+            }
+          ]
+        },
+        {
+          "name": "Ashland Planning Commission",
+          "role": "planning",
+          "url": "https://www.ashlandva.gov/95/Planning-Commission",
+          "phone": "(804) 798-9219",
+          "address": "121 Thompson Street / P.O. Box 1600, Ashland, VA 23005",
+          "members": [
+            {
+              "name": "Tim Merrill",
+              "title": "Chair",
+              "email": "tmerrill@ashlandva.gov"
+            },
+            {
+              "name": "Brent Chambers",
+              "title": "Vice Chair",
+              "email": "bchambers@ashlandva.gov"
+            },
+            {
+              "name": "Melvin Hill",
+              "title": "Member",
+              "email": "mhill@ashlandva.gov"
+            },
+            {
+              "name": "Amy Hey",
+              "title": "Member",
+              "email": "ahey@ashlandva.gov"
+            },
+            {
+              "name": "Sylvia Bowman",
+              "title": "Member",
+              "email": "sbowman@ashlandva.gov"
+            }
+          ]
+        },
+        {
+          "name": "Ashland Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.ashlandva.gov/92/Board-of-Zoning-Appeals",
+          "phone": "(804) 798-9219",
+          "address": "121 Thompson Street / P.O. Box 1600, Ashland, VA 23005",
+          "members": [
+            {
+              "name": "Bruce Delphia",
+              "title": "Member"
+            },
+            {
+              "name": "Patricia Temple",
+              "title": "Member"
+            },
+            {
+              "name": "John D. Longest",
+              "title": "Member"
+            },
+            {
+              "name": "Michael Gannon",
+              "title": "Member"
+            },
+            {
+              "name": "Penelope Boyd",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Joshua Farrar",
+          "title": "Town Manager",
+          "email": "Jfarrar@ashlandva.gov",
+          "url": "https://www.ashlandva.gov/98/Town-Manager"
+        },
+        {
+          "name": "Mike Craig",
+          "title": "Director of Planning & Community Development",
+          "email": "mcraig@ashlandva.gov",
+          "url": "https://www.ashlandva.gov/193/Planning-Community-Development"
+        },
+        {
+          "name": "Doug Goodman",
+          "title": "Town Clerk",
+          "email": "dougg@ashlandva.gov",
+          "url": "https://www.ashlandva.gov/526/Town-Elections"
+        }
+      ],
+      "contact": {
+        "email": "dougg@ashlandva.gov",
+        "phone": "(804) 798-9219",
+        "address": "121 Thompson Street / P.O. Box 1600, Ashland, VA 23005",
+        "label": "Ashland Town Hall (Town Clerk)"
+      },
+      "confidence": "high",
+      "note": "Incorporated town with its own zoning; the U.S. Census geocoder places the example site (13058 Mount Hermon Road) inside the Ashland town limits, so the Town Council decides there. Tracker records with an Ashland postal address outside the town limits are decided by the Hanover County Board of Supervisors. The town's own pages give the next council elections as November 2027 and 2029, so no council seat was on the 3 November 2026 ballot. BZA member Bruce Delphia's term is listed as expiring December 2026; no successor is published.",
+      "sources": [
+        "https://www.ashlandva.gov/91/Ashland-Town-Council",
+        "https://www.ashlandva.gov/95/Planning-Commission",
+        "https://www.ashlandva.gov/92/Board-of-Zoning-Appeals",
+        "https://www.ashlandva.gov/526/Town-Elections",
+        "https://www.ashlandva.gov/98/Town-Manager",
+        "https://www.ashlandva.gov/193/Planning-Community-Development",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.449936&y=37.75563&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "Louisa County|Louisa": {
+      "municipality": "Town of Louisa",
+      "type": "town",
+      "website": "https://louisava.gov/",
+      "bodies": [
+        {
+          "name": "Louisa Town Council",
+          "role": "governing",
+          "url": "https://louisava.gov/government/",
+          "email": "info@louisatown.org",
+          "form": "https://louisava.gov/contact/",
+          "phone": "(540) 967-1400",
+          "address": "P.O. Box 531, Louisa, VA 23093",
+          "members": [
+            {
+              "name": "Ashley Michael",
+              "title": "Mayor",
+              "email": "AMichael@louisatown.org",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Roger W. Henry",
+              "title": "Vice Mayor",
+              "email": "rhenry@louisatown.org"
+            },
+            {
+              "name": "Graven Craig",
+              "title": "Council Member",
+              "email": "GCraig@louisatown.org"
+            },
+            {
+              "name": "Vicky A. Harte",
+              "title": "Council Member",
+              "email": "VHarte@louisatown.org",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "David Purcell",
+              "title": "Council Member",
+              "email": "DPurcell@louisatown.org",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Sylvia Rigsby",
+              "title": "Council Member",
+              "email": "srigsby@louisatown.org"
+            }
+          ]
+        },
+        {
+          "name": "Town of Louisa Planning Commission",
+          "role": "planning",
+          "url": "https://louisava.gov/government/town-board/",
+          "email": "info@louisatown.org",
+          "phone": "(540) 967-1400",
+          "address": "P.O. Box 531, Louisa, VA 23093",
+          "members": [
+            {
+              "name": "Maxine Butcher",
+              "title": "Chair"
+            },
+            {
+              "name": "Cochran Garnett",
+              "title": "Member",
+              "email": "CGarnette@louisatown.org"
+            },
+            {
+              "name": "Roger Henry",
+              "title": "Member (Town Council liaison)",
+              "email": "rhenry@louisatown.org"
+            },
+            {
+              "name": "Veronica Saxton",
+              "title": "Member",
+              "email": "VSaxton@louisatown.org"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Stuart Turille",
+          "title": "Town Manager",
+          "url": "https://louisava.gov/government/"
+        }
+      ],
+      "contact": {
+        "email": "info@louisatown.org",
+        "form": "https://louisava.gov/contact/",
+        "phone": "(540) 967-1400",
+        "address": "P.O. Box 531, Louisa, VA 23093",
+        "label": "Louisa Town Hall"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town (county seat) with its own planning commission. The U.S. Census geocoder places the example site (Amazon, Hwy 33) in Louisa County outside the town limits, so the Louisa County Board of Supervisors decides for that site; the Town Council decides only inside the town. The town's page gives the terms of Mayor Michael and Council Members Harte and Purcell as expiring 31 December 2026; they carry until 2027-01-01 because the result could not be read - re-add any who were re-elected. No term is printed for Graven Craig. Council seats were on the 3 November 2026 ballot (terms begin 1 January, Va. Code § 24.2-222.1). The Virginia Department of Elections results site refused every request (HTTP 403) on 18 and 19 November 2026 and the Louisa County registrar's pages carry no results, so no winner is recorded. The town lists its Board of Zoning Appeals as four vacant seats, so no BZA is recorded. The planning commission chair's printed address is malformed on the town's page and is left out.",
+      "sources": [
+        "https://louisava.gov/government/",
+        "https://louisava.gov/government/town-board/",
+        "https://louisava.gov/contact/",
+        "https://www.louisatown.org/",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.9511&y=37.98242&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+      ]
+    },
+    "Louisa County|Louisa County": {
+      "municipality": "Louisa County (unincorporated area)",
+      "type": "unincorporated community",
+      "website": "https://www.louisacounty.gov/",
+      "confidence": "high",
+      "note": "The tracker's place is the county itself. The U.S. Census geocoder places the example site (between Kennon and School Bus Roads) in Louisa County outside any incorporated town, so the Louisa County Board of Supervisors decides, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.louisacounty.gov/462/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.94&y=38.00263&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "Louisa County|Mineral": {
+      "municipality": "Town of Mineral",
+      "type": "town",
+      "website": "https://www.townofmineral.com/",
+      "bodies": [
+        {
+          "name": "Mineral Town Council",
+          "role": "governing",
+          "url": "https://www.townofmineral.com/Directory.aspx?DID=10",
+          "email": "townclerk@townofmineral.net",
+          "form": "https://www.townofmineral.com/233/Contact-Us",
+          "phone": "540-894-5100",
+          "address": "312 Mineral Ave, Mineral, VA 23117",
+          "members": [
+            {
+              "name": "Pamela Harlowe",
+              "title": "Mayor",
+              "email": "pharlowe@townofmineral.net"
+            },
+            {
+              "name": "Michelle Covert",
+              "title": "Council Member",
+              "email": "mcovert@townofmineral.net"
+            },
+            {
+              "name": "Rebecca McGehee",
+              "title": "Council Member",
+              "email": "bmcgehee@townofmineral.net"
+            },
+            {
+              "name": "Bob Spedden",
+              "title": "Council Member"
+            },
+            {
+              "name": "Afton Von Tye",
+              "title": "Council Member",
+              "email": "avontye@townofmineral.net"
+            },
+            {
+              "name": "Cara Lundgren-Stowe",
+              "title": "Council Member",
+              "email": "clundgren-stowe@townofmineral.net"
+            }
+          ]
+        },
+        {
+          "name": "Mineral Planning Commission",
+          "role": "planning",
+          "url": "https://www.townofmineral.com/201/Planning-Commission",
+          "email": "townclerk@townofmineral.net",
+          "phone": "540-894-5100",
+          "address": "312 Mineral Ave, Mineral, VA 23117",
+          "members": [
+            {
+              "name": "Maggie Larson",
+              "title": "Member",
+              "email": "mlarson@townofmineral.net"
+            },
+            {
+              "name": "James Snider",
+              "title": "Member",
+              "email": "jamessnider@townofmineral.net"
+            },
+            {
+              "name": "Ryan Stowe",
+              "title": "Member",
+              "email": "rstowe@townofmineral.net"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Teri Burns",
+          "title": "Town Clerk / Special Projects Coordinator",
+          "email": "townclerk@townofmineral.net",
+          "url": "https://www.townofmineral.com/195/Town-Council"
+        }
+      ],
+      "contact": {
+        "email": "townclerk@townofmineral.net",
+        "form": "https://www.townofmineral.com/233/Contact-Us",
+        "phone": "540-894-5100",
+        "address": "312 Mineral Ave, Mineral, VA 23117",
+        "label": "Mineral Town Hall (Town Clerk)"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town. The U.S. Census geocoder places the example site (Lake Anna Tech Campus, Haley Dr and Kentucky Springs Rd) in Louisa County outside the Mineral town limits, so the Louisa County Board of Supervisors decides for that site; the Town Council decides only inside the town. The town's pages give no terms, so it could not be confirmed whether any council seat was on the 3 November 2026 ballot: the Virginia Department of Elections results site refused every request (HTTP 403), and the roster may change on 1 January 2027. The planning commission page shows the chairman and vice chairman seats as vacant. No board of zoning appeals roster is published. Emails are served through Cloudflare's address obfuscation and were decoded from the page itself; they are at townofmineral.net as published.",
+      "sources": [
+        "https://www.townofmineral.com/Directory.aspx?DID=10",
+        "https://www.townofmineral.com/195/Town-Council",
+        "https://www.townofmineral.com/201/Planning-Commission",
+        "https://www.townofmineral.com/233/Contact-Us",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.80991&y=38.04825&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "City of Petersburg|Petersburg": {
+      "municipality": "City of Petersburg",
+      "type": "independent city",
+      "website": "https://www.petersburgva.gov/",
+      "confidence": "high",
+      "note": "Petersburg is an independent city (the U.S. Census geocoder places the example site, 2255 Jamestown Dr, inside the city). The Petersburg City Council listed in the city record decides, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.petersburgva.gov/123/City-Council",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.36116&y=37.21294&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "King George County|(none)": {
+      "municipality": "King George County (unincorporated area)",
+      "type": "unincorporated community",
+      "website": "https://www.kinggeorgecountyva.gov/",
+      "confidence": "high",
+      "note": "The tracker gives no place name. The U.S. Census geocoder places the example site (near Bloomsbury Road and Kings Highway) in King George County outside any incorporated place; the county has no incorporated towns. The King George County Board of Supervisors decides rezonings and special exception permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.29122&y=38.256557&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "King George County|Fredericksburg": {
+      "municipality": "Unincorporated King George County (Dahlgren area)",
+      "type": "unincorporated community",
+      "website": "https://www.kinggeorgecountyva.gov/",
+      "confidence": "high",
+      "note": "The tracker's place name \"Fredericksburg\" is a postal or regional label, not the City of Fredericksburg: the U.S. Census geocoder places the example site (Dahlgren West, James Madison Parkway) in King George County outside any incorporated place. The King George County Board of Supervisors decides rezonings and special exception permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.1084&y=38.30967&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    },
+    "King George County|King George": {
+      "municipality": "King George (unincorporated, King George County)",
+      "type": "unincorporated community",
+      "website": "https://www.kinggeorgecountyva.gov/",
+      "confidence": "high",
+      "note": "King George is the unincorporated county seat. The U.S. Census geocoder places the example site (10900 Birchwood Dr) in King George County outside any incorporated place. The King George County Board of Supervisors decides rezonings and special exception permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.317726&y=38.266403&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ]
+    }
+  }
+}

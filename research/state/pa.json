@@ -1,0 +1,86 @@
+{
+  "state": "PA",
+  "checked": "2026-11-19",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Josh Shapiro",
+        "title": "Governor",
+        "party": "D",
+        "photo": "pa-state-josh-shapiro",
+        "url": "https://www.pa.gov/governor/about/governor-josh-shapiro",
+        "role": "Signs state laws and budgets; appoints PUC, DEP and DCED leaders"
+      },
+      {
+        "name": "Austin Davis",
+        "title": "Lieutenant Governor",
+        "party": "D",
+        "photo": "pa-state-austin-davis",
+        "url": "https://www.pa.gov/ltgovernor/lt-governor-austin-davis",
+        "role": "Presides over state Senate; chairs Board of Pardons and crime commission"
+      },
+      {
+        "name": "Stephen M. DeFrank",
+        "title": "Chairman",
+        "photo": "pa-state-stephen-m-defrank",
+        "url": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+        "role": "Leads regulator of utility rates and power-line and large-load policy"
+      },
+      {
+        "name": "Kimberly M. Barrow",
+        "title": "Vice Chair, Pennsylvania Public Utility Commission",
+        "url": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+        "role": "Votes on utility rates, power-line approvals and large-load (data center) policy"
+      },
+      {
+        "name": "Kathryn L. Zerfuss",
+        "title": "Commissioner, Pennsylvania Public Utility Commission",
+        "url": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+        "role": "Votes on utility rates, power-line approvals and large-load (data center) policy"
+      },
+      {
+        "name": "John F. Coleman, Jr.",
+        "title": "Commissioner, Pennsylvania Public Utility Commission",
+        "url": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+        "role": "Votes on utility rates, power-line approvals and large-load (data center) policy"
+      },
+      {
+        "name": "Ralph V. Yanora",
+        "title": "Commissioner, Pennsylvania Public Utility Commission",
+        "url": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+        "role": "Votes on utility rates, power-line approvals and large-load (data center) policy"
+      },
+      {
+        "name": "Jessica Shirley",
+        "title": "Secretary of Environmental Protection",
+        "photo": "pa-state-jessica-shirley",
+        "url": "https://www.pa.gov/governor/meet-governor-shapiro-s-cabinet/jessica-shirley.html",
+        "role": "Oversees air, water and permits for data centers and power plants"
+      },
+      {
+        "name": "Rick Siger",
+        "title": "Secretary of Community and Economic Development",
+        "photo": "pa-state-rick-siger",
+        "url": "https://pa.gov/en/governor/meet-governor-shapiro-s-cabinet/rick-siger.html",
+        "role": "Leads state incentives and site programs that attract data center projects"
+      }
+    ],
+    "note": "Checked 19 Nov 2026. 3 November 2026 election: governor and lieutenant governor were on the ballot. Results are not yet certified: the Department of State's 13 Nov 2026 release says the race for governor is under a risk-limiting audit and that counties must certify their results to the Department by 23 Nov 2026. The state results site (electionreturns.pa.gov) refused automated access, so the unofficial totals were not read and no winner is recorded; Josh Shapiro and Austin Davis are shown as the sitting Governor and Lieutenant Governor on pa.gov and carry no dates. Re-check after certification. All five Public Utility Commission members are listed as shown on the PUC's commissioners page; the PUC, DEP and DCED heads are appointed, not elected.",
+    "contact": {
+      "form": "https://www.pa.gov/form/governor/contact.html",
+      "phone": "717-787-2500",
+      "label": "the office"
+    },
+    "contactNote": "No individual emails published. Governor: online form is the official way to write (fastest per site); phone 717-787-2500. PUC: no general email found; phone 1-800-692-7380 and online complaint/contact page. DCED main 1-866-466-3972; ra-dc…"
+  },
+  "sources": [
+    "https://www.pa.gov/governor/about/governor-josh-shapiro",
+    "https://www.pa.gov/ltgovernor/about/lt-governor-austin-davis",
+    "https://www.puc.pa.gov/about-the-puc/commissioners/",
+    "https://www.pa.gov/governor/administration/cabinet/dep",
+    "https://www.pa.gov/governor/administration/cabinet/dced",
+    "https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election",
+    "https://www.pa.gov/agencies/vote/elections/election-results",
+    "https://www.electionreturns.pa.gov/"
+  ]
+}
