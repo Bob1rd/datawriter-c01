@@ -1,6 +1,6 @@
 {
  "state": "VA",
- "checked": "2026-11-19",
+ "checked": "2026-11-22",
  "counties": {
   "Appomattox County": {
    "seat": "Appomattox",
@@ -142,7 +142,8 @@
     "https://www.appomattoxcountyva.gov/243/Board-of-Zoning-Appeals",
     "https://www.appomattoxcountyva.gov/158/Administration",
     "https://www.appomattoxcountyva.gov/168/Community-Development"
-   ]
+   ],
+   "checked": "2026-11-18"
   },
   "City of Virginia Beach": {
    "seat": "Virginia Beach",
@@ -358,7 +359,8 @@
     "https://voter.virginiabeach.gov/elections/elections-results",
     "https://voter.virginiabeach.gov/elections/elections-results/elected-offices-terms",
     "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
-   ]
+   ],
+   "checked": "2026-11-18"
   },
   "City of Harrisonburg": {
    "seat": "Harrisonburg",
@@ -504,7 +506,8 @@
     "https://www.harrisonburgva.gov/election-day",
     "https://www.harrisonburgva.gov/electoral-board",
     "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
-   ]
+   ],
+   "checked": "2026-11-18"
   },
   "City of Hopewell": {
    "seat": "Hopewell",
@@ -658,6 +661,135 @@
     "https://hopewellva.gov/318/Day-of-Election",
     "https://hopewellva.gov/539/After-the-Election",
     "https://hopewellva.gov/1025/Canvas-Meeting"
+   ],
+   "checked": "2026-11-18"
+  },
+  "Scott County": {
+   "seat": "Gate City",
+   "website": "https://www.scottcountyva.gov/",
+   "leadershipPage": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (7: six districts and one at-large)",
+   "leaders": [
+    {
+     "name": "Stefanie Addington",
+     "title": "Supervisor, At-Large",
+     "email": "saddington@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    },
+    {
+     "name": "Darrel Jeter",
+     "title": "Supervisor, District 1",
+     "email": "djeter@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    },
+    {
+     "name": "Michele Glover",
+     "title": "Supervisor, District 2",
+     "email": "mglover@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    },
+    {
+     "name": "Eddie Skeen",
+     "title": "Supervisor, District 3",
+     "email": "eskeen@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    },
+    {
+     "name": "Michael Brickey",
+     "title": "Supervisor, District 4",
+     "email": "mbrickey@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    },
+    {
+     "name": "Danny Casteel",
+     "title": "Supervisor, District 5",
+     "email": "dcasteel@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    },
+    {
+     "name": "Chris Maness",
+     "title": "Supervisor, District 6",
+     "email": "cmaness@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Scott County Planning Commission",
+     "role": "planning",
+     "url": "https://www.scottcountyva.gov/210/Planning-Commission",
+     "phone": "276-386-6521",
+     "address": "Scott County, 190 Beech Street, Suite 201, Gate City, VA 24251",
+     "members": [
+      {
+       "name": "Glen Broadwater",
+       "title": "Member"
+      },
+      {
+       "name": "Jace Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Ashley Morgan Jennings Snodgrass",
+       "title": "Member"
+      },
+      {
+       "name": "Rodney Baker",
+       "title": "Member"
+      },
+      {
+       "name": "Steven Pike",
+       "title": "Member"
+      },
+      {
+       "name": "Jeff Seay",
+       "title": "Member"
+      },
+      {
+       "name": "Scott Tipton",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Egan",
+       "title": "Member"
+      },
+      {
+       "name": "Shannon Stewart",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Joshua Wilson",
+     "title": "County Administrator",
+     "email": "jwilson@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/284/County-Administration"
+    },
+    {
+     "name": "Tim Williams",
+     "title": "Building & Zoning Official",
+     "email": "twilliams@scottcountyva.gov",
+     "url": "https://www.scottcountyva.gov/165/Building-Permits"
+    }
+   ],
+   "contact": {
+    "email": "jwilson@scottcountyva.gov",
+    "phone": "276-386-6521",
+    "address": "Scott County, 190 Beech Street, Suite 201, Gate City, VA 24251",
+    "label": "the County Administrator's office (clerk of the Board of Supervisors)"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. The county pages do not say which supervisor is chairman or vice chairman, so each is listed by district only. Supervisors are elected in odd-numbered years; no supervisor seat was found on the 3 November 2026 ballot. The planning commission page lists nine names with no officer titles; the county's general office phone and address are given for it because no separate contact is published. The county also publishes an 'Appeals Board' roster (Jeff Kegley, Michael Kinkead, Michael Rutowski, Tim Edwards, Robert Sallee) at https://www.scottcountyva.gov/192/Appeals-Board, but the page does not say whether it is the Board of Zoning Appeals, so it is not recorded as a zoning board.",
+   "sources": [
+    "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors",
+    "https://www.scottcountyva.gov/210/Planning-Commission",
+    "https://www.scottcountyva.gov/192/Appeals-Board",
+    "https://www.scottcountyva.gov/284/County-Administration",
+    "https://www.scottcountyva.gov/165/Building-Permits",
+    "https://www.scottcountyva.gov/directory.aspx"
    ]
   }
  },
@@ -799,7 +931,8 @@
     "https://www.appomattoxcountyva.gov/243/Board-of-Zoning-Appeals",
     "https://www.appomattoxcountyva.gov/225/Next-Election",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.82243&y=37.355537&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-   ]
+   ],
+   "checked": "2026-11-18"
   },
   "City of Virginia Beach|Virginia Beach": {
    "municipality": "City of Virginia Beach",
@@ -816,7 +949,8 @@
    "sources": [
     "https://clerk.virginiabeach.gov/city-council/city-council-members",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-76.00894&y=36.783707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-   ]
+   ],
+   "checked": "2026-11-18"
   },
   "City of Harrisonburg|Harrisonburg": {
    "municipality": "City of Harrisonburg",
@@ -834,7 +968,8 @@
     "https://www.harrisonburgva.gov/city-council",
     "https://www.harrisonburgva.gov/planning-commission",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.8568&y=38.462486&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-   ]
+   ],
+   "checked": "2026-11-18"
   },
   "City of Hopewell|Hopewell": {
    "municipality": "City of Hopewell",
@@ -851,6 +986,26 @@
    "sources": [
     "https://hopewellva.gov/330/City-Council",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.28919&y=37.2963&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-18"
+  },
+  "Scott County|Duffield": {
+   "municipality": "Town of Duffield",
+   "type": "town",
+   "website": "https://law.lis.virginia.gov/charters/duffield/",
+   "contact": {
+    "email": "jwilson@scottcountyva.gov",
+    "phone": "276-386-6521",
+    "address": "Scott County, 190 Beech Street, Suite 201, Gate City, VA 24251",
+    "label": "the County Administrator's office (clerk of the Board of Supervisors)"
+   },
+   "confidence": "low",
+   "checked": "2026-11-22",
+   "note": "Duffield is a small incorporated town; its charter (Code of Virginia, Charters) provides a five-member council elected at large, which chooses the mayor from its members. No official Town of Duffield website with a council roster could be found, so no town officials are named. The example site (158 Advanced Technology Dr, Duffield Regional Industrial Park) is outside the town limits per the U.S. Census geocoder (unincorporated Scott County, District 6), so the Scott County Board of Supervisors decides there; the contact given is the county's. A project inside the town limits would go to the Duffield Town Council.",
+   "sources": [
+    "https://law.lis.virginia.gov/charters/duffield/",
+    "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.802505&y=36.712566&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }

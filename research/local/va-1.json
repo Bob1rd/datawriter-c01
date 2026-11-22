@@ -1,6 +1,6 @@
 {
  "state": "VA",
- "checked": "2026-11-19",
+ "checked": "2026-11-22",
  "counties": {
   "Loudoun County": {
    "seat": "Leesburg",
@@ -383,7 +383,7 @@
     "label": "the Board of County Supervisors (Chair's office)"
    },
    "confidence": "high",
-   "note": "Prince William has a County Executive form of government; the eight-member Board of County Supervisors decides rezonings and special use permits. The county site publishes no board-wide mailbox, so the Chair's office address, phone and email are given as the board contact. Planning Commission names and district mailboxes come from the 'PC Roster 2026' PDF linked from the commission page. Board of Zoning Appeals names come from the roster PDF linked from the BZA page (file dated April 2025); it shows the terms of Davon A. Gray, Robert Perry Jr, Jonathan N. Francis and Rex Luzader expiring 12-31-2026, so recheck that roster in January 2027. Staff emails are the office mailboxes shown beside each name. No supervisor seat was found on the 3 November 2026 ballot; the state results site could not be opened from this session to confirm.",
+   "note": "Prince William has a County Executive form of government; the eight-member Board of County Supervisors decides rezonings and special use permits. The county site publishes no board-wide mailbox, so the Chair's office address, phone and email are given as the board contact. Planning Commission names and district mailboxes come from the 'PC Roster 2026' PDF linked from the commission page. Board of Zoning Appeals names come from the roster PDF linked from the BZA page (file dated April 2025); it shows the terms of Davon A. Gray, Robert Perry Jr, Jonathan N. Francis and Rex Luzader expiring 12-31-2026, so recheck that roster in January 2027. Staff emails are the office mailboxes shown beside each name. Addresses at pwcgov.org are the county's own mail domain, as published on pwcva.gov. No supervisor seat was found on the 3 November 2026 ballot; the state results site could not be opened from this session to confirm.",
    "sources": [
     "https://www.pwcva.gov/department/board-county-supervisors",
     "https://www.pwcva.gov/department/board-county-supervisors/contact-us",
@@ -1133,17 +1133,15 @@
    "seat": "Warrenton",
    "website": "https://www.fauquiercounty.gov/",
    "governmentType": "Board of Supervisors",
-   "bodies": [],
    "confidence": "low",
-   "note": "No names or contact details are recorded. The county's website (www.fauquiercounty.gov) refused every request from this session on 18 and 19 November 2026 (HTTP 403 'Access Denied' on the home page, the Board of Supervisors page, the agendas page and the registrar page), so the Board of Supervisors, Planning Commission and Board of Zoning Appeals rosters, the county administrator, the community development director and the board's address and phone could not be read on an official page. The Virginia Department of Elections results sites were also refused. Nothing was taken from memory, news or search snippets. All 12 tracker records in Fauquier County geocode to unincorporated county land, so the Board of Supervisors is the deciding body for every one of them: this record needs a second pass from a network that can open the county site."
+   "note": "No names or contact details are recorded. The county's website (www.fauquiercounty.gov) refused every request from this session on 18, 19 and 22 November 2026 (HTTP 403 'Access Denied' on the home page, the Board of Supervisors page, the agendas page and the registrar page), so the Board of Supervisors, Planning Commission and Board of Zoning Appeals rosters, the county administrator, the community development director and the board's address and phone could not be read on an official page. The Virginia Department of Elections results sites were also refused. Nothing was taken from memory, news or search snippets. All 12 tracker records in Fauquier County geocode to unincorporated county land, so the Board of Supervisors is the deciding body for every one of them: this record needs a second pass from a network that can open the county site."
   },
   "Culpeper County": {
    "seat": "Culpeper",
    "website": "https://web.culpepercounty.gov/",
    "governmentType": "Board of Supervisors",
-   "bodies": [],
    "confidence": "low",
-   "note": "No names or contact details are recorded. www.culpepercounty.gov redirects to web.culpepercounty.gov, which answered every request from this session on 19 November 2026 with a browser challenge page (HTTP 403, 'Just a moment... Enable JavaScript and cookies to continue'), and the county's BoardDocs meeting portal also returned 403. The Board of Supervisors, Planning Commission and Board of Zoning Appeals rosters, the county administrator, the planning director and the board's address and phone therefore could not be read on an official page. Nothing was taken from memory, news or search snippets. Seven of the tracker's 10 'Culpeper' records and the Stevensburg record are in unincorporated county land where the Board of Supervisors decides: this record needs a second pass from a network that can open the county site."
+   "note": "No names or contact details are recorded. www.culpepercounty.gov redirects to web.culpepercounty.gov, which answered every request from this session on 19 and 22 November 2026 with a browser challenge page (HTTP 403, 'Just a moment... Enable JavaScript and cookies to continue'), and the county's BoardDocs meeting portal also returned 403. The Board of Supervisors, Planning Commission and Board of Zoning Appeals rosters, the county administrator, the planning director and the board's address and phone therefore could not be read on an official page. Nothing was taken from memory, news or search snippets. Seven of the tracker's 10 'Culpeper' records and the Stevensburg record are in unincorporated county land where the Board of Supervisors decides: this record needs a second pass from a network that can open the county site."
   }
  },
  "munis": {
@@ -1236,18 +1234,15 @@
      "name": "Leesburg Town Council",
      "role": "governing",
      "phone": "703-777-2420",
-     "address": "25 W Market Street, Leesburg, VA 20176",
-     "members": []
+     "address": "25 W Market Street, Leesburg, VA 20176"
     },
     {
      "name": "Leesburg Planning Commission",
-     "role": "planning",
-     "members": []
+     "role": "planning"
     },
     {
      "name": "Leesburg Board of Zoning Appeals",
-     "role": "zoning",
-     "members": []
+     "role": "zoning"
     }
    ],
    "contact": {
@@ -1256,7 +1251,7 @@
     "label": "Leesburg Town Hall"
    },
    "confidence": "low",
-   "note": "Leesburg is an incorporated town with its own zoning, but 'Leesburg' is also the postal name for a large unincorporated area. Each of the tracker's 20 Leesburg records was checked with the U.S. Census Bureau geocoder: 7 are inside the town limits (Compass Creek Parkway, Leesburg Gateway / Potomac Station Drive, Oaklawn Drive, Golf Club Road), where the Leesburg Town Council decides; 13, including the example address (Cochran Mill Road: 42277 COCHRAN MILL RD; 39.074635, -77.51654), are in unincorporated Loudoun County, where the Loudoun County Board of Supervisors decides (see the county record). No names are given: the town's website (www.leesburgva.gov) refused every request from this session (HTTP 403), so the council, planning commission and board of zoning appeals rosters could not be read. The town hall address and phone come from Loudoun County's Incorporated Towns page. Town seats may have been on the 3 November 2026 ballot; Loudoun County's election page showed only unofficial results on 18 November 2026 and the state results site could not be opened, so no winners are recorded.",
+   "note": "Leesburg is an incorporated town with its own zoning, but 'Leesburg' is also the postal name for a large unincorporated area. Each of the tracker's 20 Leesburg records was checked with the U.S. Census Bureau geocoder: 7 are inside the town limits (Compass Creek Parkway, Leesburg Gateway / Potomac Station Drive, Oaklawn Drive, Golf Club Road), where the Leesburg Town Council decides; 13, including the example address (Cochran Mill Road: 42277 COCHRAN MILL RD; 39.074635, -77.51654), are in unincorporated Loudoun County, where the Loudoun County Board of Supervisors decides (see the county record). No names are given: the town's website (www.leesburgva.gov) refused every request from this session (HTTP 403, last tried 22 November 2026), so the council, planning commission and board of zoning appeals rosters could not be read. The town hall address and phone come from Loudoun County's Incorporated Towns page. Town seats may have been on the 3 November 2026 ballot; Loudoun County's election page still showed only unofficial results on 22 November 2026 and the state results site could not be opened, so no winners are recorded.",
    "sources": [
     "https://www.loudoun.gov/193/Incorporated-Towns",
     "https://www.loudoun.gov/181/Election-Results",
@@ -1460,22 +1455,19 @@
    "bodies": [
     {
      "name": "Herndon Town Council",
-     "role": "governing",
-     "members": []
+     "role": "governing"
     },
     {
      "name": "Herndon Planning Commission",
-     "role": "planning",
-     "members": []
+     "role": "planning"
     },
     {
      "name": "Herndon Board of Zoning Appeals",
-     "role": "zoning",
-     "members": []
+     "role": "zoning"
     }
    ],
    "confidence": "low",
-   "note": "Herndon is an incorporated town in Fairfax County with its own zoning. The tracker's example address (Equinix Washinton (DC97): 460 SPRINGPARK PL; 38.96167, -77.37743) is inside the town limits per the U.S. Census Bureau geocoder, so the Herndon Town Council decides there. The tracker's other Herndon record, the proposed Renaissance Technology Park at 13850 Park Center Rd, geocodes outside the town in unincorporated Fairfax County, where the Fairfax County Board of Supervisors decides (see the county record). No names or contact details are given: the town's website (www.herndon-va.gov) refused every request from this session (HTTP 403), so the council, planning commission and board of zoning appeals rosters and the town hall address and phone could not be read. The Mayor and all six Town Council seats were on the 3 November 2026 ballot; the Fairfax County Office of Elections still labelled those results UNOFFICIAL on 19 November 2026, so no winners are recorded. Recheck the town site and the certified results before 1 January 2027.",
+   "note": "Herndon is an incorporated town in Fairfax County with its own zoning. The tracker's example address (Equinix Washinton (DC97): 460 SPRINGPARK PL; 38.96167, -77.37743) is inside the town limits per the U.S. Census Bureau geocoder, so the Herndon Town Council decides there. The tracker's other Herndon record, the proposed Renaissance Technology Park at 13850 Park Center Rd, geocodes outside the town in unincorporated Fairfax County, where the Fairfax County Board of Supervisors decides (see the county record). No names or contact details are given: the town's website (www.herndon-va.gov) refused every request from this session (HTTP 403, last tried 22 November 2026), so the council, planning commission and board of zoning appeals rosters and the town hall address and phone could not be read. The Mayor and all six Town Council seats were on the 3 November 2026 ballot; the Fairfax County Office of Elections still labelled those results UNOFFICIAL on 22 November 2026, so no winners are recorded. Recheck the town site and the certified results before 1 January 2027.",
    "sources": [
     "https://www.fairfaxcounty.gov/elections/results",
     "https://www.fairfaxcounty.gov/elections/sites/elections/files/Assets/Documents/PDF/Nov2026_results_unofficial.pdf",
@@ -1871,15 +1863,13 @@
      "name": "Culpeper Planning Commission",
      "role": "planning",
      "phone": "(540) 829-8260",
-     "address": "Planning and Community Development, 400 South Main Street, Suite 301, Culpeper, VA 22701",
-     "members": []
+     "address": "Planning and Community Development, 400 South Main Street, Suite 301, Culpeper, VA 22701"
     },
     {
      "name": "Culpeper Board of Zoning Appeals",
      "role": "zoning",
      "phone": "(540) 829-8260",
-     "address": "Planning and Community Development, 400 South Main Street, Suite 301, Culpeper, VA 22701",
-     "members": []
+     "address": "Planning and Community Development, 400 South Main Street, Suite 301, Culpeper, VA 22701"
     }
    ],
    "staff": [

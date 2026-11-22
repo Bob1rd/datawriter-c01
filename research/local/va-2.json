@@ -1,6 +1,6 @@
 {
   "state": "VA",
-  "checked": "2026-11-19",
+  "checked": "2026-11-22",
   "counties": {
     "Chesterfield County": {
       "seat": "Chesterfield",
@@ -143,7 +143,8 @@
         "https://www.chesterfield.gov/1317/Planning-Commission",
         "https://www.chesterfield.gov/1196/Board-of-Zoning-Appeals",
         "https://www.chesterfield.gov/858/Planning"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Mecklenburg County": {
       "seat": "Boydton",
@@ -342,7 +343,8 @@
         "https://www.mecklenburgva.com/348/Planning-Commission",
         "https://www.mecklenburgva.com/350/Board-of-Zoning-Appeals",
         "https://www.mecklenburgelections.com/local.html"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Hanover County": {
       "seat": "Hanover",
@@ -469,7 +471,8 @@
         "https://www.hanovercounty.gov/355/County-Administration",
         "https://www.hanovercounty.gov/194/Planning",
         "https://www.hanovercounty.gov/723/Planning-Related-Boards-Commissions"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Louisa County": {
       "seat": "Louisa",
@@ -648,7 +651,8 @@
         "https://www.louisacounty.gov/631/Board-of-Zoning-Appeals",
         "https://www.louisacounty.gov/151/Administration",
         "https://www.louisacounty.gov/Directory.aspx?DID=31"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "City of Petersburg": {
       "seat": "Petersburg",
@@ -791,7 +795,8 @@
         "https://www.petersburgva.gov/291/Voter-Registration",
         "https://www.petersburgva.gov/DocumentCenter/View/9891",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "King George County": {
       "seat": "King George",
@@ -938,7 +943,8 @@
         "https://www.kinggeorgecountyva.gov/180/County-Administrator",
         "https://www.kinggeorgecountyva.gov/Directory.aspx?DID=38",
         "https://www.kinggeorgecountyva.gov/Directory.aspx?DID=12"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Botetourt County": {
       "seat": "Fincastle",
@@ -1075,7 +1081,8 @@
         "https://www.botetourtva.gov/Directory.aspx?DID=25",
         "https://www.botetourtva.gov/253/Planning-Zoning",
         "https://www.botetourtva.gov/405/Election-Information"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Henrico County": {
       "seat": "Henrico",
@@ -1216,7 +1223,8 @@
         "https://henrico.gov/supervisors/boards-commissions/planning-commission/",
         "https://henrico.gov/supervisors/boards-commissions/board-of-zoning-appeals/",
         "https://henrico.gov/manager/"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Roanoke County": {
       "seat": "Salem",
@@ -1354,7 +1362,165 @@
         "https://www.roanokecountyva.gov/2877/Richard-L-Caywood-County-Administrator",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.00394&y=37.33541&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.1678&y=37.2685&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
+    },
+    "Pittsylvania County": {
+      "seat": "Chatham",
+      "website": "https://www.pittsylvaniacountyva.gov/",
+      "leadershipPage": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (7)",
+      "leaders": [
+        {
+          "name": "Robert M. Tucker, Jr.",
+          "title": "Chairman, Banister District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        },
+        {
+          "name": "William \"Vic\" Ingram",
+          "title": "Vice-Chairman, Tunstall District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        },
+        {
+          "name": "Kenneth Bowman",
+          "title": "Supervisor, Chatham-Blairs District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        },
+        {
+          "name": "Justin Brown",
+          "title": "Supervisor, Dan River District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        },
+        {
+          "name": "Darrell Dalton",
+          "title": "Supervisor, Callands-Gretna District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        },
+        {
+          "name": "Tim Dudley",
+          "title": "Supervisor, Staunton River District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        },
+        {
+          "name": "Murray Whittle",
+          "title": "Supervisor, Westover District",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Pittsylvania County Planning Commission",
+          "role": "planning",
+          "url": "https://www.pittsylvaniacountyva.gov/178/Planning-Commission",
+          "phone": "434-432-7750",
+          "address": "53 Main Street, Chatham, VA 24531",
+          "members": [
+            {
+              "name": "Fred Webb",
+              "title": "Chair, Westover District"
+            },
+            {
+              "name": "Colette Henderson",
+              "title": "Vice-Chair, Banister District"
+            },
+            {
+              "name": "Brandon Barts",
+              "title": "Member, Dan River District"
+            },
+            {
+              "name": "Darrell Dalton",
+              "title": "Member, Board of Supervisors Representative"
+            },
+            {
+              "name": "Janet Mease",
+              "title": "Member, Callands-Gretna District"
+            },
+            {
+              "name": "Gary Oakes",
+              "title": "Member, Tunstall District"
+            },
+            {
+              "name": "Brent Shelton",
+              "title": "Member, Chatham-Blairs District"
+            },
+            {
+              "name": "Chris Farris",
+              "title": "Member, Staunton River District"
+            }
+          ]
+        },
+        {
+          "name": "Pittsylvania County Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.pittsylvaniacountyva.gov/186/Board-of-Zoning-Appeals",
+          "phone": "434-432-7750",
+          "address": "53 Main Street, Chatham, VA 24531",
+          "members": [
+            {
+              "name": "Ryland Brumfield",
+              "title": "Member"
+            },
+            {
+              "name": "Joseph A. Craddock",
+              "title": "Member"
+            },
+            {
+              "name": "Frank Fox",
+              "title": "Member"
+            },
+            {
+              "name": "Odie Shelton",
+              "title": "Member"
+            },
+            {
+              "name": "Hershel Stone",
+              "title": "Member"
+            },
+            {
+              "name": "Anna Warren",
+              "title": "Member"
+            },
+            {
+              "name": "Carroll Yeaman",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Vincent Shorter",
+          "title": "County Administrator",
+          "url": "https://www.pittsylvaniacountyva.gov/229/County-Administration"
+        },
+        {
+          "name": "Kelly Smith",
+          "title": "Director of Community Development",
+          "url": "https://www.pittsylvaniacountyva.gov/231/Community-Development"
+        },
+        {
+          "name": "Kaylyn McCluster",
+          "title": "Clerk to the Board of Supervisors",
+          "url": "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors"
+        }
+      ],
+      "contact": {
+        "form": "https://www.pittsylvaniacountyva.gov/formcenter/County-Administration-7/Kaylyn-McCluster-Contact-Form-56",
+        "phone": "434-432-1987",
+        "address": "P.O. Box 426, Chatham, VA 24531",
+        "label": "the Clerk to the Board of Supervisors"
+      },
+      "confidence": "high",
+      "note": "Seven supervisors elected by district to four-year terms; county supervisors were not on the 3 November 2026 ballot (Virginia county boards are elected in odd years; the county's page does not print term dates). The county publishes no email addresses: each supervisor, the clerk, the administrator and the community development director has a contact form linked from the Board of Supervisors page, and the clerk's form is given as the board contact. The Board of Zoning Appeals page lists seven names without officers.",
+      "sources": [
+        "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors",
+        "https://www.pittsylvaniacountyva.gov/Directory.aspx?DID=6",
+        "https://www.pittsylvaniacountyva.gov/178/Planning-Commission",
+        "https://www.pittsylvaniacountyva.gov/186/Board-of-Zoning-Appeals",
+        "https://www.pittsylvaniacountyva.gov/229/County-Administration",
+        "https://www.pittsylvaniacountyva.gov/231/Community-Development"
+      ],
+      "checked": "2026-11-22"
     }
   },
   "munis": {
@@ -1367,7 +1533,8 @@
       "sources": [
         "https://www.chesterfield.gov/1218/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.3102&y=37.34593&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Chesterfield County|Moseley": {
       "municipality": "Moseley (unincorporated, Chesterfield County)",
@@ -1378,7 +1545,8 @@
       "sources": [
         "https://www.chesterfield.gov/1218/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.781&y=37.44824&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Chesterfield County|Midlothian": {
       "municipality": "Midlothian (unincorporated, Chesterfield County)",
@@ -1389,7 +1557,8 @@
       "sources": [
         "https://www.chesterfield.gov/1218/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.69161&y=37.499065&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Mecklenburg County|South Hill": {
       "municipality": "Town of South Hill",
@@ -1519,7 +1688,8 @@
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.12708&y=36.70315&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
         "https://www.mecklenburgelections.com/election-results.html"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Mecklenburg County|Boydton": {
       "municipality": "Town of Boydton",
@@ -1590,7 +1760,8 @@
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.36116&y=36.69652&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
         "https://www.mecklenburgelections.com/election-results.html"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Mecklenburg County|Chase City": {
       "municipality": "Town of Chase City",
@@ -1656,7 +1827,8 @@
         "https://chasecity.org/the-town/",
         "https://chasecity.org/contact/",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.467834&y=36.780624&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Mecklenburg County|Clarksville": {
       "municipality": "Town of Clarksville",
@@ -1789,7 +1961,8 @@
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.5181&y=36.63564&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
         "https://www.mecklenburgelections.com/election-results.html"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Hanover County|Ashland": {
       "municipality": "Town of Ashland",
@@ -1930,7 +2103,8 @@
         "https://www.ashlandva.gov/98/Town-Manager",
         "https://www.ashlandva.gov/193/Planning-Community-Development",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.449936&y=37.75563&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Louisa County|Louisa": {
       "municipality": "Town of Louisa",
@@ -2034,7 +2208,8 @@
         "https://www.louisatown.org/",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.9511&y=37.98242&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Louisa County|Louisa County": {
       "municipality": "Louisa County (unincorporated area)",
@@ -2045,7 +2220,8 @@
       "sources": [
         "https://www.louisacounty.gov/462/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.94&y=38.00263&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-18"
     },
     "Louisa County|Mineral": {
       "municipality": "Town of Mineral",
@@ -2141,7 +2317,8 @@
         "https://www.townofmineral.com/201/Planning-Commission",
         "https://www.townofmineral.com/233/Contact-Us",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.80991&y=38.04825&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "City of Petersburg|Petersburg": {
       "municipality": "City of Petersburg",
@@ -2152,7 +2329,8 @@
       "sources": [
         "https://www.petersburgva.gov/123/City-Council",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.36116&y=37.21294&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "King George County|(none)": {
       "municipality": "King George County (unincorporated area)",
@@ -2163,7 +2341,8 @@
       "sources": [
         "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.29122&y=38.256557&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "King George County|Fredericksburg": {
       "municipality": "Unincorporated King George County (Dahlgren area)",
@@ -2174,7 +2353,8 @@
       "sources": [
         "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.1084&y=38.30967&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "King George County|King George": {
       "municipality": "King George (unincorporated, King George County)",
@@ -2185,7 +2365,8 @@
       "sources": [
         "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.317726&y=38.266403&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Botetourt County|Daleville": {
       "municipality": "Daleville (unincorporated, Botetourt County)",
@@ -2196,7 +2377,8 @@
       "sources": [
         "https://www.botetourtva.gov/338/Board-of-Supervisors",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.9127&y=37.441696&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Botetourt County|Troutville": {
       "municipality": "Town of Troutville",
@@ -2271,7 +2453,8 @@
         "https://www.botetourtva.gov/DocumentCenter/View/7203",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.9223&y=37.44555&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Henrico County|Sandston": {
       "municipality": "Sandston (unincorporated, Henrico County)",
@@ -2282,7 +2465,8 @@
       "sources": [
         "https://henrico.gov/supervisors/",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.26043&y=37.504288&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Henrico County|Richmond": {
       "municipality": "Unincorporated Henrico County (Richmond postal address)",
@@ -2293,7 +2477,8 @@
       "sources": [
         "https://henrico.gov/supervisors/",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.423416&y=37.604717&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Roanoke County|Roanoke": {
       "municipality": "Unincorporated Roanoke County (Roanoke postal address)",
@@ -2304,7 +2489,8 @@
       "sources": [
         "https://www.roanokecountyva.gov/288/Board-of-Supervisors-Members",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.00394&y=37.33541&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
     },
     "Roanoke County|Salem": {
       "municipality": "Unincorporated Roanoke County (Salem postal address)",
@@ -2315,7 +2501,163 @@
       "sources": [
         "https://www.roanokecountyva.gov/288/Board-of-Supervisors-Members",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.1678&y=37.2685&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
-      ]
+      ],
+      "checked": "2026-11-19"
+    },
+    "Pittsylvania County|Danville": {
+      "municipality": "Unincorporated Pittsylvania County (Danville postal address)",
+      "type": "unincorporated community",
+      "website": "https://www.pittsylvaniacountyva.gov/",
+      "confidence": "high",
+      "note": "The tracker's place name \"Danville\" is a postal address, not the City of Danville: the U.S. Census geocoder places the example site (6100 Berry Hill Rd, Southern Virginia Megasite at Berry Hill) in Pittsylvania County outside any incorporated place. The Pittsylvania County Board of Supervisors decides rezonings and special use permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.pittsylvaniacountyva.gov/170/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.59838&y=36.5541&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ],
+      "checked": "2026-11-22"
+    },
+    "Pittsylvania County|Gretna": {
+      "municipality": "Town of Gretna",
+      "type": "town",
+      "website": "https://www.townofgretna.org/",
+      "bodies": [
+        {
+          "name": "Gretna Town Council",
+          "role": "governing",
+          "url": "https://www.townofgretna.org/government/town-council",
+          "phone": "(434) 656-6572",
+          "address": "P. O. Box 602, Gretna, VA 24557",
+          "members": [
+            {
+              "name": "R. Keith Motley",
+              "title": "Mayor",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Dianne Jennings",
+              "title": "Vice-Mayor"
+            },
+            {
+              "name": "Riverra Jackson",
+              "title": "Council Member"
+            },
+            {
+              "name": "Michael Bond",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "James Gilbert",
+              "title": "Council Member"
+            },
+            {
+              "name": "Mike Burnette",
+              "title": "Council Member",
+              "until": "2027-01-01"
+            },
+            {
+              "name": "Deborah P. Moran",
+              "title": "Council Member"
+            }
+          ]
+        },
+        {
+          "name": "Gretna Planning Commission",
+          "role": "planning",
+          "url": "https://www.townofgretna.org/departments/planning/planning-commission",
+          "phone": "(434) 656-6572",
+          "address": "P. O. Box 602, Gretna, VA 24557",
+          "members": [
+            {
+              "name": "Robert Steve Scruggs",
+              "title": "Chairman"
+            },
+            {
+              "name": "James D. Gilbert",
+              "title": "Vice-Chairman"
+            },
+            {
+              "name": "Janice Barksdale",
+              "title": "Member"
+            },
+            {
+              "name": "Travis Davidson",
+              "title": "Member"
+            },
+            {
+              "name": "Tommy Aylor",
+              "title": "Member"
+            },
+            {
+              "name": "Gail Ferguson",
+              "title": "Member"
+            },
+            {
+              "name": "Marva Jackson-Smith",
+              "title": "Member"
+            }
+          ]
+        },
+        {
+          "name": "Gretna Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.townofgretna.org/departments/planning/board-of-zoning-appeals",
+          "phone": "(434) 656-6572",
+          "address": "P. O. Box 602, Gretna, VA 24557",
+          "members": [
+            {
+              "name": "Gail Ferguson",
+              "title": "Member"
+            },
+            {
+              "name": "E. J. David",
+              "title": "Member"
+            },
+            {
+              "name": "Jerome Graves",
+              "title": "Member"
+            },
+            {
+              "name": "H. Chapman Brown III",
+              "title": "Member"
+            },
+            {
+              "name": "Darrell Rowland",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Bill Gillespie",
+          "title": "Interim Town Manager",
+          "url": "https://www.townofgretna.org/government/town-staff/administration"
+        },
+        {
+          "name": "Crystal Grubbs",
+          "title": "Clerk/Treasurer",
+          "url": "https://www.townofgretna.org/government/town-staff/administration"
+        }
+      ],
+      "contact": {
+        "phone": "(434) 656-6572",
+        "address": "P. O. Box 602, Gretna, VA 24557",
+        "label": "Gretna Town Hall"
+      },
+      "confidence": "medium",
+      "note": "Incorporated town with its own planning commission and board of zoning appeals. The U.S. Census geocoder places the example site (6321 Rockford School Rd) in Pittsylvania County outside the Gretna town limits, so the Pittsylvania County Board of Supervisors decides for that site; the Town Council decides only inside the town. The town's page gives the terms of Mayor Motley and Council Members Bond and Burnette as expiring 31 December 2026; they carry until 2027-01-01, when new terms begin (Va. Code § 24.2-222.1), because the result could not be read - re-add any who were re-elected. The Virginia Department of Elections results site refused every request (HTTP 403) on 18, 19 and 22 November 2026 and the county registrar's pages show sample ballots only, so no winner is recorded. The town's email addresses are hidden behind script protection and could not be read, so none is given.",
+      "sources": [
+        "https://www.townofgretna.org/government/town-council",
+        "https://www.townofgretna.org/departments/planning/planning-commission",
+        "https://www.townofgretna.org/departments/planning/board-of-zoning-appeals",
+        "https://www.townofgretna.org/government/town-staff/administration",
+        "https://www.townofgretna.org/community/contact-info",
+        "https://www.pittsylvaniacountyva.gov/422/Elections",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.35187&y=36.98035&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+      ],
+      "checked": "2026-11-22"
     }
   }
 }

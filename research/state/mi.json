@@ -1,0 +1,78 @@
+{
+  "state": "MI",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Gretchen Whitmer",
+        "title": "Governor of Michigan",
+        "photo": "mi-state-gretchen-whitmer",
+        "url": "https://www.michigan.gov/whitmer",
+        "role": "Appoints the MPSC commissioners and the EGLE and other department heads who decide data c…",
+        "until": "2027-01-01"
+      },
+      {
+        "name": "Garlin Gilchrist II",
+        "title": "Lieutenant Governor of Michigan",
+        "photo": "mi-state-garlin-gilchrist-ii",
+        "url": "https://www.michigan.gov/ltgov",
+        "role": "Presides over the State Senate and is the Governor's successor; no direct permitting auth…",
+        "until": "2027-01-01"
+      },
+      {
+        "name": "Dan Scripps",
+        "title": "Chair, Michigan Public Service Commission",
+        "photo": "mi-state-dan-scripps",
+        "url": "https://www.michigan.gov/mpsc/about/commissioners/dan-scripps",
+        "role": "Leads the three-member MPSC, which sets electric rates, approves utility large-load and d…",
+        "email": "lara-mpsc-commissioners@michigan.gov"
+      },
+      {
+        "name": "Katherine Peretick",
+        "title": "Commissioner, Michigan Public Service Commission",
+        "url": "https://www.michigan.gov/mpsc/about/commissioners/katherine-peretick",
+        "email": "lara-mpsc-commissioners@michigan.gov",
+        "role": "Votes on the three-member MPSC, which sets electric rates and approves utility contracts and tariffs for large data center loads."
+      },
+      {
+        "name": "Shaquila Myers",
+        "title": "Commissioner, Michigan Public Service Commission",
+        "url": "https://www.michigan.gov/mpsc/about/commissioners/shaquila-myers",
+        "email": "lara-mpsc-commissioners@michigan.gov",
+        "role": "Votes on the three-member MPSC, which sets electric rates and approves utility contracts and tariffs for large data center loads."
+      },
+      {
+        "name": "Phillip Roos",
+        "title": "Director, Department of Environment, Great Lakes, and Energy (EGLE)",
+        "photo": "mi-state-phillip-roos",
+        "url": "https://www.michigan.gov/egle/about/team/roos-phillip",
+        "role": "Heads EGLE, which issues the air, water, wetlands and wastewater permits for data centers…",
+        "email": "egle-assist@michigan.gov"
+      },
+      {
+        "name": "Quentin L. Messer, Jr.",
+        "title": "CEO, Michigan Economic Development Corporation (MEDC)",
+        "url": "https://www.michiganbusiness.org/about-medc/medc-leadership/",
+        "role": "Runs the MEDC and chairs the Michigan Strategic Fund board, which award the business ince…"
+      }
+    ],
+    "note": "NEEDS FOLLOW-UP after certification. Checked 22 Nov 2026. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. Results are not yet certified: the Board of State Canvassers' agenda for 23 November 2026 lists \"Canvass and certification of the November 3, 2026 general election\", and the state results site (mielections.us) could not be reached, so no winner is recorded. The Department of State's official candidate listing shows the Governor / Lt. Governor tickets Jocelyn Benson / Winnie Brinks (Democratic), John James / Jay DeBoyer (Republican), Anthony Hudson / Beau Parmenter (Libertarian), Donna Brandenburg / Robert Donald Cowper II (U.S. Taxpayers) and Douglas Campbell / Bobbie Clay (Green). Gretchen Whitmer and Garlin Gilchrist II are not on any of them, so both offices change hands on 1 January 2027: Michigan Constitution of 1963, Article XI, section 2 starts the terms of elective state officers at noon on the first day of January after their election. Add the winners with \"from\": \"2027-01-01\" once the canvassers certify. All three MPSC members are listed (Scripps, chair; Peretick, term ends 2 July 2027; Myers, term ends 2 July 2031); the commission publishes one shared mailbox for its commissioners. Not re-verified: Quentin L. Messer, Jr. (MEDC CEO), because michiganbusiness.org refused automated access; he is kept as bundled."
+  },
+  "registry": {
+    "election": "Michigan voted for governor and county commissioners on Nov 3, 2026; the new governor takes office on Jan 1, 2027; township boards were elected in 2024."
+  },
+  "sources": [
+    "https://www.michigan.gov/whitmer",
+    "https://www.michigan.gov/whitmer/ltgov",
+    "https://www.michigan.gov/mpsc/about",
+    "https://www.michigan.gov/mpsc/about/commissioners/dan-scripps",
+    "https://www.michigan.gov/mpsc/about/commissioners/katherine-peretick",
+    "https://www.michigan.gov/mpsc/about/commissioners/shaquila-myers",
+    "https://www.michigan.gov/egle/about/team/roos-phillip",
+    "https://www.michigan.gov/sos/elections/bsc",
+    "https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/2026/20261123-Meeting-Agenda.pdf",
+    "https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=GEN&electionYear=2026",
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-XI-2",
+    "https://www.michigan.gov/sos/elections/election-results-and-data"
+  ]
+}
