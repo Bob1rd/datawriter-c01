@@ -114,7 +114,6 @@ Portraits are not collected for new research yet. People without one show their 
 - **Who-decides text.** A state without its own text shows a general sentence and the national county directory.
 - **Tips are English only**, as in Datawriter.
 - **Portraits** for officials researched in November 2026.
-- **The user guide** has not been written for this fork.
 
 ## Gaps inherited from Datawriter (October 2026)
 

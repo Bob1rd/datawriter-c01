@@ -12,7 +12,7 @@ Datawriter c.01 is a fork of Datawriter. Its own history starts at c.01; Datawri
 - Officials carry `from` and `until` dates, so a roster changes on the day a seat does. Seats that changed hands on November 3, 2026 show the incoming official with the date they take office.
 - The state registry and the ZIP table now cover all 50 states. Comparison figures were read again from their sources. Two were out of date and are corrected: Illinois pupils per teacher (14.6 to 13.5) and Kentucky teacher salary ($58,325 to $60,594).
 - The research rules, worklists and results are in `research/`; `tools/build-leaders.mjs` validates and merges them.
-- Removed: steering the tracker's map through the page, the per-state tracker pages, the jobs and approvals blocks (FracTracker records neither), and Datawriter's user guide, which described the other tracker.
+- Removed: steering the tracker's map through the page, the per-state tracker pages, the jobs and approvals blocks (FracTracker records neither), and Datawriter's user guide, which described the other tracker. A new, shorter guide is in `docs/instructions/` in all three languages.
 - Fixes carried from the fork point: the "as your constituent" check failed in Spanish because the county name arrived translated; Louisiana ZIPs were labelled "County"; the company role chip showed its catalog key.
 
 ---
