@@ -1,0 +1,71 @@
+{
+  "state": "WV",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Patrick Morrisey",
+        "title": "Governor of West Virginia",
+        "photo": "wv-state-patrick-morrisey",
+        "url": "https://governor.wv.gov/about/governor-wv",
+        "role": "Appoints the Public Service Commission, the DEP Secretary and the Commerce and economic d…"
+      },
+      {
+        "name": "Randy E. Smith",
+        "title": "President of the West Virginia Senate (District 14)",
+        "party": "R",
+        "photo": "wv-state-randy-e-smith",
+        "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith",
+        "role": "Presides over the Senate and controls its committee referrals and floor schedule, so he s…",
+        "email": "randy.smith@wvsenate.gov"
+      },
+      {
+        "name": "Charlotte R. Lane",
+        "title": "Chairman, Public Service Commission of West Virginia",
+        "photo": "wv-state-charlotte-r-lane",
+        "url": "https://www.psc.state.wv.us/Bios/default.htm",
+        "role": "Chairs the three-member PSC, which sets utility rates and approves power plants, transmis…"
+      },
+      {
+        "name": "Harold D. Ward",
+        "title": "Cabinet Secretary, West Virginia Department of Environmental Protection",
+        "photo": "wv-state-harold-d-ward",
+        "url": "https://dep.wv.gov/About/Pages/default.aspx",
+        "role": "Heads DEP, which issues the air quality, stormwater, water and waste permits that data ce…"
+      },
+      {
+        "name": "Matthew Herridge",
+        "title": "Secretary of Commerce, West Virginia Department of Commerce",
+        "url": "https://governor.wv.gov/article/governor-morrisey-announces-cabinet-secretaries-departments-commerce-transportation-tourism",
+        "role": "Cabinet-level head of the department that houses the Division of Economic Development and…"
+      },
+      {
+        "name": "Todd Hooker",
+        "title": "Acting Executive Director, Division of Economic Development (West Virginia Department of …",
+        "photo": "wv-state-todd-hooker",
+        "url": "https://westvirginia.gov/connect-with-us/meet-the-team/",
+        "role": "Runs day-to-day business attraction and retention for the state, the staff-level lead on …"
+      },
+      {
+        "name": "Todd Johnston",
+        "title": "Energy, Infrastructure, and Competitiveness Director (Deputy Chief of Staff), Office of t…",
+        "url": "https://governor.wv.gov/article/governor-morrisey-announces-energy-infrastructure-and-competitiveness-director",
+        "role": "The governor's staff lead on energy, natural resource and infrastructure policy; West Vir…"
+      }
+    ],
+    "note": "Checked Nov 22, 2026. West Virginia has no lieutenant governor; the Senate President is first in line of succession. No office in this list was on the Nov 3, 2026 ballot: Governor Morrisey took office Jan 13, 2025, and the 14th Senatorial District seat on this year's ballot was not Senate President Smith's (the Secretary of State's results, still headed 'Unofficial Results', list Jay Taylor and Jason Armentrout). The Senate chooses its President again when the new Legislature organizes in January 2027, so re-check then. Confirmed today on official pages: Governor Patrick Morrisey; DEP Cabinet Secretary Harold D. Ward; Secretary of Commerce Matt Herridge (commerce.wv.gov); Todd Hooker, Acting Executive Director of the Division of Economic Development. NOT RE-VERIFIED (kept unchanged from October): Randy E. Smith, President of the Senate (wvlegislature.gov could not be reached; the connection was reset on every attempt); Charlotte R. Lane, PSC Chairman (psc.state.wv.us answered HTTP 403, so the other two PSC commissioners could not be read or added either); Todd Johnston (the only official page naming him is a Governor's Office release of Jan 23, 2025). REMOVED: Chris Morris is no longer on the Division of Economic Development team page; its West Virginia Data Economy Office section now lists Heather Vanater, Deputy Director, and no director. West Virginia has no separate siting board; the PSC issues siting certificates."
+  },
+  "registry": {
+    "election": "West Virginia voted for county commissioners on Nov 3, 2026 (state results were still unofficial on Nov 22, 2026); the governor was elected in 2024."
+  },
+  "sources": [
+    "https://governor.wv.gov/about/governor-wv",
+    "https://dep.wv.gov/About/Pages/default.aspx",
+    "https://commerce.wv.gov/about/",
+    "https://governor.wv.gov/article/governor-morrisey-announces-cabinet-secretaries-departments-commerce-transportation-tourism",
+    "https://westvirginia.gov/connect-with-us/meet-the-team/",
+    "https://governor.wv.gov/article/governor-morrisey-announces-energy-infrastructure-and-competitiveness-director",
+    "https://sos.wv.gov/elections",
+    "https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary"
+  ]
+}

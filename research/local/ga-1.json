@@ -1,0 +1,202 @@
+{
+ "state": "GA",
+ "checked": "2026-11-22",
+ "counties": {
+  "Fulton County": {
+   "seat": "Atlanta",
+   "website": "https://www.fultoncountyga.gov/",
+   "leadershipPage": "https://www.fultoncountyga.gov/Commissioners",
+   "governmentType": "Board of Commissioners (7: chairman at large and six district commissioners)",
+   "leaders": [
+    {
+     "name": "Robb Pitts",
+     "title": "Chairman (at large)",
+     "email": "robb.pitts@fultoncountyga.gov",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Robb-Pitts",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Mo Ivory",
+     "title": "Chairman (at large)",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Bridget Thorne",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "email": "bridget.thorne@fultoncountyga.gov",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Bridget-Thorne",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Maggie Goldman",
+     "title": "Commissioner, District 1",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Bob Ellis",
+     "title": "Commissioner, District 2",
+     "email": "bob.ellis@fultoncountyga.gov",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Bob-Ellis"
+    },
+    {
+     "name": "Dana Barrett",
+     "title": "Commissioner, District 3",
+     "email": "dana.barrett@fultoncountyga.gov",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Dana-Barrett",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jodi Merriday",
+     "title": "Commissioner, District 3",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Rohit Malhotra",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Rohit-Malhotra"
+    },
+    {
+     "name": "Marvin S. Arrington, Jr.",
+     "title": "Commissioner, District 5",
+     "email": "Marvin.Arrington@fultoncountyga.gov",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Marvin-Arrington",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Helen Zenobia Willis",
+     "title": "Commissioner, District 5",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Khadijah Abdur-Rahman",
+     "title": "Vice Chair, Commissioner, District 6",
+     "email": "Khadijah.Abdur-Rahman@fultoncountyga.gov",
+     "url": "https://www.fultoncountyga.gov/Commissioners/Khadijah-Abdur-Rahman"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Fulton County Community Zoning Board",
+     "role": "planning",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Clerk-to-the-Commission/Boards_Authorities/02-19-26/FULTON-COUNTY-COMMUNITY-ZONING-BOARD-2182026.pdf",
+     "email": "david.clark@fultoncountyga.gov",
+     "phone": "404-612-2804",
+     "address": "Fulton County Public Works, 141 Pryor Street SW, Suite 6001, Atlanta, GA 30303",
+     "members": [
+      {
+       "name": "Frederick Caldwell",
+       "title": "Member (District 6 nominee)"
+      },
+      {
+       "name": "Ricky Clark",
+       "title": "Member (District 4 nominee)"
+      },
+      {
+       "name": "Chris Copenhaver",
+       "title": "Member (District 2 nominee)"
+      },
+      {
+       "name": "Bruce Moody",
+       "title": "Member (District 3 nominee)"
+      },
+      {
+       "name": "Jody Reichel",
+       "title": "Member (District 1 nominee)"
+      },
+      {
+       "name": "Kelly Singleton",
+       "title": "Member (District 7 / Chairman nominee)"
+      },
+      {
+       "name": "Giavani Vickers",
+       "title": "Member (District 5 nominee)"
+      }
+     ]
+    },
+    {
+     "name": "Fulton County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Clerk-to-the-Commission/Boards_Authorities/2-6-25/FULTON-COUNTY-BOARD-OF-ZONING-APPEALS-1292025.pdf",
+     "email": "david.clark@fultoncountyga.gov",
+     "phone": "404-612-2804",
+     "address": "Fulton County Public Works, 141 Pryor Street, Suite 6001, Atlanta, GA 30303",
+     "members": [
+      {
+       "name": "Trevor Cason",
+       "title": "Member (District 6 nominee)"
+      },
+      {
+       "name": "Thekla Holder",
+       "title": "Member (District 4 nominee)"
+      },
+      {
+       "name": "Karen C. Johnson",
+       "title": "Member (District 1 nominee)"
+      },
+      {
+       "name": "Victoria Rogers",
+       "title": "Member (District 5 nominee)"
+      },
+      {
+       "name": "Carl Semien",
+       "title": "Member (District 7 / Chairman nominee)"
+      },
+      {
+       "name": "Kent Walker",
+       "title": "Member (District 2 nominee)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Dick Anderson",
+     "title": "County Manager",
+     "url": "https://www.fultoncountyga.gov/Inside-Fulton-County/Executive-Leadership/County-Manager"
+    },
+    {
+     "name": "David E. Clark",
+     "title": "Director of Public Works (staff contact for the Community Zoning Board and Board of Zoning Appeals)",
+     "email": "david.clark@fultoncountyga.gov",
+     "url": "https://fultoncountyga.gov/-/media/Departments/Clerk-to-the-Commission/Boards_Authorities/02-19-26/FULTON-COUNTY-COMMUNITY-ZONING-BOARD-2182026.pdf"
+    }
+   ],
+   "contact": {
+    "email": "customerservice@fultoncountyga.gov",
+    "phone": "404-612-8200",
+    "address": "141 Pryor St. SW, Atlanta, GA 30303",
+    "label": "the Clerk to the Commission"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Chairman, Districts 1, 3 and 5, and a special election for District 4. Official results: Chairman - Mo Ivory (Dem) 339,143, Eric J. Tatum (Rep) 112,552; District 1 - Maggie Goldman (Dem) 42,950 defeated incumbent Bridget Thorne (Rep) 32,813; District 3 - Jodi Merriday (Dem) 52,796, Paul Burton (Rep) 29,153; District 5 - Helen Zenobia Willis (Dem) 71,019 of 76,655. The incumbents in those four seats (Pitts, Thorne, Barrett, Arrington) were not returned and leave when the new terms start. Start date: each of their county pages gives the current term as \"Jan. 01, 2023 until Dec. 31, 2026\", so the successors take office 1 January 2027. District 4 special election: Rohit Malhotra (Dem) won with 46,342 of 69,485 votes (a majority, no runoff); the county already lists him as the District 4 commissioner with a term of \"Nov. 16, 2026 until Dec. 31, 2028\", and no personal email is published for him yet. Districts 2 and 6 were not on the ballot. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The Community Zoning Board (the county's planning commission, renamed in 2001) and the Board of Zoning Appeals act only for unincorporated Fulton County; their rosters are the Clerk to the Commission's sheets dated 18 February 2026 and 29 January 2025, which show several members serving past the printed end of their terms and six names on the seven-seat Board of Zoning Appeals. Neither board has its own mailbox: the listed contact is the Director of Public Works. The phone is the Clerk to the Commission's number; the email is the county's customer-service mailbox printed on the board pages. Every Fulton example site in the worklist lies inside a city (see the city records), where the city council, not this board, decides.",
+   "sources": [
+    "https://www.fultoncountyga.gov/Commissioners",
+    "https://www.fultoncountyga.gov/Commissioners/Robb-Pitts",
+    "https://www.fultoncountyga.gov/Commissioners/Bridget-Thorne",
+    "https://www.fultoncountyga.gov/Commissioners/Bob-Ellis",
+    "https://www.fultoncountyga.gov/Commissioners/Dana-Barrett",
+    "https://www.fultoncountyga.gov/Commissioners/Rohit-Malhotra",
+    "https://www.fultoncountyga.gov/Commissioners/Marvin-Arrington",
+    "https://www.fultoncountyga.gov/Commissioners/Khadijah-Abdur-Rahman",
+    "https://www.fultoncountyga.gov/Commissioners/Clerk-to-the-Commission",
+    "https://fultoncountyga.gov/Commissioners/Clerk-to-the-Commission/Boards-and-Authorities",
+    "https://fultoncountyga.gov/-/media/Departments/Clerk-to-the-Commission/Boards_Authorities/02-19-26/FULTON-COUNTY-COMMUNITY-ZONING-BOARD-2182026.pdf",
+    "https://fultoncountyga.gov/-/media/Departments/Clerk-to-the-Commission/Boards_Authorities/2-6-25/FULTON-COUNTY-BOARD-OF-ZONING-APPEALS-1292025.pdf",
+    "https://www.fultoncountyga.gov/Inside-Fulton-County/Executive-Leadership/County-Manager",
+    "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/ea1814cb-4423-439e-b273-131e9a8356a6/Total%20Votes%20Results_5d710739-e4d3-4a2e-a628-2ab600539b1d.xlsx"
+   ]
+  }
+ },
+ "munis": {}
+}

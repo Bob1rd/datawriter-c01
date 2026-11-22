@@ -1,6 +1,6 @@
 {
   "state": "IL",
-  "checked": "2026-11-19",
+  "checked": "2026-11-22",
   "STATE": {
     "leaders": [
       {
@@ -73,7 +73,7 @@
         "email": "brian.granahan@illinois.gov"
       }
     ],
-    "note": "NEEDS FOLLOW-UP after certification. Checked 19 Nov 2026. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. Results are not yet official: the State Board of Elections does not post unofficial results, its official vote totals page does not yet list the 2026 general election, and its next board meeting is 4 December 2026, so no winner is recorded and JB Pritzker (a candidate) carries no dates. The Board's Voters' Guide for the 2026 general election lists Darren Bailey, Collin Corbett, Aaron B. Del Mar, Christian Mitchell, JB Pritzker and Carolyn Schofield under Governor and Lieutenant Governor; Lt. Gov. Juliana Stratton is not a candidate for the office, so it changes hands on 11 January 2027. The Board's 2026 Candidates Guide gives the date: \"Term begins: Second Monday of January after the election, January 11, 2027 (Illinois Constitution, Article V, Section 2)\". Add the new lieutenant governor (and a new governor, if the seat changes) with \"from\": \"2027-01-11\" once the Board certifies. All five Illinois Commerce Commission members are listed as shown on the ICC page; ICC members and the EPA, DCEO and Power Agency directors are appointed by the governor."
+    "note": "NEEDS FOLLOW-UP after certification. Checked 22 Nov 2026 (the Voters' Guide candidate list and the Candidates Guide were read on 19 Nov). 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. Results are not yet official: the State Board of Elections does not post unofficial results, its official vote totals page does not yet list the 2026 general election, and its next board meeting is 4 December 2026, so no winner is recorded and JB Pritzker (a candidate) carries no dates. The Board's Voters' Guide for the 2026 general election lists Darren Bailey, Collin Corbett, Aaron B. Del Mar, Christian Mitchell, JB Pritzker and Carolyn Schofield under Governor and Lieutenant Governor; Lt. Gov. Juliana Stratton is not a candidate for the office, so it changes hands on 11 January 2027. The Board's 2026 Candidates Guide gives the date: \"Term begins: Second Monday of January after the election, January 11, 2027 (Illinois Constitution, Article V, Section 2)\". Add the new lieutenant governor (and a new governor, if the seat changes) with \"from\": \"2027-01-11\" once the Board certifies. All five Illinois Commerce Commission members are listed as shown on the ICC page; ICC members and the EPA, DCEO and Power Agency directors are appointed by the governor."
   },
   "registry": {
     "election": "Illinois county board elections were held on Nov 3, 2026; new boards are seated in December."

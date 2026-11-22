@@ -15,7 +15,6 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | AK | State | Lieutenant Governor of Alaska | Nancy Dahlstrom | not on file |
 | 2026-12-07 | HI | State | Lieutenant Governor of Hawaii | Sylvia Luke | not on file |
 | 2027-01-01 | DE | State | State Planning Director (State Planning Coordinator), Office of State Planning Coordinati… | David Edgell | not on file |
-| 2027-01-01 | GA | State | Commissioner, Georgia Public Service Commission | Stan Wise | not on file |
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
@@ -23,6 +22,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | VA | City of Petersburg | Council Member (Ward 1) | Marlow Jones | not on file |
 | 2027-01-01 | VA | City of Petersburg | Council Member (Ward 5) | W. Howard Myers | not on file |
 | 2027-01-01 | VA | City of Petersburg | Council Member (Ward 7) | Arnold Westbrook, Jr. | not on file |
+| 2027-01-01 | VA | City of Manassas | Interim Mayor | Ralph J. Smith | not on file |
 | 2027-01-01 | VA | Mecklenburg County|South Hill / South Hill Town Council | Council Member, Ward 1 | Lillie Feggins-Boone | not on file |
 | 2027-01-01 | VA | Mecklenburg County|South Hill / South Hill Town Council | Council Member, Ward 2 | Randy Crocker | not on file |
 | 2027-01-01 | VA | Mecklenburg County|South Hill / South Hill Town Council | Council Member, Ward 2 | Ashley C. Hardee | not on file |
@@ -74,12 +74,19 @@ change date, then a notice that the seat changed hands.
 | 2027-01-18 | AL | State | Commissioner, Place 1, Alabama Public Service Commission | Jeremy H. Oden | not on file |
 | 2027-01-18 | AL | State | Commissioner, Place 2, Alabama Public Service Commission | Chris V. Beeker III | not on file |
 
-## Successor on file (7)
+## Successor on file (14)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
+| 2027-01-01 | GA | State | Commissioner, Georgia Public Service Commission | Stan Wise | Shelia Edwards |
+| 2027-01-01 | GA | Fulton County | Chairman (at large) | Robb Pitts | Mo Ivory |
+| 2027-01-01 | GA | Fulton County | Commissioner, District 1 | Bridget Thorne | Maggie Goldman |
+| 2027-01-01 | GA | Fulton County | Commissioner, District 3 | Dana Barrett | Jodi Merriday |
+| 2027-01-01 | GA | Fulton County | Commissioner, District 5 | Marvin S. Arrington, Jr. | Helen Zenobia Willis |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
+| 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
+| 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Dianne Lane |
 | 2027-01-04 | WY | State | Governor | Mark Gordon | Eric Barlow |
 | 2027-01-05 | FL | State | Governor of Florida | Ron DeSantis | Byron Donalds |
 | 2027-01-05 | FL | State | Lieutenant Governor of Florida | Jay Collins | Bryan Avila |

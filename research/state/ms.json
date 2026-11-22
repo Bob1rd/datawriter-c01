@@ -1,0 +1,90 @@
+{
+  "state": "MS",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Tate Reeves",
+        "title": "Governor of Mississippi",
+        "photo": "ms-state-tate-reeves",
+        "url": "https://governorreeves.ms.gov/",
+        "role": "Signs or vetoes data center tax-incentive and energy legislation, calls special sessions,…",
+        "email": "governor@govreeves.ms.gov"
+      },
+      {
+        "name": "Delbert Hosemann",
+        "title": "Lieutenant Governor of Mississippi (President of the Senate)",
+        "url": "https://ltgovhosemann.ms.gov/",
+        "role": "Presides over the State Senate, appoints committee chairs and refers bills (including ene…",
+        "email": "ltgov@senate.ms.gov"
+      },
+      {
+        "name": "Chris Brown",
+        "title": "Northern District Commissioner, Mississippi Public Service Commission",
+        "photo": "ms-state-chris-brown",
+        "url": "https://www.psc.ms.gov/north/commissioner",
+        "role": "One of three elected PSC members who regulate Mississippi Power, Entergy Mississippi and …",
+        "email": "northern.district@psc.ms.gov"
+      },
+      {
+        "name": "De'Keither Stamps",
+        "title": "Central District Commissioner, Mississippi Public Service Commission",
+        "photo": "ms-state-de-keither-stamps",
+        "url": "https://www.psc.ms.gov/central/commissioner",
+        "role": "One of three elected PSC members who regulate electric utilities and approve generation a…",
+        "email": "central.district@psc.ms.gov"
+      },
+      {
+        "name": "Wayne Carr",
+        "title": "Southern District Commissioner, Mississippi Public Service Commission",
+        "photo": "ms-state-wayne-carr",
+        "url": "https://www.psc.ms.gov/south/commissioner",
+        "role": "One of three elected PSC members who regulate electric utilities and approve generation a…",
+        "email": "southern.district@psc.ms.gov"
+      },
+      {
+        "name": "Chris Wells",
+        "title": "Executive Director, Mississippi Department of Environmental Quality",
+        "url": "https://www.mdeq.ms.gov/about-mdeq/executive-director/",
+        "role": "Heads MDEQ, which issues the air, water and waste permits that data centers and their backup generators need."
+      },
+      {
+        "name": "PJ Waldrop",
+        "title": "Executive Director, Mississippi Development Authority",
+        "photo": "ms-state-pj-waldrop",
+        "url": "https://mississippi.org/about/leadership/",
+        "role": "Leads MDA, which markets sites, negotiates and administers state incentives for data cent…",
+        "email": "pwaldrop@mississippi.org"
+      },
+      {
+        "name": "Lynn Fitch",
+        "title": "Attorney General of Mississippi",
+        "photo": "ms-state-lynn-fitch",
+        "url": "https://attorneygenerallynnfitch.com/",
+        "role": "State's chief legal officer; represents the state in utility and consumer-protection matt…"
+      },
+      {
+        "name": "Michael Watson",
+        "title": "Secretary of State of Mississippi",
+        "photo": "ms-state-michael-watson",
+        "url": "https://www.sos.ms.gov/",
+        "role": "Chief elections officer; also manages 16th Section school lands, business filings and pub…"
+      },
+      {
+        "name": "Jason White",
+        "title": "Speaker of the House",
+        "photo": "ms-state-jason-white",
+        "url": "https://www.legislature.ms.gov/"
+      }
+    ],
+    "note": "Checked Nov 22, 2026. No office in this list was on the Nov 3, 2026 ballot: Mississippi elects its governor, lieutenant governor, other statewide officers and the three Public Service Commissioners in November 2027. Confirmed today on official pages: Governor Tate Reeves; Lt. Governor Delbert Hosemann; Attorney General Lynn Fitch; PJ Waldrop, Executive Director of the Mississippi Development Authority; Speaker Jason White (legislature.ms.gov). ADDED: Chris Wells, Executive Director of the Mississippi Department of Environmental Quality (appointed October 2020), read on mdeq.ms.gov; the environment agency head was missing from the October list. NOT RE-VERIFIED (kept unchanged from October): Public Service Commissioners Chris Brown (Northern), De'Keither Stamps (Central) and Wayne Carr (Southern), because psc.ms.gov refused automated requests (HTTP 403); and Secretary of State Michael Watson, because sos.ms.gov did the same. The three commissioners are the whole commission; the page that names its chairman could not be read. Mississippi handles data centers mainly through state incentives and local deals; it has no separate siting board, and the PSC certifies new generation."
+  },
+  "sources": [
+    "https://governorreeves.ms.gov/",
+    "https://ltgovhosemann.ms.gov/",
+    "https://attorneygenerallynnfitch.com/",
+    "https://www.mdeq.ms.gov/about-mdeq/executive-director/",
+    "https://mississippi.org/about/leadership/",
+    "https://www.legislature.ms.gov/"
+  ]
+}

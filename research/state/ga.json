@@ -1,6 +1,6 @@
 {
   "state": "GA",
-  "checked": "2026-11-19",
+  "checked": "2026-11-22",
   "STATE": {
     "leaders": [
       {
@@ -60,6 +60,14 @@
         "until": "2027-01-01"
       },
       {
+        "name": "Shelia Edwards",
+        "title": "Commissioner, Georgia Public Service Commission",
+        "party": "D",
+        "url": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection",
+        "role": "Votes on the elected five-member PSC, which sets Georgia Power's rates and approves its plans for new power plants and large-load (data center) service.",
+        "from": "2027-01-01"
+      },
+      {
         "name": "Jeff Cown",
         "title": "Director, Environmental Protection Division (EPD), Georgia Department of Natural Resources",
         "url": "https://epd.georgia.gov/about-us",
@@ -72,10 +80,10 @@
         "url": "https://gov.georgia.gov/press-releases/2026-11-17/gov-kemp-hdi-america-invests-47-million-candler-county"
       }
     ],
-    "note": "NEEDS FOLLOW-UP after certification. Checked 19 Nov 2026. 3 November 2026 election: the Secretary of State's results site still flags the general election results as not official (all 159 counties reporting), so no winner is recorded here. The contests listed there are Governor: Keisha Lance Bottoms (Dem) and Rick Jackson (Rep); Lieutenant Governor: Josh McLaurin (Dem) and Greg Dolezal (Rep); PSC District 3: Peter Hubbard (incumbent, Dem) and Fitz Johnson (Rep); PSC District 5: Shelia Edwards (Dem) and Josh Tolbert (Rep). Gov. Brian Kemp and Lt. Gov. Burt Jones are not candidates for their offices, so both seats change hands when the winners are sworn in; they carry no \"until\" date because no official page stating the 2027 inauguration date could be read (add it once the date is published). PSC: the commission's own pages show Stan Wise (appointed in 2026 to finish Tricia Pridemore's District 5 term) and Peter Hubbard (District 3) serving through 31 December 2026; Wise is not on the ballot, so his seat passes to the District 5 winner on 1 January 2027 (the PSC pages show the members elected in 2025 taking office on 1 January). Hubbard's seat depends on the uncertified District 3 result, so he carries no date. Pat Wilson was read as \"GDEcD Commissioner\" in the Governor's 17 Nov 2026 press release; the department's own site (georgia.org) and sos.ga.gov refuse automated access."
+    "note": "NEEDS FOLLOW-UP: the incoming Governor and Lieutenant Governor are not in the list yet. Checked 22 Nov 2026. 3 November 2026 election: the Secretary of State's results site marks the general election results official (it still showed them as not official on 19 Nov; all 159 counties reporting). Governor: Keisha Lance Bottoms (Dem) 2,273,918 votes (54.34%) over Rick Jackson (Rep) 1,910,926. Lieutenant Governor: Josh McLaurin (Dem) 2,332,730 (55.97%) over Greg Dolezal (Rep) 1,835,227. Gov. Brian Kemp and Lt. Gov. Burt Jones were not candidates, so both offices change hands when the winners are sworn in, but no official page stating the inauguration date could be read (sos.ga.gov, which hosts the state constitution, refuses automated access, and the Governor's site does not give a date). For that reason Kemp and Jones carry no \"until\" date and Bottoms and McLaurin are not yet listed: add all four dates once the inauguration date is confirmed on an official page. Public Service Commission: Peter Hubbard (incumbent, Dem) was re-elected in District 3 with 2,340,871 votes (56.40%) and needs no dates. In District 5 Shelia Edwards (Dem) won with 2,299,962 votes (55.33%) over Josh Tolbert (Rep); Stan Wise, appointed in 2026 to finish Tricia Pridemore's term, was not on the ballot, and his PSC page says he serves through 31 December 2026. Edwards therefore starts on 1 January 2027, the day PSC terms begin according to the commission's own pages (the members elected in 2025 are shown as commissioners since 1 January 2026); she has no PSC page or email yet. Pat Wilson was read as \"GDEcD Commissioner\" in the Governor's 17 Nov 2026 press release, because the department's own site (georgia.org) refuses automated access."
   },
   "registry": {
-    "election": "Georgia voted for governor on Nov 3, 2026; the results were not yet certified on Nov 19, 2026, and Gov. Kemp is not a candidate, so the office changes hands."
+    "election": "Georgia elected a new governor on Nov 3, 2026 (official results); the winner has not yet taken office."
   },
   "sources": [
     "https://gov.georgia.gov/",

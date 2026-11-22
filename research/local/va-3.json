@@ -905,6 +905,301 @@
     "https://www.greensvillecountyva.gov/departments/adminstrative_building/planning/index.php",
     "https://www.greensvillecountyva.gov/departments/adminstrative_building/administration/index.php"
    ]
+  },
+  "Prince Edward County": {
+   "seat": "Farmville",
+   "website": "https://www.co.prince-edward.va.us/",
+   "leadershipPage": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (8, one per election district)",
+   "leaders": [
+    {
+     "name": "E. Harrison Jones",
+     "title": "Chair, District 1 (Farmville) Supervisor",
+     "email": "District1@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Cannon Watson",
+     "title": "Vice-Chair, District 7 (Farmville, West End) Supervisor",
+     "email": "District7@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Victor Thomas “Bill” Jenkins",
+     "title": "District 2 (Lockett) Supervisor",
+     "email": "District2@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Jerry R. Townsend",
+     "title": "District 3 (Leigh) Supervisor",
+     "email": "District3@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Odessa Pride",
+     "title": "District 4 (Hampden) Supervisor",
+     "email": "District4@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Llewellyn W. Gilliam Jr.",
+     "title": "District 5 (Buffalo) Supervisor",
+     "email": "District5@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "J. David Emert",
+     "title": "District 6 (Prospect) Supervisor",
+     "email": "District6@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Pattie Cooper-Jones",
+     "title": "District 8 (Farmville) Supervisor",
+     "email": "District8@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Prince Edward County Planning Commission",
+     "role": "planning",
+     "url": "https://www.co.prince-edward.va.us/Government/Boards-Commissions",
+     "email": "rlove@co.prince-edward.va.us",
+     "phone": "434-414-3037",
+     "address": "Planning and Community Development, P.O. Box 382 (111 N. South Street, 3rd Floor), Farmville, VA 23901",
+     "members": [
+      {
+       "name": "Llew W. Gilliam, Jr.",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "John Prengaman",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "David Hart",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "John \"Jack\" W. Peery, Jr.",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "Whitfield M. Paige",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "John Hogan",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "Brad Fuller",
+       "title": "Commission Representative"
+      },
+      {
+       "name": "Ken Copeland",
+       "title": "Commission Representative"
+      }
+     ]
+    },
+    {
+     "name": "Prince Edward County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.co.prince-edward.va.us/Government/Boards-Commissions",
+     "email": "rlove@co.prince-edward.va.us",
+     "phone": "434-414-3037",
+     "address": "Planning and Community Development, P.O. Box 382 (111 N. South Street, 3rd Floor), Farmville, VA 23901",
+     "members": [
+      {
+       "name": "Kimberly S. Lettner",
+       "title": "Board Representative"
+      },
+      {
+       "name": "Anthony E. Wardell, Jr.",
+       "title": "Board Representative"
+      },
+      {
+       "name": "Shaunna Hunter-McKinney",
+       "title": "Board Representative"
+      },
+      {
+       "name": "Russell Dove",
+       "title": "Board Representative"
+      },
+      {
+       "name": "John Prengaman",
+       "title": "Board Representative"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Douglas P. Stanley",
+     "title": "County Administrator & Clerk to the Board",
+     "email": "dstanley@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors"
+    },
+    {
+     "name": "Robert Love",
+     "title": "Director of Planning and Community Development",
+     "email": "rlove@co.prince-edward.va.us",
+     "url": "https://www.co.prince-edward.va.us/Departments/Community-Development/Planning-Zoning"
+    }
+   ],
+   "contact": {
+    "email": "board@co.prince-edward.va.us",
+    "phone": "434-392-8837",
+    "address": "Prince Edward County Board of Supervisors, P.O. Box 382 (111 N. South Street, 3rd Floor), Farmville, VA 23901",
+    "label": "the Board of Supervisors, through the County Administrator's office"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. The county publishes one mailbox per district seat (District1@ to District8@co.prince-edward.va.us) and a board-wide mailbox. Printed supervisor terms end 12/31/27 or 12/31/29, so no supervisor seat was on the 3 November 2026 ballot. The planning commission table shows one vacant seat and three printed terms ending 12/31/26 (John Prengaman, John \"Jack\" W. Peery, Jr., and the vacant seat); BZA member Russell Dove's printed term ends 12/31/26. No end dates are recorded because appointed members may be reappointed. The Planning and Community Development office is given as the contact for both appointed boards.",
+   "sources": [
+    "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors",
+    "https://www.co.prince-edward.va.us/Government/Boards-Commissions",
+    "https://www.co.prince-edward.va.us/Departments/Community-Development/Planning-Zoning",
+    "https://www.co.prince-edward.va.us/Departments/Voter-Registrar"
+   ]
+  },
+  "Orange County": {
+   "seat": "Orange",
+   "website": "https://www.orangecountyva.gov/",
+   "leadershipPage": "https://www.orangecountyva.gov/95/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (5, one per district)",
+   "leaders": [
+    {
+     "name": "J. Bryan Nicol",
+     "title": "Chairman, District Five Supervisor",
+     "email": "bnicol@orangecountyva.gov",
+     "url": "https://www.orangecountyva.gov/600/district-five"
+    },
+    {
+     "name": "Ed M. Van Hoven",
+     "title": "Vice Chairman, District Two Supervisor",
+     "email": "evanhoven@orangecountyva.gov",
+     "url": "https://www.orangecountyva.gov/575/district-two"
+    },
+    {
+     "name": "J. Jason Capelle",
+     "title": "District One Supervisor",
+     "email": "jcapelleorangecounty@gmail.com",
+     "url": "https://www.orangecountyva.gov/574/district-one"
+    },
+    {
+     "name": "Keith F. Marshall",
+     "title": "District Three Supervisor",
+     "email": "kmarshall@orangecountyva.gov",
+     "url": "https://www.orangecountyva.gov/595/district-three"
+    },
+    {
+     "name": "Crystal D. Coleman",
+     "title": "District Four Supervisor",
+     "email": "chale@orangecountyva.gov",
+     "url": "https://www.orangecountyva.gov/597/district-four"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Orange County Planning Commission",
+     "role": "planning",
+     "url": "https://www.orangecountyva.gov/121/Planning-Commission",
+     "members": [
+      {
+       "name": "Frank DiPasquale",
+       "title": "Chair, District Five",
+       "email": "fdipasquale@orangecountyva.gov"
+      },
+      {
+       "name": "Jordan Marshall",
+       "title": "Vice Chair, District Three",
+       "email": "jmarshall@orangecountyva.gov"
+      },
+      {
+       "name": "John Rhett",
+       "title": "District One",
+       "email": "jrhett@orangecountyva.gov"
+      },
+      {
+       "name": "Brandon Van Hoven",
+       "title": "District Two",
+       "email": "bvanhoven@orangecountyva.gov"
+      },
+      {
+       "name": "Faryn Raines",
+       "title": "District Four",
+       "email": "fcraines@orangecountyva.gov"
+      }
+     ],
+     "email": "zoning@orangecountyva.gov",
+     "phone": "(540) 672-4574",
+     "address": "Planning and Zoning Services, P.O. Box 111 (128 W. Main Street), Orange, VA 22960"
+    },
+    {
+     "name": "Orange County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.orangecountyva.gov/108/Board-of-Zoning-Appeals",
+     "members": [
+      {
+       "name": "Andy Hutchison",
+       "title": "Vice Chair, District One"
+      },
+      {
+       "name": "Ron Burleson",
+       "title": "District Two"
+      },
+      {
+       "name": "Bob Wilbanks",
+       "title": "District Three"
+      },
+      {
+       "name": "Alan MacDougall",
+       "title": "District Five"
+      }
+     ],
+     "email": "zoning@orangecountyva.gov",
+     "phone": "(540) 672-4574",
+     "address": "Planning and Zoning Services, P.O. Box 111 (128 W. Main Street), Orange, VA 22960"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Glenda Bradley Paul",
+     "title": "County Administrator",
+     "email": "gbradley@orangecountyva.gov",
+     "url": "https://www.orangecountyva.gov/144/Administration"
+    },
+    {
+     "name": "Josh Frederick",
+     "title": "Planning & Zoning Manager / Zoning Administrator",
+     "email": "jfrederick@orangecountyva.gov",
+     "url": "https://www.orangecountyva.gov/784/Planning-and-Zoning"
+    }
+   ],
+   "contact": {
+    "email": "gbradley@orangecountyva.gov",
+    "phone": "(540) 672-3313",
+    "address": "Orange County Administration, P.O. Box 111 (112 W. Main Street), Orange, VA 22960",
+    "label": "the County Administrator's office (clerk to the Board of Supervisors)"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. Printed supervisor terms end 31 Dec 2027 or 31 Dec 2029, so no supervisor seat was on the 3 November 2026 ballot. The addresses for Supervisor Capelle (a gmail.com address) and Supervisor Coleman (chale@orangecountyva.gov, labelled 'Email Crystal Hale') are copied exactly as the county's district pages publish them. The BZA page still lists Brit Lewis (District Four) as Chair with a printed term that ended 30 June 2026; that seat is left out because the page does not show a reappointment. BZA members' published addresses are personal mailboxes and were not copied; Planning and Zoning Services is given as the contact. The county publishes no board-wide mailbox.",
+   "sources": [
+    "https://www.orangecountyva.gov/95/Board-of-Supervisors",
+    "https://www.orangecountyva.gov/574/district-one",
+    "https://www.orangecountyva.gov/575/district-two",
+    "https://www.orangecountyva.gov/595/district-three",
+    "https://www.orangecountyva.gov/597/district-four",
+    "https://www.orangecountyva.gov/600/district-five",
+    "https://www.orangecountyva.gov/121/Planning-Commission",
+    "https://www.orangecountyva.gov/108/Board-of-Zoning-Appeals",
+    "https://www.orangecountyva.gov/144/Administration",
+    "https://www.orangecountyva.gov/784/Planning-and-Zoning"
+   ]
   }
  },
  "munis": {
@@ -1138,6 +1433,196 @@
     "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php",
     "https://www.greensvillecountyva.gov/departments/adminstrative_building/planning/index.php",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.514694&y=36.736736&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Prince Edward County|Farmville": {
+   "municipality": "Town of Farmville",
+   "type": "town",
+   "website": "https://www.farmvilleva.com/",
+   "bodies": [
+    {
+     "name": "Farmville Town Council",
+     "role": "governing",
+     "url": "https://www.farmvilleva.com/183/Town-Council",
+     "email": "mmckay@farmvilleva.com",
+     "phone": "434-392-5686",
+     "address": "Town of Farmville, 116 North Main Street (P.O. Drawer 368), Farmville, VA 23901",
+     "members": [
+      {
+       "name": "Brian R. Vincent",
+       "title": "Mayor",
+       "email": "bvincent@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/187/Brian-R-Vincent-Mayor"
+      },
+      {
+       "name": "A.D. “Chuckie” Reid",
+       "title": "Vice Mayor, Ward C",
+       "email": "creid@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/188/AD-Chuckie-Reid-Vice-Mayor"
+      },
+      {
+       "name": "John Hardy",
+       "title": "Council Member, Ward A",
+       "email": "jhardy@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/189/John-Hardy"
+      },
+      {
+       "name": "Adam Yoelin",
+       "title": "Council Member, Ward B",
+       "email": "ayoelin@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/194/Adam-Yoelin"
+      },
+      {
+       "name": "Donald L. Hunter",
+       "title": "Council Member, Ward D",
+       "email": "dhunter@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/192/Donald-L-Hunter"
+      },
+      {
+       "name": "Sallie O. Amos",
+       "title": "Council Member, Ward E",
+       "email": "samos@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/190/Sallie-O-Amos"
+      },
+      {
+       "name": "Daniel E. Dwyer",
+       "title": "Council Member, At-large",
+       "email": "ddwyer@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/191/Daniel-E-Dwyer"
+      },
+      {
+       "name": "Thomas M. Pairet",
+       "title": "Council Member, At-large",
+       "email": "tpairet@farmvilleva.com",
+       "url": "https://www.farmvilleva.com/193/Thomas-M-Pairet"
+      }
+     ]
+    },
+    {
+     "name": "Farmville Planning Commission",
+     "role": "planning",
+     "url": "https://www.farmvilleva.com/169/Planning-Commission",
+     "email": "aaustin@farmvilleva.com",
+     "phone": "434-392-8465",
+     "address": "Community Development, 116 North Main Street (P.O. Drawer 368), Farmville, VA 23901",
+     "members": [
+      {
+       "name": "Dr. John Miller",
+       "title": "Chairperson, At-large"
+      },
+      {
+       "name": "Jennifer Fraley",
+       "title": "Member, Ward A"
+      },
+      {
+       "name": "Bruce Davis",
+       "title": "Member, Ward B"
+      },
+      {
+       "name": "Cameron Patterson",
+       "title": "Member, Ward C"
+      },
+      {
+       "name": "Patrick Crute",
+       "title": "Member, Ward D"
+      },
+      {
+       "name": "Sydney French",
+       "title": "Member, Ward E"
+      },
+      {
+       "name": "Abigail O'Connor",
+       "title": "Member, At-large"
+      }
+     ]
+    },
+    {
+     "name": "Farmville Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.farmvilleva.com/168/Board-of-Zoning-Appeals",
+     "email": "aaustin@farmvilleva.com",
+     "phone": "434-392-8465",
+     "address": "Community Development, 116 North Main Street (P.O. Drawer 368), Farmville, VA 23901",
+     "members": [
+      {
+       "name": "Kyle Campbell",
+       "title": "Member"
+      },
+      {
+       "name": "Eboni Lee",
+       "title": "Member"
+      },
+      {
+       "name": "Shaunna Hunter-McKinney",
+       "title": "Member"
+      },
+      {
+       "name": "Dr. John Miller",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ashley Atkins-Austin",
+     "title": "Director of Community Development",
+     "email": "aaustin@farmvilleva.com",
+     "url": "https://www.farmvilleva.com/m/directory/department?did=28"
+    },
+    {
+     "name": "Mary McKay",
+     "title": "Clerk of Council",
+     "email": "mmckay@farmvilleva.com",
+     "url": "https://www.farmvilleva.com/186/Clerk-of-Council"
+    }
+   ],
+   "contact": {
+    "email": "mmckay@farmvilleva.com",
+    "phone": "434-392-9465",
+    "address": "Clerk of Council, Town of Farmville, 116 North Main Street (P.O. Drawer 368), Farmville, VA 23901",
+    "label": "the Clerk of Council"
+   },
+   "confidence": "medium",
+   "checked": "2026-11-22",
+   "note": "The example site (HIT Park, 230 Kelly Lane) is outside the Town of Farmville per the U.S. Census geocoder (unincorporated Prince Edward County), so the Prince Edward County Board of Supervisors decides there; the Farmville Town Council decides only inside the town limits. Town rosters were read on the town site on 2026-11-22. The town's pages give terms expiring 12/31/2026 for the Mayor (Vincent) and for Reid (Ward C), Hardy (Ward A), Yoelin (Ward B) and Pairet (At-large), so those five seats were on the 3 November 2026 ballot. The county registrar's page only links to the Virginia Department of Elections results site, which could not be opened from this research session (HTTP 403), so no winner is recorded and no 'from'/'until' dates were set; recheck before 1 January 2027, when new terms begin (Va. Code 24.2-222.1). The town's pages do not name the Town Manager. The BZA page lists a fifth seat with a term date (5/31/2026) but no name.",
+   "sources": [
+    "https://www.farmvilleva.com/183/Town-Council",
+    "https://www.farmvilleva.com/187/Brian-R-Vincent-Mayor",
+    "https://www.farmvilleva.com/188/AD-Chuckie-Reid-Vice-Mayor",
+    "https://www.farmvilleva.com/189/John-Hardy",
+    "https://www.farmvilleva.com/194/Adam-Yoelin",
+    "https://www.farmvilleva.com/192/Donald-L-Hunter",
+    "https://www.farmvilleva.com/190/Sallie-O-Amos",
+    "https://www.farmvilleva.com/191/Daniel-E-Dwyer",
+    "https://www.farmvilleva.com/193/Thomas-M-Pairet",
+    "https://www.farmvilleva.com/169/Planning-Commission",
+    "https://www.farmvilleva.com/168/Board-of-Zoning-Appeals",
+    "https://www.farmvilleva.com/176/Elections",
+    "https://www.farmvilleva.com/186/Clerk-of-Council",
+    "https://www.farmvilleva.com/m/directory/department?did=28",
+    "https://www.farmvilleva.com/Directory.aspx",
+    "https://www.co.prince-edward.va.us/Departments/Voter-Registrar",
+    "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.35012&y=37.288517&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Orange County|Locust Grove": {
+   "municipality": "Locust Grove (unincorporated, Orange County)",
+   "type": "unincorporated community",
+   "website": "https://www.orangecountyva.gov/",
+   "contact": {
+    "email": "gbradley@orangecountyva.gov",
+    "phone": "(540) 672-3313",
+    "address": "Orange County Administration, P.O. Box 111 (112 W. Main Street), Orange, VA 22960",
+    "label": "the County Administrator's office (clerk to the Board of Supervisors)"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Locust Grove is an unincorporated postal community; the U.S. Census geocoder places the example site (Wilderness Crossing, 4447 Germanna Hwy) in Orange County outside any incorporated place. The Orange County Board of Supervisors decides rezonings and special use permits, after a Planning Commission recommendation.",
+   "sources": [
+    "https://www.orangecountyva.gov/95/Board-of-Supervisors",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.73109&y=38.33316&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }

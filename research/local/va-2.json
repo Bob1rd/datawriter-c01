@@ -1532,6 +1532,342 @@
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51735&y=38.318707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
       ],
       "checked": "2026-11-22"
+    },
+    "Goochland County": {
+      "seat": "Goochland",
+      "website": "https://www.goochlandva.us/",
+      "leadershipPage": "https://www.goochlandva.us/158/Board-of-Supervisors",
+      "governmentType": "Board of Supervisors (5)",
+      "leaders": [
+        {
+          "name": "Jonathan Christy",
+          "title": "Chair, District 1",
+          "email": "jchristy@goochlandva.us",
+          "url": "https://www.goochlandva.us/158/Board-of-Supervisors"
+        },
+        {
+          "name": "Neil Spoonhower",
+          "title": "Vice-Chair, District 2",
+          "email": "nspoonhower@goochlandva.us",
+          "url": "https://www.goochlandva.us/158/Board-of-Supervisors"
+        },
+        {
+          "name": "Tom Winfree",
+          "title": "Supervisor, District 3",
+          "email": "twinfree@goochlandva.us",
+          "url": "https://www.goochlandva.us/158/Board-of-Supervisors"
+        },
+        {
+          "name": "Charlie Vaughters",
+          "title": "Supervisor, District 4",
+          "email": "cvaughters@goochlandva.us",
+          "url": "https://www.goochlandva.us/158/Board-of-Supervisors"
+        },
+        {
+          "name": "Jonathan Lyle",
+          "title": "Supervisor, District 5",
+          "email": "jlyle@goochlandva.us",
+          "url": "https://www.goochlandva.us/158/Board-of-Supervisors"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Goochland County Planning Commission",
+          "role": "planning",
+          "url": "https://goochlandva.granicus.com/boards/w/6b9d5c7521fc8c16/boards/46045",
+          "email": "planningdept@goochlandva.us",
+          "phone": "804-556-5860",
+          "address": "P.O. Box 103, Goochland, VA 23063",
+          "members": [
+            {
+              "name": "Guy Kemmerly",
+              "title": "Member, District 1",
+              "email": "gkemmerly@goochlandva.us"
+            },
+            {
+              "name": "Curt Pituck",
+              "title": "Member, District 4",
+              "email": "cpituck@goochlandva.us"
+            },
+            {
+              "name": "Martin S. Dean",
+              "title": "Member, District 5",
+              "email": "mdean@goochlandva.us"
+            }
+          ]
+        },
+        {
+          "name": "Goochland County Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://goochlandva.granicus.com/boards/w/6b9d5c7521fc8c16/boards/46033",
+          "email": "mharwood@goochlandva.us",
+          "phone": "804-556-5859",
+          "address": "P.O. Box 103, Goochland, VA 23063",
+          "members": [
+            {
+              "name": "Sam Babbitt",
+              "title": "Member"
+            },
+            {
+              "name": "John D. Boatwright",
+              "title": "Member"
+            },
+            {
+              "name": "William J. Lacy",
+              "title": "Member"
+            },
+            {
+              "name": "David L. McDonald",
+              "title": "Member"
+            },
+            {
+              "name": "Karyl Cook",
+              "title": "Member"
+            },
+            {
+              "name": "Arnold Rosenberg",
+              "title": "Alternate"
+            },
+            {
+              "name": "Victor Hines, Jr.",
+              "title": "Alternate"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Jeremy Raley",
+          "title": "County Administrator",
+          "email": "jraley@goochlandva.us",
+          "url": "https://www.goochlandva.us/Directory.aspx?DID=4"
+        },
+        {
+          "name": "Keri Ragland",
+          "title": "Director of Planning & Zoning",
+          "email": "planningdept@goochlandva.us",
+          "url": "https://www.goochlandva.us/Directory.aspx?DID=21"
+        },
+        {
+          "name": "Maria Harwood",
+          "title": "BZA Secretary",
+          "email": "mharwood@goochlandva.us",
+          "url": "https://www.goochlandva.us/175/Board-of-Zoning-Appeals"
+        }
+      ],
+      "contact": {
+        "email": "BOSCOMMENT@GOOCHLANDVA.US",
+        "phone": "804-556-5800",
+        "address": "1800 Sandy Hook Road, P.O. Box 10, Goochland, VA 23063",
+        "label": "the Board of Supervisors (County Administration)"
+      },
+      "confidence": "high",
+      "note": "Five supervisors elected by district; county supervisors were not on the 3 November 2026 ballot for full terms (Virginia county boards are elected in odd years; the county's page prints no term dates). The Planning Commission and Board of Zoning Appeals rosters are on the county's boards portal (goochlandva.granicus.com), linked from the county's own pages; the Planning Commission roster shows three members and two current vacancies and names no chair. The BOSCOMMENT mailbox is the address the county publishes for comments to the Board. Goochland County has no incorporated towns.",
+      "sources": [
+        "https://www.goochlandva.us/158/Board-of-Supervisors",
+        "https://www.goochlandva.us/207/Planning-Commission",
+        "https://goochlandva.granicus.com/boards/w/6b9d5c7521fc8c16/boards/46045",
+        "https://www.goochlandva.us/175/Board-of-Zoning-Appeals",
+        "https://goochlandva.granicus.com/boards/w/6b9d5c7521fc8c16/boards/46033",
+        "https://www.goochlandva.us/Directory.aspx?DID=4",
+        "https://www.goochlandva.us/Directory.aspx?DID=21",
+        "https://www.goochlandva.us/242/Planning-Zoning"
+      ],
+      "checked": "2026-11-22"
+    },
+    "City of Manassas": {
+      "seat": "Manassas",
+      "website": "https://www.manassasva.gov/",
+      "leadershipPage": "https://www.manassasva.gov/connect/mayor_and_council/index.php",
+      "governmentType": "Mayor and City Council (6 council members, at large; council-manager)",
+      "leaders": [
+        {
+          "name": "Ralph J. Smith",
+          "title": "Interim Mayor",
+          "url": "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+          "email": "rsmith@manassasva.gov",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Mark D. Wolfe",
+          "title": "Vice Mayor",
+          "url": "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+          "email": "mwolfe@manassasva.gov"
+        },
+        {
+          "name": "Theresa Coates Ellis",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+          "email": "tellis@manassasva.gov",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Ashley Hutson",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+          "email": "ahutson@manassasva.gov"
+        },
+        {
+          "name": "Sonia V. Luna",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+          "email": "sluna@manassasva.gov",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Tom Osina",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+          "email": "tosina@manassasva.gov"
+        },
+        {
+          "name": "Dianne Lane",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/Voter%20Registration/2026%20Elections/2026-11-03%20General%20Election%20Official%20Results%20for%20City%20of%20Manassas.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Jill M. Spall",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/Voter%20Registration/2026%20Elections/2026-11-03%20General%20Election%20Official%20Results%20for%20City%20of%20Manassas.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Helen Anne Zurita",
+          "title": "Council Member",
+          "url": "https://www.manassasva.gov/Voter%20Registration/2026%20Elections/2026-11-03%20General%20Election%20Official%20Results%20for%20City%20of%20Manassas.pdf",
+          "from": "2027-01-01"
+        }
+      ],
+      "bodies": [
+        {
+          "name": "Manassas City Planning Commission",
+          "role": "planning",
+          "url": "https://www.manassasva.gov/community_development/meetings_and_hearings/planning_commission.php",
+          "email": "PlanningCommission@ci.manassas.va.us",
+          "phone": "703-257-8223",
+          "address": "9027 Center St., Manassas, VA 20110",
+          "members": [
+            {
+              "name": "Dheeraj Jagadev",
+              "title": "Chair"
+            },
+            {
+              "name": "Robert Keller",
+              "title": "Vice Chair"
+            },
+            {
+              "name": "Miguel Pires",
+              "title": "Member"
+            },
+            {
+              "name": "Jeremy Rood",
+              "title": "Member"
+            },
+            {
+              "name": "Eric Brescia",
+              "title": "Member"
+            },
+            {
+              "name": "Charles Sweet",
+              "title": "Member"
+            },
+            {
+              "name": "Harrison Premen",
+              "title": "Member"
+            }
+          ]
+        },
+        {
+          "name": "Manassas City Board of Zoning Appeals",
+          "role": "zoning",
+          "url": "https://www.manassasva.gov/community_development/meetings_and_hearings/board_of_zoning_appeals.php",
+          "email": "csamples@ci.manassas.va.us",
+          "phone": "703-257-8223",
+          "address": "9027 Center St., Manassas, VA 20110",
+          "members": [
+            {
+              "name": "Bob Fox",
+              "title": "Chair"
+            },
+            {
+              "name": "Ben Walters",
+              "title": "Vice-Chair"
+            },
+            {
+              "name": "John Lassiter",
+              "title": "Secretary"
+            },
+            {
+              "name": "Tregg Mays",
+              "title": "Member"
+            },
+            {
+              "name": "Axell T. Bautista",
+              "title": "Member"
+            },
+            {
+              "name": "Michael Turchetti",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Steve Burke",
+          "title": "City Manager",
+          "email": "citymanager@ci.manassas.va.us",
+          "url": "https://www.manassasva.gov/connect/city_manager_s_office/senior_leadership_team/index.php"
+        },
+        {
+          "name": "Matt Arcieri",
+          "title": "Assistant City Manager / Director of Planning & Community Development",
+          "email": "marcieri@ci.manassas.va.us",
+          "url": "https://www.manassasva.gov/community_development/index.php"
+        },
+        {
+          "name": "Christian Samples",
+          "title": "Zoning Administrator / Planning Manager",
+          "email": "csamples@ci.manassas.va.us",
+          "url": "https://www.manassasva.gov/community_development/meetings_and_hearings/planning_commission.php"
+        },
+        {
+          "name": "Eric W. Smith II",
+          "title": "City Clerk",
+          "email": "ewsmith@manassasva.gov",
+          "url": "https://www.manassasva.gov/connect/city_manager_s_office/senior_leadership_team/index.php"
+        }
+      ],
+      "contact": {
+        "email": "mayorandcouncil@manassasva.gov",
+        "phone": "703-257-8211",
+        "address": "9027 Center St., 4th floor, Manassas, VA 20110",
+        "label": "the Mayor and City Council office (City Clerk)"
+      },
+      "confidence": "medium",
+      "note": "Independent city; the City Council decides rezonings and special use permits. Three council seats were on the 3 November 2026 ballot. The Virginia Department of Elections results site refused every request (HTTP 403) on 18, 19 and 22 November 2026, so the result was read from the City of Manassas Electoral Board's official results (the general registrar's page says these are posted once certified at the local level): Dianne Lane 6,796, Jill M. Spall 6,229 and Helen Anne Zurita 5,833 won the three seats; Theresa Coates Ellis was fourth with 5,076. They take office on 1 January 2027 (Va. Code § 24.2-222.1). The seats up were those filled in November 2022: the city's member pages say Smith and Coates Ellis were re-elected on 8 November 2022, and the city's 2024 official results show Hutson, Osina and Wolfe elected then, which leaves Luna's as the third seat; Luna was not a candidate. Coates Ellis, Luna and Smith therefore carry until 2027-01-01. Ralph J. Smith was appointed Interim Mayor on 27 October 2026 and no mayoral contest appears in the 3 November 2026 results; the city's pages do not say whether his interim appointment outlasts his council term, so he also carries until 2027-01-01 - check the mayor's office again in January 2027. The page's 'Email Mayor' link still points to a previous mayor's mailbox and is not used; Smith's address is from the Mayor & Council Directory. The vice mayor is chosen by council and may change in January 2027.",
+      "sources": [
+        "https://www.manassasva.gov/connect/mayor_and_council/index.php",
+        "https://www.manassasva.gov/connect/mayor_and_council/mayor_council_directory.php",
+        "https://www.manassasva.gov/connect/mayor_and_council/ralph_j_smith.php",
+        "https://www.manassasva.gov/connect/mayor_and_council/theresa_coates_ellis.php",
+        "https://www.manassasva.gov/connect/mayor_and_council/mark_d_wolfe.php",
+        "https://www.manassasva.gov/connect/mayor_and_council/ashley_hutson.php",
+        "https://www.manassasva.gov/connect/mayor_and_council/tom_c_osina.php",
+        "https://www.manassasva.gov/voter_registration_and_elections/election_results1.php",
+        "https://www.manassasva.gov/Voter%20Registration/2026%20Elections/2026-11-03%20General%20Election%20Official%20Results%20for%20City%20of%20Manassas.pdf",
+        "https://www.manassasva.gov/Voter%20Registration/2024%20Elections/City%20of%20Manassas%20Election%20Results%20-%20November%205%202024.pdf",
+        "https://www.manassasva.gov/voter_registration_and_elections/upcoming_elections.php",
+        "https://www.manassasva.gov/community_development/meetings_and_hearings/planning_commission.php",
+        "https://www.manassasva.gov/community_development/meetings_and_hearings/board_of_zoning_appeals.php",
+        "https://www.manassasva.gov/connect/city_manager_s_office/senior_leadership_team/index.php",
+        "https://www.manassasva.gov/connect/city_manager_s_office/index.php",
+        "https://www.manassasva.gov/community_development/index.php",
+        "https://www.manassasva.gov/connect/city_clerk/index.php",
+        "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+      ],
+      "checked": "2026-11-22"
     }
   },
   "munis": {
@@ -2678,6 +3014,42 @@
       "note": "Fredericksburg is an independent city (the U.S. Census geocoder places the example site, 3050 Gordon W. Shelton Blvd at Celebrate Virginia South, inside the city). The Fredericksburg City Council decides, after a Planning Commission recommendation. The city's website (www.fredericksburgva.gov) refused every scripted request on 18, 19 and 22 November 2026 (HTTP 403 from a Cloudflare challenge page; the fetch tool could not resolve the host), so no official page could be read. The city record therefore lists no names yet.",
       "sources": [
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51735&y=38.318707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ],
+      "checked": "2026-11-22"
+    },
+    "Goochland County|Henrico": {
+      "municipality": "Unincorporated Goochland County (Henrico postal address)",
+      "type": "unincorporated community",
+      "website": "https://www.goochlandva.us/",
+      "confidence": "high",
+      "note": "The tracker's place name \"Henrico\" is a postal address only: the U.S. Census geocoder places the example site (Tuckahoe Technology Park, between Hockett Rd and Route 288) in Goochland County outside any incorporated place, so Henrico County has no say. The Goochland County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.goochlandva.us/158/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.680115&y=37.61871&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ],
+      "checked": "2026-11-22"
+    },
+    "Goochland County|Kents Store": {
+      "municipality": "Unincorporated Goochland County (Kents Store postal address)",
+      "type": "unincorporated community",
+      "website": "https://www.goochlandva.us/",
+      "confidence": "high",
+      "note": "Kents Store is a postal community; the U.S. Census geocoder places the example site (5735 State Route 653) in Goochland County outside any incorporated place. The Goochland County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation.",
+      "sources": [
+        "https://www.goochlandva.us/158/Board-of-Supervisors",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.0388&y=37.88311&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ],
+      "checked": "2026-11-22"
+    },
+    "City of Manassas|Manassas": {
+      "municipality": "City of Manassas",
+      "type": "independent city",
+      "website": "https://www.manassasva.gov/",
+      "confidence": "high",
+      "note": "Manassas is an independent city (the U.S. Census geocoder places the example site inside the City of Manassas). The Manassas City Council listed in the city record decides, after a Planning Commission recommendation. Sites with a Manassas postal address outside the city limits are in Prince William County and are decided by its Board of County Supervisors.",
+      "sources": [
+        "https://www.manassasva.gov/connect/mayor_and_council/index.php",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51592&y=38.733845&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
       ],
       "checked": "2026-11-22"
     }

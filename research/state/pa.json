@@ -1,6 +1,6 @@
 {
   "state": "PA",
-  "checked": "2026-11-19",
+  "checked": "2026-11-22",
   "STATE": {
     "leaders": [
       {
@@ -65,7 +65,7 @@
         "role": "Leads state incentives and site programs that attract data center projects"
       }
     ],
-    "note": "Checked 19 Nov 2026. 3 November 2026 election: governor and lieutenant governor were on the ballot. Results are not yet certified: the Department of State's 13 Nov 2026 release says the race for governor is under a risk-limiting audit and that counties must certify their results to the Department by 23 Nov 2026. The state results site (electionreturns.pa.gov) refused automated access, so the unofficial totals were not read and no winner is recorded; Josh Shapiro and Austin Davis are shown as the sitting Governor and Lieutenant Governor on pa.gov and carry no dates. Re-check after certification. All five Public Utility Commission members are listed as shown on the PUC's commissioners page; the PUC, DEP and DCED heads are appointed, not elected.",
+    "note": "Checked 22 Nov 2026. 3 November 2026 election: governor and lieutenant governor were on the ballot. Results are not yet certified: the Department of State's 13 Nov 2026 release says the race for governor is under a risk-limiting audit and that counties must certify their results to the Department by 23 Nov 2026, which is still ahead. The state results site (electionreturns.pa.gov) refused automated access, so the unofficial totals were not read and no winner is recorded; Josh Shapiro and Austin Davis are shown as the sitting Governor and Lieutenant Governor on pa.gov and carry no dates. Re-check after certification. All five Public Utility Commission members are listed as shown on the PUC's commissioners page; the PUC, DEP and DCED heads are appointed, not elected.",
     "contact": {
       "form": "https://www.pa.gov/form/governor/contact.html",
       "phone": "717-787-2500",
