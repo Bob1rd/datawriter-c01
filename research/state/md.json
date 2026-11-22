@@ -1,6 +1,6 @@
 {
   "state": "MD",
-  "checked": "2026-11-19",
+  "checked": "2026-11-22",
   "STATE": {
     "leaders": [
       {
@@ -65,7 +65,7 @@
         "role": "Leads state business incentives and recruitment, including data center projects"
       }
     ],
-    "note": "Checked Nov 19, 2026 on official pages. Governor election Nov 3, 2026: the State Board of Elections page is still headed 'Unofficial 2026 Gubernatorial General Election Results' (all 1,979 election-day precincts reported); it shows incumbents Wes Moore and Aruna Miller (D) with 65.19% over Dan Cox and Rob Krop (R) with 30.45%. Results are not yet certified; as re-elected incumbents Moore and Miller carry no dates. The Public Service Commission page lists a chair and four commissioners: Kumar P. Barve (Chair since January 2026), Frederick H. Hoover, Bonnie A. Suchman, Odogwu Obi Linton and Ryan C. 'Chuck' McLean; the four commissioners were added. Barve's old page address no longer works, so his link now points to the commissioners page. The governor's cabinet pages still list Serena C. McIlwain (Environment) and Harry Coker Jr. (Commerce). Maryland has no separate siting board; the PSC approves power plants and transmission lines.",
+    "note": "Checked Nov 22, 2026 on official pages. Governor election Nov 3, 2026: the State Board of Elections page is still headed 'Unofficial 2026 Gubernatorial General Election Results' (all 1,979 election-day precincts reported); it shows incumbents Wes Moore and Aruna Miller (D) with 65.29% over Dan Cox and Rob Krop (R) with 30.35%. Results were not yet certified on Nov 22, 2026; as re-elected incumbents Moore and Miller carry no dates. The Public Service Commission page lists a chair and four commissioners: Kumar P. Barve (Chair since January 2026), Frederick H. Hoover, Bonnie A. Suchman, Odogwu Obi Linton and Ryan C. 'Chuck' McLean; the four commissioners were added. Barve's old page address no longer works, so his link now points to the commissioners page. The governor's cabinet pages still list Serena C. McIlwain (Environment) and Harry Coker Jr. (Commerce). Maryland has no separate siting board; the PSC approves power plants and transmission lines.",
     "contact": {
       "form": "https://governor.maryland.gov/contact-us",
       "phone": "(410) 974-3901",
@@ -74,7 +74,7 @@
     "contactNote": "Governor: no general email published; use the web form at governor.maryland.gov/contact-us (also toll-free (800) 811-8336). Lt. Governor, MDE Secretary and Commerce Secretary pages could not be fetched (rate-limited) and no emails were fou…"
   },
   "registry": {
-    "election": "Maryland county elections were held on Nov 3, 2026 (results still unofficial on Nov 19, 2026); winners take office in December."
+    "election": "Maryland county elections were held on Nov 3, 2026 (results still unofficial on Nov 22, 2026); winners take office in December."
   },
   "sources": [
     "https://governor.maryland.gov/",

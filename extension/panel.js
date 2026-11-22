@@ -973,8 +973,9 @@
     if (!next.length) return '';
     return html`<div class="fine incoming">${next.map((p) => html`<div>${tx('panel.incoming', { date: DCF.fmtDate(p.from), title: p.title || '' }, { name: html`<b>${p.name}</b>` })}</div>`)}</div>`;
   }
-  // A seat whose holder has left and whose successor is not on file: say so, rather than show nobody.
+  // A seat whose term on file has ended with nobody recorded after it: say so, rather than show nobody.
   // Results that were not certified when the roster was compiled leave such a gap on the handover day.
+  // The holder may have been re-elected, so the notice says the term ended, not that the person left.
   function lapsedNote(list) {
     const now = todayIso();
     const all = Array.isArray(list) ? list : [];

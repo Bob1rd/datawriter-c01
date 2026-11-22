@@ -1,13 +1,25 @@
 {
  "checked": "2026-11-22",
- "found": 207,
+ "found": 360,
  "notFound": [],
  "unread": {
-  "https://co.caroline.va.us/Directory.aspx?EID=128": {
+  "https://www.kinggeorgecountyva.gov/180/County-Administrator": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   },
-  "https://co.caroline.va.us/m/directory/department?did=9": {
+  "https://www.roanokecountyva.gov/305/Planning": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.roanokecountyva.gov/2877/Richard-L-Caywood-County-Administrator": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.roanokecountyva.gov/278/Planning-Commission": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
+  },
+  "https://www.ashlandva.gov/193/Planning-Community-Development": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   }

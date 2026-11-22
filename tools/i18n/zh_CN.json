@@ -886,5 +886,5 @@
   "letter.tone_conditions_won_short": "欢迎暂停，并为任何重启设定条件",
   "letter.tone_oppose_past_short": "请求他们反对任何重启的企图",
   "panel.research_notes": "调研备注",
-  "panel.lapsed": "{title}：该职位已于{date}易人。新任者尚未收录。"
+  "panel.lapsed": "{title}：所记录的任期已于{date}结束。现任者尚未收录。"
 }

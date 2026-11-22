@@ -29,7 +29,9 @@ The roster must be right on the day a letter is written, so people carry dates.
   Give the election authority's results page as `url`. Use certified or official results only.
   If the result is uncertified, in a recount or headed to a runoff, leave the winner out and say so in `note`.
 - The start date comes from the state constitution, statute or the body's own site. Put the citation in `note`.
-- A re-elected incumbent needs no dates.
+- A re-elected incumbent needs no dates. If the seat was on the ballot and the official result could not be
+  read, give the holder `until` and say so in `note`: the panel then says the term on file has ended, which is
+  true whoever won.
 - No date fields means "in office with no known end".
 
 The panel shows a person only between `from` and `until`. So both the outgoing and the incoming holder are

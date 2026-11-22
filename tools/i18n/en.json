@@ -837,7 +837,7 @@
   "panel.rule_from": "since {date}",
   "panel.rule_to": "until {date}",
   "panel.incoming": "Taking office {date}: {name}, {title}",
-  "panel.until": "in office until {date}",
+  "panel.until": "term ends {date}",
   "panel.fact_size_class": "Size class",
   "panel.fact_purpose": "Purpose",
   "panel.fact_buildings_note": "Buildings",
@@ -886,5 +886,5 @@
   "letter.tone_conditions_won_short": "Welcomes the pause and sets conditions for any restart",
   "letter.tone_oppose_past_short": "Asks them to oppose any revival",
   "panel.research_notes": "Research notes",
-  "panel.lapsed": "{title}: this seat changed hands on {date}. The new holder is not on file yet."
+  "panel.lapsed": "{title}: the term on file ended on {date}. The current holder is not on file yet."
 }

@@ -837,7 +837,7 @@
   "panel.rule_from": "desde el {date}",
   "panel.rule_to": "hasta el {date}",
   "panel.incoming": "Asume el cargo el {date}: {name}, {title}",
-  "panel.until": "en el cargo hasta el {date}",
+  "panel.until": "el mandato termina el {date}",
   "panel.fact_size_class": "Clase de tamaño",
   "panel.fact_purpose": "Finalidad",
   "panel.fact_buildings_note": "Edificios",
@@ -886,5 +886,5 @@
   "letter.tone_conditions_won_short": "Celebra la pausa y fija condiciones para cualquier reanudación",
   "letter.tone_oppose_past_short": "Les pide que se opongan a cualquier intento de reactivarlo",
   "panel.research_notes": "Notas de la investigación",
-  "panel.lapsed": "{title}: este cargo cambió de manos el {date}. El nuevo titular aún no está registrado."
+  "panel.lapsed": "{title}: el mandato registrado terminó el {date}. El titular actual aún no está registrado."
 }

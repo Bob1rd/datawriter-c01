@@ -1,6 +1,6 @@
 {
   "state": "IA",
-  "checked": "2026-11-19",
+  "checked": "2026-11-22",
   "STATE": {
     "leaders": [
       {
@@ -61,10 +61,10 @@
         "email": "iowaoca@oca.iowa.gov"
       }
     ],
-    "note": "Checked Nov 19, 2026 on official pages. Iowa voted for governor and lieutenant governor on Nov 3, 2026; Gov. Kim Reynolds and Lt. Gov. Chris Cournoyer were not on that ballot, so both seats change hands. Their terms end when the new term begins on the Tuesday after the second Monday of January (Iowa Constitution, Art. IV, sec. 15), which is Jan 12, 2027, so both carry until 2027-01-12. The successors are NOT listed yet: the Iowa Secretary of State's results site (electionresults.iowa.gov) is still headed 'Unofficial Results' (last updated Nov 19, 2026; it shows the Rob Sand / Dave Muhlbauer ticket ahead of Zach Lahn / Derek Wulf), and the state canvass is due no later than 27 days after the election (Iowa Code 50.38), about Nov 30, 2026. Add the winners with from 2027-01-12 once the canvass is approved. The Iowa Utilities Commission page lists three members: Sarah M. Martz (Chair), Joshua J. Byrnes, and Jon Dunwell (appointed Oct 5, 2026); the two commissioners were added here. Kayla Lyon is not named on the DNR leadership page itself; she was confirmed as DNR director from a DNR news release dated Nov 9, 2026. A new governor will appoint or reappoint the DNR and IEDA directors and IUC members, so these may change in 2027. Iowa has no separate siting board; the IUC handles siting."
+    "note": "Checked Nov 22, 2026 on official pages. Iowa voted for governor and lieutenant governor on Nov 3, 2026; Gov. Kim Reynolds and Lt. Gov. Chris Cournoyer were not on that ballot, so both seats change hands. Their terms end when the new term begins on the Tuesday after the second Monday of January (Iowa Constitution, Art. IV, sec. 15), which is Jan 12, 2027, so both carry until 2027-01-12. The successors are NOT listed yet: the Iowa Secretary of State's results site (electionresults.iowa.gov) is still headed 'Unofficial Results' (last updated Nov 20, 2026; it shows the Rob Sand / Dave Muhlbauer ticket ahead of Zach Lahn / Derek Wulf), and the state canvass is due no later than 27 days after the election (Iowa Code 50.38), about Nov 30, 2026. Add the winners with from 2027-01-12 once the canvass is approved. The Iowa Utilities Commission page lists three members: Sarah M. Martz (Chair), Joshua J. Byrnes, and Jon Dunwell (appointed Oct 5, 2026); the two commissioners were added here. Kayla Lyon is not named on the DNR leadership page itself; she was confirmed as DNR director from a DNR news release dated Nov 9, 2026. A new governor will appoint or reappoint the DNR and IEDA directors and IUC members, so these may change in 2027. Iowa has no separate siting board; the IUC handles siting."
   },
   "registry": {
-    "election": "Iowa voted for governor and county supervisors on Nov 3, 2026 (state results were still unofficial on Nov 19, 2026); the new governor takes office Jan 12, 2027, and city councils were elected in November 2025."
+    "election": "Iowa voted for governor and county supervisors on Nov 3, 2026 (state results were still unofficial on Nov 22, 2026); the new governor takes office Jan 12, 2027, and city councils were elected in November 2025."
   },
   "sources": [
     "https://governor.iowa.gov/meet-governor-kim-reynolds",

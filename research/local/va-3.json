@@ -832,7 +832,19 @@
      "address": "Planning Commission, 1781 Greensville County Circle, Emporia, VA 23847",
      "members": [
       {
+       "name": "Adrian T. Chatman",
+       "title": "Election District One"
+      },
+      {
+       "name": "Annie Odom",
+       "title": "Election District One"
+      },
+      {
        "name": "Joe C. Antorn, Jr.",
+       "title": "Election District Two"
+      },
+      {
+       "name": "Adolph Flowers",
        "title": "Election District Two"
       },
       {
@@ -840,8 +852,16 @@
        "title": "Board of Supervisors member, Election District Three"
       },
       {
+       "name": "Sandra Wiggins",
+       "title": "Election District Three"
+      },
+      {
        "name": "Jessica R. Byrd",
        "title": "Election District Three"
+      },
+      {
+       "name": "Jeff Robinson",
+       "title": "Election District Four"
       },
       {
        "name": "Chris Thompson",
@@ -856,6 +876,10 @@
      "phone": "(434) 348-4205",
      "address": "Board of Zoning Appeals, 1781 Greensville County Circle, Emporia, VA 23847",
      "members": [
+      {
+       "name": "L. Allen Little",
+       "title": "Chair"
+      },
       {
        "name": "Steven Craig Allen",
        "title": "Member"
@@ -897,7 +921,7 @@
    },
    "confidence": "medium",
    "checked": "2026-11-22",
-   "note": "Board of Supervisors read on the county site on 2026-11-22; supervisors are elected in odd-numbered years and none was found on the 3 November 2026 ballot. The planning commission page still lists five appointees whose printed terms ended 19 April 2026 (Adrian T. Chatman and Annie Odom, District One; Adolph Flowers, District Two; Sandra Wiggins, District Three; Jeff Robinson, District Four), and the BZA page still lists L. Allen Little as Chair with a printed term ending 28 February 2026. Those six are left out because the page does not show whether they were reappointed; only members with a current printed term are listed. Recheck both rosters.",
+   "note": "Board of Supervisors read on the county site on 2026-11-22; supervisors are elected in odd-numbered years and none was found on the 3 November 2026 ballot. Both appointed rosters are recorded as the county's pages list them today, but the pages look out of date: the planning commission page shows printed terms that ended 19 April 2026 for five appointees (Adrian T. Chatman, Annie Odom, Adolph Flowers, Sandra Wiggins, Jeff Robinson), and the BZA page shows L. Allen Little (Chair) with a printed term ending 28 February 2026. The pages do not say whether they were reappointed; recheck before writing to those six by name.",
    "sources": [
     "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php",
     "https://www.greensvillecountyva.gov/boards___commissions/county_boards_and_commissions/planning_commission/index.php",
@@ -1156,6 +1180,10 @@
        "title": "District Three"
       },
       {
+       "name": "Brit Lewis",
+       "title": "Chair, District Four"
+      },
+      {
        "name": "Alan MacDougall",
        "title": "District Five"
       }
@@ -1187,7 +1215,7 @@
    },
    "confidence": "high",
    "checked": "2026-11-22",
-   "note": "Roster read on the county site on 2026-11-22. Printed supervisor terms end 31 Dec 2027 or 31 Dec 2029, so no supervisor seat was on the 3 November 2026 ballot. The addresses for Supervisor Capelle (a gmail.com address) and Supervisor Coleman (chale@orangecountyva.gov, labelled 'Email Crystal Hale') are copied exactly as the county's district pages publish them. The BZA page still lists Brit Lewis (District Four) as Chair with a printed term that ended 30 June 2026; that seat is left out because the page does not show a reappointment. BZA members' published addresses are personal mailboxes and were not copied; Planning and Zoning Services is given as the contact. The county publishes no board-wide mailbox.",
+   "note": "Roster read on the county site on 2026-11-22. Printed supervisor terms end 31 Dec 2027 or 31 Dec 2029, so no supervisor seat was on the 3 November 2026 ballot. The addresses for Supervisor Capelle (a gmail.com address) and Supervisor Coleman (chale@orangecountyva.gov, labelled 'Email Crystal Hale') are copied exactly as the county's district pages publish them. The BZA page lists Brit Lewis (District Four) as Chair with a printed term that ended 30 June 2026; she is recorded as the page lists her (BZA members serve until a successor is appointed), but recheck that seat. BZA members' published addresses are personal mailboxes and were not copied; Planning and Zoning Services is given as the contact. The county publishes no board-wide mailbox.",
    "sources": [
     "https://www.orangecountyva.gov/95/Board-of-Supervisors",
     "https://www.orangecountyva.gov/574/district-one",
@@ -1199,6 +1227,142 @@
     "https://www.orangecountyva.gov/108/Board-of-Zoning-Appeals",
     "https://www.orangecountyva.gov/144/Administration",
     "https://www.orangecountyva.gov/784/Planning-and-Zoning"
+   ]
+  },
+  "Powhatan County": {
+   "seat": "Powhatan",
+   "website": "https://www.powhatanva.gov/",
+   "leadershipPage": "https://www.powhatanva.gov/155/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (5, one per district)",
+   "leaders": [
+    {
+     "name": "William (Bill) Donati, Jr.",
+     "title": "Chairman, District 1",
+     "email": "BDonati@PowhatanVA.gov",
+     "url": "https://www.powhatanva.gov/155/Board-of-Supervisors"
+    },
+    {
+     "name": "Mark Kinney",
+     "title": "Vice-Chairman, District 4",
+     "email": "MKinney@PowhatanVA.gov",
+     "url": "https://www.powhatanva.gov/155/Board-of-Supervisors"
+    },
+    {
+     "name": "Steve W. McClung",
+     "title": "Supervisor, District 2",
+     "email": "SMcClung@PowhatanVA.gov",
+     "url": "https://www.powhatanva.gov/155/Board-of-Supervisors"
+    },
+    {
+     "name": "Robert (Bob) Powers",
+     "title": "Supervisor, District 3",
+     "email": "RPowers@PowhatanVA.gov",
+     "url": "https://www.powhatanva.gov/155/Board-of-Supervisors"
+    },
+    {
+     "name": "Dr. Barbara Brown",
+     "title": "Supervisor, District 5",
+     "email": "BBrown@PowhatanVA.gov",
+     "url": "https://www.powhatanva.gov/155/Board-of-Supervisors"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Powhatan County Planning Commission",
+     "role": "planning",
+     "url": "https://www.powhatanva.gov/174/Planning-Commission",
+     "members": [
+      {
+       "name": "Craig Hughes",
+       "title": "Chairman, District 4",
+       "email": "chughes@powhatanva.gov"
+      },
+      {
+       "name": "Bobby Hall",
+       "title": "Vice-Chair, District 1",
+       "email": "bhall@powhatanva.gov"
+      },
+      {
+       "name": "Darlene Bowlin",
+       "title": "District 2",
+       "email": "dbowlin@powhatanva.gov"
+      },
+      {
+       "name": "Jessica Winall",
+       "title": "District 3",
+       "email": "jwinall@powhatanva.gov"
+      },
+      {
+       "name": "Kenneth Hatcher II",
+       "title": "District 5",
+       "email": "khatcher@powhatanva.gov"
+      }
+     ],
+     "email": "jsherry@powhatanva.gov",
+     "phone": "804-598-5621",
+     "address": "Planning and Zoning, 3834 Old Buckingham Road, Suite F, Powhatan, VA 23139"
+    },
+    {
+     "name": "Powhatan County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.powhatanva.gov/158/Board-of-Zoning-Appeals",
+     "members": [
+      {
+       "name": "Joey Paquette",
+       "title": "Chairman"
+      },
+      {
+       "name": "Steven Forrest",
+       "title": "Vice-Chairman"
+      },
+      {
+       "name": "Thomas A. Fletcher",
+       "title": "Member"
+      },
+      {
+       "name": "Mike Latham",
+       "title": "Member"
+      },
+      {
+       "name": "David Bradley",
+       "title": "Member"
+      }
+     ],
+     "email": "jsherry@powhatanva.gov",
+     "phone": "804-598-5621",
+     "address": "Planning and Zoning, 3834 Old Buckingham Road, Suite F, Powhatan, VA 23139"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Will Hagy",
+     "title": "County Administrator",
+     "email": "whagy@powhatanva.gov",
+     "url": "https://www.powhatanva.gov/220/County-Administration"
+    },
+    {
+     "name": "Jamie Sherry",
+     "title": "Director of Planning and Zoning",
+     "email": "jsherry@powhatanva.gov",
+     "url": "https://www.powhatanva.gov/285/Planning-Zoning"
+    }
+   ],
+   "contact": {
+    "email": "administration@powhatanva.gov",
+    "phone": "804-598-5612",
+    "address": "Powhatan County Board of Supervisors, 3834 Old Buckingham Road, Suite A, Powhatan, VA 23139",
+    "label": "the Board of Supervisors, through County Administration"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. The board page describes the five supervisors as serving the 2024-2027 term; no regular supervisor election was on the 3 November 2026 ballot. The Planning and Zoning office is given as the contact for the planning commission and BZA.",
+   "sources": [
+    "https://www.powhatanva.gov/155/Board-of-Supervisors",
+    "https://www.powhatanva.gov/m/directory/employee?eid=242",
+    "https://www.powhatanva.gov/174/Planning-Commission",
+    "https://www.powhatanva.gov/158/Board-of-Zoning-Appeals",
+    "https://www.powhatanva.gov/220/County-Administration",
+    "https://www.powhatanva.gov/285/Planning-Zoning"
    ]
   }
  },
@@ -1623,6 +1787,24 @@
    "sources": [
     "https://www.orangecountyva.gov/95/Board-of-Supervisors",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.73109&y=38.33316&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Powhatan County|Midlothian": {
+   "municipality": "Midlothian postal area (unincorporated Powhatan County)",
+   "type": "unincorporated community",
+   "website": "https://www.powhatanva.gov/",
+   "contact": {
+    "email": "administration@powhatanva.gov",
+    "phone": "804-598-5612",
+    "address": "Powhatan County Board of Supervisors, 3834 Old Buckingham Road, Suite A, Powhatan, VA 23139",
+    "label": "the Board of Supervisors, through County Administration"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "'Midlothian' here is a mailing address: the U.S. Census geocoder places the example site (1318 Page Rd) in Powhatan County, District 1, outside any incorporated place. The Powhatan County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation. (The Midlothian community itself lies mostly in Chesterfield County, which has no say over a Powhatan site.)",
+   "sources": [
+    "https://www.powhatanva.gov/155/Board-of-Supervisors",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.73239&y=37.50839&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }
