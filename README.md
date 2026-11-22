@@ -78,6 +78,8 @@ research/
   worklists/          per state: the counties and places that hold tracker records
   state/, local/      research results, one JSON file per batch
   figures.json        per-state comparison figures with their sources
+  follow-up.md        generated: seats awaiting certified results
+  verify-report.json  generated: the last source check
   snapshot/           a dated copy of the tracker's rows, for tests and worklists
 tools/
   build-leaders.mjs   validates research/ and merges it into extension/data/leaders/
@@ -86,9 +88,13 @@ tools/
   build-i18n.mjs      builds extension/i18n.js and checks every translation
   check-i18n.mjs      finds strings the code names that the catalog lacks
   coverage.mjs        writes docs/coverage.md
+  verify-sources.mjs  re-reads the page each researched official cites and checks the name is on it
+  follow-up.mjs       writes research/follow-up.md: seats whose successor is not on file yet
   make-worklists.mjs  writes research/worklists/
   build-zip.sh        packages extension/ into dist/
-  harness/            renders the panel in headless Chromium against a stand-in for the tracker
+  harness/run.mjs     renders both modes in headless Chromium against a stand-in for the tracker
+  harness/live.mjs    the same page against the tracker's live service
+  harness/extension.mjs  loads the unpacked extension itself: popup, background worker, panel page
   test/               tests for tracker.js against the snapshot
 docs/
   data-report.md      the tracker's layers, fields and coverage, and the fork decision
@@ -106,7 +112,11 @@ node tools/build-states.mjs          # rebuild extension/states.js
 node tools/build-i18n.mjs            # rebuild extension/i18n.js; fails on a missing translation
 node tools/check-i18n.mjs            # strings named in code but missing from the catalog
 node tools/coverage.mjs research/snapshot/<file>.json
+node tools/verify-sources.mjs        # check every researched name against the page it cites
+node tools/follow-up.mjs             # list the seats that need a second look after certification
 node tools/harness/run.mjs           # render both modes headlessly; screenshots in tools/harness/out/
+node tools/harness/live.mjs 20147    # the same, against the tracker's live service
+node tools/harness/extension.mjs     # load the real extension and drive popup, worker and panel
 sh tools/build-zip.sh                # write dist/datawriter-c01-<version>.zip
 ```
 

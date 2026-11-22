@@ -1,0 +1,86 @@
+#!/usr/bin/env node
+// Loads the unpacked extension itself in Chromium and drives it the way a person would: the toolbar
+// popup takes a ZIP code, the background worker opens the panel page, the panel reads the tracker.
+// It uses the tracker's live service. Screenshots go to tools/harness/out/.
+//   node tools/harness/extension.mjs [zip]        default 08360 (Vineland, New Jersey)
+import { mkdir, mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+
+const zip = /^\d{5}$/.test(process.argv[2] || '') ? process.argv[2] : '08360';
+const here = dirname(fileURLToPath(import.meta.url));
+const ext = join(here, '..', '..', 'extension');
+const out = join(here, 'out');
+await mkdir(out, { recursive: true });
+const profile = await mkdtemp(join(tmpdir(), 'dcf-ext-'));
+const problems = [];
+const expect = (cond, what) => { if (!cond) problems.push(`missing: ${what}`); };
+
+// Extensions need a persistent profile, and the new headless mode.
+const context = await chromium.launchPersistentContext(profile, {
+  headless: false,
+  args: ['--headless=new', `--disable-extensions-except=${ext}`, `--load-extension=${ext}`],
+  viewport: { width: 1280, height: 950 },
+});
+try {
+  let [worker] = context.serviceWorkers();
+  if (!worker) worker = await context.waitForEvent('serviceworker', { timeout: 20000 });
+  const id = new URL(worker.url()).host;
+  console.log(`extension loaded: ${id}`);
+
+  // The popup: type a ZIP, press Find. The background worker opens the panel page.
+  const popup = await context.newPage();
+  popup.on('pageerror', (e) => problems.push(`popup error: ${e.message}`));
+  await popup.goto(`chrome-extension://${id}/popup.html`);
+  await popup.waitForSelector('#zip');
+  await popup.screenshot({ path: join(out, 'ext-popup.png') });
+  expect(/Datawriter c\.01/.test(await popup.innerText('header')), 'popup brand');
+  const opened = context.waitForEvent('page', { timeout: 20000 });
+  await popup.fill('#zip', zip);
+  await popup.press('#zip', 'Enter');
+  const panel = await opened;
+  panel.on('pageerror', (e) => problems.push(`panel error: ${e.message}`));
+  await panel.waitForLoadState('domcontentloaded');
+  expect(panel.url() === `chrome-extension://${id}/app.html`, `panel page opened (${panel.url()})`);
+
+  const inDrawer = (sel) => panel.locator('#dcf-root').locator(sel);
+  await inDrawer('.hero h2').waitFor({ timeout: 60000 });
+  const tour = inDrawer('.tour button');
+  if (await tour.count()) await tour.click();
+  await inDrawer('section.who .leaders li').first().waitFor({ timeout: 30000 }).catch(() => problems.push('missing: officials'));
+  await panel.waitForTimeout(2500);
+  const title = await inDrawer('.hero h2').innerText();
+  const text = await inDrawer('.body').innerText();
+  console.log(`ZIP ${zip}: nearest is "${title}"`);
+  expect(/FracTracker Alliance/.test(text), 'credit to the publisher');
+  expect(/Local rules on data centers/i.test(text), 'local rules block');
+  // Portraits and officials come from modules inside the extension.
+  const photos = await panel.evaluate(() => [...document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.av')].filter((a) => a.style.backgroundImage || a.querySelector('img')).length);
+  console.log(`portraits shown: ${photos}`);
+  await panel.screenshot({ path: join(out, 'ext-panel.png') });
+
+  // The composer opens and the send link is a mail link the browser hands off, nothing more.
+  const write = inDrawer('[data-act="write-top"]');
+  if (await write.count()) {
+    await write.click();
+    await inDrawer('textarea.letter').waitFor();
+    const hrefs = await panel.evaluate(() => [...document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.composer a[href]')].map((a) => a.getAttribute('href').slice(0, 40)));
+    expect(hrefs.some((h) => /^https:\/\/mail\.google\.com\/|^mailto:/.test(h)), 'mail hand-off links');
+    await panel.screenshot({ path: join(out, 'ext-composer.png') });
+  } else problems.push('missing: write button');
+
+  // The about page.
+  const about = await context.newPage();
+  await about.goto(`chrome-extension://${id}/about.html`);
+  await about.waitForTimeout(500);
+  expect(/FracTracker Alliance/.test(await about.innerText('main')), 'about page credits the publisher');
+  await about.screenshot({ path: join(out, 'ext-about.png'), fullPage: true });
+} finally {
+  await context.close();
+  await rm(profile, { recursive: true, force: true });
+}
+if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+console.log(`ok: screenshots in ${out}`);

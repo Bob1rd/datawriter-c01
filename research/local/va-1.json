@@ -1128,6 +1128,22 @@
     "https://staffordcountyva.gov/government/departments_p-z/planning_and_zoning/index.php",
     "https://staffordcountyva.gov/government/elected_and_appointed_officials/county_administrator.php"
    ]
+  },
+  "Fauquier County": {
+   "seat": "Warrenton",
+   "website": "https://www.fauquiercounty.gov/",
+   "governmentType": "Board of Supervisors",
+   "bodies": [],
+   "confidence": "low",
+   "note": "No names or contact details are recorded. The county's website (www.fauquiercounty.gov) refused every request from this session on 18 and 19 November 2026 (HTTP 403 'Access Denied' on the home page, the Board of Supervisors page, the agendas page and the registrar page), so the Board of Supervisors, Planning Commission and Board of Zoning Appeals rosters, the county administrator, the community development director and the board's address and phone could not be read on an official page. The Virginia Department of Elections results sites were also refused. Nothing was taken from memory, news or search snippets. All 12 tracker records in Fauquier County geocode to unincorporated county land, so the Board of Supervisors is the deciding body for every one of them: this record needs a second pass from a network that can open the county site."
+  },
+  "Culpeper County": {
+   "seat": "Culpeper",
+   "website": "https://web.culpepercounty.gov/",
+   "governmentType": "Board of Supervisors",
+   "bodies": [],
+   "confidence": "low",
+   "note": "No names or contact details are recorded. www.culpepercounty.gov redirects to web.culpepercounty.gov, which answered every request from this session on 19 November 2026 with a browser challenge page (HTTP 403, 'Just a moment... Enable JavaScript and cookies to continue'), and the county's BoardDocs meeting portal also returned 403. The Board of Supervisors, Planning Commission and Board of Zoning Appeals rosters, the county administrator, the planning director and the board's address and phone therefore could not be read on an official page. Nothing was taken from memory, news or search snippets. Seven of the tracker's 10 'Culpeper' records and the Stevensburg record are in unincorporated county land where the Board of Supervisors decides: this record needs a second pass from a network that can open the county site."
   }
  },
  "munis": {
@@ -1484,6 +1500,438 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.427&y=38.403713&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
     "https://staffordcountyva.gov/government/elected_and_appointed_officials/board_of_supervisors/index.php"
+   ]
+  },
+  "Fauquier County|Catlett": {
+   "municipality": "Catlett (unincorporated Fauquier County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Catlett is a postal/community name, not a municipality. The tracker's example address (Catlett Data Center Park: 3154 GASKINS LN; 38.661777, -77.63222) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Fauquier County, inside no town or city. The Fauquier County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). The county's roster could not be read this session (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.63222&y=38.661777&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fauquier County|Warrenton": {
+   "municipality": "Town of Warrenton",
+   "type": "town",
+   "website": "https://www.warrentonva.gov/",
+   "bodies": [
+    {
+     "name": "Warrenton Town Council",
+     "role": "governing",
+     "url": "https://www.warrentonva.gov/286/Town-Council",
+     "email": "townclerk@warrentonva.gov",
+     "phone": "(540) 347-1101",
+     "address": "Town Clerk, PO Box 341, Warrenton, VA 20188",
+     "members": [
+      {
+       "name": "H. E. Carter Nevill",
+       "title": "Mayor",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "cnevill@warrentonva.gov",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "Paul Mooney",
+       "title": "Council Member, At-large",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "pmooney@warrentonva.gov",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "David McGuire",
+       "title": "Council Member, At-large",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "dmcguire@warrentonva.gov",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "Roy Francis",
+       "title": "Council Member, Ward 1",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "rfrancis@warrentonva.gov"
+      },
+      {
+       "name": "William Semple II",
+       "title": "Council Member, Ward 2",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "wsemple@warrentonva.gov"
+      },
+      {
+       "name": "Larry Kovalik",
+       "title": "Council Member, Ward 3",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "lkovalik@warrentonva.gov"
+      },
+      {
+       "name": "Michele O'Halloran",
+       "title": "Council Member, Ward 4",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "mohalloran@warrentonva.gov"
+      },
+      {
+       "name": "Eric Gagnon",
+       "title": "Council Member, Ward 5",
+       "url": "https://www.warrentonva.gov/286/Town-Council",
+       "email": "egagnon@warrentonva.gov"
+      }
+     ]
+    },
+    {
+     "name": "Warrenton Planning Commission",
+     "role": "planning",
+     "url": "https://www.warrentonva.gov/303/Planning-Commission",
+     "email": "Planning@warrentonva.gov",
+     "phone": "(540) 347-2405",
+     "address": "Department of Community Development, 21 Main Street, Warrenton, VA 20186",
+     "members": [
+      {
+       "name": "Darine Barbour",
+       "title": "Chair"
+      },
+      {
+       "name": "Ryan J. Stewart",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "James Lawrence",
+       "title": "Secretary"
+      },
+      {
+       "name": "Steve Ainsworth",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Raeid Ebrahim",
+       "title": "Commissioner"
+      }
+     ]
+    },
+    {
+     "name": "Warrenton Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.warrentonva.gov/300/Board-of-Zoning-Appeals",
+     "email": "landdevelopment@warrentonva.gov",
+     "phone": "(540) 347-2405",
+     "address": "Department of Community Development, 21 Main Street, Warrenton, VA 20186",
+     "members": [
+      {
+       "name": "Melea Maybach",
+       "title": "Chair"
+      },
+      {
+       "name": "A. Van Baggett",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Susan Helander",
+       "title": "Member"
+      },
+      {
+       "name": "Kenneth \"Charlie\" Mulliss",
+       "title": "Member"
+      },
+      {
+       "name": "Elizabeth D. Scullin",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Judson Rex",
+     "title": "Town Manager",
+     "email": "Townmanager@warrentonva.gov",
+     "url": "https://www.warrentonva.gov/m/directory/department?did=24"
+    },
+    {
+     "name": "Rob Walton",
+     "title": "Director of Community Development",
+     "email": "rwalton@warrentonva.gov",
+     "url": "https://www.warrentonva.gov/m/directory/department?did=6"
+    },
+    {
+     "name": "Heather Jenkins",
+     "title": "Zoning Administrator",
+     "email": "hjenkins@warrentonva.gov",
+     "url": "https://www.warrentonva.gov/m/directory/department?did=6"
+    }
+   ],
+   "contact": {
+    "email": "townclerk@warrentonva.gov",
+    "phone": "(540) 347-1101",
+    "address": "Town Clerk, PO Box 341, Warrenton, VA 20188",
+    "label": "the Town Clerk (Town Council)"
+   },
+   "confidence": "high",
+   "note": "Warrenton is an incorporated town with its own zoning, but none of the tracker's Warrenton records is inside it. All 4 were checked with the U.S. Census Bureau geocoder and fall in unincorporated Fauquier County, including the example (CyrusOne Vint Hill Data Center: Vint Hill Pkwy; 38.75228, -77.67349) in the Vint Hill / New Baltimore area: for those the Fauquier County Board of Supervisors decides, not the Town Council (the county roster could not be read this session; see the county record). The town record is kept for projects inside the town limits. The town's council page gives the Mayor's and both at-large members' terms as expiring December 31, 2026, so those three seats were on the 3 November 2026 ballot; each carries until 2027-01-01. The winners are not recorded because the Fauquier County registrar and Virginia Department of Elections sites refused this session's requests; if an incumbent was re-elected, remove the until date, otherwise add the winner with from 2027-01-01. Ward members' terms run to December 31, 2028. The Planning Commission chair's and the Board of Zoning Appeals chair's appointed terms also end December 31, 2026.",
+   "sources": [
+    "https://www.warrentonva.gov/286/Town-Council",
+    "https://www.warrentonva.gov/303/Planning-Commission",
+    "https://www.warrentonva.gov/300/Board-of-Zoning-Appeals",
+    "https://www.warrentonva.gov/m/directory/department?did=24",
+    "https://www.warrentonva.gov/m/directory/department?did=23",
+    "https://www.warrentonva.gov/m/directory/department?did=6",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.67349&y=38.75228&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fauquier County|Remington": {
+   "municipality": "Town of Remington",
+   "type": "town",
+   "website": "https://www.remington-va.gov/",
+   "bodies": [
+    {
+     "name": "Remington Town Council",
+     "role": "governing",
+     "url": "https://www.remington-va.gov/government/administration-and-staff",
+     "email": "Council@remington-va.gov",
+     "phone": "540-439-3220",
+     "address": "105 East Main Street, Remington, Virginia 22734",
+     "members": [
+      {
+       "name": "Richard Heflin",
+       "title": "Vice Mayor",
+       "url": "https://www.remington-va.gov/government/administration-and-staff"
+      },
+      {
+       "name": "Lisa Schulz",
+       "title": "Council Member",
+       "url": "https://www.remington-va.gov/government/administration-and-staff"
+      },
+      {
+       "name": "Richard Moxley",
+       "title": "Council Member",
+       "url": "https://www.remington-va.gov/government/administration-and-staff"
+      },
+      {
+       "name": "Van M. Loving",
+       "title": "Council Member",
+       "url": "https://www.remington-va.gov/government/administration-and-staff"
+      },
+      {
+       "name": "Susan L. Tiffany",
+       "title": "Council Member",
+       "url": "https://www.remington-va.gov/government/administration-and-staff"
+      },
+      {
+       "name": "Zechariah Tiemens",
+       "title": "Council Member",
+       "url": "https://www.remington-va.gov/government/administration-and-staff"
+      }
+     ]
+    },
+    {
+     "name": "Remington Planning Commission",
+     "role": "planning",
+     "url": "https://www.remington-va.gov/government/planning-commission",
+     "phone": "540-439-3220",
+     "address": "105 East Main Street, Remington, Virginia 22734",
+     "members": [
+      {
+       "name": "Susan L. Tiffany",
+       "title": "Chair"
+      },
+      {
+       "name": "Rachael R. Brinson",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Felber",
+       "title": "Member"
+      },
+      {
+       "name": "Sharon G Lee",
+       "title": "Member"
+      },
+      {
+       "name": "Kevin Kemp",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Remington Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.remington-va.gov/government/board-of-zoning-appeals",
+     "phone": "540-439-3220",
+     "address": "105 East Main Street, Remington, Virginia 22734",
+     "members": [
+      {
+       "name": "Sharon Lee",
+       "title": "Member"
+      },
+      {
+       "name": "Homer Lee Berry",
+       "title": "Member"
+      },
+      {
+       "name": "Dori Moxley",
+       "title": "Member"
+      },
+      {
+       "name": "Ryan Hart",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Rachael R. Brinson",
+     "title": "Town Administrator",
+     "email": "Rbrinson@remington-va.gov",
+     "url": "https://www.remington-va.gov/government/town-council"
+    },
+    {
+     "name": "Legacy Engineering",
+     "title": "Zoning Administrator (contractor)",
+     "email": "zoning@remington-va.gov",
+     "url": "https://www.remington-va.gov/government/town-council"
+    }
+   ],
+   "contact": {
+    "email": "Council@remington-va.gov",
+    "phone": "540-439-3220",
+    "address": "105 East Main Street, Remington, Virginia 22734",
+    "label": "Remington Town Hall (Town Council)"
+   },
+   "confidence": "medium",
+   "note": "Remington is an incorporated town with its own zoning, but none of the tracker's Remington records is inside it. All 5 were checked with the U.S. Census Bureau geocoder and fall in unincorporated Fauquier County, including the example (Convergent Technology Park: James Madison St; 38.546986, -77.80626): for those the Fauquier County Board of Supervisors decides, not the Town Council (the county roster could not be read this session; see the county record). The town record is kept for projects inside the town limits. The town's council page shows the heading 'Mayor' with no name beside it, so no mayor is recorded; the vice mayor and five council members are as listed there. The town site's menu links are crossed: the council roster is at /government/administration-and-staff and the staff list at /government/town-council. The pages give no term dates, and whether town seats were on the 3 November 2026 ballot could not be checked (the Fauquier County registrar and Virginia Department of Elections sites refused this session's requests), so recheck this roster before 1 January 2027.",
+   "sources": [
+    "https://www.remington-va.gov/government/administration-and-staff",
+    "https://www.remington-va.gov/government/town-council",
+    "https://www.remington-va.gov/government/planning-commission",
+    "https://www.remington-va.gov/government/board-of-zoning-appeals",
+    "https://www.remington-va.gov/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.80626&y=38.546986&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Culpeper County|Culpeper": {
+   "municipality": "Town of Culpeper",
+   "type": "town",
+   "website": "https://www.culpeperva.gov/",
+   "bodies": [
+    {
+     "name": "Culpeper Town Council",
+     "role": "governing",
+     "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/index.php",
+     "email": "councilmembers@culpeperva.gov",
+     "phone": "(540) 829-8240",
+     "address": "400 S. Main Street, Suite 105, Culpeper, VA 22701",
+     "members": [
+      {
+       "name": "Frank Reaves Jr.",
+       "title": "Mayor",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/frank_reaves_bio.php"
+      },
+      {
+       "name": "Joe Short",
+       "title": "Vice Mayor",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/joe_short_bio.php"
+      },
+      {
+       "name": "Jamie Dyke",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/jamie_dyke_bio.php"
+      },
+      {
+       "name": "Michael T. Olinger",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/mike_olinger_bio.php"
+      },
+      {
+       "name": "Pranas A. Rimeikis",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/pranas_rimeikis_bio.php"
+      },
+      {
+       "name": "Jon D. Russell",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/jon_russell_bio.php"
+      },
+      {
+       "name": "Janie Schmidt",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/janie_schmidt_bio.php"
+      },
+      {
+       "name": "Max B. Sternberg",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/max_sternberg_bio.php"
+      },
+      {
+       "name": "William M. \"Bill\" Yowell",
+       "title": "Council Member",
+       "url": "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/william_b_yowell_bio.php"
+      }
+     ]
+    },
+    {
+     "name": "Culpeper Planning Commission",
+     "role": "planning",
+     "phone": "(540) 829-8260",
+     "address": "Planning and Community Development, 400 South Main Street, Suite 301, Culpeper, VA 22701",
+     "members": []
+    },
+    {
+     "name": "Culpeper Board of Zoning Appeals",
+     "role": "zoning",
+     "phone": "(540) 829-8260",
+     "address": "Planning and Community Development, 400 South Main Street, Suite 301, Culpeper, VA 22701",
+     "members": []
+    }
+   ],
+   "staff": [
+    {
+     "name": "Chris Hively",
+     "title": "Town Manager",
+     "url": "https://www.culpeperva.gov/how_do_i/contact_us.php"
+    },
+    {
+     "name": "Andrew Hopewell",
+     "title": "Director of Planning and Community Development",
+     "url": "https://www.culpeperva.gov/how_do_i/contact_us.php"
+    },
+    {
+     "name": "Ashley Clatterbuck",
+     "title": "Town Clerk",
+     "email": "clerksoffice@culpeperva.gov",
+     "url": "https://www.culpeperva.gov/how_do_i/contact_us.php"
+    }
+   ],
+   "contact": {
+    "email": "councilmembers@culpeperva.gov",
+    "phone": "(540) 829-8240",
+    "address": "Culpeper Town Council, 400 S. Main Street, Suite 105, Culpeper, VA 22701",
+    "label": "the Town Council (Town Clerk's office)"
+   },
+   "confidence": "medium",
+   "note": "Culpeper is an incorporated town with its own zoning, and 'Culpeper' is also the postal name for the surrounding county. Each of the tracker's 10 Culpeper records was checked with the U.S. Census Bureau geocoder: 3 are inside the town limits (Copper Ridge and Culpeper Technology Campus, both proposed, and the operating Swift data center, all around McDevitt Drive), where the Culpeper Town Council decides; 7, including the example (Cielo Digital Infrastructure; 38.466785, -77.96353), are in unincorporated Culpeper County, where the County Board of Supervisors decides (the county roster could not be read this session; see the county record). The council bios give terms expiring 12/2027 or 12/2029, so no town seat was on the 3 November 2026 ballot. The town publishes one shared mailbox for all council members and a contact form, not individual addresses. Confidence is medium because the Planning Commission and Board of Zoning Appeals rosters are only in the town's 'ABC Membership List' PDF, which was refused (HTTP 403 from files.culpeperva.gov); those two bodies are listed without members. The Town Manager (phone (540) 829-8250, Suite 101) and planning director have no published email.",
+   "sources": [
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/index.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/frank_reaves_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/joe_short_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/jamie_dyke_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/mike_olinger_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/pranas_rimeikis_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/jon_russell_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/janie_schmidt_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/max_sternberg_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/town_council_bios/william_b_yowell_bio.php",
+    "https://www.culpeperva.gov/government/mayor_and_council/authorities,_boards_and_commissions/index.php",
+    "https://www.culpeperva.gov/how_do_i/contact_us.php",
+    "https://www.culpeperva.gov/government/town_manager.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.96353&y=38.466785&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Culpeper County|Stevensburg": {
+   "municipality": "Stevensburg (unincorporated Culpeper County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Stevensburg is a postal/community name, not a municipality. The tracker's example address (Marvell Developments: 20420 GERMANNA HWY; 38.435802, -77.87576) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Culpeper County, inside no town or city. The Culpeper County Board of Supervisors decides rezonings and special permits there; write to it (see the county record). The county's roster could not be read this session (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.87576&y=38.435802&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }
