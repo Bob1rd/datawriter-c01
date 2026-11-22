@@ -86,7 +86,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
 | 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
-| 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Dianne Lane |
+| 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Jill M. Spall |
 | 2027-01-04 | WY | State | Governor | Mark Gordon | Eric Barlow |
 | 2027-01-05 | FL | State | Governor of Florida | Ron DeSantis | Byron Donalds |
 | 2027-01-05 | FL | State | Lieutenant Governor of Florida | Jay Collins | Bryan Avila |

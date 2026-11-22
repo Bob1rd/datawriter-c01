@@ -14,9 +14,12 @@ const open = [];
 const filled = [];
 function scan(state, where, list) {
   const all = Array.isArray(list) ? list : [];
+  // Several seats can share a title ("Council Member"), so each incoming person is paired with one outgoing.
+  const taken = new Set();
   for (const p of all) {
     if (!p || !p.until) continue;
-    const next = all.find((q) => q && q.from && norm(q.title) === norm(p.title) && q.from >= p.until);
+    const next = all.find((q) => q && q.from && !taken.has(q) && norm(q.title) === norm(p.title) && q.from >= p.until);
+    if (next) taken.add(next);
     (next ? filled : open).push({ state, where, title: p.title || '', name: p.name, until: p.until, next: next ? next.name : '', url: p.url || '' });
   }
 }
