@@ -1521,6 +1521,17 @@
         "https://www.pittsylvaniacountyva.gov/231/Community-Development"
       ],
       "checked": "2026-11-22"
+    },
+    "City of Fredericksburg": {
+      "seat": "Fredericksburg",
+      "website": "https://www.fredericksburgva.gov/",
+      "governmentType": "City Council (council-manager)",
+      "confidence": "low",
+      "note": "The city's website (www.fredericksburgva.gov) refused every scripted request on 18, 19 and 22 November 2026 (HTTP 403 from a Cloudflare challenge page; the fetch tool could not resolve the host), so no official page could be read. No council member, planning commissioner, board of zoning appeals member or staff name is recorded, and no phone number, mailing address or email could be read, so none is given. It also could not be checked whether any council seat was on the 3 November 2026 ballot: the Virginia Department of Elections results site refused every request (HTTP 403) on the same days. This record needs to be completed by someone who can open the city's site in a browser.",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51735&y=38.318707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+      ],
+      "checked": "2026-11-22"
     }
   },
   "munis": {
@@ -2656,6 +2667,17 @@
         "https://www.pittsylvaniacountyva.gov/422/Elections",
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.35187&y=36.98035&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
         "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/"
+      ],
+      "checked": "2026-11-22"
+    },
+    "City of Fredericksburg|Fredericksburg": {
+      "municipality": "City of Fredericksburg",
+      "type": "independent city",
+      "website": "https://www.fredericksburgva.gov/",
+      "confidence": "low",
+      "note": "Fredericksburg is an independent city (the U.S. Census geocoder places the example site, 3050 Gordon W. Shelton Blvd at Celebrate Virginia South, inside the city). The Fredericksburg City Council decides, after a Planning Commission recommendation. The city's website (www.fredericksburgva.gov) refused every scripted request on 18, 19 and 22 November 2026 (HTTP 403 from a Cloudflare challenge page; the fetch tool could not resolve the host), so no official page could be read. The city record therefore lists no names yet.",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.51735&y=38.318707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
       ],
       "checked": "2026-11-22"
     }

@@ -1,0 +1,88 @@
+{
+  "state": "NJ",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Mikie Sherrill",
+        "title": "Governor",
+        "party": "D",
+        "photo": "nj-state-mikie-sherrill",
+        "url": "https://nj.gov/governor/admin/about",
+        "role": "Signs state laws and budgets; appoints BPU, DEP and EDA leaders"
+      },
+      {
+        "name": "Shirley U. Emehelu",
+        "title": "Lieutenant Governor",
+        "url": "https://nj.gov/governor/admin/ltgovernor",
+        "role": "Second-in-command and Secretary of State; first in line to succeed the governor"
+      },
+      {
+        "name": "Ben Hertz-Shargel",
+        "title": "President",
+        "photo": "nj-state-ben-hertz-shargel",
+        "url": "https://www.nj.gov/bpu/about/commissioners",
+        "role": "Leads regulator of utility rates, power supply and large-load policy"
+      },
+      {
+        "name": "Christine Guhl-Sadovy",
+        "title": "Commissioner, Board of Public Utilities",
+        "url": "https://www.nj.gov/bpu/about/commissioners/cguhlsadovy.html",
+        "role": "One of five BPU commissioners who vote on utility rates, power supply and large-load policy"
+      },
+      {
+        "name": "Michael Bange",
+        "title": "Commissioner, Board of Public Utilities",
+        "url": "https://www.nj.gov/bpu/about/commissioners/bange.html",
+        "role": "One of five BPU commissioners who vote on utility rates, power supply and large-load policy"
+      },
+      {
+        "name": "Joseph Coviello",
+        "title": "Commissioner, Board of Public Utilities",
+        "url": "https://www.nj.gov/bpu/about/commissioners/coviello.html",
+        "role": "One of five BPU commissioners who vote on utility rates, power supply and large-load policy"
+      },
+      {
+        "name": "Emma Rebhorn",
+        "title": "Commissioner, Board of Public Utilities",
+        "url": "https://www.nj.gov/bpu/about/commissioners/rebhorn.html",
+        "role": "One of five BPU commissioners who vote on utility rates, power supply and large-load policy"
+      },
+      {
+        "name": "Ed Potosnak",
+        "title": "Commissioner",
+        "photo": "nj-state-ed-potosnak",
+        "url": "https://nj.gov/governor/admin/cabinet",
+        "role": "Oversees air, water and permits for data centers and power plants"
+      },
+      {
+        "name": "Evan Weiss",
+        "title": "Chief Executive Officer",
+        "photo": "nj-state-evan-weiss",
+        "url": "https://www.njeda.gov/about/",
+        "role": "Leads state incentives and financing that attract data center projects"
+      }
+    ],
+    "note": "Checked Nov 22, 2026 on official pages. The lieutenant governorship is no longer vacant: nj.gov/governor now names Shirley U. Emehelu as Lieutenant Governor and Secretary of State (the state's fifth Lieutenant Governor; previously Acting State Comptroller); she was added. The page read does not give the date she took office. No office in this list was on the Nov 3, 2026 ballot (Governor Sherrill took office Jan 20, 2026). The Board of Public Utilities page lists five commissioners: President Ben Hertz-Shargel and Commissioners Christine Guhl-Sadovy, Michael Bange, Joseph Coviello and Emma Rebhorn; the four besides the President were added. The Governor's cabinet page still lists Ed Potosnak (Environmental Protection) and Evan Weiss (Economic Development Authority CEO). New Jersey has no separate siting board.",
+    "contact": {
+      "form": "https://www-njlib.nj.gov/GOV_TRANS_APPLICANTS/BTCustomServlet",
+      "label": "the office"
+    },
+    "contactNote": "No individual emails published. Governor contact form is hosted on the NJ State Library domain (nj.gov subdomain); verify it is linked from nj.gov/governor. Governor main phone not retrieved. BPU: no general email; use feedback form at nj.…"
+  },
+  "registry": {
+    "election": "New Jersey county elections were held on Nov 3, 2026."
+  },
+  "sources": [
+    "https://nj.gov/governor/admin/about",
+    "https://nj.gov/governor/admin/ltgovernor",
+    "https://nj.gov/governor/admin/cabinet",
+    "https://www.nj.gov/bpu/about/commissioners",
+    "https://www.nj.gov/bpu/about/commissioners/hertz-shargel.html",
+    "https://www.nj.gov/bpu/about/commissioners/cguhlsadovy.html",
+    "https://www.nj.gov/bpu/about/commissioners/bange.html",
+    "https://www.nj.gov/bpu/about/commissioners/coviello.html",
+    "https://www.nj.gov/bpu/about/commissioners/rebhorn.html",
+    "https://www.njeda.gov/about/"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "state": "IN",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Mike Braun",
+        "title": "Governor of Indiana",
+        "photo": "in-state-mike-braun",
+        "url": "https://www.in.gov/gov/",
+        "role": "Appoints the IURC commissioners, the IDEM commissioner, the Secretary of Commerce and the…"
+      },
+      {
+        "name": "Micah Beckwith",
+        "title": "Lieutenant Governor of Indiana",
+        "url": "https://www.in.gov/lg/",
+        "role": "Presides over the Indiana Senate and succeeds the Governor; no direct permitting authorit…"
+      },
+      {
+        "name": "Anthony Swinger",
+        "title": "Chairman, Indiana Utility Regulatory Commission",
+        "photo": "in-state-anthony-swinger",
+        "url": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/commissioner-anthony-swinger",
+        "role": "Leads the five-member IURC, which sets electric rates, approves utility generation, trans…"
+      },
+      {
+        "name": "Joshua Bain",
+        "title": "Commissioner, Indiana Utility Regulatory Commission",
+        "url": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+        "role": "Votes on the five-member IURC, which sets electric rates and approves utility generation, transmission and large-load (data center) tariffs."
+      },
+      {
+        "name": "Bob Deig",
+        "title": "Commissioner, Indiana Utility Regulatory Commission",
+        "url": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+        "role": "Votes on the five-member IURC, which sets electric rates and approves utility generation, transmission and large-load (data center) tariffs."
+      },
+      {
+        "name": "Joby Jerrells",
+        "title": "Commissioner, Indiana Utility Regulatory Commission",
+        "url": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+        "role": "Votes on the five-member IURC, which sets electric rates and approves utility generation, transmission and large-load (data center) tariffs."
+      },
+      {
+        "name": "David Ziegner",
+        "title": "Commissioner, Indiana Utility Regulatory Commission",
+        "url": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+        "role": "Votes on the five-member IURC, which sets electric rates and approves utility generation, transmission and large-load (data center) tariffs."
+      },
+      {
+        "name": "Clint Woods",
+        "title": "Commissioner, Indiana Department of Environmental Management",
+        "photo": "in-state-clint-woods",
+        "url": "https://www.in.gov/idem/about/about-idems-commissioner",
+        "role": "Heads IDEM, which issues air, water, wastewater and stormwater permits for data centers a…",
+        "email": "info@idem.in.gov"
+      },
+      {
+        "name": "Chuck Goodrich",
+        "title": "Secretary of Commerce, Indiana Economic Development Corporation",
+        "photo": "in-state-chuck-goodrich",
+        "url": "https://iedc.in.gov/leadership",
+        "role": "Leads the IEDC, which negotiates state incentives, tax abatement support and site-readine…"
+      },
+      {
+        "name": "Abby R. Gray",
+        "title": "Utility Consumer Counselor, Office of Utility Consumer Counselor",
+        "url": "https://www.in.gov/oucc/about-the-oucc",
+        "role": "Represents Indiana ratepayers before the IURC and in court; reviews and can oppose utilit…",
+        "email": "uccinfo@oucc.in.gov"
+      }
+    ],
+    "note": "Checked 22 Nov 2026. No office listed here was on the 3 November 2026 ballot: Indiana elects its governor and lieutenant governor in presidential years (next in 2028), and the IURC commissioners, the IDEM commissioner, the Secretary of Commerce and the Utility Consumer Counselor are appointed by the governor. All five IURC members are listed as shown on the commission's page; Anthony Swinger was appointed on 12 Jan 2026 and named Chairman on 22 June 2026, with a term expiring 31 Dec 2029. The IEDC leadership page lists Chuck Goodrich as Secretary of Commerce (since July 2026) and, separately, Mitch Frazier as IEDC President (since October 2026); only the Secretary of Commerce is listed here. Abby R. Gray has been Utility Consumer Counselor since 2 Sept 2025."
+  },
+  "registry": {
+    "election": "Indiana elected county commissioners and councils on Nov 3, 2026; city councils are elected in 2027."
+  },
+  "sources": [
+    "https://www.in.gov/gov/",
+    "https://www.in.gov/lg/",
+    "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+    "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/commissioner-anthony-swinger",
+    "https://www.in.gov/idem/about/about-idems-commissioner",
+    "https://iedc.in.gov/about/leadership",
+    "https://www.in.gov/oucc/about-the-oucc/"
+  ]
+}

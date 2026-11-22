@@ -1,0 +1,86 @@
+{
+  "state": "NC",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Josh Stein",
+        "title": "Governor",
+        "party": "D",
+        "photo": "nc-state-josh-stein",
+        "url": "https://governor.nc.gov/josh-stein",
+        "role": "Signs state laws and budgets; appoints DEQ and Commerce secretaries"
+      },
+      {
+        "name": "Rachel Hunt",
+        "title": "Lieutenant Governor",
+        "party": "D",
+        "photo": "nc-state-rachel-hunt",
+        "url": "https://ltgov.nc.gov/about/rachel-hunt",
+        "role": "Presides over state Senate; sits on boards shaping state economic policy"
+      },
+      {
+        "name": "William M. Brawley",
+        "title": "Chairman",
+        "photo": "nc-state-william-m-brawley",
+        "url": "https://ncuc.gov/Overview/commissioners.html",
+        "role": "Leads regulator of Duke Energy rates, power plants and large-load rules"
+      },
+      {
+        "name": "Floyd B. McKissick Jr.",
+        "title": "Commissioner, North Carolina Utilities Commission",
+        "url": "https://ncuc.gov/Overview/commissioners.html",
+        "role": "Votes on Duke Energy rates, power plant approvals and large-load (data center) rules"
+      },
+      {
+        "name": "Tommy Tucker",
+        "title": "Commissioner, North Carolina Utilities Commission",
+        "url": "https://ncuc.gov/Overview/commissioners.html",
+        "role": "Votes on Duke Energy rates, power plant approvals and large-load (data center) rules"
+      },
+      {
+        "name": "Donald van der Vaart",
+        "title": "Commissioner, North Carolina Utilities Commission",
+        "url": "https://ncuc.gov/Overview/commissioners.html",
+        "role": "Votes on Duke Energy rates, power plant approvals and large-load (data center) rules"
+      },
+      {
+        "name": "John Gajda",
+        "title": "Commissioner, North Carolina Utilities Commission",
+        "url": "https://ncuc.gov/Overview/commissioners.html",
+        "role": "Votes on Duke Energy rates, power plant approvals and large-load (data center) rules"
+      },
+      {
+        "name": "D. Reid Wilson",
+        "title": "Secretary of Environmental Quality",
+        "photo": "nc-state-d-reid-wilson",
+        "url": "https://www.deq.nc.gov/about/leadership/d-reid-wilson",
+        "role": "Oversees air, water and permits for data centers and power plants"
+      },
+      {
+        "name": "Lee Lilley",
+        "title": "Secretary of Commerce",
+        "photo": "nc-state-lee-lilley",
+        "url": "https://www.commerce.nc.gov/about-us/commerce-leadership/secretary-commerce-lee-lilley",
+        "role": "Leads state incentives and recruitment, including data center projects"
+      }
+    ],
+    "note": "Checked 22 Nov 2026. No office listed here was on the 3 November 2026 ballot: North Carolina elects its governor and lieutenant governor in presidential years (next in 2028), and Utilities Commission members and the DEQ and Commerce secretaries are appointed. All five Utilities Commission members are listed as shown on the commission's page; William M. Brawley was elected chairman on 31 July 2025 for a chairman term ending 30 June 2028, and John Gajda was appointed in February 2026. Wilson (DEQ) and Lilley (Commerce) took office in January 2025.",
+    "contact": {
+      "form": "https://governor.nc.gov/contact/contact-governor-stein",
+      "phone": "(919) 814-2000",
+      "label": "the office"
+    },
+    "contactNote": "No individual or general emails published for the listed officials. Governor: use 'Email the Governor' web form; Governor's Press Office govpress@nc.gov (919-814-2100) is a press-only address from a Commerce press release, not for constitu…"
+  },
+  "registry": {
+    "election": "North Carolina county elections were held on Nov 3, 2026; new boards are seated in December."
+  },
+  "sources": [
+    "https://governor.nc.gov/josh-stein",
+    "https://ltgov.nc.gov/about/about-rachel-hunt",
+    "https://ncuc.gov/Overview/commissioners.html",
+    "https://www.deq.nc.gov/about/leadership/d-reid-wilson",
+    "https://www.commerce.nc.gov/about-us/commerce-leadership/secretary-commerce-lee-lilley"
+  ]
+}

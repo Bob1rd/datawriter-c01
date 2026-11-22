@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (58)
+## No successor on file (63)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -16,6 +16,8 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | HI | State | Lieutenant Governor of Hawaii | Sylvia Luke | not on file |
 | 2027-01-01 | DE | State | State Planning Director (State Planning Coordinator), Office of State Planning Coordinati… | David Edgell | not on file |
 | 2027-01-01 | GA | State | Commissioner, Georgia Public Service Commission | Stan Wise | not on file |
+| 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
+| 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
 | 2027-01-01 | VA | City of Petersburg | Mayor, Council Member (Ward 3) | Samuel Parham | not on file |
 | 2027-01-01 | VA | City of Petersburg | Council Member (Ward 1) | Marlow Jones | not on file |
@@ -42,6 +44,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | VA | Fauquier County|Warrenton / Warrenton Town Council | Mayor | H. E. Carter Nevill | not on file |
 | 2027-01-01 | VA | Fauquier County|Warrenton / Warrenton Town Council | Council Member, At-large | Paul Mooney | not on file |
 | 2027-01-01 | VA | Fauquier County|Warrenton / Warrenton Town Council | Council Member, At-large | David McGuire | not on file |
+| 2027-01-01 | VA | Pittsylvania County|Gretna / Gretna Town Council | Mayor | R. Keith Motley | not on file |
+| 2027-01-01 | VA | Pittsylvania County|Gretna / Gretna Town Council | Council Member | Michael Bond | not on file |
+| 2027-01-01 | VA | Pittsylvania County|Gretna / Gretna Town Council | Council Member | Mike Burnette | not on file |
 | 2027-01-04 | CA | State | Governor | Gavin Newsom | not on file |
 | 2027-01-04 | CA | State | Lieutenant Governor | Eleni Kounalakis | not on file |
 | 2027-01-04 | MN | State | Governor | Tim Walz | not on file |
@@ -69,7 +74,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-18 | AL | State | Commissioner, Place 1, Alabama Public Service Commission | Jeremy H. Oden | not on file |
 | 2027-01-18 | AL | State | Commissioner, Place 2, Alabama Public Service Commission | Chris V. Beeker III | not on file |
 
-## Successor on file (5)
+## Successor on file (7)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -78,3 +83,5 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | WY | State | Governor | Mark Gordon | Eric Barlow |
 | 2027-01-05 | FL | State | Governor of Florida | Ron DeSantis | Byron Donalds |
 | 2027-01-05 | FL | State | Lieutenant Governor of Florida | Jay Collins | Bryan Avila |
+| 2027-01-13 | SC | State | Governor of South Carolina | Henry Dargan McMaster | Alan Wilson |
+| 2027-01-13 | SC | State | Lieutenant Governor of South Carolina | Pamela S. Evette | Mike Reichenbach |

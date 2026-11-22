@@ -791,6 +791,120 @@
     "https://www.scottcountyva.gov/165/Building-Permits",
     "https://www.scottcountyva.gov/directory.aspx"
    ]
+  },
+  "Greensville County": {
+   "seat": "Emporia",
+   "website": "https://www.greensvillecountyva.gov/",
+   "leadershipPage": "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php",
+   "governmentType": "Board of Supervisors (4, one per election district)",
+   "leaders": [
+    {
+     "name": "Belinda D. Astrop",
+     "title": "Chair, Election District 1",
+     "email": "bastrop@greensvillecountyva.gov",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php"
+    },
+    {
+     "name": "James R. Brown",
+     "title": "Vice-Chair, Election District 2",
+     "email": "jbrown@greensvillecountyva.gov",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php"
+    },
+    {
+     "name": "William B. Cain",
+     "title": "Board Member, Election District 3",
+     "email": "wcain@greensvillecountyva.gov",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php"
+    },
+    {
+     "name": "Tony M. Conwell",
+     "title": "Board Member, Election District 4",
+     "email": "tconwell@greensvillecountyva.gov",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Greensville County Planning Commission",
+     "role": "planning",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/county_boards_and_commissions/planning_commission/index.php",
+     "phone": "(434) 348-4205",
+     "address": "Planning Commission, 1781 Greensville County Circle, Emporia, VA 23847",
+     "members": [
+      {
+       "name": "Joe C. Antorn, Jr.",
+       "title": "Election District Two"
+      },
+      {
+       "name": "William B. Cain",
+       "title": "Board of Supervisors member, Election District Three"
+      },
+      {
+       "name": "Jessica R. Byrd",
+       "title": "Election District Three"
+      },
+      {
+       "name": "Chris Thompson",
+       "title": "Election District Four"
+      }
+     ]
+    },
+    {
+     "name": "Greensville County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/county_boards_and_commissions/board_of_zoning_appeals/index.php",
+     "phone": "(434) 348-4205",
+     "address": "Board of Zoning Appeals, 1781 Greensville County Circle, Emporia, VA 23847",
+     "members": [
+      {
+       "name": "Steven Craig Allen",
+       "title": "Member"
+      },
+      {
+       "name": "Peronica Goins-Blunt",
+       "title": "Member"
+      },
+      {
+       "name": "Jerry Taylor",
+       "title": "Member"
+      },
+      {
+       "name": "Barry Rae",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Gary Cifers",
+     "title": "Interim County Administrator",
+     "email": "gcifers@greensvillecountyva.gov",
+     "url": "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php"
+    },
+    {
+     "name": "Linwood E. Pope, Jr.",
+     "title": "Planning Director",
+     "email": "lpope@greensvillecountyva.gov",
+     "url": "https://www.greensvillecountyva.gov/departments/adminstrative_building/planning/index.php"
+    }
+   ],
+   "contact": {
+    "email": "admin@greensvillecountyva.gov",
+    "phone": "(434) 348-4205",
+    "address": "Greensville County Board of Supervisors, 1781 Greensville County Circle, Emporia, VA 23847",
+    "label": "the County Administration office"
+   },
+   "confidence": "medium",
+   "checked": "2026-11-22",
+   "note": "Board of Supervisors read on the county site on 2026-11-22; supervisors are elected in odd-numbered years and none was found on the 3 November 2026 ballot. The planning commission page still lists five appointees whose printed terms ended 19 April 2026 (Adrian T. Chatman and Annie Odom, District One; Adolph Flowers, District Two; Sandra Wiggins, District Three; Jeff Robinson, District Four), and the BZA page still lists L. Allen Little as Chair with a printed term ending 28 February 2026. Those six are left out because the page does not show whether they were reappointed; only members with a current printed term are listed. Recheck both rosters.",
+   "sources": [
+    "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php",
+    "https://www.greensvillecountyva.gov/boards___commissions/county_boards_and_commissions/planning_commission/index.php",
+    "https://www.greensvillecountyva.gov/boards___commissions/county_boards_and_commissions/board_of_zoning_appeals/index.php",
+    "https://www.greensvillecountyva.gov/departments/adminstrative_building/planning/index.php",
+    "https://www.greensvillecountyva.gov/departments/adminstrative_building/administration/index.php"
+   ]
   }
  },
  "munis": {
@@ -992,7 +1106,6 @@
   "Scott County|Duffield": {
    "municipality": "Town of Duffield",
    "type": "town",
-   "website": "https://law.lis.virginia.gov/charters/duffield/",
    "contact": {
     "email": "jwilson@scottcountyva.gov",
     "phone": "276-386-6521",
@@ -1006,6 +1119,25 @@
     "https://law.lis.virginia.gov/charters/duffield/",
     "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.802505&y=36.712566&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Greensville County|Emporia": {
+   "municipality": "Emporia postal area (unincorporated Greensville County)",
+   "type": "unincorporated community",
+   "website": "https://www.greensvillecountyva.gov/",
+   "contact": {
+    "email": "admin@greensvillecountyva.gov",
+    "phone": "(434) 348-4205",
+    "address": "Greensville County Board of Supervisors, 1781 Greensville County Circle, Emporia, VA 23847",
+    "label": "the County Administration office"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "The tracker's place 'Emporia' is a mailing address here. The example site (Mid-Atlantic Advanced Manufacturing Center, 1781 Greensville County Cir) is in unincorporated Greensville County per the U.S. Census geocoder, so the Greensville County Board of Supervisors decides rezonings and special use permits, after a Planning Commission recommendation. The City of Emporia is a separate independent city with its own council; it does not decide for sites outside its limits.",
+   "sources": [
+    "https://www.greensvillecountyva.gov/boards___commissions/board_of_supervisors/index.php",
+    "https://www.greensvillecountyva.gov/departments/adminstrative_building/planning/index.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.514694&y=36.736736&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }

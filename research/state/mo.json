@@ -1,0 +1,81 @@
+{
+  "state": "MO",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Mike Kehoe",
+        "title": "Governor",
+        "photo": "mo-state-mike-kehoe",
+        "url": "https://governor.mo.gov/about",
+        "role": "Signs bills, appoints PSC and DNR leaders, sets incentive policy."
+      },
+      {
+        "name": "David Wasinger",
+        "title": "Lieutenant Governor",
+        "party": "R",
+        "photo": "mo-state-david-wasinger",
+        "url": "https://ltgov.mo.gov/",
+        "role": "Presides over Senate; casts tie-breaking votes on energy and tax bills.",
+        "email": "ltgovinfo@ltgov.mo.gov"
+      },
+      {
+        "name": "Kayla Hahn",
+        "title": "Chair, Missouri Public Service Commission",
+        "photo": "mo-state-kayla-hahn",
+        "url": "https://psc.mo.gov/Commissioners/Kayla_Hahn",
+        "role": "Regulates utility rates, large-load tariffs and power plant siting.",
+        "email": "pscinfo@psc.mo.gov"
+      },
+      {
+        "name": "Maida J. Coleman",
+        "title": "Commissioner, Missouri Public Service Commission",
+        "url": "https://psc.mo.gov/Commissioners",
+        "email": "pscinfo@psc.mo.gov",
+        "role": "Votes on utility rates, large-load tariffs and power plant and transmission approvals."
+      },
+      {
+        "name": "Glen Kolkmeyer",
+        "title": "Commissioner, Missouri Public Service Commission",
+        "url": "https://psc.mo.gov/Commissioners",
+        "email": "pscinfo@psc.mo.gov",
+        "role": "Votes on utility rates, large-load tariffs and power plant and transmission approvals."
+      },
+      {
+        "name": "John P. Mitchell",
+        "title": "Commissioner, Missouri Public Service Commission",
+        "url": "https://psc.mo.gov/Commissioners",
+        "email": "pscinfo@psc.mo.gov",
+        "role": "Votes on utility rates, large-load tariffs and power plant and transmission approvals."
+      },
+      {
+        "name": "Jake Buxton",
+        "title": "Director, Missouri Department of Natural Resources",
+        "photo": "mo-state-jake-buxton",
+        "url": "https://dnr.mo.gov/about-us/meet-director-executive-staff",
+        "role": "Oversees air, water and land permits for data center sites.",
+        "email": "dnrwebcontact@dnr.mo.gov"
+      },
+      {
+        "name": "Michelle Hataway",
+        "title": "Director, Missouri Department of Economic Development",
+        "photo": "mo-state-michelle-hataway",
+        "url": "https://ded.mo.gov/about",
+        "role": "Leads state incentive packages and business recruitment for large projects.",
+        "email": "ecodev@ded.mo.gov"
+      }
+    ],
+    "note": "Checked 22 Nov 2026. No office listed here was on the 3 November 2026 ballot: Missouri elects its governor and lieutenant governor in presidential years (next in 2028), and the Public Service Commissioners and the DNR and DED directors are appointed by the governor. The PSC's commissioners page lists four sitting members (Chair Kayla Hahn and Commissioners Coleman, Kolkmeyer and Mitchell); all four are listed here with the commission's general mailbox, the only address the PSC publishes for them. Jake Buxton was named DNR Director in August 2026."
+  },
+  "registry": {
+    "election": "Missouri county elections were held on Nov 3, 2026; winners take office in January 2027."
+  },
+  "sources": [
+    "https://governor.mo.gov/about",
+    "https://ltgov.mo.gov/",
+    "https://psc.mo.gov/Commissioners",
+    "https://psc.mo.gov/Commissioners/Kayla_Hahn",
+    "https://dnr.mo.gov/about-us/meet-director-executive-staff",
+    "https://ded.mo.gov/about"
+  ]
+}

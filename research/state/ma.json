@@ -1,6 +1,6 @@
 {
  "state": "MA",
- "checked": "2026-11-19",
+ "checked": "2026-11-22",
  "STATE": {
   "leaders": [
    {
@@ -60,10 +60,10 @@
     "role": "Leads the state economic development office that runs business attraction, tax incentive …"
    }
   ],
-  "note": "Checked Nov 19, 2026. Every person listed was read on mass.gov today and is unchanged; DPU Commissioners Elizabeth (Liz) Anderson and Staci Rubin were added from the DPU Commission page, which lists three members with Jeremy McDiarmid as Chair. Election of Nov 3, 2026 (governor and lieutenant governor on the ballot): official results NOT read. The Secretary of the Commonwealth's site (sec.state.ma.us) blocks automated reading and its results archive (electionstats.state.ma.us) held nothing later than Sep 1, 2026 when checked, so no result is recorded and no winner or end date has been added. Governor Maura Healey and Lieutenant Governor Kim Driscoll are in office today (mass.gov); whether they continue after January 2027 is not re-verified. Re-check once certified results are published. The Energy Facilities Siting Board is chaired by the EEA Secretary, so no separate siting chair is listed."
+  "note": "Checked Nov 22, 2026. Every person listed was read on mass.gov today and is unchanged; DPU Commissioners Elizabeth (Liz) Anderson and Staci Rubin were added from the DPU Commission page, which lists three members with Jeremy McDiarmid as Chair. Election of Nov 3, 2026: the Secretary of the Commonwealth's election statistics archive (electionstats.state.ma.us) now carries the general election and shows Healey and Driscoll won the race for Governor and Lieutenant Governor with 1,691,156 votes (62.3%) against Minogue and Oliver (930,508) and James and Kittredge (89,951). Both are re-elected incumbents, so no seat in this list changes hands and no dates are needed. The Secretary's main site (sec.state.ma.us) blocks automated reading, so the separate certified-results page was not read. The Energy Facilities Siting Board is chaired by the EEA Secretary, so no separate siting chair is listed."
  },
  "registry": {
-  "election": "Massachusetts voted for governor on Nov 3, 2026; these cities elected their councils in November 2025."
+  "election": "Massachusetts re-elected its governor on Nov 3, 2026; these cities elected their councils in November 2025."
  },
  "sources": [
   "https://www.mass.gov/person/maura-healey-governor",
@@ -73,6 +73,7 @@
   "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep",
   "https://www.mass.gov/orgs/energy-facilities-siting-board",
   "https://electionstats.state.ma.us/",
+  "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:3/stage:General",
   "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs",
   "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development"
  ]

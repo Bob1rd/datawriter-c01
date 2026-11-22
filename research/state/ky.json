@@ -1,0 +1,74 @@
+{
+  "state": "KY",
+  "checked": "2026-11-22",
+  "STATE": {
+    "leaders": [
+      {
+        "name": "Andy Beshear",
+        "title": "Governor of Kentucky",
+        "photo": "ky-state-andy-beshear",
+        "url": "https://governor.ky.gov",
+        "role": "Appoints the Public Service Commission members and the cabinet secretaries (Energy and En…"
+      },
+      {
+        "name": "Jacqueline Coleman",
+        "title": "Lieutenant Governor of Kentucky",
+        "photo": "ky-state-jacqueline-coleman",
+        "url": "https://governor.ky.gov/about/lt-governor-jacqueline-coleman",
+        "role": "Succeeds the Governor and serves on the Governor's team; no direct permitting authority o…"
+      },
+      {
+        "name": "Angie C. Hatton",
+        "title": "Chair, Kentucky Public Service Commission",
+        "photo": "ky-state-angie-c-hatton",
+        "url": "https://psc.ky.gov/Home/Commissioners",
+        "role": "Leads the commission (four commissioners are listed) that sets electric rates, approves u…"
+      },
+      {
+        "name": "Mary Pat Regan",
+        "title": "Vice Chair, Kentucky Public Service Commission",
+        "url": "https://psc.ky.gov/Home/Commissioners",
+        "role": "One of the PSC commissioners who vote on electric rates, utility power plants and transmission lines that serve data centers."
+      },
+      {
+        "name": "Andrew W. Wood",
+        "title": "Commissioner, Kentucky Public Service Commission",
+        "url": "https://psc.ky.gov/Home/Commissioners",
+        "role": "One of the PSC commissioners who vote on electric rates, utility power plants and transmission lines that serve data centers."
+      },
+      {
+        "name": "Barry L. Mayfield",
+        "title": "Commissioner, Kentucky Public Service Commission",
+        "url": "https://psc.ky.gov/Home/Commissioners",
+        "role": "One of the PSC commissioners who vote on electric rates, utility power plants and transmission lines that serve data centers."
+      },
+      {
+        "name": "John Lyons",
+        "title": "Secretary, Energy and Environment Cabinet",
+        "photo": "ky-state-john-lyons",
+        "url": "https://eec.ky.gov/About/Secretarys-Office/Pages/default.aspx",
+        "role": "Heads the cabinet that issues air, water and waste permits for data centers and backup ge…"
+      },
+      {
+        "name": "Jeff Noel",
+        "title": "Secretary, Cabinet for Economic Development",
+        "url": "https://newkentuckyhome.ky.gov/Home/Staff",
+        "role": "Runs the cabinet that negotiates state business incentives (tax incentives, grants, site …",
+        "email": "jeff.noel@ky.gov"
+      }
+    ],
+    "note": "Checked Nov 22, 2026: all five bundled officials are still in office with the same titles on their official ky.gov pages. No office in this list was on the Nov 3, 2026 ballot: Kentucky elects its governor and lieutenant governor in November 2027, and Public Service Commission members and cabinet secretaries are appointed by the Governor. The PSC page lists four commissioners: Angie C. Hatton (Chair), Mary Pat Regan (Vice Chair, term to July 1, 2027), Andrew W. Wood (appointed July 2025) and Barry L. Mayfield (appointed May 20, 2026); the three besides the Chair were added. John Lyons was appointed Energy and Environment Cabinet Secretary in April 2026. The PSC's page for the Electric Generation and Transmission Siting Board was read but names no chair, so no separate siting board entry is listed."
+  },
+  "registry": {
+    "election": "Kentucky voted for county judge-executives and magistrates on Nov 3, 2026; it elects its governor in 2027."
+  },
+  "sources": [
+    "https://governor.ky.gov",
+    "https://governor.ky.gov/about/lt-governor-jacqueline-coleman",
+    "https://psc.ky.gov/Home/Commissioners",
+    "https://psc.ky.gov/Home/EGTSB",
+    "https://psc.ky.gov/Home/About",
+    "https://eec.ky.gov/About/Secretarys-Office/Pages/default.aspx",
+    "https://newkentuckyhome.ky.gov/Home/Staff"
+  ]
+}
