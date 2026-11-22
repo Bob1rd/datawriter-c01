@@ -1215,7 +1215,7 @@
    },
    "confidence": "high",
    "checked": "2026-11-22",
-   "note": "Roster read on the county site on 2026-11-22. Printed supervisor terms end 31 Dec 2027 or 31 Dec 2029, so no supervisor seat was on the 3 November 2026 ballot. The addresses for Supervisor Capelle (a gmail.com address) and Supervisor Coleman (chale@orangecountyva.gov, labelled 'Email Crystal Hale') are copied exactly as the county's district pages publish them. The BZA page lists Brit Lewis (District Four) as Chair with a printed term that ended 30 June 2026; she is recorded as the page lists her (BZA members serve until a successor is appointed), but recheck that seat. BZA members' published addresses are personal mailboxes and were not copied; Planning and Zoning Services is given as the contact. The county publishes no board-wide mailbox.",
+   "note": "Roster read on the county site on 2026-11-22. Printed supervisor terms end 31 Dec 2027 or 31 Dec 2029, so no supervisor seat was on the 3 November 2026 ballot. The addresses for Supervisor Capelle (a gmail.com address) and Supervisor Coleman (chale@orangecountyva.gov, labelled 'Email Crystal Hale') are copied exactly as the county's district pages publish them. The BZA page lists Brit Lewis (District Four) as Chair with a printed term that ended 30 June 2026; the name is recorded as the page lists it (BZA members serve until a successor is appointed), but recheck that seat. BZA members' published addresses are personal mailboxes and were not copied; Planning and Zoning Services is given as the contact. The county publishes no board-wide mailbox.",
    "sources": [
     "https://www.orangecountyva.gov/95/Board-of-Supervisors",
     "https://www.orangecountyva.gov/574/district-one",
@@ -1363,6 +1363,332 @@
     "https://www.powhatanva.gov/158/Board-of-Zoning-Appeals",
     "https://www.powhatanva.gov/220/County-Administration",
     "https://www.powhatanva.gov/285/Planning-Zoning"
+   ]
+  },
+  "Franklin County": {
+   "seat": "Rocky Mount",
+   "website": "https://www.franklincountyva.gov/",
+   "leadershipPage": "https://www.franklincountyva.gov/455/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (7, one per election district)",
+   "leaders": [
+    {
+     "name": "Lorie Smith",
+     "title": "2026 Chairperson, Gills Creek District Supervisor",
+     "email": "Lorie.Smith@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/536/Gills-Creek-District-Supervisor"
+    },
+    {
+     "name": "Nick Mitchell",
+     "title": "2026 Vice Chair, Snow Creek District Supervisor",
+     "email": "nick.mitchell@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/535/Snow-Creek-District-Supervisor"
+    },
+    {
+     "name": "Bonnie Law",
+     "title": "Boone District Supervisor",
+     "email": "bonnie.law@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/540/Boone-District-Supervisor"
+    },
+    {
+     "name": "Dan Quinn",
+     "title": "Union Hall District Supervisor",
+     "email": "Dan.Quinn@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/538/Union-Hall-District-Supervisor"
+    },
+    {
+     "name": "Mike Carter",
+     "title": "Rocky Mount District Supervisor",
+     "email": "Mike.Carter@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/537/Rocky-Mount-District-Supervisor"
+    },
+    {
+     "name": "Tim Tatum",
+     "title": "Blue Ridge District Supervisor",
+     "email": "tim.tatum@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/539/Blue-Ridge-District-Supervisor"
+    },
+    {
+     "name": "Marshall Jamison",
+     "title": "Blackwater District Supervisor",
+     "email": "Marshall.Jamison@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/534/Blackwater-District-Supervisor"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Franklin County Planning Commission",
+     "role": "planning",
+     "url": "https://www.franklincountyva.gov/441/Planning-Commission",
+     "members": [
+      {
+       "name": "Victor Evans",
+       "title": "Chairman, Union Hall District"
+      },
+      {
+       "name": "Ronald Jefferson",
+       "title": "Vice-Chairman, Gills Creek District"
+      },
+      {
+       "name": "David Pendleton",
+       "title": "Member, Blackwater District"
+      },
+      {
+       "name": "David Clements",
+       "title": "Member, Rocky Mount District"
+      },
+      {
+       "name": "C.W. Doss, Jr.",
+       "title": "Member, Blue Ridge District"
+      },
+      {
+       "name": "Matthew Peters",
+       "title": "Member, Boone District"
+      },
+      {
+       "name": "Addison Hancock",
+       "title": "Member, Snow Creek District"
+      }
+     ],
+     "email": "lisa.cooper@franklincountyva.gov",
+     "phone": "540-483-3027",
+     "address": "Planning & Community Development, 1255 Franklin Street, Suite 103, Rocky Mount, VA 24151"
+    },
+    {
+     "name": "Franklin County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.franklincountyva.gov/437/Board-of-Zoning-Appeals",
+     "members": [
+      {
+       "name": "William D.S. Lee",
+       "title": "Chairman"
+      },
+      {
+       "name": "William L (Bill) Cooper",
+       "title": "Member"
+      },
+      {
+       "name": "Kevin Hunt",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Mangano",
+       "title": "Member"
+      },
+      {
+       "name": "William R. (Billy) Kingery",
+       "title": "Member"
+      },
+      {
+       "name": "Robert Hodges, Jr.",
+       "title": "Member"
+      },
+      {
+       "name": "Wayne Worley",
+       "title": "Member"
+      }
+     ],
+     "email": "lisa.cooper@franklincountyva.gov",
+     "phone": "540-483-3027",
+     "address": "Planning & Community Development, 1255 Franklin Street, Suite 103, Rocky Mount, VA 24151"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Brian Carter",
+     "title": "Interim County Administrator/CFO",
+     "email": "Brian.Carter@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/m/directory/department?did=11"
+    },
+    {
+     "name": "Lisa Cooper",
+     "title": "Planning Director",
+     "email": "lisa.cooper@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/307/Planning-Community-Development"
+    },
+    {
+     "name": "Samantha Conner",
+     "title": "Board of Supervisors Clerk",
+     "email": "Samantha.Conner@franklincountyva.gov",
+     "url": "https://www.franklincountyva.gov/455/Board-of-Supervisors"
+    }
+   ],
+   "contact": {
+    "email": "Samantha.Conner@franklincountyva.gov",
+    "phone": "540-483-3030",
+    "address": "Franklin County Board of Supervisors, 1255 Franklin Street, Suite 112, Rocky Mount, VA 24151",
+    "label": "the Clerk to the Board of Supervisors"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "The tracker's 'Franklin' is Franklin County, not the City of Franklin: the example site (Summit View Business Park, Brick Church Rd, 37.07742, -79.9252) is in Franklin County (Boone district), outside any incorporated place, per the U.S. Census geocoder; the City of Franklin is a separate independent city and has no say over this site. Roster read on the county site on 2026-11-22. Printed supervisor terms end 12-31-2027 or 12-31-2029, except Boone District Supervisor Bonnie Law, whose page gives 'Term Exp. 11-02-2027'; the registrar's page announces a special election in November 2027 to fill the Boone seat. No supervisor seat was on the 3 November 2026 ballot (the registrar lists only a School Board special election and a referendum).",
+   "sources": [
+    "https://www.franklincountyva.gov/455/Board-of-Supervisors",
+    "https://www.franklincountyva.gov/540/Boone-District-Supervisor",
+    "https://www.franklincountyva.gov/538/Union-Hall-District-Supervisor",
+    "https://www.franklincountyva.gov/535/Snow-Creek-District-Supervisor",
+    "https://www.franklincountyva.gov/536/Gills-Creek-District-Supervisor",
+    "https://www.franklincountyva.gov/537/Rocky-Mount-District-Supervisor",
+    "https://www.franklincountyva.gov/539/Blue-Ridge-District-Supervisor",
+    "https://www.franklincountyva.gov/534/Blackwater-District-Supervisor",
+    "https://www.franklincountyva.gov/441/Planning-Commission",
+    "https://www.franklincountyva.gov/437/Board-of-Zoning-Appeals",
+    "https://www.franklincountyva.gov/229/County-Administration",
+    "https://www.franklincountyva.gov/m/directory/department?did=11",
+    "https://www.franklincountyva.gov/307/Planning-Community-Development",
+    "https://www.franklincountyva.gov/451/Voter-Registrar",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.9252&y=37.07742&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Surry County": {
+   "seat": "Surry",
+   "website": "https://www.surrycountyva.gov/",
+   "leadershipPage": "https://www.surrycountyva.gov/159/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (5, one per election district)",
+   "leaders": [
+    {
+     "name": "Breyon Pierce",
+     "title": "Chairman, Carsley District",
+     "email": "bpierce@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/159/Board-of-Supervisors"
+    },
+    {
+     "name": "Walter Hardy",
+     "title": "Vice-Chair, Bacon’s Castle District",
+     "email": "whardy@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/159/Board-of-Supervisors"
+    },
+    {
+     "name": "Robert Elliott, Jr.",
+     "title": "Supervisor, Claremont District",
+     "email": "relliott@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/159/Board-of-Supervisors"
+    },
+    {
+     "name": "Cameran Drew",
+     "title": "Supervisor, Dendron District",
+     "email": "cdrew@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/159/Board-of-Supervisors"
+    },
+    {
+     "name": "John Seward",
+     "title": "Supervisor, Surry District",
+     "email": "jseward@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/159/Board-of-Supervisors"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Surry County Planning Commission",
+     "role": "planning",
+     "url": "https://www.surrycountyva.gov/219/Planning-Commission",
+     "members": [
+      {
+       "name": "Giron R Wooden, Jr.",
+       "title": "Chairman, Carsley District"
+      },
+      {
+       "name": "Thomas S. Hardy",
+       "title": "Vice-Chairman, Bacon’s Castle District"
+      },
+      {
+       "name": "Stephen Berryman",
+       "title": "Surry District"
+      },
+      {
+       "name": "Dianne Cheek",
+       "title": "Surry District"
+      },
+      {
+       "name": "Eddie Brock",
+       "title": "Bacon’s Castle District"
+      },
+      {
+       "name": "Earl Newby",
+       "title": "Blackwater District"
+      },
+      {
+       "name": "Carmen D. Judkins",
+       "title": "Blackwater District"
+      },
+      {
+       "name": "David Coggin",
+       "title": "Carsley District"
+      },
+      {
+       "name": "Theodore Lunsford",
+       "title": "Claremont District"
+      },
+      {
+       "name": "William E. Seward, IV",
+       "title": "Claremont District"
+      }
+     ],
+     "email": "hwade@surrycountyva.gov",
+     "phone": "757-294-5210",
+     "address": "Planning & Community Development, Surry County Government Center, P.O. Box 65 (45 School Street), Surry, VA 23883"
+    },
+    {
+     "name": "Surry County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.surrycountyva.gov/218/Board-of-Zoning-Appeals",
+     "members": [
+      {
+       "name": "Dr. Jeremiah Williams",
+       "title": "Dendron District"
+      },
+      {
+       "name": "Dr. Roselynn Miller",
+       "title": "Surry District"
+      },
+      {
+       "name": "Roger Clayton, Jr.",
+       "title": "Claremont District"
+      },
+      {
+       "name": "Vanessa Scott",
+       "title": "Carsley District"
+      },
+      {
+       "name": "Stuart Berryman",
+       "title": "Bacon's Castle District"
+      }
+     ],
+     "email": "hwade@surrycountyva.gov",
+     "phone": "757-294-5210",
+     "address": "Planning & Community Development, Surry County Government Center, P.O. Box 65 (45 School Street), Surry, VA 23883"
+    }
+   ],
+   "staff": [
+    {
+     "name": "David Harrison",
+     "title": "County Administrator",
+     "email": "dharrison@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/m/directory/department?did=11"
+    },
+    {
+     "name": "Horace Wade III",
+     "title": "Director of Planning & Community Development",
+     "email": "hwade@surrycountyva.gov",
+     "url": "https://www.surrycountyva.gov/m/directory/department?did=24"
+    }
+   ],
+   "contact": {
+    "email": "bos@surrycountyva.gov",
+    "form": "https://form.jotform.com/252946129405056",
+    "phone": "757-294-5271",
+    "address": "Surry County Board of Supervisors, P.O. Box 65 (45 School Street), Surry, VA 23883",
+    "label": "the Board of Supervisors, through the County Administrative Office"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. Supervisors are elected in odd-numbered years; no supervisor seat was found on the 3 November 2026 ballot. The board page prints the board-wide address as bos@surrycountyva.gov (the link behind it is misspelled; the printed text is used). Planning commissioners' published addresses are personal mailboxes and were not copied; the Planning & Community Development director is given as the contact for both appointed boards. The planning commission page groups two members under a 'Blackwater District' heading, copied as printed.",
+   "sources": [
+    "https://www.surrycountyva.gov/159/Board-of-Supervisors",
+    "https://www.surrycountyva.gov/219/Planning-Commission",
+    "https://www.surrycountyva.gov/218/Board-of-Zoning-Appeals",
+    "https://www.surrycountyva.gov/161/County-Administration",
+    "https://www.surrycountyva.gov/m/directory/department?did=11",
+    "https://www.surrycountyva.gov/m/directory/department?did=24"
    ]
   }
  },
@@ -1805,6 +2131,186 @@
    "sources": [
     "https://www.powhatanva.gov/155/Board-of-Supervisors",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-77.73239&y=37.50839&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Franklin County|Rocky Mount": {
+   "municipality": "Town of Rocky Mount",
+   "type": "town",
+   "website": "https://www.rockymountva.org/",
+   "bodies": [
+    {
+     "name": "Rocky Mount Town Council",
+     "role": "governing",
+     "url": "https://www.rockymountva.org/193/Town-Council",
+     "email": "rdillon@rockymountva.org",
+     "phone": "540-483-7660",
+     "address": "Town of Rocky Mount, 345 Donald Avenue, Rocky Mount, VA 24151",
+     "members": [
+      {
+       "name": "C. Holland Perdue",
+       "title": "Mayor"
+      },
+      {
+       "name": "Benjamin K. Mullins",
+       "title": "Vice Mayor"
+      },
+      {
+       "name": "A. Ralph Casey",
+       "title": "Council Member"
+      },
+      {
+       "name": "David K. Clements",
+       "title": "Council Member"
+      },
+      {
+       "name": "Mark Newbill",
+       "title": "Council Member"
+      },
+      {
+       "name": "Tyler Lee",
+       "title": "Council Member"
+      },
+      {
+       "name": "Lucas Tuning",
+       "title": "Council Member"
+      }
+     ]
+    },
+    {
+     "name": "Rocky Mount Planning Commission",
+     "role": "planning",
+     "url": "https://www.rockymountva.org/192/Planning-Commission",
+     "email": "jangle@rockymountva.org",
+     "phone": "540-483-0907",
+     "address": "Community Development Department, 345 Donald Avenue, Rocky Mount, VA 24151",
+     "members": [
+      {
+       "name": "Janet Stockton",
+       "title": "Chair",
+       "email": "jstockton@rockymountva.org"
+      },
+      {
+       "name": "Bobby Thompson",
+       "title": "Vice Chair",
+       "email": "bthompson@rockymountva.org"
+      },
+      {
+       "name": "Bud Blanchard",
+       "title": "Member",
+       "email": "bblanchard@rockymountva.org"
+      },
+      {
+       "name": "William Ball",
+       "title": "Member",
+       "email": "wball@rockymountva.org"
+      },
+      {
+       "name": "John Tiggle",
+       "title": "Member",
+       "email": "jtiggle@rockymountva.org"
+      },
+      {
+       "name": "Ina Clements",
+       "title": "Member",
+       "email": "iclements@rockymountva.org"
+      }
+     ]
+    },
+    {
+     "name": "Rocky Mount Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.rockymountva.org/191/Board-of-Zoning-Appeals",
+     "email": "jangle@rockymountva.org",
+     "phone": "540-483-0907",
+     "address": "Community Development Department, 345 Donald Avenue, Rocky Mount, VA 24151",
+     "members": [
+      {
+       "name": "Susan P. Hapgood",
+       "title": "Chair"
+      },
+      {
+       "name": "Jason Altice",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Carol Tuning",
+       "title": "Member"
+      },
+      {
+       "name": "Bud Blanchard",
+       "title": "Member"
+      },
+      {
+       "name": "Lucy Goode",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Robert J. Wood",
+     "title": "Town Manager",
+     "email": "rwood@rockymountva.org",
+     "url": "https://www.rockymountva.org/174/Town-Managers-Office"
+    },
+    {
+     "name": "Mark W. Moore",
+     "title": "Assistant Town Manager/Community Development Director",
+     "email": "mmoore@rockymountva.org",
+     "url": "https://www.rockymountva.org/158/Community-Development"
+    },
+    {
+     "name": "Jessica L. Angle",
+     "title": "Planning & Zoning Administrator",
+     "email": "jangle@rockymountva.org",
+     "url": "https://www.rockymountva.org/162/Planning-Zoning"
+    },
+    {
+     "name": "Rebecca Dillon",
+     "title": "Town Clerk and Executive Administrative Assistant",
+     "email": "rdillon@rockymountva.org",
+     "url": "https://www.rockymountva.org/174/Town-Managers-Office"
+    }
+   ],
+   "contact": {
+    "email": "rdillon@rockymountva.org",
+    "phone": "540-483-7660",
+    "address": "Town of Rocky Mount, 345 Donald Avenue, Rocky Mount, VA 24151",
+    "label": "the Town Clerk"
+   },
+   "confidence": "medium",
+   "checked": "2026-11-22",
+   "note": "The example site (Summit View Business Park, Brick Church Rd) is outside the Town of Rocky Mount per the U.S. Census geocoder (unincorporated Franklin County, Boone district), so the Franklin County Board of Supervisors decides there. The town site shows a 2025 boundary adjustment that added parcels to the town; the pages read do not say whether any Summit View land is among them, and Census boundaries may lag, so check the parcel before writing. Town rosters were read on the town site on 2026-11-22; the council page publishes no individual email addresses, so the Town Clerk's is given. The town says the mayor and council serve four-year staggered terms with elections every two years, and that Mayor Perdue and Council Members Mullins and Casey were elected in November 2022, so their seats were due on the 3 November 2026 ballot. The Virginia Department of Elections results site could not be opened from this research session (HTTP 403), so no winner is recorded and no 'from'/'until' dates were set; recheck before 1 January 2027, when new terms begin (Va. Code 24.2-222.1). Every planning commission term is printed as ending 30 December 2026 and one seat is shown without a name; the BZA page shows printed terms that ended 30 April 2026 for Carol Tuning, Bud Blanchard and Lucy Goode, who are recorded as the page lists them.",
+   "sources": [
+    "https://www.rockymountva.org/193/Town-Council",
+    "https://www.rockymountva.org/192/Planning-Commission",
+    "https://www.rockymountva.org/191/Board-of-Zoning-Appeals",
+    "https://www.rockymountva.org/174/Town-Managers-Office",
+    "https://www.rockymountva.org/158/Community-Development",
+    "https://www.rockymountva.org/162/Planning-Zoning",
+    "https://www.rockymountva.org/317/Proposed-Zoning-for-New-Town-Parcels---B",
+    "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-222.1/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.9252&y=37.07742&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Surry County|Rushmere": {
+   "municipality": "Rushmere postal area (unincorporated Surry County)",
+   "type": "unincorporated community",
+   "website": "https://www.surrycountyva.gov/",
+   "contact": {
+    "email": "bos@surrycountyva.gov",
+    "form": "https://form.jotform.com/252946129405056",
+    "phone": "757-294-5271",
+    "address": "Surry County Board of Supervisors, P.O. Box 65 (45 School Street), Surry, VA 23883",
+    "label": "the Board of Supervisors, through the County Administrative Office"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "'Rushmere' here is a mailing name, not a government: the U.S. Census geocoder places the example site (Green Energy Center, Hog Island Road) in Surry County, Bacons Castle district, outside any incorporated place. The Surry County Board of Supervisors decides rezonings and conditional use permits, after a Planning Commission recommendation.",
+   "sources": [
+    "https://www.surrycountyva.gov/159/Board-of-Supervisors",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-76.685074&y=37.152023&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }

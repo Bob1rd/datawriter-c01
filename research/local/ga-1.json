@@ -198,5 +198,360 @@
    ]
   }
  },
- "munis": {}
+ "munis": {
+  "Fulton County|Atlanta": {
+   "municipality": "City of Atlanta",
+   "type": "city",
+   "website": "https://www.atlantaga.gov/",
+   "bodies": [
+    {
+     "name": "Atlanta City Council",
+     "role": "governing"
+    },
+    {
+     "name": "Atlanta Zoning Review Board",
+     "role": "planning"
+    },
+    {
+     "name": "Atlanta Board of Zoning Adjustment",
+     "role": "zoning"
+    }
+   ],
+   "confidence": "low",
+   "note": "Atlanta is an incorporated city with its own zoning. The tracker's example address (American Tower EDC Atlanta: 2374 Fairburn Road Southwest; 33.68953, -84.51075) was checked with the U.S. Census Bureau geocoder: it is inside the Atlanta city limits, so the Atlanta City Council decides rezonings there, not the Fulton County board. Only the example address was geocoded; some other \"Atlanta\" records may be postal addresses in neighbouring cities. No names or contact details are given: the city's website (www.atlantaga.gov and citycouncil.atlantaga.gov) refused every scripted request from this session (HTTP 403), so the mayor and council, planning and zoning-appeals rosters could not be read. Atlanta elects its mayor and council in odd-numbered years, so no city seat was on the 3 November 2026 county ballot read for this batch. Recheck the city site by hand.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.51075&y=33.68953&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fulton County|Fairburn": {
+   "municipality": "City of Fairburn",
+   "type": "city",
+   "website": "https://www.fairburn.com/",
+   "bodies": [
+    {
+     "name": "Fairburn City Council",
+     "role": "governing",
+     "url": "https://www.fairburn.com/183/City-Council",
+     "phone": "770-964-2244",
+     "address": "P.O. Box 145, Fairburn, GA 30213",
+     "members": [
+      {
+       "name": "Hattie Portis-Jones",
+       "title": "Mayor"
+      },
+      {
+       "name": "Ulysses Smallwood",
+       "title": "Mayor Pro Tem"
+      },
+      {
+       "name": "Anatavia Benson",
+       "title": "Council Member"
+      },
+      {
+       "name": "Linda J. Davis",
+       "title": "Council Member"
+      },
+      {
+       "name": "Fannie Mae Houser",
+       "title": "Council Member"
+      },
+      {
+       "name": "Shanita Nichols",
+       "title": "Council Member"
+      },
+      {
+       "name": "Samuel Perry",
+       "title": "Council Member"
+      }
+     ]
+    },
+    {
+     "name": "Fairburn Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.fairburn.com/163/Planning-Zoning-Commission",
+     "phone": "770-964-2244",
+     "address": "P.O. Box 145, Fairburn, GA 30213",
+     "members": [
+      {
+       "name": "Michelle James",
+       "title": "Chair"
+      },
+      {
+       "name": "Lina Parker",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Jason Jones",
+       "title": "Member"
+      },
+      {
+       "name": "Tony Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Kenneth Williams",
+       "title": "Member"
+      },
+      {
+       "name": "LaVone Deavers",
+       "title": "Member"
+      },
+      {
+       "name": "Elizabeth Echols",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Tony M. Phillips",
+     "title": "City Administrator",
+     "url": "https://www.fairburn.com/directory.aspx"
+    },
+    {
+     "name": "Denise Brookins",
+     "title": "Director of Planning and Zoning",
+     "url": "https://www.fairburn.com/directory.aspx"
+    }
+   ],
+   "contact": {
+    "phone": "770-964-2244",
+    "address": "City of Fairburn, P.O. Box 145, Fairburn, GA 30213",
+    "label": "Fairburn City Hall"
+   },
+   "confidence": "high",
+   "note": "Fairburn is an incorporated city with its own zoning. The tracker's example address (Fairburn Technology Center: 8125 Bohannon Drive; 33.532734, -84.58926) was checked with the U.S. Census Bureau geocoder: it is inside the Fairburn city limits, so the Fairburn Mayor and City Council decide there. The city publishes no email addresses for officials (its directory offers only a contact form per person), so none are given; the phone is City Hall's (Planning and Zoning is extension 120). No separate board of zoning appeals roster is published on the city site. The Planning and Zoning Commission page still lists Elizabeth Echols with a term that expired 23 January 2025 (members serve until a successor is appointed). City offices are elected in odd-numbered years; none was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.fairburn.com/183/City-Council",
+    "https://www.fairburn.com/163/Planning-Zoning-Commission",
+    "https://www.fairburn.com/directory.aspx",
+    "https://www.fairburn.com/189",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.58926&y=33.532734&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fulton County|Union City": {
+   "municipality": "City of Union City",
+   "type": "city",
+   "website": "https://www.unioncityga.gov/",
+   "bodies": [
+    {
+     "name": "Union City Mayor and City Council",
+     "role": "governing"
+    },
+    {
+     "name": "Union City Planning Commission",
+     "role": "planning"
+    }
+   ],
+   "confidence": "low",
+   "note": "Union City is an incorporated city with its own zoning. The tracker's example address (ATL03/Red Oak: 7170 Red Oak Rd; 33.56321, -84.5129) was checked with the U.S. Census Bureau geocoder: it is inside the Union City city limits, so the Union City Mayor and Council decide there. No names or contact details are given: the city's website (www.unioncityga.gov) refused every scripted request from this session (HTTP 403), so the mayor and council, planning and zoning-appeals rosters could not be read. Union City elects its mayor and council in odd-numbered years, so no city seat was on the 3 November 2026 county ballot read for this batch. Recheck the city site by hand.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.5129&y=33.56321&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fulton County|Alpharetta": {
+   "municipality": "City of Alpharetta",
+   "type": "city",
+   "website": "https://www.alpharetta.ga.us/",
+   "bodies": [
+    {
+     "name": "Alpharetta Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.alpharetta.ga.us/mayor-city-council"
+    },
+    {
+     "name": "Alpharetta Planning Commission",
+     "role": "planning",
+     "url": "https://www.alpharetta.ga.us/planning-commission"
+    },
+    {
+     "name": "Alpharetta Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.alpharetta.ga.us/board-of-zoning-appeals"
+    }
+   ],
+   "confidence": "low",
+   "note": "Alpharetta is an incorporated city with its own zoning. The tracker's example address (Alpharetta GA1: 11650 Great Oaks Way; 34.063183, -84.272896) was checked with the U.S. Census Bureau geocoder: it is inside the Alpharetta city limits, so the Alpharetta Mayor and City Council decide there. No names or contact details are given: the city's pages for the Mayor and City Council, the Planning Commission and the Board of Zoning Appeals exist (addresses above) but their content is filled in by script and came back empty to this session, so the rosters could not be read. City offices are elected in odd-numbered years; none was on the 3 November 2026 ballot. Recheck by hand.",
+   "sources": [
+    "https://www.alpharetta.ga.us/mayor-city-council",
+    "https://www.alpharetta.ga.us/planning-commission",
+    "https://www.alpharetta.ga.us/board-of-zoning-appeals",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.272896&y=34.063183&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fulton County|College Park": {
+   "municipality": "City of College Park",
+   "type": "city",
+   "website": "https://www.collegeparkga.gov/",
+   "bodies": [
+    {
+     "name": "College Park Mayor and City Council",
+     "role": "governing"
+    },
+    {
+     "name": "College Park Planning Commission",
+     "role": "planning"
+    }
+   ],
+   "confidence": "low",
+   "note": "College Park is an incorporated city with its own zoning. The tracker's example address (ATL Data Center: 2380 Godby Park; 33.614918, -84.467186) was checked with the U.S. Census Bureau geocoder: it is inside the College Park city limits, so the College Park Mayor and City Council decide there. No names or contact details are given: the city's website (www.collegeparkga.gov) refused every scripted request from this session (HTTP 403), so the mayor and council, planning and zoning-appeals rosters could not be read. College Park elects its mayor and council in odd-numbered years, so no city seat was on the 3 November 2026 county ballot read for this batch. Recheck the city site by hand.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.467186&y=33.614918&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fulton County|Litha Springs": {
+   "municipality": "City of South Fulton",
+   "type": "city",
+   "website": "https://www.cityofsouthfultonga.gov/",
+   "bodies": [
+    {
+     "name": "South Fulton City Council",
+     "role": "governing",
+     "url": "https://www.cityofsouthfultonga.gov/3161/City-Council",
+     "phone": "470-809-7272",
+     "address": "City Hall, 5440 Fulton Industrial Blvd, South Fulton, GA 30336",
+     "members": [
+      {
+       "name": "Carmalitha Gumbs",
+       "title": "Mayor",
+       "url": "https://www.cityofsouthfultonga.gov/3873/Mayor-Carmalitha-Gumbs"
+      },
+      {
+       "name": "Catherine Foster-Rowell",
+       "title": "Councilwoman, District 1"
+      },
+      {
+       "name": "Aaron V. Johnson",
+       "title": "Councilman, District 2"
+      },
+      {
+       "name": "LaTonya \"Toni\" Wright",
+       "title": "Councilwoman, District 3"
+      },
+      {
+       "name": "Jaceey Sebastian",
+       "title": "Councilman, District 4"
+      },
+      {
+       "name": "Keosha B. Bell",
+       "title": "Councilwoman, District 5"
+      },
+      {
+       "name": "Natasha Williams-Brown",
+       "title": "Councilwoman, District 6"
+      },
+      {
+       "name": "Linda Becquer Pritchett",
+       "title": "Councilwoman, District 7"
+      }
+     ]
+    },
+    {
+     "name": "South Fulton City Planning Commission",
+     "role": "planning",
+     "url": "https://www.cityofsouthfultonga.gov/2183/City-Planning-Commission",
+     "phone": "470-809-7272",
+     "address": "City Hall, 5440 Fulton Industrial Blvd, South Fulton, GA 30336",
+     "members": [
+      {
+       "name": "Mike Dunn",
+       "title": "Member (at large, Mayor's appointee)"
+      },
+      {
+       "name": "Giavani Smith-Vickers",
+       "title": "Member (District 1)"
+      },
+      {
+       "name": "Jackie Barrett Washington",
+       "title": "Member (District 2)"
+      },
+      {
+       "name": "Ericka Jones Thompson",
+       "title": "Member (District 3)"
+      },
+      {
+       "name": "Trone Jefferson",
+       "title": "Member (District 4)"
+      },
+      {
+       "name": "Stacy Williams",
+       "title": "Member (District 5)"
+      },
+      {
+       "name": "Tamiko Leverette",
+       "title": "Member (District 6)"
+      },
+      {
+       "name": "Nicole Davis",
+       "title": "Member (District 7)"
+      }
+     ]
+    },
+    {
+     "name": "South Fulton Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.cityofsouthfultonga.gov/2188/Zoning-Board-of-Appeals",
+     "phone": "470-809-7272",
+     "address": "City Hall, 5440 Fulton Industrial Blvd, South Fulton, GA 30336",
+     "members": [
+      {
+       "name": "Mario Malcolm",
+       "title": "Member (at large, Mayor's appointee)"
+      },
+      {
+       "name": "Toni D. Blackshear",
+       "title": "Member (District 1)"
+      },
+      {
+       "name": "Sonya Patterson",
+       "title": "Member (District 2)"
+      },
+      {
+       "name": "Marva Elder",
+       "title": "Member (District 3)"
+      },
+      {
+       "name": "Brian O'Donnell",
+       "title": "Member (District 4)"
+      },
+      {
+       "name": "Dedrah Pyles-Faraday",
+       "title": "Member (District 5)"
+      },
+      {
+       "name": "Rodney Littles",
+       "title": "Member (District 6)"
+      },
+      {
+       "name": "Ersela Evans",
+       "title": "Member (District 7)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Sharon D. Subadan",
+     "title": "City Manager",
+     "url": "https://www.cityofsouthfultonga.gov/3453/City-Manager-Sharon-D-Subadan"
+    }
+   ],
+   "contact": {
+    "phone": "470-809-7272",
+    "address": "City of South Fulton, City Hall, 5440 Fulton Industrial Blvd, South Fulton, GA 30336",
+    "label": "the South Fulton City Clerk's office"
+   },
+   "confidence": "high",
+   "note": "\"Litha Springs\" is the tracker's misspelling of Lithia Springs, a postal name; Lithia Springs itself is an unincorporated community in Douglas County. The tracker's example address (Data Bank ATL5 Data Center: 4764 Bakers Ferry Rd SW; 33.7474, -84.5403) was checked with the U.S. Census Bureau geocoder: it is in Fulton County inside the limits of the City of South Fulton, so the South Fulton Mayor and City Council decide there, not the Fulton County board. The city publishes no email addresses for the mayor, council or board members on the pages read; the phone is the City Clerk's office (Mayor's Office: 470-809-7710). The Zoning Board of Appeals page lists Sonya Patterson's District 2 term as ending 31 December 2025 with no named appointing member. Mayor Gumbs was sworn in on 5 January 2026 (her city page); city offices are elected in odd-numbered years and none was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.cityofsouthfultonga.gov/3161/City-Council",
+    "https://www.cityofsouthfultonga.gov/3873/Mayor-Carmalitha-Gumbs",
+    "https://www.cityofsouthfultonga.gov/2183/City-Planning-Commission",
+    "https://www.cityofsouthfultonga.gov/2188/Zoning-Board-of-Appeals",
+    "https://www.cityofsouthfultonga.gov/3453/City-Manager-Sharon-D-Subadan",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.5403&y=33.7474&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  }
+ }
 }

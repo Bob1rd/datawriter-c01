@@ -1,25 +1,241 @@
 {
  "checked": "2026-11-22",
- "found": 360,
- "notFound": [],
+ "found": 1131,
+ "notFound": [
+  {
+   "file": "research/state/sc.json",
+   "where": "state",
+   "name": "Mike Reichenbach",
+   "title": "Lieutenant Governor of South Carolina",
+   "url": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary"
+  }
+ ],
  "unread": {
-  "https://www.kinggeorgecountyva.gov/180/County-Administrator": {
+  "https://ltgov.alaska.gov/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 1
+  },
+  "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx": {
+   "why": "The requested URL returned error: 403",
+   "people": 5
+  },
+  "https://www.commerce.alaska.gov/web/commissionersoffice": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.law.alaska.gov/department/about.html": {
+   "why": "Empty reply from server",
+   "people": 1
+  },
+  "https://dec.alaska.gov/commish/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.madeinalabama.com/resources/staff-directory/": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://floridapsc.com/meet-the-commissioners": {
+   "why": "page has no readable text (built by script?)",
+   "people": 5
+  },
+  "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=192&year=2026": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=100&year=2026": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://voterportal.sos.la.gov/graphical": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://www.mass.gov/person/kim-driscoll-lieutenant-governor": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/the-dpu-commission": {
+   "why": "The requested URL returned error: 403",
+   "people": 3
+  },
+  "https://www.mass.gov/person/maura-healey-governor": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.michiganbusiness.org/about-medc/medc-leadership/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.ms.gov/central/commissioner": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.ms.gov/north/commissioner": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.ms.gov/south/commissioner": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://mississippi.org/about/leadership/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.sos.ms.gov/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://psc.mt.gov/About-Us/Commissioners/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 5
+  },
+  "https://deq.mt.gov/about/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 1
+  },
+  "https://gc.nh.gov/senate/members/webpages/district14.aspx": {
+   "why": "Empty reply from server",
+   "people": 1
+  },
+  "https://www.governor.nh.gov/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.puc.nh.gov/about-us/commissioners-and-staff": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.des.nh.gov/about/leadership": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.energy.nh.gov/about-us": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.governor.state.nm.us/contact-the-governor/": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   },
-  "https://www.roanokecountyva.gov/305/Planning": {
+  "https://www.governor.state.nm.us/our-leadership/": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 2
+  },
+  "https://sdlegislature.gov/Legislators/Profile/4773/Detail": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://sdlegislature.gov/Legislators/Profile/4758/Detail": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.tva.com/about-tva/our-leadership": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.state.wv.us/Bios/default.htm": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 4
+  },
+  "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   },
-  "https://www.roanokecountyva.gov/2877/Richard-L-Caywood-County-Administrator": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.roanokecountyva.gov/278/Planning-Commission": {
+  "https://www.warrentonva.gov/300/Board-of-Zoning-Appeals": {
    "why": "Recv failure: Connection reset by peer",
    "people": 5
   },
-  "https://www.ashlandva.gov/193/Planning-Community-Development": {
+  "https://www.mecklenburgva.com/350/Board-of-Zoning-Appeals": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 6
+  },
+  "https://www.petersburgva.gov/Directory.aspx?EID=556": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.petersburgva.gov/Directory.aspx?EID=29": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.kinggeorgecountyva.gov/525/Planning-Commission": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 8
+  },
+  "https://www.roanokecountyva.gov/2587/Paul-M-Mahoney": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.roanokecountyva.gov/1502/David-F-Radford-Vice-Chairman": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.ashlandva.gov/526/Town-Elections": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://hopewellva.gov/m/directory/employee?eid=64": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.scottcountyva.gov/243/Scott-Countys-Board-of-Supervisors": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 7
+  },
+  "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors": {
+   "why": "The requested URL returned error: 403",
+   "people": 9
+  },
+  "https://www.co.prince-edward.va.us/Departments/Community-Development/Planning-Zoning": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.co.prince-edward.va.us/Government/Boards-Commissions": {
+   "why": "The requested URL returned error: 403",
+   "people": 13
+  },
+  "https://www.orangecountyva.gov/574/district-one": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.orangecountyva.gov/595/district-three": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.orangecountyva.gov/121/Planning-Commission": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
+  },
+  "https://www.scottcountyva.gov/284/County-Administration": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.powhatanva.gov/158/Board-of-Zoning-Appeals": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
+  },
+  "https://www.farmvilleva.com/191/Daniel-E-Dwyer": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   }
