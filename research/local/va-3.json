@@ -1081,7 +1081,7 @@
    },
    "confidence": "high",
    "checked": "2026-11-22",
-   "note": "Roster read on the county site on 2026-11-22. The county publishes one mailbox per district seat (District1@ to District8@co.prince-edward.va.us) and a board-wide mailbox. Printed supervisor terms end 12/31/27 or 12/31/29, so no supervisor seat was on the 3 November 2026 ballot. The planning commission table shows one vacant seat and three printed terms ending 12/31/26 (John Prengaman, John \"Jack\" W. Peery, Jr., and the vacant seat); BZA member Russell Dove's printed term ends 12/31/26. No end dates are recorded because appointed members may be reappointed. The Planning and Community Development office is given as the contact for both appointed boards.",
+   "note": "Roster read on the county site on 2026-11-22 (the site answers HTTP 403 to browser-style scripted requests, so tools/verify-sources.mjs cannot re-read it; the pages were read with a plain curl request). The county publishes one mailbox per district seat (District1@ to District8@co.prince-edward.va.us) and a board-wide mailbox. Printed supervisor terms end 12/31/27 or 12/31/29, so no supervisor seat was on the 3 November 2026 ballot. The planning commission table shows one vacant seat and three printed terms ending 12/31/26 (John Prengaman, John \"Jack\" W. Peery, Jr., and the vacant seat); BZA member Russell Dove's printed term ends 12/31/26. No end dates are recorded because appointed members may be reappointed. The Planning and Community Development office is given as the contact for both appointed boards.",
    "sources": [
     "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors",
     "https://www.co.prince-edward.va.us/Government/Boards-Commissions",

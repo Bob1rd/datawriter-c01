@@ -4,7 +4,7 @@
 // It proves nothing about a page it cannot read (many government sites refuse scripted requests).
 //   node tools/verify-sources.mjs                 every file in research/state and research/local
 //   node tools/verify-sources.mjs research/local/va-1.json
-// Writes research/verify-report.json and prints the names that were not found.
+// Prints the names that were not found. A run over every file also writes research/verify-report.json.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -93,7 +93,8 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: 6 }, worker));
-writeFileSync(join(root, 'research', 'verify-report.json'), `${JSON.stringify(out, null, 1)}\n`);
+// The report on disk is the full check. A run on chosen files only prints.
+if (!args.length) writeFileSync(join(root, 'research', 'verify-report.json'), `${JSON.stringify(out, null, 1)}\n`);
 const unreadPeople = Object.values(out.unread).reduce((n, v) => n + v.people, 0);
 console.log(`${people.length} people in ${files.length} files: ${out.found} found on the page they cite, ${out.notFound.length} not found, ${unreadPeople} on ${Object.keys(out.unread).length} pages that could not be read, ${out.noUrl} with no page given.`);
 for (const p of out.notFound) console.log(`  not found: ${p.name} (${p.title}) [${p.file} / ${p.where}] ${p.url}`);

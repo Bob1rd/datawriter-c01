@@ -619,6 +619,80 @@
     "https://results.sos.ga.gov/results/public/coweta-county-ga/elections/11032026GeneralAndSpecialElection",
     "https://results.sos.ga.gov/cdn/results/2b0b0b72-b621-461b-9ab2-934c24cb6792/Total%20Votes%20Results_e4ed1a82-5177-455d-8149-f3bfe0c61ff7.xlsx"
    ]
+  },
+  "Spalding County": {
+   "seat": "Griffin",
+   "website": "https://www.spaldingcounty.com/",
+   "leadershipPage": "https://www.spaldingcounty.com/government/board-of-commissioners",
+   "governmentType": "Board of Commissioners (5 district commissioners)",
+   "leaders": [
+    {
+     "name": "Clay Davis III",
+     "title": "Chairman, Commissioner, District 5",
+     "party": "R",
+     "email": "cwdavis@spaldingcounty.com",
+     "url": "https://www.spaldingcounty.com/government/board-of-commissioners"
+    },
+    {
+     "name": "James R. Dutton",
+     "title": "Vice Chairman, Commissioner, District 2",
+     "party": "R",
+     "email": "jrdutton@spaldingcounty.com",
+     "url": "https://www.spaldingcounty.com/government/board-of-commissioners"
+    },
+    {
+     "name": "Gwen Flowers-Taylor",
+     "title": "Commissioner, District 1",
+     "email": "gflowerstaylor@spaldingcounty.com",
+     "url": "https://www.spaldingcounty.com/government/board-of-commissioners"
+    },
+    {
+     "name": "Reginald Watts",
+     "title": "Commissioner, District 3",
+     "email": "rwatts@spaldingcounty.com",
+     "url": "https://www.spaldingcounty.com/government/board-of-commissioners"
+    },
+    {
+     "name": "Ryan Bowlden",
+     "title": "Commissioner, District 4",
+     "url": "https://www.spaldingcounty.com/government/board-of-commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Spalding County Planning Commission",
+     "role": "planning",
+     "url": "https://www.spaldingcounty.com/business/planning-zoning",
+     "phone": "770-467-4220",
+     "address": "Spalding County Community Development, Courthouse Annex, 119 E. Solomon Street, Griffin, GA 30223"
+    },
+    {
+     "name": "Spalding County Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.spaldingcounty.com/business/planning-zoning",
+     "phone": "770-467-4220",
+     "address": "Spalding County Community Development, Courthouse Annex, 119 E. Solomon Street, Griffin, GA 30223"
+    }
+   ],
+   "contact": {
+    "form": "https://www.spaldingcounty.com/government/board-of-commissioners",
+    "phone": "770-467-4280",
+    "address": "Spalding County Board of Commissioners, 119 E. Solomon Street, Griffin, GA 30223",
+    "label": "the County Clerk / Board of Commissioners office"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Districts 2 and 5. Official results: District 2 - James R. Dutton (Rep, incumbent) unopposed, 4,747; District 5 - Claiborne \"Clay\" Davis (Rep, incumbent) 3,786, Randy Hamilton (Dem) 3,135. Both incumbents were re-elected, so no seat changes hands; the county page says their current terms expire in December 2026, and Districts 1, 3 and 4 run to 31 December 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. Commissioner emails are printed on the profile sheets linked from the board page (no sheet is linked for District 4, so no email is given for Commissioner Bowlden). The board page carries a contact form for the Board of Commissioners. The Planning Commission (meets the last Tuesday of the month) and the Board of Appeals (second Thursday) are listed on the Planning & Zoning page without member rosters, so no members are given. No staff are named: the county directory lists the County Manager only by phone (770-467-4224) and the Community Development Director's name is blank on the page read (phone 770-467-4254).",
+   "sources": [
+    "https://www.spaldingcounty.com/government/board-of-commissioners",
+    "https://www.spaldingcounty.com/business/planning-zoning",
+    "https://www.spaldingcounty.com/residents/contact-us",
+    "https://cdn.prod.website-files.com/662160f1d71847200bf01241/6af5e94381cd33a8134dd74b_1.pdf",
+    "https://cdn.prod.website-files.com/662160f1d71847200bf01241/6af5e9501a4b1c68ea84cdc0_2.pdf",
+    "https://cdn.prod.website-files.com/662160f1d71847200bf01241/6af5e96e33c5be330767020a_3.pdf",
+    "https://cdn.prod.website-files.com/662160f1d71847200bf01241/6af5e99a7c950c96c8bd26a0_5.pdf",
+    "https://results.sos.ga.gov/results/public/spalding-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/c7470180-d375-4f5c-aec7-a3fb909f1328/Total%20Votes%20Results_15cbcaf1-cae6-420b-9eaf-7ed3340d4ebe.xlsx"
+   ]
   }
  },
  "munis": {
@@ -1687,6 +1761,23 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.6692&y=33.50277&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
     "https://www.coweta.ga.us/169/Board-of-Commissioners"
+   ]
+  },
+  "Spalding County|Griffin": {
+   "municipality": "City of Griffin",
+   "type": "city",
+   "website": "https://www.cityofgriffin.com/",
+   "bodies": [
+    {
+     "name": "Griffin Board of Commissioners (city)",
+     "role": "governing"
+    }
+   ],
+   "confidence": "low",
+   "note": "Griffin is an incorporated city with its own zoning, but the tracker's example site (75 South Data Center Campus: 1201 Tomochichi Rd; 33.256115, -84.14383) was checked with the U.S. Census Bureau geocoder and lies outside the Griffin city limits, in unincorporated Spalding County: there the Spalding County Board of Commissioners decides (see the county record) and \"Griffin\" is only the postal name. Only the example was geocoded; check each of the tracker's four Griffin records against the city limits. No city names or contact details are given: the city's website (www.cityofgriffin.com) refused every scripted request from this session (HTTP 403). City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Spalding County results.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.14383&y=33.256115&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.spaldingcounty.com/government/board-of-commissioners"
    ]
   }
  }
