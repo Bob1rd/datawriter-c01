@@ -1,6 +1,6 @@
 {
  "state": "VA",
- "checked": "2026-11-22",
+ "checked": "2026-11-23",
  "counties": {
   "Appomattox County": {
    "seat": "Appomattox",
@@ -345,7 +345,7 @@
     "label": "the City Council, through the Office of the City Clerk"
    },
    "confidence": "medium",
-   "note": "Current council, planning commission and BZA rosters read on the city's own pages on 2026-11-18. Council Districts 2, 4, 6, 8, 9 and 10 (seats now held by Henley, Ross-Hammond, Remick, Cummings, Schulman and Rouse) were on the 3 November 2026 ballot. The city's General Registrar site (read 2026-11-18) still describes the 3 November 2026 results as unofficial and points to the Virginia Department of Elections results site, which could not be opened from this research session (HTTP 403). No winner is recorded and no 'from'/'until' dates were set; re-check after certification. Terms of members elected in November begin 1 January (Va. Code 24.2-222.1). The clerk's page lists Rosemary Wilson as Vice Mayor for the term 1/1/2025 - 12/31/2026; council chooses a vice mayor again in January 2027. BZA member Harry Purkey, Jr.'s published term ends 31 Dec 2026. Staff emails given are the published office mailboxes (CMOffice@vbgov.com, planadmn@vbgov.com), not personal addresses.",
+   "note": "Current council, planning commission and BZA rosters read on the city's own pages on 2026-11-18. Council Districts 2, 4, 6, 8, 9 and 10 (seats now held by Henley, Ross-Hammond, Remick, Cummings, Schulman and Rouse) were on the 3 November 2026 ballot. The city's General Registrar site (read 2026-11-18 and again 2026-11-22) still describes the 3 November 2026 results as unofficial and points to the Virginia Department of Elections results site, which could not be opened from this research session (HTTP 403). No winner is recorded and no 'from'/'until' dates were set; re-check after certification. Terms of members elected in November begin 1 January (Va. Code 24.2-222.1). The clerk's page lists Rosemary Wilson as Vice Mayor for the term 1/1/2025 - 12/31/2026; council chooses a vice mayor again in January 2027. BZA member Harry Purkey, Jr.'s published term ends 31 Dec 2026. Staff emails given are the published office mailboxes (CMOffice@vbgov.com, planadmn@vbgov.com), not personal addresses.",
    "sources": [
     "https://clerk.virginiabeach.gov/city-council",
     "https://clerk.virginiabeach.gov/city-council/city-council-members",
@@ -488,7 +488,7 @@
     "label": "the City Clerk's Office"
    },
    "confidence": "medium",
-   "note": "Current council read on the city's own pages on 2026-11-18. Two at-large council seats, now held by Dany Fleming and Monica Robinson (published terms 2023-2026), were on the 3 November 2026 ballot; the registrar's page lists three candidates (Dany R. Fleming, Monica L. Robinson, Sal T. Romero Jr.) for two seats. The city site publishes no results, and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403), so no winner is recorded and no 'from'/'until' dates were set; re-check after certification. New terms begin 1 January 2027 (Va. Code 24.2-222.1), and the council chooses its mayor and vice mayor at its January reorganization, so those two titles may also change. Planning Commission and BZA rosters come from the city's Boards & Commissions portal (linked from the city site); each shows one vacancy.",
+   "note": "Current council read on the city's own pages on 2026-11-18. Two at-large council seats, now held by Dany Fleming and Monica Robinson (published terms 2023-2026), were on the 3 November 2026 ballot; the registrar's page lists three candidates (Dany R. Fleming, Monica L. Robinson, Sal T. Romero Jr.) for two seats. The city site publishes no results (checked again 2026-11-22), and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403), so no winner is recorded and no 'from'/'until' dates were set; re-check after certification. New terms begin 1 January 2027 (Va. Code 24.2-222.1), and the council chooses its mayor and vice mayor at its January reorganization, so those two titles may also change. Planning Commission and BZA rosters come from the city's Boards & Commissions portal (linked from the city site); each shows one vacancy.",
    "sources": [
     "https://www.harrisonburgva.gov/city-council",
     "https://www.harrisonburgva.gov/deanna-reed",
@@ -642,7 +642,7 @@
     "label": "the City Clerk's Office"
    },
    "confidence": "medium",
-   "note": "Current council read on the city's own pages on 2026-11-18. No email address is published for the Ward 6 councilor; use the City Clerk. Hopewell elects ward councilors in November on staggered four-year terms; the city says terms run from 1 January and that council holds a reorganization meeting (choosing mayor and vice mayor) on the first Tuesday in January after an election. A general election was held on 3 November 2026, but the city site does not say which wards were on the ballot and publishes no results, and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403). No winner is recorded and no 'from'/'until' dates were set; re-check after certification, including the mayor and vice mayor titles after the January 2027 reorganization. The planning commission page shows Carlos Roman's term ending 31 Dec 2026; the BZA page shows two vacancies. dev.zone@hopewellva.gov is the published Development Department mailbox.",
+   "note": "Current council read on the city's own pages on 2026-11-18. No email address is published for the Ward 6 councilor; use the City Clerk. Hopewell elects ward councilors in November on staggered four-year terms; the city says terms run from 1 January and that council holds a reorganization meeting (choosing mayor and vice mayor) on the first Tuesday in January after an election. A general election was held on 3 November 2026, but the city site does not say which wards were on the ballot and publishes no results (checked again 2026-11-22), and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403). No winner is recorded and no 'from'/'until' dates were set; re-check after certification, including the mayor and vice mayor titles after the January 2027 reorganization. The planning commission page shows Carlos Roman's term ending 31 Dec 2026; the BZA page shows two vacancies. dev.zone@hopewellva.gov is the published Development Department mailbox.",
    "sources": [
     "https://hopewellva.gov/330/City-Council",
     "https://hopewellva.gov/m/directory/employee?eid=65",

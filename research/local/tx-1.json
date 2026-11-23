@@ -1,6 +1,6 @@
 {
  "state": "TX",
- "checked": "2026-11-22",
+ "checked": "2026-11-23",
  "counties": {
   "Bexar County": {
    "seat": "San Antonio",
@@ -60,7 +60,8 @@
     "https://elections.bexar.gov/electioninfo",
     "https://elections.bexar.gov/35/Historical",
     "https://results.enr.clarityelections.com/TX/Bexar/127291/"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Dallas County": {
    "seat": "Dallas",
@@ -117,7 +118,8 @@
     "https://www.dallascountyvotes.org/",
     "https://www.dallascountyvotes.org/election-results/historical/november-3-2026-general-and-joint-election/",
     "https://results.enr.clarityelections.com/TX/Dallas/127396/"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Williamson County": {
    "seat": "Georgetown",
@@ -186,7 +188,8 @@
     "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=ag&seq=2004",
     "https://results.enr.clarityelections.com/TX/Williamson/127488/",
     "https://results.enr.clarityelections.com/TX/Williamson/elections.json"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Ellis County": {
    "seat": "Waxahachie",
@@ -251,7 +254,8 @@
     "https://www.elliscountytx.gov/1402/November-3-2026-General-and-Special-Elec",
     "https://www.elliscountytx.gov/DocumentCenter/View/24377",
     "https://www.livevoterturnout.com/ENR/ellistxenr/11/en/Index_11.html"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Tarrant County": {
    "seat": "Fort Worth",
@@ -331,7 +335,8 @@
     "https://www.tarrantcountytx.gov/en/elections.html",
     "https://results.enr.clarityelections.com/TX/Tarrant/127297/",
     "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/reports/cumulative.pdf"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Medina County": {
    "seat": "Hondo",
@@ -379,7 +384,8 @@
     "https://www.medinatx.gov/page/medina.county-judge",
     "https://www.medinatx.gov/page/medina.Elections-2026",
     "https://www.medinatx.gov/upload/page/0103/2026%20November%20Joint%20General/RESULTS/Cumulative%20Results-11-18-2026%2010-48-37%20AM.pdf"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Milam County": {
    "seat": "Cameron",
@@ -427,7 +433,8 @@
     "https://www.milamcounty.net/courts/county_court/index.php",
     "https://www.milamcounty.net/departments/elections_and_voter_registrar/index.php",
     "https://www.milamcounty.net/departments/elections_and_voter_registrar/election_results.php"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Bastrop County": {
    "seat": "Bastrop",
@@ -485,7 +492,8 @@
     "https://www.bastropcounty.gov/page/com.pct_4",
     "https://www.bastropvotes.org/election-results-2/",
     "https://results.enr.clarityelections.com/TX/Bastrop/127476/"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Caldwell County": {
    "seat": "Lockhart",
@@ -546,7 +554,8 @@
     "https://www.co.caldwell.tx.us/page/ElectionsOffice",
     "https://www.co.caldwell.tx.us/page/Elections.Results%20Page",
     "https://www.co.caldwell.tx.us/upload/page/0213/docs/2026/November%203/County%20Races_Official%20Results_2026%20November%203.pdf"
-   ]
+   ],
+   "checked": "2026-11-22"
   },
   "Cameron County": {
    "seat": "Brownsville",
@@ -602,7 +611,8 @@
     "https://cameroncountytx.gov/commissioner-pct-3-david-a-garza/",
     "https://cameroncountytx.gov/commissioner-pct-4-gus-ruiz/",
     "https://cameroncountytx.gov/elections/results/"
-   ]
+   ],
+   "checked": "2026-11-22"
   }
  },
  "munis": {}

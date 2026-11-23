@@ -47,6 +47,8 @@ The full description of these layers is in [data-report.md](data-report.md). Thr
 
 The tracker has no jobs, announcement dates, water use, dated approvals or site outlines. The panel leaves those cards out.
 
+The panel lists every rule over the site. The letter cites only a local moratorium or ban (municipal, county or tribal) that is in effect or pending, and never one the tracker's note calls unenforceable. State entries are often narrower than their label, so the letter leaves them out.
+
 ### Stages
 
 | Tracker status | `phase` | In a search | Letter |

@@ -228,9 +228,13 @@ const DCF_LETTER = (() => {
     const late = LATE.has(phase);
     const won = WON.has(phase);
     const past = PAST.has(phase) || won;
-    // A moratorium or ban the tracker records over the site, still in force or still pending.
+    // A local moratorium or ban the tracker records over the site, still in force or still pending.
+    // State entries are left to the panel: they are often narrower than their label (a pause on grid
+    // connections, or on tax incentives), and a letter must not overstate them. So is any rule the
+    // tracker's own note calls unenforceable.
     const todayIso = new Date().toISOString().slice(0, 10);
-    const rule = (Array.isArray(rec.rules) ? rec.rules : []).find((r) => r && (r.status === 'active' || r.status === 'pending') && (r.category === 'moratorium' || r.category === 'ban') && (!r.to || r.to >= todayIso));
+    const rule = (Array.isArray(rec.rules) ? rec.rules : []).find((r) => r && r.level !== 'state' && (r.status === 'active' || r.status === 'pending')
+      && (r.category === 'moratorium' || r.category === 'ban') && (!r.to || r.to >= todayIso) && !/unenforceable|non-?binding|not binding|symbolic/i.test(r.notes || ''));
     const ruleKind = rule ? L(`letter.rule_kind_${rule.category}`) : '';
     const community = rec.community || {};
     const waterRow = (Array.isArray(rec.waterUse) ? rec.waterUse : []).find((w) => w && w.amount != null && w.unit);
