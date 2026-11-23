@@ -1690,6 +1690,317 @@
     "https://www.surrycountyva.gov/m/directory/department?did=11",
     "https://www.surrycountyva.gov/m/directory/department?did=24"
    ]
+  },
+  "Shenandoah County": {
+   "seat": "Woodstock",
+   "website": "https://www.shenandoahcountyva.gov/",
+   "leadershipPage": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (6, one per magisterial district)",
+   "leaders": [
+    {
+     "name": "Timothy F. Taylor",
+     "title": "Chairman, District 6",
+     "email": "district6@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors"
+    },
+    {
+     "name": "Dennis Morris",
+     "title": "Vice Chairman, District 5",
+     "email": "district5@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors"
+    },
+    {
+     "name": "Mark Dotson",
+     "title": "Supervisor, District 1",
+     "email": "mdotson@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors"
+    },
+    {
+     "name": "Steven A. Baker",
+     "title": "Supervisor, District 2",
+     "email": "district2@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors"
+    },
+    {
+     "name": "David E. Ferguson",
+     "title": "Supervisor, District 3",
+     "email": "district3@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors"
+    },
+    {
+     "name": "Kyle Gutshall",
+     "title": "Supervisor, District 4",
+     "email": "kgutshall@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Shenandoah County Planning Commission",
+     "role": "planning",
+     "url": "https://www.shenandoahcountyva.gov/197/Planning-Commission",
+     "members": [
+      {
+       "name": "Tommy Miller",
+       "title": "Chair, District 3"
+      },
+      {
+       "name": "Keith Stephens",
+       "title": "Vice-Chair, District 4"
+      },
+      {
+       "name": "James Fagan",
+       "title": "District 1"
+      },
+      {
+       "name": "Gary Lantz",
+       "title": "District 2"
+      },
+      {
+       "name": "Dennis Morris",
+       "title": "Supervisor, District 5"
+      },
+      {
+       "name": "Debbie Keller",
+       "title": "District 5"
+      },
+      {
+       "name": "Eunice Terndrup",
+       "title": "District 6"
+      }
+     ],
+     "email": "lhancock@shenandoahcountyva.us",
+     "phone": "540-459-6185",
+     "address": "Community Development, 600 N. Main Street, Suite 107, Woodstock, VA 22664"
+    },
+    {
+     "name": "Shenandoah County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.shenandoahcountyva.gov/DocumentCenter/View/4640/Web-Committees-list-111326.pdf",
+     "members": [
+      {
+       "name": "Edwin Tamkin",
+       "title": "Chairman"
+      },
+      {
+       "name": "Mark Pangle",
+       "title": "Member"
+      },
+      {
+       "name": "Gerald A. Funkhouser",
+       "title": "Member"
+      },
+      {
+       "name": "Mike Ritchie",
+       "title": "Member"
+      },
+      {
+       "name": "Pete Shoemaker",
+       "title": "Member"
+      }
+     ],
+     "email": "lhancock@shenandoahcountyva.us",
+     "phone": "540-459-6185",
+     "address": "Community Development, 600 N. Main Street, Suite 107, Woodstock, VA 22664"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Evan Vass",
+     "title": "County Administrator",
+     "email": "evass@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/157/Administration"
+    },
+    {
+     "name": "Lemuel Hancock",
+     "title": "Community Development Director",
+     "email": "lhancock@shenandoahcountyva.us",
+     "url": "https://www.shenandoahcountyva.gov/198/Community-Development"
+    }
+   ],
+   "contact": {
+    "email": "evass@shenandoahcountyva.us",
+    "phone": "540-459-6165",
+    "address": "Shenandoah County Board of Supervisors, 600 North Main Street, Suite 102, Woodstock, VA 22664",
+    "label": "the Board of Supervisors, through County Administration"
+   },
+   "confidence": "high",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. Printed supervisor terms run to 12/31/2027 or 12/31/2029, so no supervisor seat was on the 3 November 2026 ballot. The county publishes district mailboxes for some supervisors and named mailboxes for others; all are copied as published. The planning commission page still shows printed terms ending 31 October 2026 for James Fagan (District 1) and Debbie Keller (District 5); they are recorded as the page lists them, but recheck. The Board of Zoning Appeals roster comes from the county's 'list of current members' PDF (file dated 13 November 2026, linked from the Boards, Committees, and Commissions page); it shows Pete Shoemaker's term as ending 09/30/2026. The county publishes no board-wide mailbox, so the County Administrator's address is given.",
+   "sources": [
+    "https://www.shenandoahcountyva.gov/167/Board-of-Supervisors",
+    "https://www.shenandoahcountyva.gov/197/Planning-Commission",
+    "https://www.shenandoahcountyva.gov/179/Boards-Committees-and-Commissions",
+    "https://www.shenandoahcountyva.gov/DocumentCenter/View/4640/Web-Committees-list-111326.pdf",
+    "https://www.shenandoahcountyva.gov/157/Administration",
+    "https://www.shenandoahcountyva.gov/198/Community-Development"
+   ]
+  },
+  "Wise County": {
+   "seat": "Wise",
+   "website": "https://www.wisecounty.org/",
+   "leadershipPage": "https://www.wisecounty.org/171/Board-of-Supervisors",
+   "governmentType": "Board of Supervisors (8, two per district in four districts)",
+   "leaders": [
+    {
+     "name": "J.H. Rivers",
+     "title": "Chairman, District 3",
+     "url": "https://www.wisecounty.org/327/JH-Rivers"
+    },
+    {
+     "name": "John Schoolcraft",
+     "title": "Vice Chair, District 3",
+     "url": "https://www.wisecounty.org/328/John-Schoolcraft"
+    },
+    {
+     "name": "Randy D. Carter",
+     "title": "Board Member, District 1",
+     "url": "https://www.wisecounty.org/323/Randy-D-Carter"
+    },
+    {
+     "name": "Fred A. Luntsford",
+     "title": "Board Member, District 1",
+     "url": "https://www.wisecounty.org/324/Fred-A-Luntsford"
+    },
+    {
+     "name": "Robert R. Adkins",
+     "title": "Board Member, District 2",
+     "url": "https://www.wisecounty.org/325/Robert-R-Adkins"
+    },
+    {
+     "name": "Steve Bates",
+     "title": "Board Member, District 2",
+     "url": "https://www.wisecounty.org/326/Steve-Bates"
+    },
+    {
+     "name": "Clarence S. \"Rusty\" Peters, Jr.",
+     "title": "Board Member, District 4",
+     "email": "peters_c@wisecounty.org",
+     "url": "https://www.wisecounty.org/329/Rusty%20Peters"
+    },
+    {
+     "name": "James \"Tim\" Boardwine",
+     "title": "Board Member, District 4",
+     "url": "https://www.wisecounty.org/330/James-Tim-Boardwine"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Wise County Planning Commission",
+     "role": "planning",
+     "url": "https://www.wisecounty.org/DocumentCenter/View/89/Commission-Committee-and-Board-Appointees.pdf",
+     "members": [
+      {
+       "name": "Joseph Morton",
+       "title": "District 2"
+      },
+      {
+       "name": "J. Fred Tate",
+       "title": "District 3"
+      },
+      {
+       "name": "Edwin Roop",
+       "title": "District 3"
+      },
+      {
+       "name": "Martha Jett",
+       "title": "District 1"
+      },
+      {
+       "name": "Richard Houchins",
+       "title": "District 4"
+      },
+      {
+       "name": "Tim Boardwine",
+       "title": "District 4 (Board of Supervisors member)"
+      },
+      {
+       "name": "Gene Vanover, Jr.",
+       "title": "District 2"
+      },
+      {
+       "name": "Duane Miller",
+       "title": "District 1"
+      },
+      {
+       "name": "Karen T. Mullins",
+       "title": "Interim County Administrator"
+      }
+     ],
+     "email": "mcelrath_j@wisecountyva.gov",
+     "phone": "276-328-7119",
+     "address": "Wise County Building & Zoning Department, P.O. Box 570 (206 E Main Street, Room 220), Wise, VA 24293"
+    },
+    {
+     "name": "Wise County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.wisecounty.org/DocumentCenter/View/89/Commission-Committee-and-Board-Appointees.pdf",
+     "members": [
+      {
+       "name": "Deborah S. Kilgore",
+       "title": "District 3"
+      },
+      {
+       "name": "Josh Mabe",
+       "title": "District 2"
+      },
+      {
+       "name": "Harry Kelly",
+       "title": "District 4"
+      },
+      {
+       "name": "Jarrad Addison",
+       "title": "District 1"
+      },
+      {
+       "name": "Robin Benke",
+       "title": "District 2"
+      }
+     ],
+     "email": "mcelrath_j@wisecountyva.gov",
+     "phone": "276-328-7119",
+     "address": "Wise County Building & Zoning Department, P.O. Box 570 (206 E Main Street, Room 220), Wise, VA 24293"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Karen T. Mullins",
+     "title": "County Attorney / Interim County Administrator",
+     "email": "coatty@wisecounty.org",
+     "url": "https://www.wisecounty.org/Directory.aspx?EID=13"
+    },
+    {
+     "name": "James D. McElrath",
+     "title": "Building & Code Official, Zoning Administrator",
+     "email": "mcelrath_j@wisecountyva.gov",
+     "url": "https://www.wisecounty.org/162/Building-Zoning"
+    }
+   ],
+   "contact": {
+    "email": "mullins_becky@wisecounty.org",
+    "phone": "276-328-2321",
+    "address": "Wise County Board of Supervisors, P.O. Box 570 (206 E Main Street, Suite 223), Wise, VA 24293",
+    "label": "the Board of Supervisors, through the County Administrator's office"
+   },
+   "confidence": "medium",
+   "checked": "2026-11-22",
+   "note": "Roster read on the county site on 2026-11-22. The board page lists eight members; the individual pages for Randy D. Carter (District 1) and Robert R. Adkins (District 2) still print 'Term: Expires December 31, 2025', but the board's minutes of 8 October 2026 record both as present and voting, so they are listed and those two pages look out of date. Supervisors are elected in odd-numbered years; no supervisor seat was found on the 3 November 2026 ballot. Only Supervisor Peters has a published email address; for the others write to the board's P.O. Box or to mullins_becky@wisecounty.org, the address the board page gives for contacting the board. Planning Commission and Board of Zoning Appeals rosters come from the county's 'Commission, Committee & Board Appointees' PDF, which is dated 6/22/2026 on its pages; it prints Joseph Morton's planning commission term as ending 08/31/2026, and may not show appointments made since June. No separate contact is published for either appointed board, so the Building & Zoning Department is given.",
+   "sources": [
+    "https://www.wisecounty.org/171/Board-of-Supervisors",
+    "https://www.wisecounty.org/323/Randy-D-Carter",
+    "https://www.wisecounty.org/324/Fred-A-Luntsford",
+    "https://www.wisecounty.org/325/Robert-R-Adkins",
+    "https://www.wisecounty.org/326/Steve-Bates",
+    "https://www.wisecounty.org/327/JH-Rivers",
+    "https://www.wisecounty.org/328/John-Schoolcraft",
+    "https://www.wisecounty.org/329/Rusty%20Peters",
+    "https://www.wisecounty.org/330/James-Tim-Boardwine",
+    "https://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_10082026-693",
+    "https://www.wisecounty.org/DocumentCenter/View/89/Commission-Committee-and-Board-Appointees.pdf",
+    "https://www.wisecounty.org/170/County-Administration",
+    "https://www.wisecounty.org/Directory.aspx?EID=13",
+    "https://www.wisecounty.org/162/Building-Zoning"
+   ]
   }
  },
  "munis": {
@@ -2311,6 +2622,102 @@
    "sources": [
     "https://www.surrycountyva.gov/159/Board-of-Supervisors",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-76.685074&y=37.152023&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Shenandoah County|Strasburg": {
+   "municipality": "Town of Strasburg",
+   "type": "town",
+   "website": "https://www.strasburgva.com/",
+   "confidence": "low",
+   "checked": "2026-11-22",
+   "note": "The example site (Project Tallmadge, north of 671 Borden Mowery Dr) is inside the Town of Strasburg per the U.S. Census geocoder, so the Strasburg Town Council decides zoning there, not the county board. The town's official site (www.strasburgva.com) refused every scripted request on 2026-11-22 (HTTP 403, a browser-check page), so the council, planning commission and board of zoning appeals rosters and the town's contact details could not be read and no names are recorded. The town charter (Code of Virginia, Charters) provides a mayor and eight council members elected at large. Town offices may also have been on the 3 November 2026 ballot; this was not checked. Open the town site in a browser and complete this record before use.",
+   "sources": [
+    "https://law.lis.virginia.gov/charters/strasburg/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-78.35856&y=39.012093&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Wise County|Wise": {
+   "municipality": "Town of Wise",
+   "type": "town",
+   "website": "https://www.townofwise.net/",
+   "bodies": [
+    {
+     "name": "Wise Town Council",
+     "role": "governing",
+     "url": "https://www.townofwise.net/1194/Council",
+     "email": "mgr@townofwise.org",
+     "phone": "276-328-6013",
+     "address": "Town of Wise, P.O. Box 1100 (501 West Main Street), Wise, VA 24293",
+     "members": [
+      {
+       "name": "Caynor Smith, Jr.",
+       "title": "Mayor"
+      },
+      {
+       "name": "Laura A. Taylor",
+       "title": "Vice-Mayor"
+      },
+      {
+       "name": "Teresa Adkins",
+       "title": "Council Member"
+      },
+      {
+       "name": "Robin Dotson",
+       "title": "Council Member"
+      },
+      {
+       "name": "Sammie \"Duane\" Phillips",
+       "title": "Council Member"
+      }
+     ]
+    },
+    {
+     "name": "Town of Wise Planning Commission",
+     "role": "planning",
+     "url": "https://www.townofwise.net/1197/Planning-Commission",
+     "email": "bcollins@townofwise.org",
+     "phone": "276-328-6013",
+     "address": "Town of Wise, P.O. Box 1100 (501 West Main Street), Wise, VA 24293"
+    },
+    {
+     "name": "Town of Wise Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.townofwise.net/1199/Board-of-Zoning-Appeals",
+     "email": "bcollins@townofwise.org",
+     "phone": "276-328-6013",
+     "address": "Town of Wise, P.O. Box 1100 (501 West Main Street), Wise, VA 24293"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Laura Roberts",
+     "title": "Town Manager",
+     "email": "mgr@townofwise.org",
+     "url": "https://www.townofwise.net/1204/Administration"
+    },
+    {
+     "name": "Brad Collins",
+     "title": "Town Planner/Zoning Administrator",
+     "email": "bcollins@townofwise.org",
+     "url": "https://www.townofwise.net/1199/Board-of-Zoning-Appeals"
+    }
+   ],
+   "contact": {
+    "email": "mgr@townofwise.org",
+    "phone": "276-328-6013",
+    "address": "Town of Wise, P.O. Box 1100 (501 West Main Street), Wise, VA 24293",
+    "label": "the Town Manager's office"
+   },
+   "confidence": "medium",
+   "checked": "2026-11-22",
+   "note": "The example site (Mineral Gap Data Center, 5978 Windswept Blvd) is outside the Town of Wise per the U.S. Census geocoder (unincorporated Wise County, District 4), so the Wise County Board of Supervisors decides there; the Wise Town Council decides only inside the town limits. Council read on the town site on 2026-11-22. The council members' published email addresses are personal or employer mailboxes (not town addresses) and were not copied; the Town Manager's mailbox is given. The town's pages for the Planning Commission and the Board of Zoning Appeals describe the boards but publish no member rosters, so no members are named. The town planner's address is served through the site's email-protection script and was read as a browser displays it. The town's pages do not say whether council seats were on the 3 November 2026 ballot, and the Virginia Department of Elections results site could not be opened from this research session (HTTP 403); recheck before 1 January 2027.",
+   "sources": [
+    "https://www.townofwise.net/1194/Council",
+    "https://www.townofwise.net/1197/Planning-Commission",
+    "https://www.townofwise.net/1199/Board-of-Zoning-Appeals",
+    "https://www.townofwise.net/1204/Administration",
+    "https://www.townofwise.net/directory.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.52703&y=36.978065&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }

@@ -196,6 +196,429 @@
     "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection",
     "https://results.sos.ga.gov/cdn/results/ea1814cb-4423-439e-b273-131e9a8356a6/Total%20Votes%20Results_5d710739-e4d3-4a2e-a628-2ab600539b1d.xlsx"
    ]
+  },
+  "Douglas County": {
+   "seat": "Douglasville",
+   "website": "https://www.douglascountyga.gov/",
+   "leadershipPage": "https://www.douglascountyga.gov/323/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: chairman elected countywide and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Dr. Romona Jackson Jones",
+     "title": "Commission Chairman",
+     "url": "https://www.douglascountyga.gov/335/Dr-Romona-Jackson-Jones"
+    },
+    {
+     "name": "Henry Mitchell III",
+     "title": "Commissioner, District 1",
+     "party": "D",
+     "email": "hmitchell@douglascountyga.gov",
+     "url": "https://www.douglascountyga.gov/334/Henry-Mitchell-III"
+    },
+    {
+     "name": "Whitney Kenner Jones",
+     "title": "Commissioner, District 2",
+     "email": "wkennerjones@douglascountyga.gov",
+     "url": "https://www.douglascountyga.gov/333/Whitney-Kenner-Jones"
+    },
+    {
+     "name": "Martin Raxton",
+     "title": "Commissioner, District 3",
+     "party": "D",
+     "email": "mraxton@douglascountyga.gov",
+     "url": "https://www.douglascountyga.gov/332/Martin-Raxton"
+    },
+    {
+     "name": "Mark Alcarez",
+     "title": "Commissioner, District 4",
+     "party": "R",
+     "email": "malcarez@douglascountyga.gov",
+     "url": "https://www.douglascountyga.gov/331/Mark-Alcarez",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Gil McDougal",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/douglas-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Douglas County Planning and Zoning Board",
+     "role": "planning",
+     "url": "https://www.douglascountyga.gov/292/Planning-Zoning-Board",
+     "email": "jwomack@co.douglas.ga.us",
+     "phone": "770-920-7260",
+     "address": "Douglas County Planning and Zoning, 4655 Timber Ridge Drive, Douglasville, GA 30135",
+     "members": [
+      {
+       "name": "Brig Simmons",
+       "title": "Chairman, appointed at large"
+      },
+      {
+       "name": "Brandon Pennamon",
+       "title": "Member, District 1"
+      },
+      {
+       "name": "Orrick Curry",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Larry Toney",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "Melissa Polk",
+       "title": "Member, District 4"
+      },
+      {
+       "name": "Frank Payne",
+       "title": "Member, appointed at large"
+      },
+      {
+       "name": "Chris Small",
+       "title": "Member, Board of Education"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Tiffany Stewart-Stanley",
+     "title": "Interim County Administrator and Chief of Staff",
+     "email": "tstewartstanley@douglascountyga.gov",
+     "url": "https://www.douglascountyga.gov/740/Interim-County-Administrator-Chief-of-St"
+    },
+    {
+     "name": "Allison Duncan",
+     "title": "Planning and Zoning Manager",
+     "email": "aduncan@co.douglas.ga.us",
+     "url": "https://www.douglascountyga.gov/287/Planning-Zoning"
+    },
+    {
+     "name": "Austin Cronan",
+     "title": "Zoning Administrator",
+     "email": "acronan@douglascountyga.gov",
+     "url": "https://www.douglascountyga.gov/287/Planning-Zoning"
+    }
+   ],
+   "contact": {
+    "email": "lwatson@douglascountyga.gov",
+    "phone": "770-920-7416",
+    "address": "Douglas County Board of Commissioners, 8700 Hospital Drive, Douglasville, GA 30134",
+    "label": "the County Clerk (Lisa Watson)"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Districts 1, 3 and 4. Official results: District 1 - Henry Mitchell III (Dem, incumbent) unopposed, 10,559; District 3 - Martin W. Raxton (Dem, incumbent) unopposed, 13,510; District 4 - Gil McDougal (Dem) 8,478 defeated incumbent Mark Alcarez (Rep) 6,817, so District 4 changes hands. The Chairman and District 2 were not on the ballot. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state the date and the county's local act was not read, so confirm before relying on the exact day. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. No email is published for the Chairman on her county page; use the County Clerk. The Planning and Zoning Board hears both rezonings and variances (on separate meeting dates), so there is no separate board of zoning appeals; its contact is the board's clerk, Johannah Womack. The county lists a Planning and Zoning Manager, not a director.",
+   "sources": [
+    "https://www.douglascountyga.gov/323/Board-of-Commissioners",
+    "https://www.douglascountyga.gov/335/Dr-Romona-Jackson-Jones",
+    "https://www.douglascountyga.gov/334/Henry-Mitchell-III",
+    "https://www.douglascountyga.gov/333/Whitney-Kenner-Jones",
+    "https://www.douglascountyga.gov/332/Martin-Raxton",
+    "https://www.douglascountyga.gov/331/Mark-Alcarez",
+    "https://www.douglascountyga.gov/292/Planning-Zoning-Board",
+    "https://www.douglascountyga.gov/287/Planning-Zoning",
+    "https://www.douglascountyga.gov/740/Interim-County-Administrator-Chief-of-St",
+    "https://results.sos.ga.gov/results/public/douglas-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/f9a21ccd-eee6-41ed-ab16-93a0185b59b7/Total%20Votes%20Results_b146af42-c442-46df-9b8c-bc88364dd933.xlsx"
+   ]
+  },
+  "Floyd County": {
+   "seat": "Rome",
+   "website": "https://www.floydcountyga.gov/",
+   "leadershipPage": "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php",
+   "governmentType": "Board of Commissioners (5 posts, elected countywide)",
+   "leaders": [
+    {
+     "name": "Rhonda Wallace",
+     "title": "Chair, Post One",
+     "url": "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Shane Cowan",
+     "title": "Commissioner, Post One",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/floyd-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Mike Burnes",
+     "title": "Commissioner, Post Two",
+     "url": "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php"
+    },
+    {
+     "name": "Allison Watters",
+     "title": "Commissioner, Post Three",
+     "url": "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php"
+    },
+    {
+     "name": "David Thornton",
+     "title": "Commissioner, Post Four",
+     "party": "R",
+     "url": "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php"
+    },
+    {
+     "name": "Scotty Hancock",
+     "title": "Vice Chair, Post Five",
+     "url": "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Cleve Jackson",
+     "title": "Commissioner, Post Five",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/floyd-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Rome-Floyd County Planning Commission",
+     "role": "planning",
+     "url": "https://www.romega.us/235/Planning-Commission",
+     "phone": "706-236-5025",
+     "address": "Rome-Floyd Planning Department, 607 Broad Street, Rome, GA 30161"
+    },
+    {
+     "name": "Rome/Floyd County Board of Appeals and Adjustments",
+     "role": "zoning",
+     "url": "https://www.romega.us/527/Board-of-Adjustments",
+     "phone": "706-236-5025",
+     "address": "Rome-Floyd Planning Department, 607 Broad Street, Rome, GA 30161"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jamie McCord",
+     "title": "County Manager",
+     "url": "https://www.floydcountyga.gov/how_do_i/staff_directory.php"
+    },
+    {
+     "name": "Brice Wood",
+     "title": "Planning & Zoning Director (Rome-Floyd Planning Department)",
+     "url": "https://www.floydcountyga.gov/how_do_i/staff_directory.php"
+    }
+   ],
+   "contact": {
+    "form": "https://www.floydcountyga.gov/citizens_request_center/index.php",
+    "phone": "706-291-5110",
+    "address": "Floyd County Board of Commissioners, 12 East 4th Avenue, Suite 209, Rome, GA 30161",
+    "label": "the County Clerk (Lauren Chumbler)"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Posts 1, 4 and 5. Official results: Post 1 - Shane Cowan (Rep) unopposed, 24,538; Post 4 - David Thornton (Rep, incumbent) unopposed, 24,903; Post 5 - Cleve Jackson (Rep) 21,003, Shonna N. Bailey (Dem) 11,061. The sitting Post 1 and Post 5 commissioners (Chair Rhonda Wallace and Vice Chair Scotty Hancock) were not on the general-election ballot, so both seats change hands; the board will choose a new chair and vice chair, so the incoming members are listed as commissioners only. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state the date and the county's local act was not read, so confirm before relying on the exact day. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes no email addresses for commissioners (only the shared phone 706-291-5110); use the county contact form or the County Clerk. Planning is joint with the City of Rome: the Rome-Floyd County Planning Commission hears rezonings and special uses and recommends to the County Board of Commissioners for land outside Rome, and the Board of Appeals and Adjustments decides variances. Neither board's member roster is published on the pages read, so no members are listed.",
+   "sources": [
+    "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php",
+    "https://www.floydcountyga.gov/how_do_i/staff_directory.php",
+    "https://www.floydcountyga.gov/county_clerk/index.php",
+    "https://www.floydcountyga.gov/board_and_committees/index.php",
+    "https://www.romega.us/285/Planning-Zoning",
+    "https://www.romega.us/235/Planning-Commission",
+    "https://www.romega.us/527/Board-of-Adjustments",
+    "https://results.sos.ga.gov/results/public/floyd-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/b48a0b09-df65-4cdc-9b21-cb4fc40392c0/Total%20Votes%20Results_25085ce1-66ee-4b80-ac3b-ebbea73f7585.xlsx"
+   ]
+  },
+  "Bartow County": {
+   "seat": "Cartersville",
+   "website": "https://www.bartowcountyga.gov/",
+   "leadershipPage": "https://www.bartowcountyga.gov/departments/county_commissioner/index.php",
+   "governmentType": "Sole Commissioner (one elected commissioner is the whole governing authority)",
+   "leaders": [
+    {
+     "name": "Steve Taylor",
+     "title": "Sole County Commissioner",
+     "email": "commissionerpublic@bartowcountyga.gov",
+     "url": "https://www.bartowcountyga.gov/departments/county_commissioner/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Bartow County Planning Commission",
+     "role": "planning",
+     "url": "https://www.bartowcountyga.gov/departments/community_development/planning_zoning.php",
+     "email": "zoningdept@bartowcountyga.gov",
+     "phone": "770-387-5067",
+     "address": "Bartow County Community Development, 135 West Cherokee Avenue, Suite 124, Cartersville, GA 30120"
+    },
+    {
+     "name": "Bartow County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.bartowcountyga.gov/departments/community_development/planning_zoning.php",
+     "email": "zoningdept@bartowcountyga.gov",
+     "phone": "770-387-5067",
+     "address": "Bartow County Community Development, 135 West Cherokee Avenue, Suite 124, Cartersville, GA 30120"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Peter Olson",
+     "title": "County Administrator",
+     "url": "https://www.bartowcountyga.gov/departments/county_commissioner/index.php"
+    },
+    {
+     "name": "Brandon Johnson",
+     "title": "Director, Community Development",
+     "email": "johnsonb@bartowcountyga.gov",
+     "url": "https://www.bartowcountyga.gov/departments/community_development/staff_directory.php"
+    }
+   ],
+   "contact": {
+    "email": "commissionerpublic@bartowcountyga.gov",
+    "phone": "770-387-5030",
+    "address": "Bartow County Commissioner's Office, 135 West Cherokee Avenue, Suite 251, Cartersville, GA 30120",
+    "label": "the County Commissioner's office"
+   },
+   "confidence": "high",
+   "note": "Bartow County has a sole commissioner, Steve Taylor, who alone is the governing authority and decides rezonings after a Planning Commission hearing. The office was not on the 3 November 2026 ballot: the official Bartow County results on the Georgia Secretary of State site (marked official, as of 20 November 2026) list no county commissioner contest. The email is the commissioner's public mailbox printed on his county page; Kathy Gill is the County Clerk. The Planning Commission and Board of Zoning Appeals are listed with meeting dates on the Planning & Zoning page, but no member roster is published there, so no members are given; both are reached through the zoning office.",
+   "sources": [
+    "https://www.bartowcountyga.gov/departments/county_commissioner/index.php",
+    "https://www.bartowcountyga.gov/departments/community_development/planning_zoning.php",
+    "https://www.bartowcountyga.gov/departments/community_development/staff_directory.php",
+    "https://www.bartowcountyga.gov/departments/community_development/index.php",
+    "https://results.sos.ga.gov/results/public/bartow-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/e5b0c5ac-fb9a-468a-b8fe-0b7451622ca2/Total%20Votes%20Results_fea3e4df-43b6-4219-af2a-295ea1baf69e.xlsx"
+   ]
+  },
+  "Newton County": {
+   "seat": "Covington",
+   "website": "https://www.newtoncountyga.gov/",
+   "governmentType": "Board of Commissioners (chairman elected countywide and five district commissioners)",
+   "leaders": [
+    {
+     "name": "Tamera Strong",
+     "title": "Commissioner, District 2",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/newton-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "J.C. Henderson",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/newton-county-ga/elections/11032026GeneralAndSpecialElection"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Newton County Planning Commission",
+     "role": "planning"
+    },
+    {
+     "name": "Newton County Board of Zoning Appeals",
+     "role": "zoning"
+    }
+   ],
+   "confidence": "low",
+   "note": "The county's website (www.newtoncountyga.gov, to which co.newton.ga.us redirects) refused every scripted request from this session (HTTP 403), so the roster of the Board of Commissioners, the Planning Commission, the Board of Zoning Appeals, the staff and the board's contact details could not be read and are left out. The only names given come from the election authority. Seats on the 3 November 2026 ballot: Districts 2 and 4. Official results: District 2 - Tamera Strong (Dem) unopposed, 8,557; she is not marked as the incumbent, so the seat changes hands on 1 January 2027 (the outgoing District 2 commissioner's name could not be read from the county site and is not listed). District 4 - J.C. Henderson (Dem), marked \"(I)\" (incumbent) on the ballot, unopposed, 6,916; he is listed as sitting and re-elected on that basis. The chairman and Districts 1, 3 and 5 were not on the ballot and are not listed. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; it could not be confirmed on the county site. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Recheck the county site by hand before using this record.",
+   "sources": [
+    "https://results.sos.ga.gov/results/public/newton-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/0df49c1e-22d2-4237-bd5d-92085a24a46c/Total%20Votes%20Results_83a76d48-2fd5-4252-b931-4f49d923b8d2.xlsx"
+   ]
+  },
+  "Coweta County": {
+   "seat": "Newnan",
+   "website": "https://www.coweta.ga.us/",
+   "leadershipPage": "https://www.coweta.ga.us/169/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5 district commissioners; the chairmanship rotates among them)",
+   "leaders": [
+    {
+     "name": "Jeff Fisher",
+     "title": "Commissioner, District 1",
+     "url": "https://www.coweta.ga.us/169/Board-of-Commissioners"
+    },
+    {
+     "name": "Bill McKenzie",
+     "title": "Commissioner, District 2",
+     "party": "R",
+     "url": "https://www.coweta.ga.us/169/Board-of-Commissioners"
+    },
+    {
+     "name": "Bob Blackburn",
+     "title": "Commissioner, District 3",
+     "url": "https://www.coweta.ga.us/169/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Dakota Hand Caldwell",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/coweta-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "John Reidelbach",
+     "title": "Commissioner, District 4",
+     "url": "https://www.coweta.ga.us/169/Board-of-Commissioners"
+    },
+    {
+     "name": "Al Smith",
+     "title": "Commissioner, District 5",
+     "url": "https://www.coweta.ga.us/169/Board-of-Commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Coweta County Board of Zoning Appeals (BOZA)",
+     "role": "zoning",
+     "url": "https://www.coweta.ga.us/306/Zoning-Division",
+     "phone": "770-254-2635",
+     "address": "Coweta County Board of Commissioners, 22 East Broad Street, Newnan, GA 30263",
+     "members": [
+      {
+       "name": "Lisa Mitchum",
+       "title": "Chairperson, District 1"
+      },
+      {
+       "name": "Mike Yeager",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Russell Berry",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "Billy Cranford",
+       "title": "Vice-Chairperson, District 4"
+      },
+      {
+       "name": "Delia Crouch",
+       "title": "Member, District 5"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Michael Fouts",
+     "title": "County Administrator",
+     "url": "https://www.coweta.ga.us/169/Board-of-Commissioners"
+    },
+    {
+     "name": "Ben Sewell",
+     "title": "Community Development Director",
+     "url": "https://www.coweta.ga.us/306/Zoning-Division"
+    }
+   ],
+   "contact": {
+    "phone": "770-254-2601",
+    "address": "Coweta County Board of Commissioners, 22 East Broad Street, Newnan, GA 30263",
+    "label": "the Board of Commissioners office"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Districts 2 and 3. Official results: District 2 - Bill McKenzie (Rep, incumbent) 8,651, Amiee Tybor (Dem) 4,235, re-elected; District 3 - Dakota Hand Caldwell (Rep) 7,071, Render A. Godfrey (Dem) 4,885. Incumbent Bob Blackburn was not on the general-election ballot, so District 3 changes hands. Start date: the county's Board of Commissioners page gives the District 2 and 3 terms as \"January 1, 2023, to December 31, 2026\", so the new term starts 1 January 2027. Districts 1, 4 and 5 run to 31 December 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes a phone number and a contact form for each commissioner but no email addresses, so none are given. The chairmanship rotates and the page read does not say who holds it now. No separate planning commission is listed: the Board of Zoning Appeals (five members, one per district) hears appeals and variances and, per the county's boards page, \"makes a recommendation to the Board of Commissioners, who make a final decision\"; its staff liaison is the Zoning Manager at 770-254-2635.",
+   "sources": [
+    "https://www.coweta.ga.us/169/Board-of-Commissioners",
+    "https://www.coweta.ga.us/170/Boards-Authorities",
+    "https://www.coweta.ga.us/306/Zoning-Division",
+    "https://www.coweta.ga.us/305/Planning",
+    "https://results.sos.ga.gov/results/public/coweta-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/2b0b0b72-b621-461b-9ab2-934c24cb6792/Total%20Votes%20Results_e4ed1a82-5177-455d-8149-f3bfe0c61ff7.xlsx"
+   ]
   }
  },
  "munis": {
@@ -551,6 +974,719 @@
     "https://www.cityofsouthfultonga.gov/2188/Zoning-Board-of-Appeals",
     "https://www.cityofsouthfultonga.gov/3453/City-Manager-Sharon-D-Subadan",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.5403&y=33.7474&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Douglas County|Lithia Springs": {
+   "municipality": "Lithia Springs (unincorporated Douglas County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Lithia Springs is a postal and community name, not a municipality. The tracker's example address (Atlanta ATL1a: 375 Riverside Parkway Suite 100; 33.74414, -84.581215) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Douglas County, inside no city. The Douglas County Board of Commissioners decides rezonings and special land use permits there, after a hearing by the county Planning and Zoning Board; write to the county board (see the county record). Only the example address was geocoded.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.581215&y=33.74414&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.douglascountyga.gov/323/Board-of-Commissioners"
+   ]
+  },
+  "Douglas County|Macon": {
+   "municipality": "Winston area (unincorporated Douglas County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The tracker's place name \"Macon\" is wrong for this record: the site is in western Douglas County (the same Jason Industrial Parkway / N Baggett Road site the tracker also files under Winston), nowhere near the city of Macon. The tracker's example address (Stream Data Center: access proposed from Jason Industrial Pkwy and N Baggett Rd; 33.738323, -84.80737) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Douglas County, inside no city. The Douglas County Board of Commissioners decides rezonings and special land use permits there, after a hearing by the county Planning and Zoning Board; write to the county board (see the county record). Only the example address was geocoded.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.80737&y=33.738323&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.douglascountyga.gov/323/Board-of-Commissioners"
+   ]
+  },
+  "Douglas County|Douglasville": {
+   "municipality": "City of Douglasville",
+   "type": "city",
+   "website": "https://www.douglasvillega.gov/",
+   "bodies": [
+    {
+     "name": "Douglasville Mayor and City Council",
+     "role": "governing"
+    },
+    {
+     "name": "Douglasville Planning Commission",
+     "role": "planning"
+    }
+   ],
+   "confidence": "low",
+   "note": "Douglasville is an incorporated city with its own zoning. The tracker's example address (Atlanta-Douglasville 1: 1700 North River Road; 33.73072, -84.61699) was checked with the U.S. Census Bureau geocoder: it is inside the Douglasville city limits, so the Douglasville Mayor and City Council decide there, not the county board. No names or contact details are given: the city's website (www.douglasvillega.gov) refused every scripted request from this session (HTTP 403), so the council, planning commission and zoning-appeals rosters could not be read. City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Douglas County results. Recheck the city site by hand.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.61699&y=33.73072&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Floyd County|Rome": {
+   "municipality": "City of Rome",
+   "type": "city",
+   "website": "https://www.romega.us/",
+   "bodies": [
+    {
+     "name": "Rome City Commission",
+     "role": "governing",
+     "url": "https://www.romega.us/211/City-Commission",
+     "phone": "706-236-4460",
+     "address": "City of Rome, PO Box 1433, Rome, GA 30161 (City Hall, 601 Broad Street)",
+     "members": [
+      {
+       "name": "Jim Bojo",
+       "title": "Mayor, Commissioner - Ward One",
+       "email": "jbojo@romega.us",
+       "url": "https://www.romega.us/213/Jim-Bojo"
+      },
+      {
+       "name": "Wayne Robinson",
+       "title": "Mayor Pro Tem, Commissioner - Ward Three",
+       "email": "wrobinson@romega.us",
+       "url": "https://www.romega.us/602/Wayne-Robinson"
+      },
+      {
+       "name": "Harry Brock",
+       "title": "Commissioner - Ward One",
+       "email": "hbrock@romega.us",
+       "url": "https://www.romega.us/579/Harry-Brock"
+      },
+      {
+       "name": "Mark Cochran",
+       "title": "Commissioner - Ward One",
+       "email": "mcochran@romega.us",
+       "url": "https://www.romega.us/214/Mark-Cochran"
+      },
+      {
+       "name": "Elaina Beeman",
+       "title": "Commissioner - Ward Two",
+       "email": "ebeeman@romega.us",
+       "url": "https://www.romega.us/216/Elaina-Beeman"
+      },
+      {
+       "name": "Jill Fisher",
+       "title": "Commissioner - Ward Two",
+       "email": "jfisher@romega.us",
+       "url": "https://www.romega.us/600/Jill-Fisher"
+      },
+      {
+       "name": "Victor Hixon",
+       "title": "Commissioner - Ward Two",
+       "url": "https://www.romega.us/601/Victor-Hixon"
+      },
+      {
+       "name": "William \"Bill\" Collins",
+       "title": "Commissioner - Ward Three",
+       "email": "bcollins@romega.us",
+       "url": "https://www.romega.us/215/William-Bill-Collins"
+      },
+      {
+       "name": "Craig McDaniel",
+       "title": "Commissioner - Ward Three",
+       "email": "cmcdan1953@aol.com",
+       "url": "https://www.romega.us/218/Craig-McDaniel"
+      }
+     ]
+    },
+    {
+     "name": "Rome-Floyd County Planning Commission",
+     "role": "planning",
+     "url": "https://www.romega.us/235/Planning-Commission",
+     "phone": "706-236-5025",
+     "address": "Rome-Floyd Planning Department, 607 Broad Street, Rome, GA 30161"
+    },
+    {
+     "name": "Rome/Floyd County Board of Appeals and Adjustments",
+     "role": "zoning",
+     "url": "https://www.romega.us/527/Board-of-Adjustments",
+     "phone": "706-236-5025",
+     "address": "Rome-Floyd Planning Department, 607 Broad Street, Rome, GA 30161"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Sammy Rich",
+     "title": "City Manager",
+     "email": "srich@romega.us",
+     "url": "https://www.romega.us/208/City-Managers-Office"
+    },
+    {
+     "name": "Brice Wood",
+     "title": "Planning Director (Rome-Floyd Planning Department)",
+     "url": "https://www.romega.us/directory.aspx?did=46"
+    }
+   ],
+   "contact": {
+    "phone": "706-236-4460",
+    "address": "City of Rome, PO Box 1433, Rome, GA 30161",
+    "label": "the Rome City Clerk's office"
+   },
+   "confidence": "high",
+   "note": "Rome is an incorporated city with its own governing body (the nine-member City Commission, which \"has final authority on zoning issues and annexations\" inside the city). But the tracker's example record (Atlas Battey Business Complex: Floyd County; 34.2664, -85.3029) was checked with the U.S. Census Bureau geocoder and lies outside the Rome city limits, in unincorporated Floyd County: there the Floyd County Board of Commissioners decides (see the county record), and \"Rome\" is only the postal name. Only the example was geocoded; check each of the tracker's four Rome records against the city limits before choosing the addressee. The Rome roster is given for sites that are inside the city or are being annexed. Emails are the ones published on each commissioner's city page (Commissioner McDaniel's published address is a personal one); Commissioner Hixon's page shows two different spellings of his address, so none is given. The joint Rome-Floyd Planning Commission and Board of Appeals and Adjustments publish no member rosters on the pages read. City commissioners are elected in odd-numbered years; none appeared in the 3 November 2026 Floyd County results.",
+   "sources": [
+    "https://www.romega.us/211/City-Commission",
+    "https://www.romega.us/213/Jim-Bojo",
+    "https://www.romega.us/602/Wayne-Robinson",
+    "https://www.romega.us/579/Harry-Brock",
+    "https://www.romega.us/214/Mark-Cochran",
+    "https://www.romega.us/216/Elaina-Beeman",
+    "https://www.romega.us/600/Jill-Fisher",
+    "https://www.romega.us/601/Victor-Hixon",
+    "https://www.romega.us/215/William-Bill-Collins",
+    "https://www.romega.us/218/Craig-McDaniel",
+    "https://www.romega.us/208/City-Managers-Office",
+    "https://www.romega.us/161/City-Clerks-Office",
+    "https://www.romega.us/directory.aspx?did=46",
+    "https://www.romega.us/235/Planning-Commission",
+    "https://www.romega.us/527/Board-of-Adjustments",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-85.3029&y=34.2664&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Floyd County|Adairsville": {
+   "municipality": "Adairsville postal area (unincorporated Floyd County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Here \"Adairsville\" is only a postal name: the City of Adairsville is in Bartow County. The tracker's example site (Project Sassy: Plainville Road and Ga-53; 34.37998, -85.034) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Floyd County, inside no city. The Floyd County Board of Commissioners decides rezonings and special use permits there, after a hearing by the Rome-Floyd County Planning Commission; write to the county board (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-85.034&y=34.37998&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php"
+   ]
+  },
+  "Bartow County|Cartersville": {
+   "municipality": "City of Cartersville",
+   "type": "city",
+   "website": "https://www.cartersvillega.gov/",
+   "bodies": [
+    {
+     "name": "Cartersville City Council",
+     "role": "governing",
+     "url": "https://www.cartersvillega.gov/261/City-Council",
+     "phone": "770-387-5600",
+     "address": "City of Cartersville, P.O. Box 1390, Cartersville, GA 30120",
+     "members": [
+      {
+       "name": "Matt Santini",
+       "title": "Mayor",
+       "email": "msantini@cartersvillega.gov",
+       "url": "https://www.cartersvillega.gov/286/Mayor"
+      },
+      {
+       "name": "Kari Hodge",
+       "title": "Council Member, Ward 1",
+       "email": "khodge@cartersvillega.gov"
+      },
+      {
+       "name": "Jayce Stepp",
+       "title": "Council Member, Ward 2",
+       "email": "jstepp@cartersvillega.gov"
+      },
+      {
+       "name": "Cary Roth",
+       "title": "Council Member, Ward 3",
+       "email": "croth@cartersvillega.gov"
+      },
+      {
+       "name": "Calvin Cooley",
+       "title": "Mayor Pro Tem, Ward 4",
+       "email": "ccooley@cartersvillega.gov"
+      },
+      {
+       "name": "Gary Fox",
+       "title": "Council Member, Ward 5",
+       "email": "gfox@cartersvillega.gov"
+      },
+      {
+       "name": "Alyssa Cordell",
+       "title": "Council Member, Ward 6",
+       "email": "acordell@cartersvillega.gov"
+      }
+     ]
+    },
+    {
+     "name": "Cartersville Planning Commission",
+     "role": "planning",
+     "url": "https://www.cartersvillega.gov/260/Planning-Commission",
+     "phone": "770-387-5600",
+     "address": "City of Cartersville, P.O. Box 1390, Cartersville, GA 30120",
+     "members": [
+      {
+       "name": "Lamar Pendley",
+       "title": "Chair"
+      },
+      {
+       "name": "Jay Milam",
+       "title": "Member, Ward 1"
+      },
+      {
+       "name": "Matt Womack",
+       "title": "Member, Ward 2"
+      },
+      {
+       "name": "Fritz Dent",
+       "title": "Member, Ward 3"
+      },
+      {
+       "name": "Anissa Cooley",
+       "title": "Member, Ward 4"
+      },
+      {
+       "name": "Greg Culverhouse",
+       "title": "Member, Ward 5"
+      },
+      {
+       "name": "John Clayton",
+       "title": "Member, Ward 6"
+      }
+     ]
+    },
+    {
+     "name": "Cartersville Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.cartersvillega.gov/258/Board-of-Zoning-Appeals",
+     "email": "zoning@cityofcartersville.org",
+     "phone": "770-387-5600",
+     "address": "City of Cartersville, P.O. Box 1390, Cartersville, GA 30120",
+     "members": [
+      {
+       "name": "Lamar Pendley",
+       "title": "Chair"
+      },
+      {
+       "name": "Kevin McElwee",
+       "title": "Member, Ward 1"
+      },
+      {
+       "name": "John B. Hudson",
+       "title": "Member, Ward 2"
+      },
+      {
+       "name": "Patrick Murphy",
+       "title": "Member, Ward 3"
+      },
+      {
+       "name": "Jacqueline Hendricks",
+       "title": "Member, Ward 4"
+      },
+      {
+       "name": "Linda Brunt",
+       "title": "Member, Ward 5"
+      },
+      {
+       "name": "Hoyt Hatfield",
+       "title": "Member, Ward 6"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Dan Porta",
+     "title": "City Manager",
+     "url": "https://www.cartersvillega.gov/262/City-Management"
+    },
+    {
+     "name": "Randy Mannino",
+     "title": "Director, Planning & Development",
+     "url": "https://www.cartersvillega.gov/176/Planning-Development"
+    }
+   ],
+   "contact": {
+    "phone": "770-387-5600",
+    "address": "City of Cartersville, P.O. Box 1390, Cartersville, GA 30120",
+    "label": "the Cartersville City Clerk"
+   },
+   "confidence": "high",
+   "note": "Cartersville is an incorporated city with its own zoning, decided by the Mayor and City Council. But the tracker's example site (Kingston Technology Hub: Hwy 293; 34.24775, -84.91278) was checked with the U.S. Census Bureau geocoder and lies outside the Cartersville city limits, in unincorporated Bartow County: there the Bartow County Sole Commissioner decides (see the county record) and \"Cartersville\" is only the postal name. Only the example was geocoded; check each of the tracker's four Cartersville records against the city limits before choosing the addressee. The city roster is given for sites inside the city. The city page lists Lamar Pendley as chair of both the Planning Commission and the Board of Zoning Appeals, as read. Council emails are the ones published in the city's staff directory. City offices are elected in odd-numbered years; the only Cartersville item in the 3 November 2026 Bartow County results was a homestead exemption question.",
+   "sources": [
+    "https://www.cartersvillega.gov/261/City-Council",
+    "https://www.cartersvillega.gov/286/Mayor",
+    "https://www.cartersvillega.gov/directory.aspx?did=22",
+    "https://www.cartersvillega.gov/260/Planning-Commission",
+    "https://www.cartersvillega.gov/258/Board-of-Zoning-Appeals",
+    "https://www.cartersvillega.gov/262/City-Management",
+    "https://www.cartersvillega.gov/176/Planning-Development",
+    "https://www.cartersvillega.gov/directory.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.91278&y=34.24775&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Newton County|Covington": {
+   "municipality": "City of Covington",
+   "type": "city",
+   "website": "https://www.cityofcovington.org/",
+   "bodies": [
+    {
+     "name": "Covington Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.cityofcovington.org/index.php?section=city-council",
+     "phone": "770-385-2000",
+     "address": "City of Covington, P.O. Box 1527, Covington, GA 30015 (City Hall, 2194 Emory Street NW, Covington, GA 30014)",
+     "members": [
+      {
+       "name": "Fleeta Baggett",
+       "title": "Mayor"
+      },
+      {
+       "name": "Kim Johnson",
+       "title": "Council Member, Post 1 West"
+      },
+      {
+       "name": "Charika Davis",
+       "title": "Council Member, Post 2 West"
+      },
+      {
+       "name": "Anthony Henderson",
+       "title": "Council Member, Post 3 West"
+      },
+      {
+       "name": "Travis Moore",
+       "title": "Council Member, East Ward"
+      },
+      {
+       "name": "Jared Rutberg",
+       "title": "Council Member, East Ward"
+      },
+      {
+       "name": "Dwayne Turner",
+       "title": "Council Member, East Ward"
+      }
+     ]
+    },
+    {
+     "name": "Covington Planning Commission",
+     "role": "planning",
+     "url": "https://www.cityofcovington.org/index.php?section=planning_commission",
+     "phone": "770-385-2020",
+     "address": "City of Covington, P.O. Box 1527, Covington, GA 30015 (City Hall, 2194 Emory Street NW, Covington, GA 30014)",
+     "members": [
+      {
+       "name": "Shawn McGovern",
+       "title": "Chair"
+      },
+      {
+       "name": "Adam Holcombe",
+       "title": "Member"
+      },
+      {
+       "name": "Cole Inman",
+       "title": "Member"
+      },
+      {
+       "name": "John Maxwell",
+       "title": "Member"
+      },
+      {
+       "name": "Lee Mayfield",
+       "title": "Member"
+      },
+      {
+       "name": "Felicia Sanders",
+       "title": "Member"
+      },
+      {
+       "name": "Bobbie Shepherd",
+       "title": "Member"
+      },
+      {
+       "name": "Greg Shy",
+       "title": "Member"
+      },
+      {
+       "name": "John Travis",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Covington Board of Appeals and Adjustments",
+     "role": "zoning",
+     "url": "https://www.cityofcovington.org/index.php?section=boards_of_adjustments_and_appeals",
+     "phone": "770-385-2020",
+     "address": "City of Covington, P.O. Box 1527, Covington, GA 30015 (City Hall, 2194 Emory Street NW, Covington, GA 30014)",
+     "members": [
+      {
+       "name": "James \"Buddy\" Adams",
+       "title": "Member"
+      },
+      {
+       "name": "Adam Bewan",
+       "title": "Member"
+      },
+      {
+       "name": "Lucinda Faulkner",
+       "title": "Member"
+      },
+      {
+       "name": "Don Floyd",
+       "title": "Member"
+      },
+      {
+       "name": "Elizabeth Harwell",
+       "title": "Member"
+      },
+      {
+       "name": "Jennifer Lathrop",
+       "title": "Member"
+      },
+      {
+       "name": "Pamela Maxwell",
+       "title": "Member"
+      },
+      {
+       "name": "LaKeisha M. Thurman",
+       "title": "Member"
+      },
+      {
+       "name": "Roger Tingler",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Tres Thomas",
+     "title": "City Manager",
+     "url": "https://www.cityofcovington.org/index.php?section=city-council"
+    }
+   ],
+   "contact": {
+    "phone": "770-385-2000",
+    "address": "City of Covington, P.O. Box 1527, Covington, GA 30015 (City Hall, 2194 Emory Street NW, Covington, GA 30014)",
+    "label": "Covington City Hall"
+   },
+   "confidence": "high",
+   "note": "Covington is an incorporated city with its own zoning. The tracker's example site (Amazon Covington Data Center: Alcovy Rd near Hwy 142; 33.63342, -83.833015) was checked with the U.S. Census Bureau geocoder: it is inside the Covington city limits, so the Covington Mayor and City Council decide there, not the county board. Only the example was geocoded. The city publishes a contact form for each official, not an email address, so none are given. The council page states the post number for the three West Ward members; for the East Ward members the post number was not captured, so only the ward is given. The Planning and Development office phone (770-385-2020) is given for the two boards. City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Newton County results.",
+   "sources": [
+    "https://www.cityofcovington.org/index.php?section=city-council",
+    "https://www.cityofcovington.org/index.php?section=planning_commission",
+    "https://www.cityofcovington.org/index.php?section=boards_of_adjustments_and_appeals",
+    "https://www.cityofcovington.org/index.php?section=planning_and_zoning3",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.833015&y=33.63342&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Newton County|Oxford": {
+   "municipality": "City of Oxford",
+   "type": "city",
+   "website": "https://www.oxfordgeorgia.org/",
+   "bodies": [
+    {
+     "name": "Oxford City Council",
+     "role": "governing",
+     "url": "https://www.oxfordgeorgia.org/CityCouncil.aspx",
+     "email": "comments@oxfordgeorgia.org",
+     "phone": "770-786-7004",
+     "address": "City of Oxford, 110 West Clark Street, Oxford, GA 30054",
+     "members": [
+      {
+       "name": "David Eady",
+       "title": "Mayor",
+       "email": "dseady@oxfordgeorgia.org"
+      },
+      {
+       "name": "Erik Oliver",
+       "title": "Council Member, Post 1",
+       "email": "eoliver@oxfordgeorgia.org"
+      },
+      {
+       "name": "George Holt",
+       "title": "Council Member, Post 2",
+       "email": "gholt@oxfordgeorgia.org"
+      },
+      {
+       "name": "Laura McCanless",
+       "title": "Council Member, Post 3",
+       "email": "lmccanless@oxfordgeorgia.org"
+      },
+      {
+       "name": "Mike Ready",
+       "title": "Council Member, Post 4",
+       "email": "mready@oxfordgeorgia.org"
+      },
+      {
+       "name": "Jim Windham",
+       "title": "Mayor Pro-Tem, Council Member, Post 5",
+       "email": "jwindham@oxfordgeorgia.org"
+      },
+      {
+       "name": "Jeff Wearing",
+       "title": "Council Member, Post 6",
+       "email": "jwearing@oxfordgeorgia.org"
+      }
+     ]
+    },
+    {
+     "name": "Oxford Planning Commission",
+     "role": "planning",
+     "url": "https://www.oxfordgeorgia.org/PlanningCommission.aspx",
+     "email": "bandrew@oxfordgeorgia.org",
+     "phone": "770-786-7004",
+     "address": "City of Oxford, 110 West Clark Street, Oxford, GA 30054",
+     "members": [
+      {
+       "name": "Jonathan Eady",
+       "title": "Chairman"
+      },
+      {
+       "name": "Juanita Carson",
+       "title": "Secretary"
+      },
+      {
+       "name": "Mike McQuaide",
+       "title": "Member"
+      },
+      {
+       "name": "Jeremy Baker",
+       "title": "Member"
+      },
+      {
+       "name": "Mary Glenn Landt",
+       "title": "Member"
+      },
+      {
+       "name": "Dave Huber",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Bill Andrew",
+     "title": "Zoning Administrator",
+     "email": "bandrew@oxfordgeorgia.org",
+     "url": "https://www.oxfordgeorgia.org/PlanningCommission.aspx"
+    }
+   ],
+   "contact": {
+    "email": "comments@oxfordgeorgia.org",
+    "phone": "770-786-7004",
+    "address": "City of Oxford, 110 West Clark Street, Oxford, GA 30054",
+    "label": "Oxford City Hall"
+   },
+   "confidence": "high",
+   "note": "Oxford is an incorporated city with its own zoning, but the tracker's example site (Gregory Road Data Center: Gregory Rd and Flat Rock Rd; 33.65342, -83.8231) was checked with the U.S. Census Bureau geocoder and lies outside the Oxford city limits, in unincorporated Newton County: there the Newton County Board of Commissioners decides (see the county record) and \"Oxford\" is only the postal name. The Oxford roster is given in case the site is annexed or a letter to the neighbouring city is wanted. No board of zoning appeals is listed on the city site. City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Newton County results.",
+   "sources": [
+    "https://www.oxfordgeorgia.org/CityCouncil.aspx",
+    "https://www.oxfordgeorgia.org/PlanningCommission.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.8231&y=33.65342&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Newton County|Social Circle": {
+   "municipality": "Social Circle postal area (unincorporated Newton County)",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "The tracker's example site (Stanton Springs Data Center: 100 Move Fast Way; 33.60278, -83.698616) was checked with the U.S. Census Bureau geocoder: it is in Newton County outside every city limit, so \"Social Circle\" is only its postal name and the Newton County Board of Commissioners is the local governing body for the site (see the county record). The City of Social Circle is an incorporated city nearby with its own council; its website (www.socialcirclega.gov) refused scripted requests (HTTP 403), so no city roster was read, and none is needed for this site. Stanton Springs is a multi-county industrial park, so check which body is hearing a given application.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.698616&y=33.60278&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Coweta County|Newnan": {
+   "municipality": "City of Newnan",
+   "type": "city",
+   "website": "https://www.newnanga.gov/",
+   "bodies": [
+    {
+     "name": "Newnan City Council",
+     "role": "governing",
+     "url": "https://www.newnanga.gov/258/City-Council",
+     "phone": "770-253-2682",
+     "address": "City of Newnan, 25 LaGrange Street, Newnan, GA 30263",
+     "members": [
+      {
+       "name": "James Shepherd",
+       "title": "Mayor",
+       "email": "jshepherd@newnanga.gov",
+       "url": "https://www.newnanga.gov/283/Mayors-Office"
+      },
+      {
+       "name": "Paul Guillaume",
+       "title": "Council Member, District 1 Post A",
+       "email": "pguillaume@newnanga.gov"
+      },
+      {
+       "name": "Dustin Koritko",
+       "title": "Council Member, District 1 Post B",
+       "email": "dkoritko@newnanga.gov"
+      },
+      {
+       "name": "Jennifer Morrison",
+       "title": "Council Member, District 2 Post A",
+       "email": "jmorrison@newnanga.gov"
+      },
+      {
+       "name": "Scott Berta",
+       "title": "Mayor Pro Tem, District 2 Post B",
+       "email": "sberta@newnanga.gov"
+      },
+      {
+       "name": "Jim Thomasson",
+       "title": "Council Member, District 3 Post A",
+       "email": "jthomasson@newnanga.gov"
+      },
+      {
+       "name": "Cynthia Jenkins",
+       "title": "Council Member, District 3 Post B",
+       "email": "cjenkins@newnanga.gov"
+      }
+     ]
+    },
+    {
+     "name": "Newnan Planning Commission",
+     "role": "planning",
+     "url": "https://www.newnanga.gov/291/Boards-Commissions",
+     "email": "tdunnavant@newnanga.gov",
+     "phone": "770-253-2682",
+     "address": "City of Newnan, 25 LaGrange Street, Newnan, GA 30263"
+    },
+    {
+     "name": "Newnan Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.newnanga.gov/291/Boards-Commissions",
+     "email": "tdunnavant@newnanga.gov",
+     "phone": "770-253-2682",
+     "address": "City of Newnan, 25 LaGrange Street, Newnan, GA 30263"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Cleatus Phillips",
+     "title": "City Manager",
+     "email": "cphillips@newnanga.gov",
+     "url": "https://www.newnanga.gov/259/City-Manager"
+    },
+    {
+     "name": "Tracy Dunnavant",
+     "title": "Planning and Zoning Director",
+     "email": "tdunnavant@newnanga.gov",
+     "url": "https://www.newnanga.gov/244/Planning-Zoning"
+    }
+   ],
+   "contact": {
+    "phone": "770-253-2682",
+    "address": "City of Newnan, 25 LaGrange Street, Newnan, GA 30263",
+    "label": "Newnan City Hall"
+   },
+   "confidence": "high",
+   "note": "Newnan is an incorporated city with its own zoning, decided by the Mayor and City Council after a Planning Commission recommendation. But the tracker's example site (Central Coweta Industrial Phase II: between Amlajack Boulevard and Coweta Industrial Parkway; 33.42518, -84.72857) was checked with the U.S. Census Bureau geocoder and lies outside the Newnan city limits, in unincorporated Coweta County: there the Coweta County Board of Commissioners decides (see the county record) and \"Newnan\" is only the postal name. Only the example was geocoded; check each of the tracker's Newnan records against the city limits. The city roster is given for sites inside the city. The city's boards page describes the Planning Commission and Board of Zoning Appeals and names the Planning Director as their contact, but publishes no member rosters, so no members are listed. City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Coweta County results.",
+   "sources": [
+    "https://www.newnanga.gov/258/City-Council",
+    "https://www.newnanga.gov/283/Mayors-Office",
+    "https://www.newnanga.gov/291/Boards-Commissions",
+    "https://www.newnanga.gov/259/City-Manager",
+    "https://www.newnanga.gov/244/Planning-Zoning",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.72857&y=33.42518&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Coweta County|Palmetto": {
+   "municipality": "City of Palmetto",
+   "type": "city",
+   "website": "https://www.citypalmetto.com/",
+   "bodies": [
+    {
+     "name": "Palmetto Mayor and City Council",
+     "role": "governing"
+    }
+   ],
+   "confidence": "low",
+   "note": "Palmetto is an incorporated city lying mostly in Fulton County with a part in Coweta County. The tracker's example site (Project Peach: 300 Johnston Circle; 33.50277, -84.6692) was checked with the U.S. Census Bureau geocoder: it is in Coweta County outside the Palmetto city limits as the Census Bureau currently maps them, so on that evidence the Coweta County Board of Commissioners decides (see the county record). The Census boundary can lag a recent annexation, so confirm with the county or the city whether the site has been annexed into Palmetto before choosing the addressee. No city names or contact details are given: the city's website (www.citypalmetto.com) refused every scripted request from this session (HTTP 403).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.6692&y=33.50277&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.coweta.ga.us/169/Board-of-Commissioners"
    ]
   }
  }

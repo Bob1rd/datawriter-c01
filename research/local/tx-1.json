@@ -1,0 +1,609 @@
+{
+ "state": "TX",
+ "checked": "2026-11-22",
+ "counties": {
+  "Bexar County": {
+   "seat": "San Antonio",
+   "website": "https://www.bexar.org/",
+   "leadershipPage": "https://www.bexar.org/146/Commissioners-Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Peter Sakai",
+     "title": "County Judge",
+     "url": "https://www.bexar.org/1127/Bexar-County-Judge-Peter-Sakai",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Rebeca Clay-Flores",
+     "title": "Commissioner, Precinct 1",
+     "email": "CommissionerPct1@bexar.org",
+     "url": "https://www.bexar.org/3341/Precinct-1-Commissioner-Rebeca-Clay-Flor"
+    },
+    {
+     "name": "Justin Rodriguez",
+     "title": "Commissioner, Precinct 2",
+     "email": "precinct2commissioner@bexar.org",
+     "url": "https://www.bexar.org/3144/Precinct-2-Commissioner-Justin-Rodriguez"
+    },
+    {
+     "name": "Grant Moody",
+     "title": "Commissioner, Precinct 3",
+     "email": "CommissionerPct3@bexar.org",
+     "url": "https://www.bexar.org/954/Precinct-3-Commissioner-Grant-Moody"
+    },
+    {
+     "name": "Tommy Calvert",
+     "title": "Commissioner, Precinct 4",
+     "email": "commissionerpct4@bexar.org",
+     "url": "https://www.bexar.org/719/Precinct-4-Commissioner-Tommy-Calvert"
+    }
+   ],
+   "contact": {
+    "form": "https://www.bexar.org/3849/Connect-with-County-Judge-Sakai",
+    "phone": "210-335-1326",
+    "address": "101 W. Nueva, 10th Floor, San Antonio, TX 78205",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's results site (Clarity, linked from elections.bexar.gov) is still headed 'Unofficial Results' (last updated 16 November 2026, 726 of 806 precincts shown as reporting); the only document the elections office labels official is a scanned reconciliation report with no candidate totals. Unofficial returns: County Judge - Ron Nirenberg (DEM) 432,080, Patrick Von Dohlen (REP) 217,072; Precinct 2 - Justin Rodriguez (DEM, incumbent) 100,398, David Sherwood Hill (REP) 39,677; Precinct 4 - Tommy Calvert Jr. (DEM, incumbent) 93,419, Roy Anthony II (IND) 23,342. Judge Sakai is not a candidate on that ballot, so his term ends whoever wins; his successor must be added with from 2027-01-01 once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No personal email is published for the county judge (his office gives a contact page and phone); commissioner emails are the office mailboxes on the county home page and the Precinct 4 contact page. Staff (county engineer / public works) not collected: the county directory refused repeated requests. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.bexar.org/",
+    "https://www.bexar.org/146/Commissioners-Court",
+    "https://www.bexar.org/1127/Bexar-County-Judge-Peter-Sakai",
+    "https://www.bexar.org/3849/Connect-with-County-Judge-Sakai",
+    "https://www.bexar.org/3341/Precinct-1-Commissioner-Rebeca-Clay-Flor",
+    "https://www.bexar.org/3144/Precinct-2-Commissioner-Justin-Rodriguez",
+    "https://www.bexar.org/954/Precinct-3-Commissioner-Grant-Moody",
+    "https://www.bexar.org/719/Precinct-4-Commissioner-Tommy-Calvert",
+    "https://www.bexar.org/1840/Contact-Us",
+    "https://elections.bexar.gov/electioninfo",
+    "https://elections.bexar.gov/35/Historical",
+    "https://results.enr.clarityelections.com/TX/Bexar/127291/"
+   ]
+  },
+  "Dallas County": {
+   "seat": "Dallas",
+   "website": "https://www.dallascounty.org/",
+   "leadershipPage": "https://www.dallascounty.org/government/comcrt/",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Clay Jenkins",
+     "title": "County Judge",
+     "email": "dcjudge@dallascounty.org",
+     "url": "https://www.dallascounty.org/government/comcrt/jenkins/"
+    },
+    {
+     "name": "Dr. Theresa Daniel",
+     "title": "Commissioner, District 1",
+     "email": "District1@dallascounty.org",
+     "url": "https://www.dallascounty.org/government/comcrt/district1/"
+    },
+    {
+     "name": "Andy Sommerman",
+     "title": "Commissioner, District 2",
+     "url": "https://www.dallascounty.org/government/comcrt/district2/"
+    },
+    {
+     "name": "John Wiley Price",
+     "title": "Commissioner, District 3",
+     "email": "district3@dallascounty.org",
+     "url": "https://www.dallascounty.org/government/comcrt/district3/"
+    },
+    {
+     "name": "Dr. Elba Garcia",
+     "title": "Commissioner, District 4",
+     "email": "district4@dallascounty.org",
+     "url": "https://www.dallascounty.org/government/comcrt/district4/"
+    }
+   ],
+   "contact": {
+    "email": "dcjudge@dallascounty.org",
+    "phone": "(214) 653-7949",
+    "address": "Records Building, 500 Elm Street, Suite 7000, Dallas, TX 75202",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "Dallas County calls its four commissioner precincts 'districts'. County Judge and Commissioner Precincts (Districts) 2 and 4 were on the 3 November 2026 ballot. The Dallas County Elections results are still headed 'Unofficial Final Cumulative Results' (updated 10 November 2026); no canvassed report was posted when read on 22 November 2026. All three incumbents lead in those returns (County Judge - Clay Jenkins (DEM) 539,362, Mike Immler (REP) 229,699; Precinct 2 - Andy Sommerman (DEM) 138,620, Barry Wernick (REP) 93,915; Precinct 4 - Elba Garcia (DEM) unopposed), so no seat is expected to change and no dates are set. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published on Commissioner Sommerman's page (office phone (214) 653-6100, 500 Elm Street, Suite 7200). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.dallascounty.org/",
+    "https://www.dallascounty.org/government/comcrt/",
+    "https://www.dallascounty.org/government/comcrt/jenkins/",
+    "https://www.dallascounty.org/government/comcrt/district1/",
+    "https://www.dallascounty.org/government/comcrt/district2/",
+    "https://www.dallascounty.org/government/comcrt/district3/",
+    "https://www.dallascounty.org/government/comcrt/district4/",
+    "https://www.dallascountyvotes.org/",
+    "https://www.dallascountyvotes.org/election-results/historical/november-3-2026-general-and-joint-election/",
+    "https://results.enr.clarityelections.com/TX/Dallas/127396/"
+   ]
+  },
+  "Williamson County": {
+   "seat": "Georgetown",
+   "website": "https://www.wilcotx.gov/",
+   "leadershipPage": "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Steven Snell",
+     "title": "County Judge",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Heather Jefts",
+     "title": "County Judge",
+     "url": "https://results.enr.clarityelections.com/TX/Williamson/127488/",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Terry Cook",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011"
+    },
+    {
+     "name": "Cynthia Long",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "David McDonald",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://results.enr.clarityelections.com/TX/Williamson/127488/",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Valerie Covey",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011"
+    },
+    {
+     "name": "Russ Boles",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Harmon Rhea",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://results.enr.clarityelections.com/TX/Williamson/127488/",
+     "from": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "phone": "(512) 943-1550",
+    "address": "Williamson County Judge, 1848 Texas Trail, Georgetown, TX 78626",
+    "label": "the County Judge's office"
+   },
+   "confidence": "medium",
+   "note": "THREE SEATS CHANGE ON 1 JANUARY 2027. The county website (wilcotx.gov) refused every request, so the roster was read from the county's own published record instead: the minutes of the Commissioners Court meeting of 10 November 2026 on the county's agenda portal, which name the judge and four commissioners by precinct. No emails could be read; the phone and address are those printed on the court's meeting notices. The Williamson County Elections results for 3 November 2026 are headed 'Official Results' (updated 18 November 2026): County Judge - Heather Jefts (DEM) 149,346, Steve Snell (REP, incumbent) 122,504; Commissioner Precinct 2 - David McDonald (REP) 42,846, unopposed (Cynthia Long was not on the ballot); Commissioner Precinct 4 - Harmon Rhea (DEM) 37,208, Russ Boles (REP, incumbent) 30,628. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Precincts 1 and 3 were not on the ballot. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=94526",
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=min&seq=2011",
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=ag&seq=2003",
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=94526&mt=ALL&get_month=11&get_year=2026&dsp=ag&seq=2004",
+    "https://results.enr.clarityelections.com/TX/Williamson/127488/",
+    "https://results.enr.clarityelections.com/TX/Williamson/elections.json"
+   ]
+  },
+  "Ellis County": {
+   "seat": "Waxahachie",
+   "website": "https://www.elliscountytx.gov/",
+   "leadershipPage": "https://www.elliscountytx.gov/450/Commissioners",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "John Wray",
+     "title": "County Judge",
+     "email": "countyjudge@elliscountytx.gov",
+     "url": "https://www.elliscountytx.gov/128/County-Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Kameron K. Raburn",
+     "title": "County Judge",
+     "url": "https://www.livevoterturnout.com/ENR/ellistxenr/11/en/Index_11.html",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Randy Stinson",
+     "title": "Commissioner, Precinct 1",
+     "email": "randy.stinson@elliscountytx.gov",
+     "url": "https://www.elliscountytx.gov/124/Precinct-One"
+    },
+    {
+     "name": "Matt Zajic",
+     "title": "Commissioner, Precinct 2",
+     "email": "pct2@elliscountytx.gov",
+     "url": "https://www.elliscountytx.gov/125/Precinct-Two"
+    },
+    {
+     "name": "Louis Ponder",
+     "title": "Commissioner, Precinct 3",
+     "email": "pct3@co.ellis.tx.us",
+     "url": "https://www.elliscountytx.gov/126/Precinct-Three"
+    },
+    {
+     "name": "Kyle Butler",
+     "title": "Commissioner, Precinct 4",
+     "email": "kyle.butler@elliscountytx.gov",
+     "url": "https://www.elliscountytx.gov/127/Precinct-Four"
+    }
+   ],
+   "contact": {
+    "email": "countyjudge@elliscountytx.gov",
+    "phone": "972-825-5011",
+    "address": "Ellis County Courthouse, 101 W Main Street, Suite 104, Waxahachie, TX 75165",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The county's page says John Wray was appointed county judge by the Commissioners Court and took office on 15 May 2025; he was not on the November ballot. The Ellis County Elections 'Official Canvassed Results' (canvass order of the Commissioners Court dated 13 November 2026) show: County Judge - Kameron K. Raburn (REP) 51,409, unopposed; Commissioner Precinct 2 - Matthew L. Zajic (REP, incumbent) 6,263 (64.70%) over write-in Hannah Shelby 3,268; Commissioner Precinct 4 - Kyle Butler (REP, incumbent) 13,966 (50.40%), Oyinkansola (OJ) Jinadu (DEM) 13,743, a 223-vote margin. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Precincts 1 and 3 were not on the ballot. Precinct 2 and 3 emails are the precinct office mailboxes published on those pages. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.elliscountytx.gov/",
+    "https://www.elliscountytx.gov/450/Commissioners",
+    "https://www.elliscountytx.gov/128/County-Judge",
+    "https://www.elliscountytx.gov/124/Precinct-One",
+    "https://www.elliscountytx.gov/125/Precinct-Two",
+    "https://www.elliscountytx.gov/126/Precinct-Three",
+    "https://www.elliscountytx.gov/127/Precinct-Four",
+    "https://www.elliscountytx.gov/1402/November-3-2026-General-and-Special-Elec",
+    "https://www.elliscountytx.gov/DocumentCenter/View/24377",
+    "https://www.livevoterturnout.com/ENR/ellistxenr/11/en/Index_11.html"
+   ]
+  },
+  "Tarrant County": {
+   "seat": "Fort Worth",
+   "website": "https://www.tarrantcountytx.gov/",
+   "leadershipPage": "https://www.tarrantcountytx.gov/en/commissioners-court.html",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Tim O'Hare",
+     "title": "County Judge",
+     "email": "countyjudge@tarrantcountytx.gov",
+     "url": "https://www.tarrantcountytx.gov/en/county-judge.html",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Alisa Simmons",
+     "title": "County Judge",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/reports/cumulative.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Roderick Miles Jr.",
+     "title": "Commissioner, Precinct 1",
+     "email": "pct1@tarrantcountytx.gov",
+     "url": "https://www.tarrantcountytx.gov/en/commissioner-1.html"
+    },
+    {
+     "name": "Alisa Simmons",
+     "title": "Commissioner, Precinct 2",
+     "email": "commissionerprecinct2@tarrantcountytx.gov",
+     "url": "https://www.tarrantcountytx.gov/en/commissioner-2.html",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jared Williams",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/reports/cumulative.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Matt Krause",
+     "title": "Commissioner, Precinct 3",
+     "email": "commissioner3@tarrantcountytx.gov",
+     "url": "https://www.tarrantcountytx.gov/en/commissioner-3.html"
+    },
+    {
+     "name": "Manny Ramirez",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.tarrantcountytx.gov/en/commissioner-4.html",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Nydia Cardenas",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/reports/cumulative.pdf",
+     "from": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "countyjudge@tarrantcountytx.gov",
+    "phone": "817-884-1441",
+    "address": "100 East Weatherford Street, Suite 501, Fort Worth, Texas 76196",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "THREE SEATS CHANGE ON 1 JANUARY 2027. Tarrant County Elections' results for 3 November 2026 are headed 'OFFICIAL RESULTS' and its cumulative report (run 17 November 2026) is marked 'Official Results': County Judge - Alisa Simmons (DEM) 403,298 (56.42%), Tim O'Hare (REP, incumbent) 311,569; Commissioner Precinct 2 - Jared Williams (DEM) 100,850 (55.42%), Tony Tinderholt (REP) 81,111 (the seat Simmons now holds); Commissioner Precinct 4 - Nydia Cardenas (DEM) 89,264 (51.83%), Manny Ramirez (REP, incumbent) 82,971. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Precincts 1 and 3 were not on the ballot. The Commissioners Court office is at 100 E. Weatherford Street, Suite 502A; county operator 817-884-1111. No email is published on the Precinct 4 page (office 817-238-4400, 6713 Telephone Road, Suite 301, Fort Worth 76135). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.tarrantcountytx.gov/",
+    "https://www.tarrantcountytx.gov/en/commissioners-court.html",
+    "https://www.tarrantcountytx.gov/en/county-judge.html",
+    "https://www.tarrantcountytx.gov/en/commissioner-1.html",
+    "https://www.tarrantcountytx.gov/en/commissioner-1/contact-us.html",
+    "https://www.tarrantcountytx.gov/en/commissioner-2.html",
+    "https://www.tarrantcountytx.gov/en/commissioner-2/contact-us.html",
+    "https://www.tarrantcountytx.gov/en/commissioner-3.html",
+    "https://www.tarrantcountytx.gov/en/commissioner-4.html",
+    "https://www.tarrantcountytx.gov/en/elections.html",
+    "https://results.enr.clarityelections.com/TX/Tarrant/127297/",
+    "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/reports/cumulative.pdf"
+   ]
+  },
+  "Medina County": {
+   "seat": "Hondo",
+   "website": "https://www.medinatx.gov/",
+   "leadershipPage": "https://www.medinatx.gov/page/medina.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Keith Lutz",
+     "title": "County Judge",
+     "url": "https://www.medinatx.gov/page/medina.Commissioners.Court"
+    },
+    {
+     "name": "Jessica Castiglione",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.medinatx.gov/page/medina.Commissioners.Court"
+    },
+    {
+     "name": "Larry Sittre",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.medinatx.gov/page/medina.Commissioners.Court"
+    },
+    {
+     "name": "David Lynch",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.medinatx.gov/page/medina.Commissioners.Court"
+    },
+    {
+     "name": "Danny Lawler",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.medinatx.gov/page/medina.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "jennifer.adlong@medinatx.gov",
+    "phone": "(830) 741-6020",
+    "address": "Courthouse Annex, 1300 Avenue M, Room 250, Hondo, Texas 78861",
+    "label": "the County Judge's office (court coordinator)"
+   },
+   "confidence": "high",
+   "note": "No seat changes. Medina County Elections' cumulative report for 3 November 2026 is marked 'Official Results' (run 18 November 2026, 19 of 19 precincts): County Judge - Keith A. Lutz (REP, incumbent) unopposed; Commissioner Precinct 2 - Larry Sittre (REP, incumbent) 3,607 (57.82%), Eli Arroyo (DEM) 2,631; Commissioner Precinct 4 - Danny Lawler (REP, incumbent) unopposed. The court page publishes no email for the judge or commissioners, only for their staff; the contact address is the judge's court coordinator. Precinct office phones: Pct 1 (830) 741-6016, Pct 2 (830) 931-4000, Pct 3 (830) 741-6006, Pct 4 (830) 665-8015. The court page also posts the county's Chapter 312 and 381 incentive guidelines and its subdivision rules, including rules for development in city extraterritorial jurisdictions. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.medinatx.gov/",
+    "https://www.medinatx.gov/page/medina.Commissioners.Court",
+    "https://www.medinatx.gov/page/medina.county-judge",
+    "https://www.medinatx.gov/page/medina.Elections-2026",
+    "https://www.medinatx.gov/upload/page/0103/2026%20November%20Joint%20General/RESULTS/Cumulative%20Results-11-18-2026%2010-48-37%20AM.pdf"
+   ]
+  },
+  "Milam County": {
+   "seat": "Cameron",
+   "website": "https://www.milamcounty.net/",
+   "leadershipPage": "https://www.milamcounty.net/government/commissioners.php",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Bill Whitmire",
+     "title": "County Judge",
+     "url": "https://www.milamcounty.net/courts/county_court/index.php"
+    },
+    {
+     "name": "Henry \"Hub\" Hubnik",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.milamcounty.net/government/commissioners.php"
+    },
+    {
+     "name": "James Denman",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.milamcounty.net/government/commissioners.php"
+    },
+    {
+     "name": "Art Neal",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.milamcounty.net/government/commissioners.php"
+    },
+    {
+     "name": "Wesley Payne",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.milamcounty.net/government/commissioners.php"
+    }
+   ],
+   "contact": {
+    "form": "https://www.milamcounty.net/courts/county_court/index.php",
+    "phone": "254-697-7000",
+    "address": "Milam County Courthouse, 102 S Fannin Ave, Cameron, TX 76520",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Milam County Elections page posts only 'UNOFFICIAL FINAL RESULTS' (a scanned image with no readable text) and a preliminary reconciliation; no canvassed results were posted when read on 22 November 2026. The roster above is the one on the county site that day. If a seat changed, the incumbent needs until 2027-01-01 and the winner from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge or commissioners; the judge's page has a contact form. Precinct phones: Pct 1 (254) 593-3171, Pct 2 (254) 697-7054, Pct 3 (512) 446-2580, Pct 4 (512) 898-2115. The county judge's page also posts a county resolution on proposed data centers and a draft abatement. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.milamcounty.net/",
+    "https://www.milamcounty.net/government/commissioners.php",
+    "https://www.milamcounty.net/courts/county_court/index.php",
+    "https://www.milamcounty.net/departments/elections_and_voter_registrar/index.php",
+    "https://www.milamcounty.net/departments/elections_and_voter_registrar/election_results.php"
+   ]
+  },
+  "Bastrop County": {
+   "seat": "Bastrop",
+   "website": "https://www.bastropcounty.gov/",
+   "leadershipPage": "https://www.bastropcounty.gov/page/co.com_court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Gregory Klaus",
+     "title": "County Judge",
+     "email": "gregory.klaus@co.bastrop.tx.us",
+     "url": "https://www.bastropcounty.gov/page/co.county_judge"
+    },
+    {
+     "name": "Butch Carmack",
+     "title": "Commissioner, Precinct 1",
+     "email": "charles.carmack@co.bastrop.tx.us",
+     "url": "https://www.bastropcounty.gov/page/com.pct_1"
+    },
+    {
+     "name": "Clara Beckett",
+     "title": "Commissioner, Precinct 2",
+     "email": "clara.beckett@co.bastrop.tx.us",
+     "url": "https://www.bastropcounty.gov/page/com.pct_2"
+    },
+    {
+     "name": "Mark Meuth",
+     "title": "Commissioner, Precinct 3",
+     "email": "mark.meuth@co.bastrop.tx.us",
+     "url": "https://www.bastropcounty.gov/page/com.pct_3"
+    },
+    {
+     "name": "David Glass",
+     "title": "Commissioner, Precinct 4",
+     "email": "david.glass@co.bastrop.tx.us",
+     "url": "https://www.bastropcounty.gov/page/com.pct_4"
+    }
+   ],
+   "contact": {
+    "email": "gregory.klaus@co.bastrop.tx.us",
+    "phone": "(512) 332-7201",
+    "address": "804 Pecan Street, Bastrop, Texas 78602",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Bastrop County Elections results site is still headed 'Unofficial Results' (updated 10 November 2026) and bastropvotes.org posts only reconciliation and audit forms, no canvassed candidate totals. Unofficial returns show the county judge seat changing: Dock Jackson (DEM) 18,612, Gregory Klaus (REP, incumbent) 17,522. Commissioners Clara Beckett (Precinct 2, unopposed) and David Glass (Precinct 4, 4,233 against 1,459 write-in votes) lead. If the county judge result is canvassed as it stands, Klaus needs until 2027-01-01 and Jackson from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.bastropcounty.gov/",
+    "https://www.bastropcounty.gov/page/co.com_court",
+    "https://www.bastropcounty.gov/page/co.county_judge",
+    "https://www.bastropcounty.gov/page/com.main",
+    "https://www.bastropcounty.gov/page/com.pct_1",
+    "https://www.bastropcounty.gov/page/com.pct_2",
+    "https://www.bastropcounty.gov/page/com.pct_3",
+    "https://www.bastropcounty.gov/page/com.pct_4",
+    "https://www.bastropvotes.org/election-results-2/",
+    "https://results.enr.clarityelections.com/TX/Bastrop/127476/"
+   ]
+  },
+  "Caldwell County": {
+   "seat": "Lockhart",
+   "website": "https://www.co.caldwell.tx.us/",
+   "leadershipPage": "https://www.co.caldwell.tx.us/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Hoppy Haden",
+     "title": "County Judge",
+     "email": "hoppy.haden@co.caldwell.tx.us",
+     "url": "https://www.co.caldwell.tx.us/page/CountyJudge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "John G. Castillo",
+     "title": "County Judge",
+     "url": "https://www.co.caldwell.tx.us/upload/page/0213/docs/2026/November%203/County%20Races_Official%20Results_2026%20November%203.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "B. J. Westmoreland",
+     "title": "Commissioner, Precinct 1",
+     "email": "bj.westmoreland@co.caldwell.tx.us",
+     "url": "https://www.co.caldwell.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Rusty Horne",
+     "title": "Commissioner, Precinct 2",
+     "email": "rusty.horne@co.caldwell.tx.us",
+     "url": "https://www.co.caldwell.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Edward \"Ed\" Theriot",
+     "title": "Commissioner, Precinct 3",
+     "email": "ed.theriot@co.caldwell.tx.us",
+     "url": "https://www.co.caldwell.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Dyral Thomas",
+     "title": "Commissioner, Precinct 4",
+     "email": "dyral.thomas@co.caldwell.tx.us",
+     "url": "https://www.co.caldwell.tx.us/page/Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "hoppy.haden@co.caldwell.tx.us",
+    "phone": "(512) 398-1808",
+    "address": "110 S. Main Street, Room 103, Lockhart, Texas 78644",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The Caldwell County Elections 'County Only - Official Results' report for 3 November 2026 is marked 'OFFICIAL RESULTS': County Judge - John G. Castillo (DEM) 8,550 (59.63%), Hoppy Haden (REP, incumbent) 5,789; Commissioner Precinct 2 - Rusty Horne (REP, incumbent) unopposed; Commissioner Precinct 4 - Dyral Thomas (DEM, incumbent) 1,803 (67.28%), Rob Ortiz (REP) 877. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is Judge Haden's own and will be out of date after 1 January 2027; the office phone and address stay. The elections page also links a Commissioners Court resolution of 14 May 2026 on additional data centers in Texas. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.caldwell.tx.us/",
+    "https://www.co.caldwell.tx.us/page/Commissioners.Court",
+    "https://www.co.caldwell.tx.us/page/CountyJudge",
+    "https://www.co.caldwell.tx.us/page/ElectionsOffice",
+    "https://www.co.caldwell.tx.us/page/Elections.Results%20Page",
+    "https://www.co.caldwell.tx.us/upload/page/0213/docs/2026/November%203/County%20Races_Official%20Results_2026%20November%203.pdf"
+   ]
+  },
+  "Cameron County": {
+   "seat": "Brownsville",
+   "website": "https://www.cameroncountytx.gov/",
+   "leadershipPage": "https://www.cameroncountytx.gov/county-commissioners/",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Eddie Treviño, Jr.",
+     "title": "County Judge",
+     "email": "etrevino@co.cameron.tx.us",
+     "url": "https://cameroncountytx.gov/county-judge-eddie-trevino-jr/"
+    },
+    {
+     "name": "Sofia C. Benavides",
+     "title": "Commissioner, Precinct 1",
+     "email": "sofia.benavides@co.cameron.tx.us",
+     "url": "https://cameroncountytx.gov/commissioner-pct-1-sofia-benavides/"
+    },
+    {
+     "name": "Joey Lopez",
+     "title": "Commissioner, Precinct 2",
+     "email": "joey.lopez@co.cameron.tx.us",
+     "url": "https://cameroncountytx.gov/commissioner-pct-2-joey-lopez/"
+    },
+    {
+     "name": "David A. Garza",
+     "title": "Commissioner, Precinct 3",
+     "email": "dagarza@co.cameron.tx.us",
+     "url": "https://cameroncountytx.gov/commissioner-pct-3-david-a-garza/"
+    },
+    {
+     "name": "Gus Ruiz",
+     "title": "Commissioner, Precinct 4",
+     "email": "gus.ruiz@co.cameron.tx.us",
+     "url": "https://cameroncountytx.gov/commissioner-pct-4-gus-ruiz/"
+    }
+   ],
+   "contact": {
+    "email": "etrevino@co.cameron.tx.us",
+    "phone": "(956) 544-0830",
+    "address": "1100 E. Monroe Street, Suite 218, Brownsville, TX 78520",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Cameron County Elections results page posts a 'Final Unofficial Summary' and an election-night report, both scanned images with no readable text, and no canvassed results; the roster above is the one on the county site on 22 November 2026. If a seat changed, the incumbent needs until 2027-01-01 and the winner from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.cameroncountytx.gov/",
+    "https://www.cameroncountytx.gov/county-commissioners/",
+    "https://cameroncountytx.gov/county-judge-eddie-trevino-jr/",
+    "https://cameroncountytx.gov/commissioner-pct-1-sofia-benavides/",
+    "https://cameroncountytx.gov/commissioner-pct-2-joey-lopez/",
+    "https://cameroncountytx.gov/commissioner-pct-3-david-a-garza/",
+    "https://cameroncountytx.gov/commissioner-pct-4-gus-ruiz/",
+    "https://cameroncountytx.gov/elections/results/"
+   ]
+  }
+ },
+ "munis": {}
+}
