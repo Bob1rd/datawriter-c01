@@ -113,7 +113,7 @@ Portraits are not collected for new research yet. People without one show their 
 
 - **Counties and towns.** State officials cover every state on the tracker once the state files in `research/state/` are merged. County and municipal officials are missing for most of the states Datawriter never covered, and for most of Georgia, Illinois, South Carolina and Florida. See [coverage.md](coverage.md).
 - **County boards elected on 3 November 2026.** The inherited county and municipal records have not been checked against the election. Most new members take office in December 2026 or January 2027.
-- **Who-decides text.** A state without its own text shows a general sentence and the national county directory.
+- **Officials are filed by place name, not by project.** The tracker's place is often a postal name. Where one name holds projects in different jurisdictions ("Midlothian" covers a site in Midlothian and one in Grand Prairie), the record follows the tracker's example project and its note says so. Read the note before writing.
 - **Tips are English only**, as in Datawriter.
 - **Portraits** for officials researched in November 2026.
 

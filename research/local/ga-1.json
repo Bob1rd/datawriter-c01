@@ -693,6 +693,554 @@
     "https://results.sos.ga.gov/results/public/spalding-county-ga/elections/11032026GeneralAndSpecialElection",
     "https://results.sos.ga.gov/cdn/results/c7470180-d375-4f5c-aec7-a3fb909f1328/Total%20Votes%20Results_15cbcaf1-cae6-420b-9eaf-7ed3340d4ebe.xlsx"
    ]
+  },
+  "Cobb County": {
+   "seat": "Marietta",
+   "website": "https://www.cobbcounty.gov/",
+   "leadershipPage": "https://www.cobbcounty.gov/board",
+   "governmentType": "Board of Commissioners (5: chairwoman elected countywide and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Lisa Cupid",
+     "title": "Commission Chairwoman",
+     "email": "lisa.cupid@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/board"
+    },
+    {
+     "name": "Keli Gambrill",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "email": "keli.gambrill@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/board"
+    },
+    {
+     "name": "Erick Allen",
+     "title": "Commissioner, District 2",
+     "email": "erick.allen@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/board"
+    },
+    {
+     "name": "JoAnn K. Birrell",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "email": "joann.birrell@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/board",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Kevin Redmon",
+     "title": "Commissioner, District 3",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/cobb-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Monique Sheffield",
+     "title": "Commissioner, District 4",
+     "email": "monique.sheffield@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/board"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Cobb County Planning Commission",
+     "role": "planning",
+     "url": "https://www.cobbcounty.gov/board/county-clerk/boards-authorities/planning-commission",
+     "email": "john.pederson@cobbcounty.gov",
+     "phone": "770-528-2035",
+     "address": "Cobb County Community Development Agency, Zoning Division, 1150 Powder Springs St, Ste 400, Marietta, GA 30064",
+     "members": [
+      {
+       "name": "Nadia Faucette",
+       "title": "Member (appointed by Chairwoman Cupid)",
+       "email": "nadia.faucette@cobbcounty.gov"
+      },
+      {
+       "name": "Bob Ott",
+       "title": "Member (appointed by Commissioner Gambrill, District 1)",
+       "email": "bob.ott@cobbcounty.gov"
+      },
+      {
+       "name": "Sara Micheletto",
+       "title": "Member (appointed by Commissioner Allen, District 2)",
+       "email": "sara.micheletto@cobbcounty.gov"
+      },
+      {
+       "name": "Deborah Dance",
+       "title": "Member (appointed by Commissioner Birrell, District 3)",
+       "email": "deborah.dance2@cobbcounty.gov"
+      },
+      {
+       "name": "Deidra Massey",
+       "title": "Member (appointed by Commissioner Sheffield, District 4)",
+       "email": "deidra.massey@cobbcounty.gov"
+      }
+     ]
+    },
+    {
+     "name": "Cobb County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.cobbcounty.gov/board/county-clerk/boards-authorities/board-zoning-appeals",
+     "email": "john.pederson@cobbcounty.gov",
+     "phone": "770-528-2024",
+     "address": "Cobb County Community Development Agency, Zoning Division, 1150 Powder Springs St, Ste 400, Marietta, GA 30064",
+     "members": [
+      {
+       "name": "Barkley Russell",
+       "title": "Member (appointed by Chairwoman Cupid)",
+       "email": "barkley.russell@cobbcounty.gov"
+      },
+      {
+       "name": "Bob Ott",
+       "title": "Member (appointed by Commissioner Gambrill, District 1)",
+       "email": "bob.ott@cobbcounty.gov"
+      },
+      {
+       "name": "Kim Swanson",
+       "title": "Member (appointed by Commissioner Allen, District 2)",
+       "email": "kim.swanson2@cobbcounty.gov"
+      },
+      {
+       "name": "Alice Summerour",
+       "title": "Member (appointed by Commissioner Birrell, District 3)",
+       "email": "Alice.Summerour@cobbcounty.gov"
+      },
+      {
+       "name": "Deidra Massey",
+       "title": "Member (appointed by Commissioner Sheffield, District 4)",
+       "email": "deidra.massey@cobbcounty.gov"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Dr. Jackie McMorris",
+     "title": "County Manager",
+     "email": "Jackie.McMorris@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/board"
+    },
+    {
+     "name": "Jessica Guinn",
+     "title": "Director, Community Development",
+     "email": "comdev@cobbcounty.gov",
+     "url": "https://www.cobbcounty.gov/community-development"
+    }
+   ],
+   "contact": {
+    "email": "pamela.mabry@cobbcounty.gov",
+    "phone": "770-528-3300",
+    "address": "Cobb County Board of Commissioners, 100 Cherokee Street, Marietta, GA 30090",
+    "label": "the Board of Commissioners office (County Clerk's Office: 770-528-3309)"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Districts 1 and 3. Official results: District 1 - Keli Gambrill (Rep, incumbent) unopposed, 69,882; District 3 - Kevin Redmon (Dem) 48,735 defeated incumbent JoAnn K. Birrell (Rep) 48,174, a margin of 561 votes (0.58 percent), so District 3 changes hands. The Secretary of State site marks these results official and shows no recount notice; because the margin is narrow, confirm that no recount or contest is pending before relying on it. Start date: the County Clerk's Board of Commissioners page lists the District 1 and District 3 terms as ending 12/31/2026, so the new term starts 1 January 2027; the Chairwoman and Districts 2 and 4 run to 12/31/2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. Planning Commission and Board of Zoning Appeals members serve terms that run with the commissioner who appointed them, so the District 1 and District 3 seats on both boards (terms ending 12/31/2026) may be re-appointed in January 2027; the Board of Zoning Appeals page still shows a 12/31/2024 term for the District 4 seat. Both boards are staffed by the Zoning Division (John Pederson is the listed contact). The staff email for the Community Development director is the department mailbox; the board contact email is the County Clerk's Office address printed on the board page.",
+   "sources": [
+    "https://www.cobbcounty.gov/board",
+    "https://www.cobbcounty.gov/board/county-clerk/boards-authorities/establishment-board-commissioners",
+    "https://www.cobbcounty.gov/board/county-clerk/boards-authorities/planning-commission",
+    "https://www.cobbcounty.gov/board/county-clerk/boards-authorities/board-zoning-appeals",
+    "https://www.cobbcounty.gov/community-development",
+    "https://results.sos.ga.gov/results/public/cobb-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/c28c8cec-bc38-4b03-aaf3-7131958d35fb/Total%20Votes%20Results_0f6ec8fe-d397-403b-a69c-ec7943832c5e.xlsx"
+   ]
+  },
+  "Fayette County": {
+   "seat": "Fayetteville",
+   "website": "https://fayettecountyga.gov/",
+   "leadershipPage": "https://fayettecountyga.gov/government/board_of_commissioners/index.php",
+   "governmentType": "Board of Commissioners (5: four district commissioners and one at-large)",
+   "leaders": [
+    {
+     "name": "Lee Hearn",
+     "title": "Chairman, Commissioner, District 2",
+     "email": "Lhearn@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/government/board_of_commissioners/index.php"
+    },
+    {
+     "name": "Edward G. Gibbons Jr.",
+     "title": "Vice Chairman, Commissioner, District 3",
+     "email": "EGibbons@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/government/board_of_commissioners/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "James W. Clifton",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/fayette-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Eric Maxwell",
+     "title": "Commissioner, District 1",
+     "email": "Emaxwell@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/government/board_of_commissioners/index.php"
+    },
+    {
+     "name": "Charles D. Rousseau",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "email": "CRousseau@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/government/board_of_commissioners/index.php"
+    },
+    {
+     "name": "Charles W. Oddo",
+     "title": "Commissioner, District 5 (At-Large)",
+     "email": "COddo@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/government/board_of_commissioners/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Fayette County Planning Commission",
+     "role": "planning",
+     "url": "https://fayettecountyga.gov/departments/planning_zoning/planning_commission.php",
+     "email": "zoning@fayettecountyga.gov",
+     "phone": "770-305-5421",
+     "address": "Fayette County Planning & Zoning, 140 Stonewall Avenue West, Suite 202, Fayetteville, GA 30214"
+    },
+    {
+     "name": "Fayette County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://fayettecountyga.gov/departments/planning_zoning/zoning_board_of_appeals.php",
+     "email": "zoning@fayettecountyga.gov",
+     "phone": "770-305-5421",
+     "address": "Fayette County Planning & Zoning, 140 Stonewall Avenue West, Suite 202, Fayetteville, GA 30214"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Steven A. Rapson",
+     "title": "County Administrator",
+     "email": "srapson@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/government/county_administrator.php"
+    },
+    {
+     "name": "Deborah Bell",
+     "title": "Director, Planning & Zoning",
+     "email": "zoning@fayettecountyga.gov",
+     "url": "https://fayettecountyga.gov/departments/planning_zoning/index.php"
+    }
+   ],
+   "contact": {
+    "email": "boardofcommissioners@fayettecountyga.gov",
+    "phone": "770-305-5103",
+    "address": "Fayette County Board of Commissioners, 140 Stonewall Avenue West, Suite 100, Fayetteville, GA 30214",
+    "label": "the Board of Commissioners (phone: County Clerk Tameca P. Smith)"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Districts 3 and 4. Official results: District 3 - James W. Clifton (Rep) 9,019, Chandra C. Wright (Dem) 6,483; incumbent Vice Chairman Edward G. Gibbons Jr. was not on the general-election ballot, so District 3 changes hands. District 4 - Charles D. Rousseau (Dem, incumbent) unopposed, 12,572, re-elected. Start date: the county's Board of Commissioners page gives Commissioner Gibbons's term as expiring 12/31/2026 (and already shows Commissioner Rousseau's as 12/31/2030), so the new term starts 1 January 2027. Districts 1, 2 and 5 were not on the ballot. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The Planning Commission and Zoning Board of Appeals pages list meetings and agendas but no member rosters, so no members are given; both are reached through the Planning & Zoning office mailbox, which is also given for the director.",
+   "sources": [
+    "https://fayettecountyga.gov/government/board_of_commissioners/index.php",
+    "https://fayettecountyga.gov/departments/planning_zoning/planning_commission.php",
+    "https://fayettecountyga.gov/departments/planning_zoning/zoning_board_of_appeals.php",
+    "https://fayettecountyga.gov/government/county_administrator.php",
+    "https://fayettecountyga.gov/departments/planning_zoning/index.php",
+    "https://fayettecountyga.gov/departments/administration/county_clerk.php",
+    "https://fayettecountyga.gov/government/boards_commissions/index.php",
+    "https://results.sos.ga.gov/results/public/fayette-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/39690cd7-8380-479f-93f8-c41c0b7855b7/Total%20Votes%20Results_39c9e501-2b88-463d-a45c-9738246415dd.xlsx"
+   ]
+  },
+  "Columbia County": {
+   "seat": "Appling (county offices are in Evans)",
+   "website": "https://www.columbiacountyga.gov/",
+   "leadershipPage": "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: chairman elected countywide and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Doug Duncan",
+     "title": "Chairman",
+     "email": "commissioners@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Alison Couch",
+     "title": "Chairman",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/columbia-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Connie Melear",
+     "title": "Commissioner, District 1",
+     "email": "commissioners@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Alex Griffin",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/columbia-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Jim Steed",
+     "title": "Commissioner, District 2",
+     "email": "commissioners@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/304/Board-of-Commissioners"
+    },
+    {
+     "name": "Mike Carraway",
+     "title": "Commissioner, District 3",
+     "email": "commissioners@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/304/Board-of-Commissioners"
+    },
+    {
+     "name": "Alison Couch",
+     "title": "Vice Chair, Commissioner, District 4",
+     "email": "commissioners@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Samantha Rockwood",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/columbia-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Columbia County Planning Commission",
+     "role": "planning",
+     "url": "https://www.columbiacountyga.gov/306/Planning-Commission",
+     "email": "planning@columbiacountyga.gov",
+     "phone": "706-868-3375",
+     "address": "Columbia County Planning Services, 630 Ronald Reagan Drive, Evans, GA 30809",
+     "members": [
+      {
+       "name": "Mark Moody",
+       "title": "Chairman, Countywide",
+       "email": "mmoody@columbiacountyga.gov"
+      },
+      {
+       "name": "Emory Holloway",
+       "title": "Vice Chairman, District 3",
+       "email": "eholloway@columbiacountyga.gov"
+      },
+      {
+       "name": "Jamie Lester",
+       "title": "Member, District 1",
+       "email": "jlester@columbiacountyga.gov"
+      },
+      {
+       "name": "Russell Wilder",
+       "title": "Member, District 2",
+       "email": "rawilder@columbiacountyga.gov"
+      },
+      {
+       "name": "Ryan Cato",
+       "title": "Member, District 4",
+       "email": "rcato@columbiacountyga.gov"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Scott D. Johnson",
+     "title": "County Manager",
+     "email": "sjohnson@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/307/Office-of-the-County-Manager"
+    },
+    {
+     "name": "Scott Sterling",
+     "title": "Planning Services (department contact)",
+     "email": "planning@columbiacountyga.gov",
+     "url": "https://www.columbiacountyga.gov/460/Planning-Services"
+    }
+   ],
+   "contact": {
+    "email": "commissioners@columbiacountyga.gov",
+    "phone": "706-868-3379",
+    "address": "Columbia County Board of Commissioners, 630 Ronald Reagan Drive, Building A, 4th Floor, Evans, GA 30809",
+    "label": "the Board of Commissioners office"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Chairman, District 1 and District 4. Official results: Chairman - Alison Couch (Rep) 36,659, Cambrey Wood (Dem) 30,344; District 1 - Alex Griffin (Rep) 11,416, Michael A. Jordan (Dem) 6,627; District 4 - Samantha Rockwood (Dem) 7,737, Al Reeves (Rep) 7,395. All three seats change hands: Chairman Doug Duncan and District 1 Commissioner Connie Melear were not on the general-election ballot, and the sitting District 4 commissioner and Vice Chair, Alison Couch, was elected Chairman, so she appears twice (District 4 until the new term, Chairman from it). Start date: the county page gives the three expiring terms only as \"2023 - 2026\"; 1 January 2027 is the date given in the research brief for Georgia county commission terms and the county's local act was not read, so confirm the exact day. Districts 2 and 3 run to 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes one shared mailbox for all commissioners (each \"Email Commissioner\" link goes to commissioners@columbiacountyga.gov), which is given for each sitting member. Scott D. Johnson is the first person listed on the Office of the County Manager page; the page read does not give Scott Sterling's title, only that he is the Planning Services contact. No separate board of zoning appeals roster was found on the county pages read.",
+   "sources": [
+    "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
+    "https://www.columbiacountyga.gov/306/Planning-Commission",
+    "https://www.columbiacountyga.gov/307/Office-of-the-County-Manager",
+    "https://www.columbiacountyga.gov/460/Planning-Services",
+    "https://www.columbiacountyga.gov/281/Planning",
+    "https://results.sos.ga.gov/results/public/columbia-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/3aa654db-7ac9-4576-8a88-77bd56dba7f7/Total%20Votes%20Results_dfae2116-ecf7-499b-be7c-7ffa8ce2bd70.xlsx"
+   ]
+  },
+  "Henry County": {
+   "seat": "McDonough",
+   "website": "https://www.henrycountyga.gov/",
+   "leadershipPage": "https://www.henrycountyga.gov/board-of-commissioners",
+   "governmentType": "Board of Commissioners (chair elected countywide and five district commissioners)",
+   "leaders": [
+    {
+     "name": "Derrell \"Dee\" Anglyn, III",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/henry-county-ga/elections/11032026GeneralAndSpecialElection",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Keisha Buchanan",
+     "title": "Commissioner, District 3",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/henry-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Michael Price",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/henry-county-ga/elections/11032026GeneralAndSpecialElection"
+    },
+    {
+     "name": "Kevin J. Lewis",
+     "title": "Commissioner, District 5",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/henry-county-ga/elections/11032026GeneralAndSpecialElection"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Henry County Zoning Advisory Board",
+     "role": "planning",
+     "url": "https://www.henrycountyga.gov/henry-county-zoning-advisory-board"
+    }
+   ],
+   "confidence": "low",
+   "note": "The county's website answers, but its pages for the Board of Commissioners, the Zoning Advisory Board and the County Manager are filled in by script and came back empty to this session, so the full roster, staff and contact details could not be read and are left out. The only names given come from the election authority. Seats on the 3 November 2026 ballot: Districts 3, 4 and 5. Official results: District 3 - Keisha Buchanan (Dem) 14,789 defeated Derrell \"Dee\" Anglyn, III (Rep) 9,919, who is marked \"(I)\" (incumbent) on the ballot, so District 3 changes hands; District 4 - Michael Price (Dem, marked incumbent) unopposed, 17,924; District 5 - Kevin J. Lewis (Dem, marked incumbent) unopposed, 18,946. The three incumbents are listed as sitting on the strength of the \"(I)\" mark only. The chair and Districts 1 and 2 were not on the ballot and are not listed. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; it could not be confirmed on the county site. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. Recheck the county site by hand before using this record.",
+   "sources": [
+    "https://www.henrycountyga.gov/board-of-commissioners",
+    "https://www.henrycountyga.gov/henry-county-zoning-advisory-board",
+    "https://www.henrycountyga.gov/county-manager",
+    "https://results.sos.ga.gov/results/public/henry-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/496916cf-9df1-4f42-93f5-f28e3ab9b357/Total%20Votes%20Results_17194e0d-69d0-444b-8dc4-bbf7a14a78c1.xlsx"
+   ]
+  },
+  "Troup County": {
+   "seat": "LaGrange",
+   "website": "https://www.troupcountyga.gov/",
+   "leadershipPage": "https://www.troupcountyga.gov/government/commissioners/index.php",
+   "governmentType": "Board of Commissioners (5: chairman elected countywide and four district commissioners, Districts 2-5)",
+   "leaders": [
+    {
+     "name": "Patrick Crews",
+     "title": "Chairman",
+     "email": "pcrews@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/government/commissioners/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "April Loftin",
+     "title": "Chairman",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/troup-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "James L. Thrailkill, Sr.",
+     "title": "Commissioner, District 2",
+     "email": "jthrailkill@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/government/commissioners/index.php"
+    },
+    {
+     "name": "Rex Scott",
+     "title": "Commissioner, District 3",
+     "email": "rscott@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/government/commissioners/index.php"
+    },
+    {
+     "name": "Morris Jones",
+     "title": "Commissioner, District 4",
+     "email": "mjones@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/government/commissioners/index.php"
+    },
+    {
+     "name": "Jimmy D. McCamey, Jr.",
+     "title": "Commissioner, District 5",
+     "party": "D",
+     "email": "JMcCamey@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/government/commissioners/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Troup County Board of Zoning Appeals & Planning Commission (BOZAPC)",
+     "role": "planning",
+     "url": "https://troup.granicus.com/boards/w/8d9bd1c4539b0726/boards/12050",
+     "phone": "706-883-1650",
+     "address": "Troup County Community Development, 100 Ridley Avenue, Suite 1300, LaGrange, GA 30240",
+     "members": [
+      {
+       "name": "Rob Petry",
+       "title": "Board Member"
+      },
+      {
+       "name": "Charles Milligan",
+       "title": "Board Member"
+      },
+      {
+       "name": "David E. Murphy",
+       "title": "Board Member"
+      },
+      {
+       "name": "Lee W Washam",
+       "title": "Board Member"
+      },
+      {
+       "name": "Hilda B. Railey",
+       "title": "Board Member"
+      },
+      {
+       "name": "DeForest \"Sandy\" Winslow",
+       "title": "Board Member"
+      },
+      {
+       "name": "Joe A. Cameron",
+       "title": "Board Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Austin Burgess",
+     "title": "Director, Community Development",
+     "email": "aburgess@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/departments/community_development/staff.php"
+    },
+    {
+     "name": "Ruth West",
+     "title": "County Planner",
+     "email": "rwest@troupcountyga.gov",
+     "url": "https://www.troupcountyga.gov/departments/community_development/staff.php"
+    }
+   ],
+   "contact": {
+    "email": "vwest@troupcountyga.gov",
+    "phone": "706-883-1610",
+    "address": "Troup County Board of Commissioners, 100 Ridley Avenue, LaGrange, GA 30240",
+    "label": "the Board of Commissioners' Office (County Clerk Valerie West)"
+   },
+   "confidence": "high",
+   "note": "Seats on the 3 November 2026 ballot: Chairman and District 5. Official results: Chairman - April Loftin (Rep) unopposed, 17,303; sitting Chairman Patrick Crews was not on the general-election ballot, so the chairmanship changes hands. District 5 - Jimmy D. McCamey, Jr. (Dem, incumbent) unopposed, 3,449, re-elected. Start date: the county's Commissioners page says Chairman Crews's term \"will expire December 31, 2026\", so the new term starts 1 January 2027. Districts 2, 3 and 4 run to 31 December 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county page labels the chairman's seat \"District 1\"; the chairman is elected countywide and the four commissioners sit for Districts 2 to 5. One combined board, the Board of Zoning Appeals & Planning Commission, handles both rezoning recommendations and variances; its seven-member roster is the county's boards portal listing (four terms end 31 December 2026). No county manager is named on the pages read. The contact email is the County Clerk's.",
+   "sources": [
+    "https://www.troupcountyga.gov/government/commissioners/index.php",
+    "https://www.troupcountyga.gov/government/commissioners/clerk_of_commission/index.php",
+    "https://www.troupcountyga.gov/government/contact.php",
+    "https://www.troupcountyga.gov/departments/community_development/planning_zoning/index.php",
+    "https://www.troupcountyga.gov/departments/community_development/staff.php",
+    "https://troup.granicus.com/boards/w/8d9bd1c4539b0726/boards",
+    "https://troup.granicus.com/boards/w/8d9bd1c4539b0726/boards/12050",
+    "https://results.sos.ga.gov/results/public/troup-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/78279bfd-4ad9-483f-98f8-f712f25f052d/Total%20Votes%20Results_69ac8e60-9fab-44db-a137-80fd5c290f3f.xlsx"
+   ]
   }
  },
  "munis": {
@@ -1778,6 +2326,517 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.14383&y=33.256115&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
     "https://www.spaldingcounty.com/government/board-of-commissioners"
+   ]
+  },
+  "Cobb County|Marietta": {
+   "municipality": "City of Marietta",
+   "type": "city",
+   "website": "https://www.mariettaga.gov/",
+   "bodies": [
+    {
+     "name": "Marietta City Council",
+     "role": "governing",
+     "url": "https://www.mariettaga.gov/596/City-Council",
+     "email": "cc@mariettaga.gov",
+     "phone": "770-794-5526",
+     "address": "City of Marietta, 205 Lawrence Street, Marietta, GA 30060",
+     "members": [
+      {
+       "name": "Steve Tumlin",
+       "title": "Mayor",
+       "email": "stumlin@mariettaga.gov",
+       "url": "https://www.mariettaga.gov/731/Mayor"
+      },
+      {
+       "name": "Cheryl Richardson",
+       "title": "Council Member, Ward 1"
+      },
+      {
+       "name": "Jason Waters",
+       "title": "Council Member, Ward 2"
+      },
+      {
+       "name": "Daniel Gaddis",
+       "title": "Council Member, Ward 3"
+      },
+      {
+       "name": "Byron \"Tee\" Anderson",
+       "title": "Council Member, Ward 4"
+      },
+      {
+       "name": "M. Carlyle Kent",
+       "title": "Council Member, Ward 5"
+      },
+      {
+       "name": "Andre L. Sims",
+       "title": "Council Member, Ward 6"
+      },
+      {
+       "name": "Joseph R. Goldstein",
+       "title": "Council Member, Ward 7"
+      }
+     ]
+    },
+    {
+     "name": "Marietta Planning Commission",
+     "role": "planning",
+     "url": "https://www.mariettaga.gov/333/Planning-Commission",
+     "phone": "770-794-5440",
+     "address": "City of Marietta, 205 Lawrence Street, Marietta, GA 30060",
+     "members": [
+      {
+       "name": "Craig Smith",
+       "title": "Member, Ward 1",
+       "email": "craigsmith66@outlook.com"
+      },
+      {
+       "name": "Frasure Hunter",
+       "title": "Member, Ward 2",
+       "email": "hunterd@rushenterprises.com"
+      },
+      {
+       "name": "Boozer McClure",
+       "title": "Member, Ward 3",
+       "email": "boozermcclure@gmail.com"
+      },
+      {
+       "name": "Jonathan Sheehan",
+       "title": "Member, Ward 4",
+       "email": "jonathansheehan@mac.com"
+      },
+      {
+       "name": "Brenda McCrae",
+       "title": "Member, Ward 5",
+       "email": "bmccrae74@gmail.com"
+      },
+      {
+       "name": "Bill Kelly",
+       "title": "Member, Ward 6",
+       "email": "wkellyjr@gmail.com"
+      },
+      {
+       "name": "Stephen Diffley",
+       "title": "Member, Ward 7",
+       "email": "stephendiffley@bellsouth.net"
+      }
+     ]
+    },
+    {
+     "name": "Marietta Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.mariettaga.gov/169/Board-of-Zoning-Appeals",
+     "phone": "770-794-5440",
+     "address": "City of Marietta, 205 Lawrence Street, Marietta, GA 30060",
+     "members": [
+      {
+       "name": "Rosser Southerland",
+       "title": "Member, Ward 1",
+       "email": "rossersoutherland@yahoo.com"
+      },
+      {
+       "name": "Walt Walker",
+       "title": "Member, Ward 2",
+       "email": "juris1dr@bellsouth.net"
+      },
+      {
+       "name": "Chase Clark",
+       "title": "Member, Ward 3",
+       "email": "cclark@mariettaga.gov"
+      },
+      {
+       "name": "David Hunter",
+       "title": "Member, Ward 4",
+       "email": "dhunter@littleandsmith.com"
+      },
+      {
+       "name": "Jean Allred",
+       "title": "Member, Ward 5",
+       "email": "allredjean1@gmail.com"
+      },
+      {
+       "name": "Bobby Van Buren",
+       "title": "Member, Ward 6",
+       "email": "vanb44@hotmail.com"
+      },
+      {
+       "name": "Liore Friedman",
+       "title": "Member, Ward 7",
+       "email": "lfmarietta@yahoo.com"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "William F. Bruton Jr. (Bill)",
+     "title": "City Manager",
+     "email": "bbruton@mariettaga.gov",
+     "url": "https://www.mariettaga.gov/703/City-Manager"
+    }
+   ],
+   "contact": {
+    "email": "cc@mariettaga.gov",
+    "phone": "770-794-5526",
+    "address": "City of Marietta, 205 Lawrence Street, Marietta, GA 30060",
+    "label": "the Marietta City Council office"
+   },
+   "confidence": "high",
+   "note": "Marietta is an incorporated city with its own zoning. The tracker's example address (Atlanta AT2: 1130 Powers Ferry Place; 33.925495, -84.48163) was checked with the U.S. Census Bureau geocoder: it is inside the Marietta city limits, so the Marietta Mayor and City Council decide there, not the Cobb County board. Only the example was geocoded; \"Marietta\" is also the postal name for a large unincorporated area of Cobb County, so check each record. The council roster is the City Council page's member list; the mayor's name is read from the Mayor page (photo caption \"Steve Tumlin 2026\" and his published email). The city's separate \"Mayor & City Council\" overview page is out of date (it still describes the term that ended 31 December 2025), so it was not used. No individual council emails were read; the council mailbox is given. Planning Commission and Board of Zoning Appeals emails are the members' own addresses as published on the city pages (mostly personal accounts). City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Cobb County results.",
+   "sources": [
+    "https://www.mariettaga.gov/596/City-Council",
+    "https://www.mariettaga.gov/731/Mayor",
+    "https://www.mariettaga.gov/333/Planning-Commission",
+    "https://www.mariettaga.gov/169/Board-of-Zoning-Appeals",
+    "https://www.mariettaga.gov/703/City-Manager",
+    "https://www.mariettaga.gov/153/Mayor-City-Council",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.48163&y=33.925495&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fayette County|Fayetteville": {
+   "municipality": "City of Fayetteville",
+   "type": "city",
+   "website": "https://www.fayetteville-ga.gov/",
+   "bodies": [
+    {
+     "name": "Fayetteville Mayor and City Council",
+     "role": "governing"
+    },
+    {
+     "name": "Fayetteville Planning and Zoning Commission",
+     "role": "planning"
+    }
+   ],
+   "confidence": "low",
+   "note": "Fayetteville is an incorporated city with its own zoning. The tracker's example site (Crow Holdings Development: south of Roberts Rd and west of Hwy 85; 33.484707, -84.43693) was checked with the U.S. Census Bureau geocoder: it is inside the Fayetteville city limits, so the Fayetteville Mayor and City Council decide there, not the county board. Only the example was geocoded. No names or contact details are given: the city's website (www.fayetteville-ga.gov) refused every scripted request from this session (HTTP 403), so the council and planning rosters could not be read. City offices are elected in odd-numbered years; the only Fayetteville item in the 3 November 2026 Fayette County results was a homestead exemption question. Recheck the city site by hand.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.43693&y=33.484707&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Fayette County|Tyrone": {
+   "municipality": "Town of Tyrone",
+   "type": "town",
+   "website": "https://www.tyronega.gov/",
+   "bodies": [
+    {
+     "name": "Tyrone Town Council",
+     "role": "governing",
+     "url": "https://www.tyronega.gov/mayor-council",
+     "email": "info@tyrone.org",
+     "phone": "770-487-4038",
+     "address": "Town of Tyrone, 950 Senoia Rd., Tyrone, GA 30290",
+     "members": [
+      {
+       "name": "Eric Dial",
+       "title": "Mayor",
+       "email": "eric.dial@tyronega.gov"
+      },
+      {
+       "name": "Jessica Whelan",
+       "title": "Council Member, Post 1",
+       "email": "jessica.whelan@tyronega.gov"
+      },
+      {
+       "name": "Dia Hunter",
+       "title": "Council Member, Post 2",
+       "email": "dia.hunter@tyronega.gov"
+      },
+      {
+       "name": "Billy Campbell",
+       "title": "Council Member, Post 3",
+       "email": "billy.campbell@tyronega.gov"
+      },
+      {
+       "name": "Maureen Wheeler",
+       "title": "Council Member, Post 4",
+       "email": "maureen.wheeler@tyronega.gov"
+      }
+     ]
+    },
+    {
+     "name": "Tyrone Planning Commission",
+     "role": "planning",
+     "url": "https://www.tyronega.gov/planning-commission",
+     "email": "info@tyrone.org",
+     "phone": "770-487-4038",
+     "address": "Town of Tyrone, 950 Senoia Rd., Tyrone, GA 30290",
+     "members": [
+      {
+       "name": "David Nebergall",
+       "title": "Chairman, Post 1"
+      },
+      {
+       "name": "Brad Matheny",
+       "title": "Vice Chair, Post 2"
+      },
+      {
+       "name": "Jeff Duncan",
+       "title": "Commissioner, Post 3"
+      },
+      {
+       "name": "Joram Kiggundu",
+       "title": "Commissioner, Post 4"
+      },
+      {
+       "name": "Terry Noble",
+       "title": "Commissioner, Post 5"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Brandon Perkins",
+     "title": "Town Manager",
+     "email": "brandon.perkins@tyronega.gov",
+     "url": "https://www.tyronega.gov/administration/town-manager"
+    },
+    {
+     "name": "Phillip Trocquet",
+     "title": "Assistant Town Manager, Community Development",
+     "email": "phillip.trocquet@tyronega.gov",
+     "url": "https://www.tyronega.gov/community-development/planning-zoning"
+    }
+   ],
+   "contact": {
+    "email": "info@tyrone.org",
+    "phone": "770-487-4038",
+    "address": "Town of Tyrone, 950 Senoia Rd., Tyrone, GA 30290",
+    "label": "Tyrone Town Hall"
+   },
+   "confidence": "high",
+   "note": "Tyrone is an incorporated town with its own zoning. The tracker's example site (Microsoft: GA-74; 33.518105, -84.578316) was checked with the U.S. Census Bureau geocoder: it is inside the Tyrone town limits, so the Tyrone Mayor and Town Council decide there after a Planning Commission hearing, not the county board. Only the example was geocoded. No separate board of zoning appeals is listed on the town site. The phone is the town hall number published for the Town Manager (extension 101). Town offices are elected in odd-numbered years; none appeared in the 3 November 2026 Fayette County results.",
+   "sources": [
+    "https://www.tyronega.gov/mayor-council",
+    "https://www.tyronega.gov/planning-commission",
+    "https://www.tyronega.gov/administration/town-manager",
+    "https://www.tyronega.gov/community-development/planning-zoning",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.578316&y=33.518105&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Columbia County|Appling": {
+   "municipality": "Appling (unincorporated Columbia County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Appling is a postal and community name, not a municipality. The tracker's example site (Project JGK: White Oak Technology Park, Appling-Harlem Rd; 33.49546, -82.337) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Columbia County, inside no city. The Columbia County Board of Commissioners decides rezonings there after a Planning Commission hearing; write to the county board (see the county record). Only the example was geocoded.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.337&y=33.49546&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.columbiacountyga.gov/304/Board-of-Commissioners"
+   ]
+  },
+  "Columbia County|Harlem": {
+   "municipality": "City of Harlem",
+   "type": "city",
+   "website": "https://www.harlemga.org/",
+   "bodies": [
+    {
+     "name": "Harlem Mayor and City Council",
+     "role": "governing"
+    }
+   ],
+   "confidence": "low",
+   "note": "Harlem is an incorporated city with its own zoning. The tracker's example site (Pumpkin Tech Campus: White Oak Road / Greenpoint Area; 33.418, -82.316) was checked with the U.S. Census Bureau geocoder: the point is inside the Harlem city limits, so the Harlem Mayor and City Council decide there, not the county board. The tracker gives only an approximate location, so confirm the parcel against the city limits. No names or contact details are given: the city's website (www.harlemga.org) refused every scripted request from this session (HTTP 403). City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Columbia County results. Recheck the city site by hand.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.316&y=33.418&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Henry County|Hampton": {
+   "municipality": "City of Hampton",
+   "type": "city",
+   "website": "https://hamptonga.gov/",
+   "bodies": [
+    {
+     "name": "Hampton Mayor and City Council",
+     "role": "governing"
+    }
+   ],
+   "confidence": "low",
+   "note": "Hampton is an incorporated city with its own zoning, but the tracker's example site (Rocky Creek Data Center Campus: GA-20 & Rocky Creek Rd; 33.40101, -84.2243) was checked with the U.S. Census Bureau geocoder and lies outside the Hampton city limits, in unincorporated Henry County: there the Henry County Board of Commissioners decides (see the county record) and \"Hampton\" is only the postal name. Only the example was geocoded; check each of the tracker's three Hampton records against the city limits, and whether a site is being annexed. No city names or contact details are given: the city's website (hamptonga.gov) is built by script and returned no readable text to this session. City offices are elected in odd-numbered years; the only Hampton item in the 3 November 2026 Henry County results was a homestead exemption question.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.2243&y=33.40101&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Troup County|LaGrange": {
+   "municipality": "City of LaGrange",
+   "type": "city",
+   "website": "https://www.lagrangega.gov/",
+   "bodies": [
+    {
+     "name": "LaGrange City Council",
+     "role": "governing",
+     "url": "https://www.lagrangega.gov/government/city_council.php",
+     "phone": "706-883-2010",
+     "address": "City of LaGrange, City Hall, 200 Ridley Avenue, LaGrange, GA 30240",
+     "members": [
+      {
+       "name": "Jim Arrington",
+       "title": "Mayor",
+       "email": "jarrington@lagrangega.org",
+       "url": "https://www.lagrangega.gov/government/mayor.php"
+      },
+      {
+       "name": "Darby Pippin",
+       "title": "Council Member, District 1",
+       "email": "dpippin@lagrangega.org"
+      },
+      {
+       "name": "Mark Mitchell",
+       "title": "Council Member, District 1",
+       "email": "mmitchell@lagrangega.org"
+      },
+      {
+       "name": "Steve Pardue",
+       "title": "Council Member, District 1",
+       "email": "spardue@lagrangega.org"
+      },
+      {
+       "name": "Ameia Cotton Williams",
+       "title": "Council Member, District 2",
+       "email": "awilliams@lagrangega.org"
+      },
+      {
+       "name": "Leon Childs",
+       "title": "Council Member, District 2",
+       "email": "lchilds@lagrangega.org"
+      }
+     ]
+    },
+    {
+     "name": "LaGrange Board of Planning & Zoning Appeals",
+     "role": "planning",
+     "url": "https://www.lagrangega.gov/government/boards___agencies/board_of_planning___zoning_appeals.php",
+     "phone": "706-883-2010",
+     "address": "City of LaGrange, City Hall, 200 Ridley Avenue, LaGrange, GA 30240"
+    }
+   ],
+   "contact": {
+    "email": "suggestions@lagrangega.org",
+    "phone": "706-883-2010",
+    "address": "City of LaGrange, City Hall, 200 Ridley Avenue, LaGrange, GA 30240",
+    "label": "the LaGrange City Manager's Office"
+   },
+   "confidence": "high",
+   "note": "LaGrange is an incorporated city with its own zoning. The tracker's example address (Project Pegasus: 411 Pegasus Parkway; 32.98697, -85.05588) was checked with the U.S. Census Bureau geocoder: it is inside the LaGrange city limits, so the LaGrange Mayor and City Council decide there, not the county board. Only the example was geocoded. The council page lists five council members (three for District 1, two for District 2): the third District 2 seat (2C) is vacant. A special election for it was on the 3 November 2026 ballot; the official Troup County results show eight candidates and no majority (Tabitha P. Lewis led with 1,180 of 3,220 votes), so the seat is headed to a runoff and no winner is recorded. Recheck after the runoff. The Board of Planning & Zoning Appeals page lists meetings but no member roster. No city manager or planning director is named on the pages read; the phone and mailbox are the City Manager's Office ones. Regular city elections are in odd-numbered years.",
+   "sources": [
+    "https://www.lagrangega.gov/government/city_council.php",
+    "https://www.lagrangega.gov/government/mayor.php",
+    "https://www.lagrangega.gov/government/boards___agencies/board_of_planning___zoning_appeals.php",
+    "https://www.lagrangega.gov/government/city_manager/index.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-85.05588&y=32.98697&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://results.sos.ga.gov/results/public/troup-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/78279bfd-4ad9-483f-98f8-f712f25f052d/Total%20Votes%20Results_69ac8e60-9fab-44db-a137-80fd5c290f3f.xlsx"
+   ]
+  },
+  "Troup County|Hogansville": {
+   "municipality": "City of Hogansville",
+   "type": "city",
+   "website": "https://www.cityofhogansville.org/",
+   "bodies": [
+    {
+     "name": "Hogansville Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.cityofhogansville.org/MayorAndCouncil.aspx",
+     "email": "cityhall@cityofhogansville.org",
+     "phone": "706-637-8629",
+     "address": "City of Hogansville, 111 High Street, Hogansville, GA 30230",
+     "members": [
+      {
+       "name": "Jake Ayers",
+       "title": "Mayor",
+       "email": "jake.ayers@cityofhogansville.org"
+      },
+      {
+       "name": "Michael Taylor, Jr.",
+       "title": "Councilman, Post 1",
+       "email": "michael.taylor@cityofhogansville.org"
+      },
+      {
+       "name": "Jason Baswell",
+       "title": "Councilman, Post 2",
+       "email": "jason.baswell@cityofhogansville.org"
+      },
+      {
+       "name": "Mandy Neese",
+       "title": "Councilwoman, Post 3",
+       "email": "mandy.neese@cityofhogansville.org"
+      },
+      {
+       "name": "Mark Ayers",
+       "title": "Councilman, Post 4",
+       "email": "mark.ayers@cityofhogansville.org"
+      },
+      {
+       "name": "Kandis Strickland",
+       "title": "Councilwoman, Post 5",
+       "email": "kandis.strickland@cityofhogansville.org"
+      }
+     ]
+    },
+    {
+     "name": "Hogansville Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.cityofhogansville.org/PlanningandZoningCommission.aspx",
+     "email": "cityhall@cityofhogansville.org",
+     "phone": "706-637-8629",
+     "address": "City of Hogansville, 111 High Street, Hogansville, GA 30230",
+     "members": [
+      {
+       "name": "Ricky Thrash",
+       "title": "Chair",
+       "email": "jrt5485@att.net"
+      },
+      {
+       "name": "Ellen Shellabarger",
+       "title": "Vice Chair",
+       "email": "ellenshell823@gmail.com"
+      },
+      {
+       "name": "Carol Smith",
+       "title": "Member",
+       "email": "caroldsmith3@gmail.com"
+      },
+      {
+       "name": "Andrew Smith",
+       "title": "Member",
+       "email": "andrew@scssitedevelopment.com"
+      },
+      {
+       "name": "Adrain Porter",
+       "title": "Member",
+       "email": "ajp113059@gmail.com"
+      },
+      {
+       "name": "Susan Harrell",
+       "title": "Member",
+       "email": "spanish4u02@yahoo.com"
+      },
+      {
+       "name": "Richard Woods",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Lisa Kelly",
+     "title": "City Manager",
+     "email": "lisa.kelly@cityofhogansville.org",
+     "url": "https://www.cityofhogansville.org/MayorAndCouncil.aspx"
+    }
+   ],
+   "contact": {
+    "email": "cityhall@cityofhogansville.org",
+    "phone": "706-637-8629",
+    "address": "City of Hogansville, 111 High Street, Hogansville, GA 30230",
+    "label": "Hogansville City Hall"
+   },
+   "confidence": "high",
+   "note": "Hogansville is an incorporated city with its own zoning, but the tracker's example site (Hogansville Data Center: Hightower Rd; 33.14624, -84.94037) was checked with the U.S. Census Bureau geocoder and lies outside the Hogansville city limits as the Census Bureau currently maps them, in unincorporated Troup County: on that evidence the Troup County Board of Commissioners decides (see the county record). The Census boundary can lag a recent annexation and the tracker gives only a road name, so confirm with the city or county whether the site has been annexed before choosing the addressee; the city roster is given for that case. Planning and Zoning Commission emails are the members' own addresses as published on the city page (personal accounts). City offices are elected in odd-numbered years; none appeared in the 3 November 2026 Troup County results.",
+   "sources": [
+    "https://www.cityofhogansville.org/MayorAndCouncil.aspx",
+    "https://www.cityofhogansville.org/PlanningandZoningCommission.aspx",
+    "https://www.cityofhogansville.org/planningandzoning.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.94037&y=33.14624&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ]
   }
  }

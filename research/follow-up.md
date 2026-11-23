@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (66)
+## No successor on file (68)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -17,6 +17,8 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | DE | State | State Planning Director (State Planning Coordinator), Office of State Planning Coordinati… | David Edgell | not on file |
 | 2027-01-01 | GA | Floyd County | Chair, Post One | Rhonda Wallace | not on file |
 | 2027-01-01 | GA | Floyd County | Vice Chair, Post Five | Scotty Hancock | not on file |
+| 2027-01-01 | GA | Fayette County | Vice Chairman, Commissioner, District 3 | Edward G. Gibbons Jr. | not on file |
+| 2027-01-01 | GA | Columbia County | Vice Chair, Commissioner, District 4 | Alison Couch | not on file |
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
@@ -77,7 +79,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-18 | AL | State | Commissioner, Place 1, Alabama Public Service Commission | Jeremy H. Oden | not on file |
 | 2027-01-18 | AL | State | Commissioner, Place 2, Alabama Public Service Commission | Chris V. Beeker III | not on file |
 
-## Successor on file (24)
+## Successor on file (29)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -88,6 +90,11 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | Fulton County | Commissioner, District 5 | Marvin S. Arrington, Jr. | Helen Zenobia Willis |
 | 2027-01-01 | GA | Douglas County | Commissioner, District 4 | Mark Alcarez | Gil McDougal |
 | 2027-01-01 | GA | Coweta County | Commissioner, District 3 | Bob Blackburn | Dakota Hand Caldwell |
+| 2027-01-01 | GA | Cobb County | Commissioner, District 3 | JoAnn K. Birrell | Kevin Redmon |
+| 2027-01-01 | GA | Columbia County | Chairman | Doug Duncan | Alison Couch |
+| 2027-01-01 | GA | Columbia County | Commissioner, District 1 | Connie Melear | Alex Griffin |
+| 2027-01-01 | GA | Henry County | Commissioner, District 3 | Derrell "Dee" Anglyn, III | Keisha Buchanan |
+| 2027-01-01 | GA | Troup County | Chairman | Patrick Crews | April Loftin |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
 | 2027-01-01 | TX | Williamson County | County Judge | Steven Snell | Heather Jefts |

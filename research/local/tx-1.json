@@ -387,6 +387,17 @@
    ],
    "checked": "2026-11-22"
   },
+  "Nueces County": {
+   "seat": "Corpus Christi",
+   "website": "https://www.nuecesco.com/",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "confidence": "low",
+   "note": "ROSTER AND ELECTION RESULT NOT READ. The county website (nuecesco.com, which also hosts the elections department) refused every request made for this research on 22 and 23 November 2026, and no other official page naming the court was found, so no names, emails, phone or address are given. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; winners take office on 1 January 2027 (Government Code s. 601.003). The City of Corpus Christi's election page says county results are published by the Nueces County Elections Department on that site. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.corpuschristitx.gov/department-directory/city-secretary/elections/2026-election-central/2026-election-results/"
+   ],
+   "checked": "2026-11-23"
+  },
   "Milam County": {
    "seat": "Cameron",
    "website": "https://www.milamcounty.net/",
@@ -494,6 +505,14 @@
     "https://results.enr.clarityelections.com/TX/Bastrop/127476/"
    ],
    "checked": "2026-11-22"
+  },
+  "McLennan County": {
+   "seat": "Waco",
+   "website": "https://www.mclennan.gov/",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "confidence": "low",
+   "note": "ROSTER AND ELECTION RESULT NOT READ. The county website (mclennan.gov, which also hosts the elections office) refused every request made for this research on 22 and 23 November 2026, and no other official page naming the court was found, so no names, emails, phone or address are given. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; winners take office on 1 January 2027 (Government Code s. 601.003). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "checked": "2026-11-23"
   },
   "Caldwell County": {
    "seat": "Lockhart",
@@ -615,5 +634,2407 @@
    "checked": "2026-11-22"
   }
  },
- "munis": {}
+ "munis": {
+  "Bexar County|San Antonio": {
+   "municipality": "City of San Antonio",
+   "type": "city",
+   "website": "https://www.sa.gov/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. The example site (1535 NW Crossroads) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports (in San Antonio, the Zoning Commission and the Planning Commission). The city's old legislative portal (sanantonio.legistar.com) was read but holds no meetings or rosters after 2021.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.637535&y=29.450628&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://sanantonio.legistar.com/Departments.aspx"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Bexar County|Elmendorf": {
+   "municipality": "City of San Antonio (Elmendorf is the postal name)",
+   "type": "city",
+   "website": "https://www.sa.gov/",
+   "confidence": "low",
+   "note": "ELMENDORF IS ONLY THE POSTAL NAME. The tracker's one Elmendorf project (12807 Donop Rd) is inside the San Antonio city limits on the US Census Bureau boundary file, not inside the City of Elmendorf, so the San Antonio city council decides its zoning and the Elmendorf council does not. The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.38842&y=29.292835&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Bexar County|Van Ormy/ San Antonio": {
+   "municipality": "City of San Antonio (Von Ormy is the postal name)",
+   "type": "city",
+   "website": "https://www.sa.gov/",
+   "confidence": "low",
+   "note": "The tracker's one project here (Watson Rd) is inside the San Antonio city limits on the US Census Bureau boundary file, so the San Antonio city council decides its zoning; the City of Von Ormy does not. The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.57086&y=29.270124&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Dallas County|Lancaster": {
+   "municipality": "City of Lancaster",
+   "type": "city",
+   "website": "https://www.lancaster-tx.com/",
+   "bodies": [
+    {
+     "name": "Lancaster City Council",
+     "role": "governing",
+     "url": "https://www.lancaster-tx.com/141/Members",
+     "email": "citysecretary@lancaster-tx.com",
+     "phone": "972-218-1309",
+     "address": "211 N. Henry St., PO Box 940, Lancaster, TX 75146",
+     "members": [
+      {
+       "name": "Clyde C. Hairston",
+       "title": "Mayor",
+       "email": "chairston@lancaster-tx.com"
+      },
+      {
+       "name": "Carol Strain-Burk",
+       "title": "Councilmember, District 1",
+       "email": "cstrainburk@lancaster-tx.com"
+      },
+      {
+       "name": "Stanley Jaglowski",
+       "title": "Councilmember, District 2",
+       "email": "sjaglowski@lancaster-tx.com"
+      },
+      {
+       "name": "Marco Mejia",
+       "title": "Councilmember, District 3",
+       "email": "mmejia@lancaster-tx.com"
+      },
+      {
+       "name": "Derrick Robinson",
+       "title": "Councilmember, District 4",
+       "email": "drobinson@lancaster-tx.com"
+      },
+      {
+       "name": "Mitchell Cheatham",
+       "title": "Deputy Mayor Pro Tem, District 5",
+       "email": "mcheatham@lancaster-tx.com"
+      },
+      {
+       "name": "Betty Gooden-Davis",
+       "title": "Mayor Pro Tem, District 6"
+      }
+     ]
+    },
+    {
+     "name": "Lancaster Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.lancaster-tx.com/133/Planning-Zoning-Commission",
+     "email": "vcoleman@lancaster-tx.com",
+     "phone": "972-218-1217",
+     "address": "211 N Henry Street, Lancaster, TX 75146"
+    },
+    {
+     "name": "Lancaster Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.lancaster-tx.com/136/Zoning-Board-of-Adjustments",
+     "email": "vcoleman@lancaster-tx.com",
+     "phone": "972-218-1217",
+     "address": "211 N Henry Street, Lancaster, TX 75146"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Vicki Coleman",
+     "title": "Director of Development Services (staff liaison to both boards)",
+     "email": "vcoleman@lancaster-tx.com",
+     "url": "https://www.lancaster-tx.com/133/Planning-Zoning-Commission"
+    }
+   ],
+   "contact": {
+    "email": "citysecretary@lancaster-tx.com",
+    "phone": "972-218-1309",
+    "address": "211 N. Henry St., PO Box 940, Lancaster, TX 75146",
+    "label": "the City Secretary's office (address for all council mail)"
+   },
+   "confidence": "high",
+   "note": "The tracker gives no street address for the example project; its coordinates (32.57545, -96.6995) fall inside the Lancaster city limits on the US Census Bureau boundary file, so the city council decides zoning after the Planning and Zoning Commission's recommendation. The city pages describe both boards (five members each, the ZBA with one alternate) but publish no member roster, so no board members are listed. Two different addresses appear on the council page for Betty Gooden-Davis, so none is given for her.",
+   "sources": [
+    "https://www.lancaster-tx.com/",
+    "https://www.lancaster-tx.com/100/City-Council",
+    "https://www.lancaster-tx.com/141/Members",
+    "https://www.lancaster-tx.com/133/Planning-Zoning-Commission",
+    "https://www.lancaster-tx.com/136/Zoning-Board-of-Adjustments",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.6995&y=32.57545&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-22"
+  },
+  "Dallas County|Dallas": {
+   "municipality": "City of Dallas",
+   "type": "city",
+   "website": "https://dallascityhall.com/",
+   "bodies": [
+    {
+     "name": "Dallas City Council",
+     "role": "governing",
+     "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
+     "phone": "214-670-4050",
+     "address": "Mayor and City Council, 1500 Marilla St., Dallas, Texas 75201",
+     "members": [
+      {
+       "name": "Eric L. Johnson",
+       "title": "Mayor",
+       "url": "https://dallascityhall.com/government/citymayor/Pages/default.aspx"
+      },
+      {
+       "name": "Chad West",
+       "title": "Council Member, District 1"
+      },
+      {
+       "name": "Jesse Moreno",
+       "title": "Council Member, District 2"
+      },
+      {
+       "name": "Zarin D. Gracey",
+       "title": "Council Member, District 3"
+      },
+      {
+       "name": "Maxie Johnson",
+       "title": "Council Member, District 4"
+      },
+      {
+       "name": "Jaime Resendez",
+       "title": "Council Member, District 5"
+      },
+      {
+       "name": "Laura Cadena",
+       "title": "Council Member, District 6"
+      },
+      {
+       "name": "Adam Bazaldua",
+       "title": "Council Member, District 7"
+      },
+      {
+       "name": "Lorie Blair",
+       "title": "Council Member, District 8"
+      },
+      {
+       "name": "Paula Blackmon",
+       "title": "Council Member, District 9"
+      },
+      {
+       "name": "Kathy Stewart",
+       "title": "Council Member, District 10"
+      },
+      {
+       "name": "William Roth",
+       "title": "Council Member, District 11"
+      },
+      {
+       "name": "Cara Mendelsohn",
+       "title": "Council Member, District 12"
+      },
+      {
+       "name": "Gay Donnell Willis",
+       "title": "Council Member, District 13"
+      },
+      {
+       "name": "Paul E. Ridley",
+       "title": "Council Member, District 14"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "214-670-4050",
+    "address": "Mayor and City Council, 1500 Marilla St., Dallas, Texas 75201",
+    "label": "the Mayor and City Council office"
+   },
+   "confidence": "medium",
+   "note": "The example site (11830 Webb Chapel Rd) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports (in Dallas, the City Plan Commission). Only the council roster was read: the City Plan Commission and Board of Adjustment pages could not be found on the city site, so those boards are not listed. The council page marks a Mayor Pro Tem and a Deputy Mayor Pro Tem but its layout does not make clear which member holds which title, so the titles are left out. No member emails are on the page; the mayor's office phone is 214-670-3301.",
+   "sources": [
+    "https://dallascityhall.com/",
+    "https://dallascityhall.com/government/Pages/city-council.aspx",
+    "https://dallascityhall.com/government/citymayor/Pages/default.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.8711&y=32.91178&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Dallas County|Garland": {
+   "municipality": "City of Garland",
+   "type": "city",
+   "website": "https://www.garlandtx.gov/",
+   "bodies": [
+    {
+     "name": "Garland City Council",
+     "role": "governing",
+     "url": "https://www.garlandtx.gov/758/City-Council",
+     "email": "garland@garlandtx.gov",
+     "phone": "972-205-2000",
+     "address": "200 N. Fifth St., Garland, TX 75040 (mail: P.O. Box 469002, Garland, TX 75046)",
+     "members": [
+      {
+       "name": "Dylan Hedrick",
+       "title": "Mayor"
+      },
+      {
+       "name": "Jimmy Tran",
+       "title": "Council Member, District 1"
+      },
+      {
+       "name": "Justin Caraway",
+       "title": "Council Member, District 2"
+      },
+      {
+       "name": "Ed Moore",
+       "title": "Council Member, District 3"
+      },
+      {
+       "name": "Christina Segoviano",
+       "title": "Council Member, District 4"
+      },
+      {
+       "name": "Margaret Lucht",
+       "title": "Council Member, District 5"
+      },
+      {
+       "name": "Carissa Dutton",
+       "title": "Deputy Mayor Pro Tem, District 6"
+      },
+      {
+       "name": "Joe Thomas Jr.",
+       "title": "Council Member, District 7"
+      },
+      {
+       "name": "Chris Ott",
+       "title": "Mayor Pro Tem, District 8"
+      }
+     ]
+    },
+    {
+     "name": "Garland Plan Commission",
+     "role": "planning",
+     "phone": "972-205-2000",
+     "address": "200 N. Fifth St., Garland, TX 75040 (mail: P.O. Box 469002, Garland, TX 75046)"
+    },
+    {
+     "name": "Garland Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.garlandtx.gov/1966/Board-of-Adjustment",
+     "phone": "972-205-2000",
+     "address": "200 N. Fifth St., Garland, TX 75040 (mail: P.O. Box 469002, Garland, TX 75046)"
+    }
+   ],
+   "contact": {
+    "email": "garland@garlandtx.gov",
+    "phone": "972-205-2000",
+    "address": "200 N. Fifth St., Garland, TX 75040 (mail: P.O. Box 469002, Garland, TX 75046)",
+    "label": "City Hall (the city's general mailbox)"
+   },
+   "confidence": "medium",
+   "note": "The example site (Ferris Rd, Digital Realty DFW37) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports (in Garland, the Plan Commission). The council roster was read on 22 November 2026; the page gives no member emails. The Plan Commission roster page was not found and the Board of Adjustment page gave no readable member list, so no board members are listed; the phone and address are City Hall's.",
+   "sources": [
+    "https://www.garlandtx.gov/",
+    "https://www.garlandtx.gov/758/City-Council",
+    "https://www.garlandtx.gov/1966/Board-of-Adjustment",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.65113&y=32.975216&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Dallas County|Irving": {
+   "municipality": "City of Irving",
+   "type": "city",
+   "website": "https://www.irvingtx.gov/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. The example site (2701 E. Grauwyler) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.903534&y=32.831276&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Dallas County|Richardson": {
+   "municipality": "City of Richardson",
+   "type": "city",
+   "website": "https://www.cor.net/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. The example site (1001 East Campbell Rd) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.7073&y=32.97615&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Williamson County|Round Rock": {
+   "municipality": "City of Round Rock",
+   "type": "city",
+   "website": "https://www.roundrocktexas.gov/",
+   "bodies": [
+    {
+     "name": "Round Rock City Council",
+     "role": "governing",
+     "url": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+     "email": "citycouncil@roundrocktexas.gov",
+     "phone": "512-218-5400",
+     "address": "221 East Main Street, Round Rock, TX 78664",
+     "members": [
+      {
+       "name": "Craig Morgan",
+       "title": "Mayor",
+       "email": "cmorgan@roundrocktexas.gov"
+      },
+      {
+       "name": "Michelle Ly",
+       "title": "Councilmember, Place 1",
+       "email": "michellely@roundrocktexas.gov"
+      },
+      {
+       "name": "Rene Flores",
+       "title": "Councilmember, Place 2",
+       "email": "reneflores@roundrocktexas.gov"
+      },
+      {
+       "name": "Melissa Fleming",
+       "title": "Councilmember, Place 3",
+       "email": "melissafleming@roundrocktexas.gov"
+      },
+      {
+       "name": "Frank Ortega",
+       "title": "Councilmember, Place 4",
+       "email": "frankortega@roundrocktexas.gov"
+      },
+      {
+       "name": "Kristin Stevens",
+       "title": "Councilmember, Place 5",
+       "email": "kristinstevens@roundrocktexas.gov"
+      },
+      {
+       "name": "Hilda Montgomery",
+       "title": "Mayor Pro Tem, Place 6",
+       "email": "hildamontgomery@roundrocktexas.gov"
+      }
+     ]
+    },
+    {
+     "name": "Round Rock Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.roundrocktexas.gov/departments/planning-and-development-services/planning-zoning-commission/",
+     "phone": "512-218-5400",
+     "address": "221 East Main Street, Round Rock, TX 78664"
+    },
+    {
+     "name": "Round Rock Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.roundrocktexas.gov/departments/planning-and-development-services/planning-zoning-commission/",
+     "phone": "512-218-5400",
+     "address": "221 East Main Street, Round Rock, TX 78664"
+    }
+   ],
+   "contact": {
+    "email": "citycouncil@roundrocktexas.gov",
+    "phone": "512-218-5400",
+    "address": "221 East Main Street, Round Rock, TX 78664",
+    "label": "the City Council (one mailbox reaches all members)"
+   },
+   "confidence": "high",
+   "note": "The example site (1300 Louis Henna Blvd) is inside the Round Rock city limits on the US Census Bureau boundary file, so the city council decides zoning; the city's page says final zoning decisions are solely the council's and the nine-member Planning and Zoning Commission is advisory. The seven-member Zoning Board of Adjustment (five regular, two alternates) decides variances. Board rosters are kept on a separate boards portal that was not read, so no board members are listed. The phone and address are the city hall's.",
+   "sources": [
+    "https://www.roundrocktexas.gov/",
+    "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+    "https://www.roundrocktexas.gov/departments/planning-and-development-services/planning-zoning-commission/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6468&y=30.48796&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-22"
+  },
+  "Williamson County|Georgetown": {
+   "municipality": "City of Georgetown",
+   "type": "city",
+   "website": "https://georgetowntexas.gov/",
+   "bodies": [
+    {
+     "name": "Georgetown City Council",
+     "role": "governing",
+     "url": "https://georgetowntexas.gov/government/city_council/index.php",
+     "phone": "512-930-3651",
+     "address": "City of Georgetown Planning Department, P. O. Box 409, Georgetown, Texas 78627",
+     "members": [
+      {
+       "name": "Josh Schroeder",
+       "title": "Mayor",
+       "email": "josh.schroeder@georgetowntexas.gov",
+       "url": "https://georgetowntexas.gov/government/mayor/index.php"
+      },
+      {
+       "name": "Amanda Parr",
+       "title": "Council Member, District 1"
+      },
+      {
+       "name": "Doug Noble",
+       "title": "Council Member, District 2"
+      },
+      {
+       "name": "Ben Butler",
+       "title": "Council Member, District 3"
+      },
+      {
+       "name": "Ron Garland",
+       "title": "Council Member, District 4"
+      },
+      {
+       "name": "Kevin Pitts",
+       "title": "Council Member, District 5"
+      },
+      {
+       "name": "Jake French",
+       "title": "Council Member, District 6"
+      },
+      {
+       "name": "Ben Stewart",
+       "title": "Council Member, District 7"
+      }
+     ]
+    },
+    {
+     "name": "Georgetown Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://georgetowntexas.gov/development_services/planning/information/boards_and_commissions.php",
+     "email": "planning@georgetowntexas.gov",
+     "address": "City of Georgetown Planning Department, P. O. Box 409, Georgetown, Texas 78627"
+    },
+    {
+     "name": "Georgetown Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://georgetowntexas.gov/development_services/planning/information/boards_and_commissions.php",
+     "email": "planning@georgetowntexas.gov",
+     "address": "City of Georgetown Planning Department, P. O. Box 409, Georgetown, Texas 78627"
+    }
+   ],
+   "contact": {
+    "email": "planning@georgetowntexas.gov",
+    "phone": "512-930-3651",
+    "address": "City of Georgetown Planning Department, P. O. Box 409, Georgetown, Texas 78627",
+    "label": "the Planning Department (written comments to the Planning and Zoning Commission); the phone is the mayor's office"
+   },
+   "confidence": "medium",
+   "note": "The example site (1201 Westinghouse Rd) is inside the Georgetown city limits on the US Census Bureau boundary file, so the city council decides zoning after the Planning and Zoning Commission's recommendation. The council page lists members by district without emails; only the mayor's address and phone are published on his page. The planning page names the two boards and their meeting days but no member roster, so no board members are listed. The mailing address is the Planning Department's, the one the city gives for written comments.",
+   "sources": [
+    "https://georgetowntexas.gov/",
+    "https://georgetowntexas.gov/government/city_council/index.php",
+    "https://georgetowntexas.gov/government/mayor/index.php",
+    "https://georgetowntexas.gov/development_services/planning/information/boards_and_commissions.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.672676&y=30.584257&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-22"
+  },
+  "Williamson County|Taylor": {
+   "municipality": "City of Taylor",
+   "type": "city",
+   "website": "https://www.taylortx.gov/",
+   "bodies": [
+    {
+     "name": "Taylor City Council",
+     "role": "governing",
+     "url": "https://www.taylortx.gov/757/Mayor-and-City-Council",
+     "phone": "512-352-3675",
+     "address": "City Hall, 400 Porter Street, Taylor, TX 76574",
+     "members": [
+      {
+       "name": "Jim Buzan",
+       "title": "Mayor (at large)",
+       "email": "jim.buzan@taylortx.gov"
+      },
+      {
+       "name": "Greg Redden",
+       "title": "Council Member, District 1",
+       "email": "greg.redden@taylortx.gov"
+      },
+      {
+       "name": "Shelli Cobb",
+       "title": "Council Member, District 2",
+       "email": "shelli.cobb@taylortx.gov"
+      },
+      {
+       "name": "Kelly Cmerek",
+       "title": "Mayor Pro Tem, District 3",
+       "email": "kelly.cmerek@taylortx.gov"
+      },
+      {
+       "name": "Heather Long",
+       "title": "Council Member, District 4",
+       "email": "heather.long@taylortx.gov"
+      }
+     ]
+    },
+    {
+     "name": "Taylor Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.taylortx.gov/1271/Planning-and-Zoning-Commission",
+     "phone": "512-352-3675",
+     "address": "City Hall, 400 Porter Street, Taylor, TX 76574",
+     "members": [
+      {
+       "name": "Nora Roy",
+       "title": "Chair"
+      },
+      {
+       "name": "Joe Gonzales",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Annette Maruska",
+       "title": "Secretary"
+      },
+      {
+       "name": "Amy Everhart",
+       "title": "Member"
+      },
+      {
+       "name": "Ricky Selin",
+       "title": "Member"
+      },
+      {
+       "name": "Barbara Aviles-Torsberg",
+       "title": "Member"
+      },
+      {
+       "name": "Craig Eulenfeld",
+       "title": "Member"
+      },
+      {
+       "name": "Jim Newman",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Taylor Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.taylortx.gov/1275/Zoning-Board-of-Adjustment",
+     "phone": "512-352-3675",
+     "address": "City Hall, 400 Porter Street, Taylor, TX 76574",
+     "members": [
+      {
+       "name": "Craig Eulenfeld",
+       "title": "Chair"
+      },
+      {
+       "name": "Michael Prillaman",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Nora Roy",
+       "title": "Secretary"
+      },
+      {
+       "name": "Ricky Selin",
+       "title": "Member"
+      },
+      {
+       "name": "Amy Everhart",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "512-352-3675",
+    "address": "City Hall, 400 Porter Street, Taylor, TX 76574",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "The example site (1601 Martin Luther King Jr. Drive) is inside the Taylor city limits on the US Census Bureau boundary file, so the city council decides zoning after the Planning and Zoning Commission's recommendation. The commission page shows one of nine seats vacant; the Zoning Board of Adjustment page shows one regular seat and two alternate seats vacant. Board rosters were read on 22 November 2026, the council page on 23 November. No board mailbox is published; the phone and address are City Hall's.",
+   "sources": [
+    "https://www.taylortx.gov/",
+    "https://www.taylortx.gov/757/Mayor-and-City-Council",
+    "https://www.taylortx.gov/813/Boards-Commissions",
+    "https://www.taylortx.gov/1271/Planning-and-Zoning-Commission",
+    "https://www.taylortx.gov/1275/Zoning-Board-of-Adjustment",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.38766&y=30.56745&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Williamson County|Hutto": {
+   "municipality": "City of Hutto",
+   "type": "city",
+   "website": "https://www.huttotx.gov/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. On the US Census Bureau boundary file three of the tracker's Hutto sites (2351 Innovation Blvd, 3399 County Rd 132 and 4200 County Rd 132) are inside the Hutto city limits, where the city council decides zoning. The example site (2401 Innovation Blvd) and the FM 3499 site fall just outside the limits on that file; the first adjoins land that is inside, so it may have been annexed since. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.57354&y=30.545383&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.57&y=30.54322&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.522354&y=30.542107&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.5178&y=30.53681&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.489456&y=30.512888&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Williamson County|Jarrell": {
+   "municipality": "City of Jarrell",
+   "type": "city",
+   "website": "https://www.cityofjarrell.com/",
+   "bodies": [
+    {
+     "name": "Jarrell City Council",
+     "role": "governing",
+     "url": "https://www.cityofjarrell.com/contact/",
+     "phone": "(512) 746-4593",
+     "address": "City of Jarrell, 161 Town Center Blvd., Jarrell, Texas 76537",
+     "members": [
+      {
+       "name": "Lori Allen",
+       "title": "Mayor",
+       "email": "lori.allen@cityofjarrell.gov"
+      },
+      {
+       "name": "Daniel Klepac",
+       "title": "Alderman, Place 1",
+       "email": "d.klepac@cityofjarrell.gov"
+      },
+      {
+       "name": "Tim Jordan",
+       "title": "Alderman, Place 2",
+       "email": "tjordan.edc@cityofjarrell.gov"
+      },
+      {
+       "name": "Tanya Clawson",
+       "title": "Mayor Pro Tem, Place 3",
+       "email": "tanya.clawson@cityofjarrell.gov"
+      },
+      {
+       "name": "Drew Sumner",
+       "title": "Alderman, Place 4",
+       "email": "drew.sumner@cityofjarrell.gov"
+      },
+      {
+       "name": "Tammy Fitzner",
+       "title": "Alderwoman, Place 5",
+       "email": "tammy.fitzner@cityofjarrell.gov"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Forrest Williams",
+     "title": "Director of Development Services",
+     "email": "forrest.williams@cityofjarrell.gov",
+     "url": "https://www.cityofjarrell.com/contact/"
+    }
+   ],
+   "contact": {
+    "phone": "(512) 746-4593",
+    "address": "City of Jarrell, 161 Town Center Blvd., Jarrell, Texas 76537",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "THE SITE IS OUTSIDE THE CITY LIMITS on the US Census Bureau boundary file: the tracker's Jarrell project (FM 487) falls in unincorporated Williamson County. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body. The city's meeting notices show a Planning and Zoning Commission, but no roster page for it or for a board of adjustment was found, so only the council is listed. The city's election schedule was not checked.",
+   "sources": [
+    "https://www.cityofjarrell.com/",
+    "https://www.cityofjarrell.com/contact/",
+    "https://www.cityofjarrell.com/meetingsnotices/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6328&y=30.81534&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Ellis County|Midlothian": {
+   "municipality": "City of Midlothian",
+   "type": "city",
+   "website": "https://www.midlothian.tx.us/",
+   "bodies": [
+    {
+     "name": "Midlothian City Council",
+     "role": "governing",
+     "url": "https://www.midlothian.tx.us/536/City-Council",
+     "email": "citysecretary@midlothian.tx.us",
+     "phone": "972-775-3481",
+     "address": "215 N. 8th Street, Midlothian, Texas 76065",
+     "members": [
+      {
+       "name": "Justin Coffman",
+       "title": "Mayor",
+       "email": "justin.coffman@midlothian.tx.us",
+       "url": "https://www.midlothian.tx.us/57/Mayor"
+      },
+      {
+       "name": "Richard Reno",
+       "title": "Council Member, Place 1",
+       "email": "richard.reno@midlothian.tx.us"
+      },
+      {
+       "name": "Kasey Cheshier",
+       "title": "Council Member, Place 2",
+       "email": "kasey.cheshier@midlothian.tx.us"
+      },
+      {
+       "name": "Anna Hammonds",
+       "title": "Council Member, Place 3",
+       "email": "anna.hammonds@midlothian.tx.us"
+      },
+      {
+       "name": "Clark Wickliffe",
+       "title": "Mayor pro tem, Place 4",
+       "email": "clark.wickliffe@midlothian.tx.us"
+      },
+      {
+       "name": "Ross Weaver",
+       "title": "Council Member, Place 5",
+       "email": "Ross.Weaver@midlothian.tx.us"
+      },
+      {
+       "name": "Wayne Shuffield",
+       "title": "Council Member, Place 6",
+       "email": "wayne.shuffield@midlothian.tx.us"
+      }
+     ]
+    },
+    {
+     "name": "Midlothian Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.midlothian.tx.us/70/Planning-Zoning-Commission",
+     "phone": "972-775-3481",
+     "address": "215 N. 8th Street, Midlothian, Texas 76065",
+     "members": [
+      {
+       "name": "Lee Skinner",
+       "title": "Chairman"
+      },
+      {
+       "name": "Jackie McDonald",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Dan Altman",
+       "title": "Member"
+      },
+      {
+       "name": "Jermaine Rodriguez",
+       "title": "Member"
+      },
+      {
+       "name": "Kurt MacDonnell",
+       "title": "Member"
+      },
+      {
+       "name": "Ron Bland",
+       "title": "Member"
+      },
+      {
+       "name": "Jim Esberger",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Midlothian Zoning Board of Adjustments",
+     "role": "zoning",
+     "url": "https://www.midlothian.tx.us/72/Zoning-Board-of-Adjustments",
+     "phone": "972-775-3481",
+     "address": "215 N. 8th Street, Midlothian, Texas 76065",
+     "members": [
+      {
+       "name": "Edmundo Rodriquez",
+       "title": "Chair"
+      },
+      {
+       "name": "Gregg Scott",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Richard Moscicki",
+       "title": "Member"
+      },
+      {
+       "name": "Sandra Carr",
+       "title": "Member"
+      },
+      {
+       "name": "Chandra Filmore",
+       "title": "Member"
+      },
+      {
+       "name": "Tiffany Carra",
+       "title": "Alternate"
+      },
+      {
+       "name": "Chris Terry",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "citysecretary@midlothian.tx.us",
+    "phone": "972-775-3481",
+    "address": "215 N. 8th Street, Midlothian, Texas 76065",
+    "label": "the City Secretary's office"
+   },
+   "confidence": "high",
+   "note": "THE EXAMPLE SITE IS NOT IN MIDLOTHIAN. The tracker lists two projects under Midlothian. The Google project at 3441 Railport Parkway is inside the Midlothian city limits on the US Census Bureau boundary file, so this council decides its zoning. The example project (AREP PowerHouse Grand Prairie, 881 Miller Rd) falls inside the City of Grand Prairie, in the part of that city that lies in Ellis County; zoning there is decided by the Grand Prairie city council, which was not researched in this batch. The Planning & Zoning Commission page shows three terms ending December 2026. Board rosters were read on 22 November 2026, the council and mayor pages on 23 November.",
+   "sources": [
+    "https://www.midlothian.tx.us/",
+    "https://www.midlothian.tx.us/536/City-Council",
+    "https://www.midlothian.tx.us/57/Mayor",
+    "https://www.midlothian.tx.us/70/Planning-Zoning-Commission",
+    "https://www.midlothian.tx.us/72/Zoning-Board-of-Adjustments",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.0691&y=32.47629&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.05485&y=32.444714&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Ellis County|Red Oak": {
+   "municipality": "City of Red Oak",
+   "type": "city",
+   "website": "https://www.redoaktx.org/",
+   "bodies": [
+    {
+     "name": "Red Oak City Council",
+     "role": "governing",
+     "url": "https://www.redoaktx.org/139/City-Council",
+     "email": "cstevens@redoaktx.org",
+     "phone": "(972) 617-6831",
+     "address": "101 S. Live Oak St, Red Oak, TX 75154 (mail: P.O. Box 393, Red Oak, TX 75154)",
+     "members": [
+      {
+       "name": "Mark Stanfill",
+       "title": "Mayor",
+       "email": "mstanfill@redoaktx.org"
+      },
+      {
+       "name": "Willie G. Franklin Jr.",
+       "title": "Mayor pro tem, Place 1",
+       "url": "https://www.redoaktx.org/140/City-Council-Place-1"
+      },
+      {
+       "name": "Sean Flannery",
+       "title": "Council Member, Place 2",
+       "url": "https://www.redoaktx.org/141/City-Council-Place-2"
+      },
+      {
+       "name": "Ricardo Miller",
+       "title": "Council Member, Place 3",
+       "url": "https://www.redoaktx.org/142/City-Council-Place-3"
+      },
+      {
+       "name": "Tim Lightfoot",
+       "title": "Council Member, Place 4",
+       "url": "https://www.redoaktx.org/143/City-Council-Place-4"
+      },
+      {
+       "name": "Jeffrey Smith",
+       "title": "Council Member, Place 5",
+       "url": "https://www.redoaktx.org/144/City-Council-Place-5"
+      }
+     ]
+    },
+    {
+     "name": "Red Oak Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.redoaktx.org/272/Planning-Zoning-Commission",
+     "phone": "972.617.3638",
+     "address": "101 S. Live Oak St, Red Oak, TX 75154 (mail: P.O. Box 393, Red Oak, TX 75154)",
+     "members": [
+      {
+       "name": "Derrick D. Parks",
+       "title": "Chair"
+      },
+      {
+       "name": "Bryan Bell",
+       "title": "Member"
+      },
+      {
+       "name": "Karen O. Stanfill",
+       "title": "Member"
+      },
+      {
+       "name": "Susie Mendoza",
+       "title": "Member"
+      },
+      {
+       "name": "Kevin Hailey",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Red Oak Zoning Board of Adjustments",
+     "role": "zoning",
+     "url": "https://www.redoaktx.org/150/Zoning-Board-of-Adjustments",
+     "phone": "972.617.3638",
+     "address": "101 S. Live Oak St, Red Oak, TX 75154 (mail: P.O. Box 393, Red Oak, TX 75154)",
+     "members": [
+      {
+       "name": "Ron Wilson",
+       "title": "Member"
+      },
+      {
+       "name": "William Drake",
+       "title": "Member"
+      },
+      {
+       "name": "Frank Woodson",
+       "title": "Member"
+      },
+      {
+       "name": "Casey Hargrove",
+       "title": "Member"
+      },
+      {
+       "name": "Weylan McAnally",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Caryn Stevens",
+     "title": "City Secretary",
+     "email": "cstevens@redoaktx.org",
+     "url": "https://www.redoaktx.org/139/City-Council"
+    }
+   ],
+   "contact": {
+    "email": "cstevens@redoaktx.org",
+    "phone": "(972) 617-6831",
+    "address": "101 S. Live Oak St, Red Oak, TX 75154 (mail: P.O. Box 393, Red Oak, TX 75154)",
+    "label": "the City Secretary"
+   },
+   "confidence": "high",
+   "note": "The example site (Batchler Rd and Stainback Rd) is inside the Red Oak city limits on the US Census Bureau boundary file, so the city council decides zoning; the city's page says the council 'regulates zoning' and the Planning & Zoning Commission is advisory. The mayor and five councilmembers are elected at large. Only the mayor's email is published; the city secretary's is given for the others. Both boards show two vacant alternate seats. Most pages were read on 22 November 2026, the Place 3 page on 23 November.",
+   "sources": [
+    "https://www.redoaktx.org/",
+    "https://www.redoaktx.org/139/City-Council",
+    "https://www.redoaktx.org/140/City-Council-Place-1",
+    "https://www.redoaktx.org/141/City-Council-Place-2",
+    "https://www.redoaktx.org/142/City-Council-Place-3",
+    "https://www.redoaktx.org/143/City-Council-Place-4",
+    "https://www.redoaktx.org/144/City-Council-Place-5",
+    "https://www.redoaktx.org/272/Planning-Zoning-Commission",
+    "https://www.redoaktx.org/150/Zoning-Board-of-Adjustments",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.734024&y=32.53618&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Ellis County|Venus": {
+   "municipality": "City of Venus",
+   "type": "city",
+   "website": "https://www.cityofvenus.org/",
+   "bodies": [
+    {
+     "name": "Venus City Council",
+     "role": "governing",
+     "url": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+     "phone": "972-366-3348",
+     "address": "City of Venus, 700 W. US Highway 67, Venus, Texas 76084",
+     "members": [
+      {
+       "name": "Alejandro Galaviz",
+       "title": "Mayor"
+      },
+      {
+       "name": "Teresa Hoffman",
+       "title": "Council Member, Place 1",
+       "email": "CouncilHoffman@cityofvenus.org"
+      },
+      {
+       "name": "Tony Bovinich",
+       "title": "Council Member, Place 2",
+       "email": "CouncilBovinich@cityofvenus.org"
+      },
+      {
+       "name": "Alicia Rosales",
+       "title": "Council Member, Place 3",
+       "email": "Councilrosales@cityofvenus.org"
+      },
+      {
+       "name": "Michelle Hamm",
+       "title": "Mayor Pro Tem, Place 4",
+       "email": "CouncilHamm@cityofvenus.org"
+      },
+      {
+       "name": "Raymond Jackman",
+       "title": "Council Member, Place 5",
+       "email": "Counciljackman@cityofvenus.org"
+      }
+     ]
+    },
+    {
+     "name": "Venus Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.cityofvenus.org/1286/Planning-Zoning-Commission",
+     "phone": "972-366-3348",
+     "address": "City of Venus, 700 W. US Highway 67, Venus, Texas 76084",
+     "members": [
+      {
+       "name": "Shelley Clower",
+       "title": "Chair, Place 2"
+      },
+      {
+       "name": "Stacey Robar",
+       "title": "Vice chair, Place 6"
+      },
+      {
+       "name": "Billy Flower",
+       "title": "Member, Place 1"
+      },
+      {
+       "name": "Leeann Rose",
+       "title": "Member, Place 3"
+      },
+      {
+       "name": "Michael Dodd",
+       "title": "Member, Place 4"
+      },
+      {
+       "name": "Tanitia Marvels",
+       "title": "Member, Place 7"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "972-366-3348",
+    "address": "City of Venus, 700 W. US Highway 67, Venus, Texas 76084",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "THE SITES ARE OUTSIDE THE CITY LIMITS on the US Census Bureau boundary file: all six Venus projects in the tracker (five along Farm-to-Market 157 and one at 900 E County Rd 109) fall in unincorporated Ellis County; Venus is the postal name. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body. The Planning & Zoning Commission page shows Place 5 vacant. No zoning board of adjustment page was found on the city site. The mayor's own email was not readable on the council page.",
+   "sources": [
+    "https://www.cityofvenus.org/",
+    "https://www.cityofvenus.org/1194/Mayor-Council",
+    "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+    "https://www.cityofvenus.org/1286/Planning-Zoning-Commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.0522&y=32.4049&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.05&y=32.3897&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.064&y=32.3862&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.0817&y=32.3757&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.0869&y=32.43176&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Ellis County|Ferris": {
+   "municipality": "City of Ferris",
+   "type": "city",
+   "website": "https://www.ferristexas.gov/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. The tracker gives only an approximate location (near Highway 45, between Ellis and Dallas counties); its coordinates fall outside every city on the US Census Bureau boundary file. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.6347&y=32.53902&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Tarrant County|Westlake": {
+   "municipality": "Town of Westlake",
+   "type": "town",
+   "website": "https://www.westlake-tx.org/",
+   "bodies": [
+    {
+     "name": "Westlake Town Council",
+     "role": "governing",
+     "url": "https://www.westlake-tx.org/148/Town-Council",
+     "phone": "817.430.0941",
+     "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+     "members": [
+      {
+       "name": "Kim Greaves",
+       "title": "Mayor"
+      },
+      {
+       "name": "Tammy Reeves",
+       "title": "Mayor Pro Tem, Place 4",
+       "email": "treeves@westlaketx.gov"
+      },
+      {
+       "name": "T.J. Duane",
+       "title": "Councilmember, Place 1"
+      },
+      {
+       "name": "Michael Yackira",
+       "title": "Councilmember, Place 2"
+      },
+      {
+       "name": "Kevin Smith",
+       "title": "Councilmember, Place 3"
+      },
+      {
+       "name": "Todd Gautier",
+       "title": "Councilmember, Place 5"
+      }
+     ]
+    },
+    {
+     "name": "Westlake Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.westlake-tx.org/149/Planning-Zoning-Commission",
+     "phone": "817.430.0941",
+     "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+     "members": [
+      {
+       "name": "Terry Wilkinson",
+       "title": "Chairman, Place 2",
+       "email": "Twilkinson@westlaketx.gov"
+      },
+      {
+       "name": "Lanny Huggins",
+       "title": "Vice Chairman, Place 5",
+       "email": "lhuggins@westlaketx.gov"
+      },
+      {
+       "name": "Dr. Dahlia Hassani",
+       "title": "Member, Place 1",
+       "email": "dhassani@westlaketx.gov"
+      },
+      {
+       "name": "Nizar Didarali",
+       "title": "Member, Place 3",
+       "email": "ndidarali@westlaketx.gov"
+      },
+      {
+       "name": "Jack Richards",
+       "title": "Member, Place 4",
+       "email": "jrichards@westlaketx.gov"
+      },
+      {
+       "name": "Jennifer Konz-Alt",
+       "title": "Member, Place 6",
+       "email": "jkonz-alt@westlaketx.gov"
+      },
+      {
+       "name": "Scott Montopoli",
+       "title": "Member, Place 7",
+       "email": "smontopoli@westlaketx.gov"
+      }
+     ]
+    },
+    {
+     "name": "Westlake Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.westlake-tx.org/268/Zoning-Board-of-Adjustments",
+     "phone": "817.430.0941",
+     "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+     "members": [
+      {
+       "name": "Michael Yackira",
+       "title": "Member"
+      },
+      {
+       "name": "Kevin Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Tammy Reeves",
+       "title": "Member"
+      },
+      {
+       "name": "T. J. Duane",
+       "title": "Member"
+      },
+      {
+       "name": "Todd Gautier",
+       "title": "Member"
+      },
+      {
+       "name": "Kim Greaves",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "817.430.0941",
+    "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+    "label": "Westlake Town Hall"
+   },
+   "confidence": "high",
+   "note": "The example site (13572 N Main St / 13580 Denton Highway) is inside the Town of Westlake on the US Census Bureau boundary file. The Town Council decides zoning after the Planning & Zoning Commission's recommendation; the Zoning Board of Adjustment page lists the council members themselves as its members, with terms shown as June 2026 and June 2027, so that page may be out of date. Only one council email is published on the council page; Planning & Zoning members' emails are on the commission page.",
+   "sources": [
+    "https://www.westlake-tx.org/",
+    "https://www.westlake-tx.org/148/Town-Council",
+    "https://www.westlake-tx.org/149/Planning-Zoning-Commission",
+    "https://www.westlake-tx.org/268/Zoning-Board-of-Adjustments",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.24414&y=32.973953&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Tarrant County|Keller": {
+   "municipality": "Town of Westlake",
+   "type": "town",
+   "website": "https://www.westlake-tx.org/",
+   "bodies": [
+    {
+     "name": "Westlake Town Council",
+     "role": "governing",
+     "url": "https://www.westlake-tx.org/148/Town-Council",
+     "phone": "817.430.0941",
+     "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+     "members": [
+      {
+       "name": "Kim Greaves",
+       "title": "Mayor"
+      },
+      {
+       "name": "Tammy Reeves",
+       "title": "Mayor Pro Tem, Place 4",
+       "email": "treeves@westlaketx.gov"
+      },
+      {
+       "name": "T.J. Duane",
+       "title": "Councilmember, Place 1"
+      },
+      {
+       "name": "Michael Yackira",
+       "title": "Councilmember, Place 2"
+      },
+      {
+       "name": "Kevin Smith",
+       "title": "Councilmember, Place 3"
+      },
+      {
+       "name": "Todd Gautier",
+       "title": "Councilmember, Place 5"
+      }
+     ]
+    },
+    {
+     "name": "Westlake Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.westlake-tx.org/149/Planning-Zoning-Commission",
+     "phone": "817.430.0941",
+     "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+     "members": [
+      {
+       "name": "Terry Wilkinson",
+       "title": "Chairman, Place 2",
+       "email": "Twilkinson@westlaketx.gov"
+      },
+      {
+       "name": "Lanny Huggins",
+       "title": "Vice Chairman, Place 5",
+       "email": "lhuggins@westlaketx.gov"
+      },
+      {
+       "name": "Dr. Dahlia Hassani",
+       "title": "Member, Place 1",
+       "email": "dhassani@westlaketx.gov"
+      },
+      {
+       "name": "Nizar Didarali",
+       "title": "Member, Place 3",
+       "email": "ndidarali@westlaketx.gov"
+      },
+      {
+       "name": "Jack Richards",
+       "title": "Member, Place 4",
+       "email": "jrichards@westlaketx.gov"
+      },
+      {
+       "name": "Jennifer Konz-Alt",
+       "title": "Member, Place 6",
+       "email": "jkonz-alt@westlaketx.gov"
+      },
+      {
+       "name": "Scott Montopoli",
+       "title": "Member, Place 7",
+       "email": "smontopoli@westlaketx.gov"
+      }
+     ]
+    },
+    {
+     "name": "Westlake Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.westlake-tx.org/268/Zoning-Board-of-Adjustments",
+     "phone": "817.430.0941",
+     "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+     "members": [
+      {
+       "name": "Michael Yackira",
+       "title": "Member"
+      },
+      {
+       "name": "Kevin Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Tammy Reeves",
+       "title": "Member"
+      },
+      {
+       "name": "T. J. Duane",
+       "title": "Member"
+      },
+      {
+       "name": "Todd Gautier",
+       "title": "Member"
+      },
+      {
+       "name": "Kim Greaves",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "817.430.0941",
+    "address": "Westlake Town Hall, 1500 Solana Boulevard, Building 7, Suite 7200, Westlake, TX 76262",
+    "label": "Westlake Town Hall"
+   },
+   "confidence": "high",
+   "note": "KELLER IS ONLY THE POSTAL NAME. The tracker's one Keller project (13580 Denton Hwy, the same site it also lists under Westlake) is inside the Town of Westlake on the US Census Bureau boundary file, not inside the City of Keller, so this record gives Westlake's officials; the Keller city council does not zone this site. The Town Council decides zoning after the Planning & Zoning Commission's recommendation; the Zoning Board of Adjustment page lists the council members themselves as its members, with terms shown as June 2026 and June 2027, so that page may be out of date. Only one council email is published on the council page; Planning & Zoning members' emails are on the commission page.",
+   "sources": [
+    "https://www.westlake-tx.org/",
+    "https://www.westlake-tx.org/148/Town-Council",
+    "https://www.westlake-tx.org/149/Planning-Zoning-Commission",
+    "https://www.westlake-tx.org/268/Zoning-Board-of-Adjustments",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.24286&y=32.974518&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Tarrant County|Fort Worth": {
+   "municipality": "City of Fort Worth",
+   "type": "city",
+   "website": "https://www.fortworthtexas.gov/",
+   "bodies": [
+    {
+     "name": "Fort Worth City Council",
+     "role": "governing",
+     "url": "https://fortworthgov.legistar.com/MainBody.aspx",
+     "members": [
+      {
+       "name": "Mattie Parker",
+       "title": "Mayor"
+      },
+      {
+       "name": "Alan Blaylock",
+       "title": "Council Member"
+      },
+      {
+       "name": "Carlos Flores",
+       "title": "Council Member"
+      },
+      {
+       "name": "Chris Nettles",
+       "title": "Council Member"
+      },
+      {
+       "name": "Deborah Peoples",
+       "title": "Council Member",
+       "email": "deborah.peoples@fortworthtexas.gov"
+      },
+      {
+       "name": "Elizabeth M Beck",
+       "title": "Council Member"
+      },
+      {
+       "name": "Jeanette Martinez",
+       "title": "Council Member",
+       "email": "jeannette.martinez@fortworthtexas.gov"
+      },
+      {
+       "name": "Macy Hill",
+       "title": "Council Member",
+       "email": "Macy.Hill@fortworthtexas.gov"
+      },
+      {
+       "name": "Mia Hall",
+       "title": "Council Member",
+       "email": "Mia.Hall@fortworthtexas.gov"
+      },
+      {
+       "name": "Michael D. Crain",
+       "title": "Council Member"
+      }
+     ]
+    }
+   ],
+   "confidence": "medium",
+   "note": "The example site (near 7600 Anglin Dr) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports (in Fort Worth, the Zoning Commission). The city's main website refused every request, so the council was read from the city's legislative portal instead. That list shows the mayor and nine council members, all with terms ending 11 May 2027, without district numbers; one council seat appears to be missing from it. No phone or mailing address could be read, and the Zoning Commission and City Plan Commission rosters are on the site that could not be read, so no boards are listed.",
+   "sources": [
+    "https://fortworthgov.legistar.com/MainBody.aspx",
+    "https://fortworthgov.legistar.com/Departments.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.25621&y=32.64334&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Medina County|Castroville": {
+   "municipality": "City of Castroville",
+   "type": "city",
+   "website": "https://www.castrovilletx.gov/",
+   "bodies": [
+    {
+     "name": "Castroville City Council",
+     "role": "governing",
+     "url": "https://www.castrovilletx.gov/2151/City-Council",
+     "email": "mayor@castrovilletx.gov",
+     "phone": "830-931-4070",
+     "address": "1209 Fiorella Street, Castroville, TX 78009",
+     "members": [
+      {
+       "name": "Bruce Alexander",
+       "title": "Mayor",
+       "email": "mayor@castrovilletx.gov"
+      },
+      {
+       "name": "Sheena Martinez",
+       "title": "Councilmember, District 1",
+       "email": "district1@castrovilletx.gov"
+      },
+      {
+       "name": "Houston Marchman",
+       "title": "Councilmember, District 2",
+       "email": "district2@castrovilletx.gov"
+      },
+      {
+       "name": "Nicol Schriner",
+       "title": "Councilmember, District 3",
+       "email": "district3@castrovilletx.gov"
+      },
+      {
+       "name": "Tobin Shipp",
+       "title": "Councilmember, District 4",
+       "email": "district4@castrovilletx.gov"
+      },
+      {
+       "name": "Valarie Solis",
+       "title": "Councilmember, District 5",
+       "email": "district5@castrovilletx.gov"
+      }
+     ]
+    },
+    {
+     "name": "Castroville Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.castrovilletx.gov/2334/Planning-Zoning-Commission",
+     "phone": "830-931-4070",
+     "address": "1209 Fiorella Street, Castroville, TX 78009",
+     "members": [
+      {
+       "name": "Bryan Griffin",
+       "title": "Member"
+      },
+      {
+       "name": "Troy Griggs",
+       "title": "Member"
+      },
+      {
+       "name": "Doug DeMino",
+       "title": "Member"
+      },
+      {
+       "name": "Jim Welch",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Castroville Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.castrovilletx.gov/2232/Zoning-Board-of-Adjustment",
+     "phone": "830-931-4070",
+     "address": "1209 Fiorella Street, Castroville, TX 78009",
+     "members": [
+      {
+       "name": "Joe Holzhaus",
+       "title": "Member"
+      },
+      {
+       "name": "Robbie Klekar",
+       "title": "Member"
+      },
+      {
+       "name": "Milton Theis Jr.",
+       "title": "Member"
+      },
+      {
+       "name": "Beatrice (BeBe) Hurtado",
+       "title": "Member"
+      },
+      {
+       "name": "Tyne Tiller",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Breana Soto",
+     "title": "Community Development Director (staff liaison to both boards)",
+     "url": "https://www.castrovilletx.gov/2334/Planning-Zoning-Commission"
+    }
+   ],
+   "contact": {
+    "email": "mayor@castrovilletx.gov",
+    "phone": "830-931-4070",
+    "address": "1209 Fiorella Street, Castroville, TX 78009",
+    "label": "City Hall (the mayor's mailbox)"
+   },
+   "confidence": "high",
+   "note": "THE SITES ARE OUTSIDE THE CITY LIMITS. Both Castroville projects in the tracker (3397 US Highway 90 West and 2995 US-90) fall outside every city on the US Census Bureau boundary file, in unincorporated Medina County; Castroville is the postal name. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the Castroville council does not vote on zoning for these sites and the Medina County Commissioners Court is the local body. The Planning & Zoning Commission page shows one regular and two alternate seats open; the Zoning Board of Adjustment page shows one regular and one alternate seat open.",
+   "sources": [
+    "https://www.castrovilletx.gov/",
+    "https://www.castrovilletx.gov/2336/City-Council-Mayor",
+    "https://www.castrovilletx.gov/2151/City-Council",
+    "https://www.castrovilletx.gov/2640/Mayor",
+    "https://www.castrovilletx.gov/2334/Planning-Zoning-Commission",
+    "https://www.castrovilletx.gov/2232/Zoning-Board-of-Adjustment",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.951096&y=29.349766&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.9406&y=29.35138&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Medina County|Lytle": {
+   "municipality": "City of Lytle",
+   "type": "city",
+   "website": "https://www.lytletx.org/",
+   "bodies": [
+    {
+     "name": "Lytle City Council",
+     "role": "governing",
+     "url": "https://www.lytletx.org/100/City-Council",
+     "phone": "830-709-3692",
+     "address": "City of Lytle, 14916 Main Street, Lytle, TX 78052",
+     "members": [
+      {
+       "name": "Ruben Gonzalez",
+       "title": "Mayor",
+       "email": "ruben.gonzalez@lytletx.org"
+      },
+      {
+       "name": "Anna Carrillo",
+       "title": "Alderman, District 1",
+       "email": "anna.carrillo@lytletx.org"
+      },
+      {
+       "name": "Richard Hughes",
+       "title": "Alderman, District 2",
+       "email": "richard.hughes@lytletx.org"
+      },
+      {
+       "name": "David Emery",
+       "title": "Mayor Pro-Tem, Alderman, District 3",
+       "email": "david.emery@lytletx.org"
+      },
+      {
+       "name": "Michael Rodriguez",
+       "title": "Alderman, District 4",
+       "email": "michael.rodriguez@lytletx.org"
+      },
+      {
+       "name": "Matthew Martinez",
+       "title": "Alderman, District 5",
+       "email": "matthew.martinez@lytletx.org"
+      }
+     ]
+    },
+    {
+     "name": "Lytle Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.lytletx.org/280/Planning-Zoning-Commission",
+     "phone": "830-709-3692",
+     "address": "City of Lytle, 14916 Main Street, Lytle, TX 78052",
+     "members": [
+      {
+       "name": "Tammy McDonald",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Patrick Garcia",
+       "title": "Member, District 4"
+      },
+      {
+       "name": "Kenneth Zamzow",
+       "title": "Member, District 5"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "830-709-3692",
+    "address": "City of Lytle, 14916 Main Street, Lytle, TX 78052",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "THE SITE IS OUTSIDE THE CITY LIMITS. The tracker's Lytle project (TX-132 and County Road 683) falls outside every city on the US Census Bureau boundary file, in unincorporated Medina County; Lytle is the postal name. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the Lytle council does not vote on zoning for this site and the Medina County Commissioners Court is the local body. The Planning & Zoning Commission page shows the District 1 and District 3 seats vacant. No zoning board of adjustment page was found on the city site.",
+   "sources": [
+    "https://www.lytletx.org/",
+    "https://www.lytletx.org/100/City-Council",
+    "https://www.lytletx.org/280/Planning-Zoning-Commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.82438&y=29.219524&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Medina County|San Antonio": {
+   "municipality": "Unincorporated Medina County (San Antonio postal address)",
+   "type": "unincorporated community",
+   "note": "SAN ANTONIO IS ONLY THE POSTAL NAME. Both tracker projects (8844 FM 1957 / Potranco Rd and 17420 Omicron Drive) are in Medina County and fall outside every city on the US Census Bureau boundary file, so the San Antonio city council does not zone them. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Whether the sites lie in San Antonio's extraterritorial jurisdiction was not checked. No city zoning applies; the Medina County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.8263&y=29.43363&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.8087&y=29.42026&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Medina County|Medina/ Castroville": {
+   "municipality": "Unincorporated Medina County (County Road 381)",
+   "type": "unincorporated community",
+   "note": "The tracker's place name is not a city: the site (County Rd 381) falls outside every city on the US Census Bureau boundary file, so neither Castroville nor any other city zones it. No city zoning applies; the Medina County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.81255&y=29.424786&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Nueces County|Robstown": {
+   "municipality": "City of Robstown",
+   "type": "city",
+   "website": "https://cityofrobstown.com/",
+   "bodies": [
+    {
+     "name": "Robstown City Council",
+     "role": "governing",
+     "url": "https://cityofrobstown.com/city-council/",
+     "form": "https://cityofrobstown.com/city-council/",
+     "members": [
+      {
+       "name": "Mary Ann Y. Saenz",
+       "title": "Mayor"
+      },
+      {
+       "name": "John A. Ramon",
+       "title": "Council Member, Place 1"
+      },
+      {
+       "name": "Victor Moreno",
+       "title": "Council Member, Place 2"
+      },
+      {
+       "name": "Rene Paredez",
+       "title": "Council Member, Place 3"
+      },
+      {
+       "name": "Adolfo Lopez",
+       "title": "Council Member, Place 4"
+      },
+      {
+       "name": "J.C. Carrion",
+       "title": "Council Member, Place 5"
+      },
+      {
+       "name": "Lorraine Morales",
+       "title": "Council Member, Place 6"
+      }
+     ]
+    },
+    {
+     "name": "Robstown Planning & Zoning Board",
+     "role": "planning",
+     "url": "https://cityofrobstown.com/boards-commissions/planning-and-zoning/",
+     "members": [
+      {
+       "name": "Rey Contreras",
+       "title": "Chairman"
+      },
+      {
+       "name": "Elias Olmeda",
+       "title": "Secretary"
+      },
+      {
+       "name": "Joe Hinojosa",
+       "title": "Member"
+      },
+      {
+       "name": "Tito Gonzalez",
+       "title": "Member"
+      },
+      {
+       "name": "Jessie Morales",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "form": "https://cityofrobstown.com/city-council/",
+    "label": "the mayor and council contact form"
+   },
+   "confidence": "medium",
+   "note": "The tracker lists two Robstown projects with approximate locations. The example ('Nueces County (near Robstown)') has coordinates inside the Robstown city limits on the US Census Bureau boundary file; the second (1694 FM Rd) falls outside every city. Inside the limits the city council decides zoning after the Planning & Zoning Board's recommendation; the city's page says a zoning change needs a hearing before each. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. The council page gives a contact form that forwards to the members chosen, but no phone number or mailing address could be read on the pages opened, and no board of adjustment page was found. The city's election schedule was not checked.",
+   "sources": [
+    "https://cityofrobstown.com/",
+    "https://cityofrobstown.com/city-council/",
+    "https://cityofrobstown.com/boards-commissions/planning-and-zoning/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.67&y=27.7903&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6184&y=27.793886&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Nueces County|Bishop": {
+   "municipality": "City of Bishop",
+   "type": "city",
+   "website": "https://www.cityofbishoptx.com/",
+   "bodies": [
+    {
+     "name": "Bishop City Council",
+     "role": "governing",
+     "url": "https://www.cityofbishoptx.com/mayor_commissioners.php?City-Council-1",
+     "phone": "(361) 584-2567",
+     "address": "City of Bishop, 203 E. Main Street, Bishop, TX 78343",
+     "members": [
+      {
+       "name": "Noel Barrera Lopez",
+       "title": "Mayor"
+      },
+      {
+       "name": "Antonio \"Tony\" Garcia",
+       "title": "Council Member, Place 1"
+      },
+      {
+       "name": "Bill Boswell",
+       "title": "Mayor Pro Tem, Council Member, Place 2"
+      },
+      {
+       "name": "Cynthia Contreras",
+       "title": "Council Member, Place 3"
+      },
+      {
+       "name": "Tony Mechell",
+       "title": "Council Member, Place 4"
+      },
+      {
+       "name": "Burt Zimmerman",
+       "title": "Council Member, Place 5"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "(361) 584-2567",
+    "address": "City of Bishop, 203 E. Main Street, Bishop, TX 78343",
+    "label": "City Hall"
+   },
+   "confidence": "medium",
+   "note": "THE SITE IS OUTSIDE THE CITY LIMITS on the US Census Bureau boundary file: the tracker gives no address for its Bishop project and the coordinates (27.58049, -97.6401) fall in unincorporated Nueces County. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body. The council page carries some old items alongside the roster, so the roster may not be current; member emails on it are behind links that could not be read. No planning commission or board of adjustment page was found.",
+   "sources": [
+    "https://www.cityofbishoptx.com/",
+    "https://www.cityofbishoptx.com/mayor_commissioners.php?City-Council-1",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6401&y=27.58049&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Nueces County|Corpus Christi": {
+   "municipality": "City of Corpus Christi",
+   "type": "city",
+   "website": "https://www.corpuschristitx.gov/",
+   "bodies": [
+    {
+     "name": "Corpus Christi City Council",
+     "role": "governing",
+     "url": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+     "email": "paulette.guajardo@corpuschristitx.gov",
+     "phone": "(361) 826-3100",
+     "address": "City Hall, 1201 Leopard Street, Corpus Christi, Texas",
+     "members": [
+      {
+       "name": "Paulette M. Guajardo",
+       "title": "Mayor",
+       "email": "paulette.guajardo@corpuschristitx.gov",
+       "url": "https://www.corpuschristitx.gov/our-government/mayor-and-council/mayor-s-office/"
+      },
+      {
+       "name": "Roland Barrera",
+       "title": "Council Member, At-Large"
+      },
+      {
+       "name": "Mark Scott",
+       "title": "Council Member, At-Large"
+      },
+      {
+       "name": "Carolyn Vaughn",
+       "title": "Council Member, At-Large"
+      },
+      {
+       "name": "Everett Roy",
+       "title": "Council Member, District 1"
+      },
+      {
+       "name": "Sylvia Campos",
+       "title": "Council Member, District 2"
+      },
+      {
+       "name": "Eric Cantu",
+       "title": "Council Member, District 3"
+      },
+      {
+       "name": "Kaylynn Paxson",
+       "title": "Council Member, District 4"
+      },
+      {
+       "name": "Gil Hernandez",
+       "title": "Council Member, District 5"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "paulette.guajardo@corpuschristitx.gov",
+    "phone": "(361) 826-3100",
+    "address": "City Hall, 1201 Leopard Street, Corpus Christi, Texas",
+    "label": "the Mayor's Office"
+   },
+   "confidence": "medium",
+   "note": "CITY ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. The example site (near Callicoatte Rd) is inside the city limits on the US Census Bureau boundary file, so the city council decides zoning after its planning and zoning commission reports. The mayor and all eight council seats were on the 3 November 2026 ballot. The city's 2026 Election Results page posts only an 'UNOFFICIAL' cumulative report (run 6 November 2026, 74 of 91 polling places): no mayoral candidate has a majority (Paulette M. Guajardo, incumbent, 38.76%; Gil Hernandez 23.43%), and no candidate has a majority in Districts 1 to 5 either, so runoffs are likely; several current members are not candidates for their present seats. The roster above is the council seated on 23 November 2026 and will change when the new council is sworn in; this record must be updated after the canvass and any runoff. Planning Commission and Board of Adjustment rosters were not read. The city hall street address was read from a meeting notice without a ZIP code.",
+   "sources": [
+    "https://www.corpuschristitx.gov/",
+    "https://www.corpuschristitx.gov/our-government/mayor-and-council/",
+    "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+    "https://www.corpuschristitx.gov/our-government/mayor-and-council/mayor-s-office/",
+    "https://www.corpuschristitx.gov/department-directory/city-secretary/elections/2026-election-central/2026-election-results/",
+    "https://www.corpuschristitx.gov/media/f0cfnmlh/unofficial-city-of-corpus-christi-1126-cumulative-report-11-6-2026-02-31-08-pm.pdf",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6115&y=27.844814&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Milam County|Burlington": {
+   "municipality": "Burlington (unincorporated Milam County)",
+   "type": "unincorporated community",
+   "note": "Burlington is a postal community, not a city government. The tracker site (2700 County Rd 133) falls outside every city on the US Census Bureau boundary file. No city zoning applies; the Milam County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.00925&y=31.007189&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Milam County|Milam County": {
+   "municipality": "Unincorporated Milam County",
+   "type": "unincorporated community",
+   "note": "The tracker names only the county for this project and gives no address; its coordinates (30.99355, -97.0035, near Burlington) fall outside every city on the US Census Bureau boundary file. No city zoning applies; the Milam County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.0035&y=30.99355&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Milam County|Rockdale": {
+   "municipality": "City of Rockdale",
+   "type": "city",
+   "website": "https://rockdaletx.gov/",
+   "bodies": [
+    {
+     "name": "Rockdale City Council",
+     "role": "governing",
+     "url": "https://rockdaletx.gov/66/City-Council",
+     "phone": "512-446-2511",
+     "address": "City of Rockdale, 505 West Cameron Avenue, Rockdale, TX 76567",
+     "members": [
+      {
+       "name": "Ward Roddam",
+       "title": "Mayor"
+      },
+      {
+       "name": "Lin Perry",
+       "title": "Mayor Pro-Tem"
+      },
+      {
+       "name": "Brad Caffey",
+       "title": "Council Member"
+      },
+      {
+       "name": "Esme Ruelas-Olivares",
+       "title": "Council Member"
+      },
+      {
+       "name": "Scott Starnes",
+       "title": "Council Member"
+      },
+      {
+       "name": "Daniel Willie",
+       "title": "Council Member"
+      },
+      {
+       "name": "Nathan Flores",
+       "title": "Council Member"
+      }
+     ]
+    },
+    {
+     "name": "Rockdale Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://rockdaletx.gov/105/Planning-and-Zoning-Commission",
+     "phone": "512-446-2511",
+     "address": "City of Rockdale, 505 West Cameron Avenue, Rockdale, TX 76567"
+    }
+   ],
+   "contact": {
+    "phone": "512-446-2511",
+    "address": "City of Rockdale, 505 West Cameron Avenue, Rockdale, TX 76567",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "THE SITES ARE OUTSIDE THE CITY LIMITS on the US Census Bureau boundary file: both Rockdale projects in the tracker (3291 and 2721 Charles Martin Hall Rd) fall in unincorporated Milam County; Rockdale is the postal name. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body. The Planning and Zoning Commission page describes the commission (it recommends on re-zoning and re-platting to the council) but lists no members. No council emails are on the roster page.",
+   "sources": [
+    "https://rockdaletx.gov/",
+    "https://rockdaletx.gov/66/City-Council",
+    "https://rockdaletx.gov/105/Planning-and-Zoning-Commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.07353&y=30.569382&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.07707&y=30.573387&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Bastrop County|Cedar Creek": {
+   "municipality": "Cedar Creek (unincorporated Bastrop County)",
+   "type": "unincorporated community",
+   "note": "Cedar Creek is a postal community, not a city government. The four tracker projects (FM 535 and Earl Callahan Rd) fall outside every city on the US Census Bureau boundary file. No city zoning applies; the Bastrop County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.43179&y=30.00341&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.445&y=30.067537&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "McLennan County|McGregor": {
+   "municipality": "City of McGregor",
+   "type": "city",
+   "website": "https://cityofmcgregor.com/",
+   "bodies": [
+    {
+     "name": "McGregor Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://cityofmcgregor.com/boards-and-commissions/",
+     "phone": "(254) 840-2806",
+     "address": "302 S Madison St, McGregor, Texas 76657 (mail: PO Box 192, McGregor, Texas 76657)",
+     "members": [
+      {
+       "name": "Steven Dutschmann",
+       "title": "Member"
+      },
+      {
+       "name": "Chris Knox",
+       "title": "Member"
+      },
+      {
+       "name": "David Lillard",
+       "title": "Member"
+      },
+      {
+       "name": "Lloyd Davis",
+       "title": "Member"
+      },
+      {
+       "name": "Mindy Price",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "McGregor Zoning Board of Adjustments",
+     "role": "zoning",
+     "url": "https://cityofmcgregor.com/boards-and-commissions/",
+     "phone": "(254) 840-2806",
+     "address": "302 S Madison St, McGregor, Texas 76657 (mail: PO Box 192, McGregor, Texas 76657)",
+     "members": [
+      {
+       "name": "Dylan Gee",
+       "title": "Member"
+      },
+      {
+       "name": "Danny Benitez",
+       "title": "Member"
+      },
+      {
+       "name": "Jeff Burgess",
+       "title": "Member"
+      },
+      {
+       "name": "Ella Kelley",
+       "title": "Member"
+      },
+      {
+       "name": "Gene Taylor",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "(254) 840-2806",
+    "address": "302 S Madison St, McGregor, Texas 76657 (mail: PO Box 192, McGregor, Texas 76657)",
+    "label": "City Hall"
+   },
+   "confidence": "low",
+   "note": "COUNCIL ROSTER NOT READ. Both McGregor projects in the tracker (Judith Dr and the site near the SpaceX rocket development facility) are inside the McGregor city limits on the US Census Bureau boundary file, so the city council decides zoning after the Planning & Zoning Commission's recommendation. The city's council page returned only an automated browser check and could not be read, so the mayor and council are not listed. The two boards were read from the city's Boards and Commissions page; three seats on each show terms expiring 2026.",
+   "sources": [
+    "https://cityofmcgregor.com/",
+    "https://cityofmcgregor.com/boards-and-commissions/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.40335&y=31.414452&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.446846&y=31.392729&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "McLennan County|Lacy Lakeview": {
+   "municipality": "City of Lacy Lakeview",
+   "type": "city",
+   "website": "https://www.lacylakeview.org/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. The tracker gives only an approximate location (just west of Elm Mott); its coordinates fall outside every city on the US Census Bureau boundary file. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.110344&y=31.66293&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "McLennan County|Riesel": {
+   "municipality": "City of Riesel",
+   "type": "city",
+   "website": "https://www.cityofriesel.org/",
+   "bodies": [
+    {
+     "name": "Riesel City Council",
+     "role": "governing",
+     "url": "https://www.cityofriesel.org/government",
+     "phone": "254-896-6501",
+     "address": "Riesel City Hall, 104 N. Hwy 6, Riesel, TX 76682",
+     "members": [
+      {
+       "name": "Debbie Kilgore",
+       "title": "Council Member"
+      },
+      {
+       "name": "Bobby Dieterich",
+       "title": "Council Member and Treasurer"
+      },
+      {
+       "name": "Paul Winkler",
+       "title": "Council Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "254-896-6501",
+    "address": "Riesel City Hall, 104 N. Hwy 6, Riesel, TX 76682",
+    "label": "City Hall"
+   },
+   "confidence": "medium",
+   "note": "THREE SEATS LEFT OUT: CITY ELECTION RESULT NOT READ. The city's page gives terms ending November 2026 for Mayor Jennifer Hogg and council members Glenna Sandhoff and Kevin Wunderlich; those seats were due for election on 3 November 2026 and the result could not be read (the McLennan County elections site refused every request), so only the three members whose terms run to November 2027 are listed. Riesel is a Type A general-law city with a mayor and five council members. THE SITE IS OUTSIDE THE CITY LIMITS on the US Census Bureau boundary file: the tracker's project (near Sandy Creek Power Plant) falls in unincorporated McLennan County. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body. No planning commission or board of adjustment page was found.",
+   "sources": [
+    "https://www.cityofriesel.org/",
+    "https://www.cityofriesel.org/government",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.96844&y=31.47631&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Caldwell County|Maxwell": {
+   "municipality": "Maxwell (unincorporated Caldwell County)",
+   "type": "unincorporated community",
+   "note": "Maxwell is a postal community, not a city government. Both tracker projects (11255 Hwy 142 and 1395 Bob White Rd) fall outside every city on the US Census Bureau boundary file. No city zoning applies; the Caldwell County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.8132&y=29.86609&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.7511&y=29.92406&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Caldwell County|Lockhart": {
+   "municipality": "City of Lockhart",
+   "type": "city",
+   "website": "https://www.cityoflockhart.gov/",
+   "bodies": [
+    {
+     "name": "Lockhart City Council",
+     "role": "governing",
+     "url": "https://www.cityoflockhart.gov/1307/City-Council",
+     "phone": "512-398-3461",
+     "address": "City of Lockhart, 308 W San Antonio Street, P.O. Box 239, Lockhart, TX 78644",
+     "members": [
+      {
+       "name": "Juan Mendoza",
+       "title": "Council Member, District 1",
+       "email": "jmendoza@lockhart-tx.org"
+      },
+      {
+       "name": "Vanessa M. Gutierrez",
+       "title": "Council Member, District 2",
+       "email": "vgutierrez@lockhart-tx.org"
+      },
+      {
+       "name": "John Lairsen",
+       "title": "Council Member, District 3",
+       "email": "jlairsen@lockhart-tx.org"
+      },
+      {
+       "name": "Rebecca Menke",
+       "title": "Council Member, District 4",
+       "email": "rmenke@lockhart-tx.org"
+      },
+      {
+       "name": "Brad Westmoreland",
+       "title": "Mayor Pro Tem",
+       "email": "bwestmoreland@lockhart-tx.org"
+      },
+      {
+       "name": "Taylor Burge",
+       "title": "Council Member, At-Large",
+       "email": "tburge@lockhart-tx.org"
+      }
+     ]
+    },
+    {
+     "name": "Lockhart Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.cityoflockhart.gov/1305/Boards-Commissions",
+     "phone": "512-398-3461",
+     "address": "City of Lockhart, 308 W San Antonio Street, P.O. Box 239, Lockhart, TX 78644",
+     "members": [
+      {
+       "name": "Rick Arnic",
+       "title": "Member"
+      },
+      {
+       "name": "Bradley Lingvai",
+       "title": "Member"
+      },
+      {
+       "name": "Philip McBride",
+       "title": "Member"
+      },
+      {
+       "name": "Erica Saucedo",
+       "title": "Member"
+      },
+      {
+       "name": "Dr. Ronald Peterson",
+       "title": "Member"
+      },
+      {
+       "name": "Philip Ruiz",
+       "title": "Member"
+      },
+      {
+       "name": "Julia Haug",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Lockhart Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.cityoflockhart.gov/1305/Boards-Commissions",
+     "phone": "512-398-3461",
+     "address": "City of Lockhart, 308 W San Antonio Street, P.O. Box 239, Lockhart, TX 78644",
+     "members": [
+      {
+       "name": "Mike Annas",
+       "title": "Member"
+      },
+      {
+       "name": "Levi Garrett",
+       "title": "Member"
+      },
+      {
+       "name": "Lucy Knight",
+       "title": "Member"
+      },
+      {
+       "name": "Shawn Martinez",
+       "title": "Member"
+      },
+      {
+       "name": "Arnold Proctor",
+       "title": "Member"
+      },
+      {
+       "name": "Wayne Reeder",
+       "title": "Member"
+      },
+      {
+       "name": "Patrick Stroka",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "512-398-3461",
+    "address": "City of Lockhart, 308 W San Antonio Street, P.O. Box 239, Lockhart, TX 78644",
+    "label": "City Hall"
+   },
+   "confidence": "medium",
+   "note": "MAYOR LEFT OUT: THE CITY'S OWN PAGES DISAGREE. The City Council page names Angie Gonzales-Sanchez as mayor, while the city's Mayor page and its Boards & Commissions page still name Lew White; the council page looks the newer of the two (it also shows members the boards page does not), but the mayor is left out until the city's pages agree. Because the Boards & Commissions page is out of date about the council, its board rosters may be out of date too. THE SITE IS OUTSIDE THE CITY LIMITS on the US Census Bureau boundary file: the tracker's Lockhart project (Caldwell Technology Park, near 2859 FM 2720) falls in unincorporated Caldwell County. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body. The city's election schedule was not checked.",
+   "sources": [
+    "https://www.cityoflockhart.gov/",
+    "https://www.lockhart-tx.org/",
+    "https://www.cityoflockhart.gov/1307/City-Council",
+    "https://www.cityoflockhart.gov/1312/Mayor",
+    "https://www.cityoflockhart.gov/1305/Boards-Commissions",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.7668&y=29.91816&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Caldwell County|Uhland": {
+   "municipality": "City of Uhland",
+   "type": "city",
+   "website": "https://www.cityofuhland.com/",
+   "confidence": "low",
+   "note": "The city's website refused every request made for this research on 22 and 23 November 2026, so no roster or contact details could be read and none are given; confidence is low. The tracker's project (Caldwell Valley Technology Park, Farm to Market Road 2720, beside the site it lists under Lockhart) falls outside every city on the US Census Bureau boundary file, in unincorporated Caldwell County. A Texas city zones only inside its limits; in its extraterritorial jurisdiction it reviews subdivision plats but cannot zone. Unless the city has annexed the land since that boundary file, the city council does not vote on zoning there and the county commissioners court is the local body.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.772064&y=29.919367&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Cameron County|near Rio Hondo": {
+   "municipality": "Unincorporated Cameron County, near Rio Hondo",
+   "type": "unincorporated community",
+   "note": "The tracker gives no address, only 'near Rio Hondo'; its coordinates (26.2517, -97.4894) fall outside every city on the US Census Bureau boundary file, so the City of Rio Hondo does not zone the site unless it has annexed it since. No city zoning applies; the Cameron County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.4894&y=26.2517&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Cameron County|near Santa Rosa": {
+   "municipality": "Unincorporated Cameron County, near Santa Rosa",
+   "type": "unincorporated community",
+   "note": "The tracker gives no address, only 'near Santa Rosa'; its coordinates (26.2419, -97.8223) fall outside every city on the US Census Bureau boundary file, so the City of Santa Rosa does not zone the site unless it has annexed it since. No city zoning applies; the Cameron County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.8223&y=26.2419&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Cameron County|Harlingen": {
+   "municipality": "City of Harlingen",
+   "type": "city",
+   "website": "https://www.harlingentx.gov/",
+   "bodies": [
+    {
+     "name": "Harlingen City Commission",
+     "role": "governing",
+     "url": "https://www.harlingentx.gov/government/mayor___city_commission/index.php",
+     "phone": "(956) 216-5000",
+     "address": "118 E. Tyler Ave, Harlingen, TX 78550",
+     "members": [
+      {
+       "name": "Norma Sepulveda",
+       "title": "Mayor",
+       "email": "nsepulveda@harlingentx.gov"
+      },
+      {
+       "name": "Delia Cavazos-Gamez",
+       "title": "Commissioner, District 1",
+       "email": "DeliaCG@harlingentx.gov"
+      },
+      {
+       "name": "Daniel Nemecio Lopez",
+       "title": "Commissioner, District 2",
+       "email": "danielnlopez@harlingentx.gov"
+      },
+      {
+       "name": "Michael Mezmar",
+       "title": "Commissioner, District 3",
+       "email": "mmezmar@harlingentx.gov"
+      },
+      {
+       "name": "Frank Morales",
+       "title": "Commissioner, District 4",
+       "email": "fmorales@harlingentx.gov"
+      },
+      {
+       "name": "Rene Perez",
+       "title": "Commissioner, District 5"
+      }
+     ]
+    },
+    {
+     "name": "Harlingen Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.harlingentx.gov/government/boards___committees/planning_and_zoning_commission/index.php",
+     "phone": "(956) 216-5000",
+     "address": "118 E. Tyler Ave, Harlingen, TX 78550",
+     "members": [
+      {
+       "name": "Nicholas P. Consiglio",
+       "title": "Chair"
+      },
+      {
+       "name": "Carlos A. Sanchez",
+       "title": "Co-Chair"
+      },
+      {
+       "name": "Olga Vanessa Cantu",
+       "title": "Member"
+      },
+      {
+       "name": "Wandy E. Cruz-Velazquez",
+       "title": "Member"
+      },
+      {
+       "name": "Raul L. Flores",
+       "title": "Member"
+      },
+      {
+       "name": "Dagoberto (Beto) Pena",
+       "title": "Member"
+      },
+      {
+       "name": "Carly B. Thomas",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Harlingen Zoning Board of Adjustments",
+     "role": "zoning",
+     "url": "https://www.harlingentx.gov/government/boards___committees/zoning_board_of_adjustments/index.php",
+     "phone": "(956) 216-5000",
+     "address": "118 E. Tyler Ave, Harlingen, TX 78550",
+     "members": [
+      {
+       "name": "Elizandro Munoz",
+       "title": "Chair"
+      },
+      {
+       "name": "Ernesto A. Flores",
+       "title": "Co Chair"
+      },
+      {
+       "name": "Jennifer V. Colton",
+       "title": "Member"
+      },
+      {
+       "name": "Rudy Martinez",
+       "title": "Member"
+      },
+      {
+       "name": "Cesar Perez",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Boland",
+       "title": "Alternate"
+      },
+      {
+       "name": "R. Linda Cuellar",
+       "title": "Alternate"
+      },
+      {
+       "name": "Michelle Franco-Mar",
+       "title": "Alternate"
+      },
+      {
+       "name": "Robert Garza",
+       "title": "Alternate"
+      },
+      {
+       "name": "Armando Prado",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "(956) 216-5000",
+    "address": "118 E. Tyler Ave, Harlingen, TX 78550",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker gives only an approximate location (near Valley International Airport); its coordinates fall inside the Harlingen city limits on the US Census Bureau boundary file, so the City Commission (mayor and five district commissioners) decides zoning after the Planning and Zoning Commission's recommendation. The Zoning Board of Adjustments page shows several terms that have already expired (03/2025, 03/2026), so that roster may be out of date; two Planning and Zoning terms are shown ending 11/2026. The District 5 commissioner's email was not readable on the page.",
+   "sources": [
+    "https://www.harlingentx.gov/",
+    "https://www.harlingentx.gov/government/mayor___city_commission/index.php",
+    "https://www.harlingentx.gov/government/boards___committees/planning_and_zoning_commission/index.php",
+    "https://www.harlingentx.gov/government/boards___committees/zoning_board_of_adjustments/index.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.63307&y=26.226423&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  }
+ }
 }
