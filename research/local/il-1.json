@@ -1,6 +1,6 @@
 {
  "state": "IL",
- "checked": "2026-11-23",
+ "checked": "2026-11-26",
  "counties": {
   "Cook County": {
    "seat": "Chicago",
@@ -169,7 +169,8 @@
     "label": "the Secretary to the Board of Commissioners"
    },
    "confidence": "high",
-   "note": "ELECTION RESULT NOT READ, NO WINNER ADDED. The County Board President and all 17 commissioner seats (four-year terms) were on the 3 November 2026 ballot. The election authorities' sites (the Cook County Clerk, cookcountyclerkil.gov, for the suburbs and the Chicago Board of Election Commissioners, chicagoelections.gov, for the city) refused every request from this session on 23 November 2026 (HTTP 403), so no canvass could be read and every holder carries until 2026-12-07 whoever won. Start date: the State Board of Elections 2026 Candidates Guide gives 'Term begins: December 7, 2026 (55 ILCS 5/2-6001, 6004; Cook County Code of Ordinances, Chapter 22, Article II, Sec. 22-31)'. Add winners (or drop the dates of re-elected incumbents) once the canvass can be read. The roster and emails were read on the county's own official pages on 23 November 2026; commissioners with no email there (1st, 5th, 8th and 16th districts and the President) are reached through the Secretary to the Board. The Zoning Board of Appeals has five voting members (listed) and two ex-officio non-voting members (Commissioner Frank Aguilar and the Deputy Bureau Chief of Economic Development). What the board can decide for a data center: Cook County zones only unincorporated land; there the Board of Commissioners votes on map amendments and special uses after the Zoning Board of Appeals hears them. Every tracker site in Cook County with an undecided project is inside a municipality (Elk Grove Village, Chicago, Northlake, Robbins), where the village board or city council zones; the county board still votes on county property-tax incentive classes (such as Class 6b) and county permits.",
+   "checked": "2026-11-26",
+   "note": "ELECTION RESULT NOT READ, NO WINNER ADDED. The County Board President and all 17 commissioner seats (four-year terms) were on the 3 November 2026 ballot. The election authorities' sites (the Cook County Clerk, cookcountyclerkil.gov, for the suburbs and the Chicago Board of Election Commissioners, chicagoelections.gov, for the city) refused every request made for this research on 23 and 26 November 2026 (HTTP 403), so no canvass could be read and every holder carries until 2026-12-07 whoever won. Start date: the State Board of Elections 2026 Candidates Guide gives 'Term begins: December 7, 2026 (55 ILCS 5/2-6001, 6004; Cook County Code of Ordinances, Chapter 22, Article II, Sec. 22-31)'. Add winners (or drop the dates of re-elected incumbents) once the canvass can be read. The roster and emails were read on the county's own official pages on 23 November 2026; commissioners with no email there (1st, 5th, 8th and 16th districts and the President) are reached through the Secretary to the Board. The Zoning Board of Appeals has five voting members (listed) and two ex-officio non-voting members (Commissioner Frank Aguilar and the Deputy Bureau Chief of Economic Development). What the board can decide for a data center: Cook County zones only unincorporated land; there the Board of Commissioners votes on map amendments and special uses after the Zoning Board of Appeals hears them. Every tracker site in Cook County with an undecided project is inside a municipality (Elk Grove Village, Chicago, Northlake, Robbins), where the village board or city council zones; the county board still votes on county property-tax incentive classes (such as Class 6b) and county permits.",
    "sources": [
     "https://www.cookcountyil.gov/board-of-commissioners",
     "https://www.cookcountyil.gov/all-people?field_people_agency_target_id_entityreference_filter%5B%5D=2208&apply_filter=yes",
@@ -391,7 +392,8 @@
     "label": "the DuPage County Board Office"
    },
    "confidence": "high",
-   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. The Chair and 12 of the 18 board seats (two in each district: one four-year and one two-year term) were on the 3 November 2026 ballot; the county's member page gives those holders 'Term Expires: 12/07/2026', so each carries until 2026-12-07 whoever won. The DuPage County Clerk's results site (dupageresults.gov) is still headed 'Unofficial Results' (last updated 17 November 2026) and the clerk's Election Results page lists no canvass for this election ('Official results will be posted after the completion of canvassing'). Unofficial leaders, not recorded as winners: Chair - Deb Conroy (incumbent) 211,646 to Gary Grasso 124,223; District 1 - Michael L. Childress (4-year), Melissa Villanueva (2-year); District 2 - Christopher Espinoza, Mary Rada Walters; District 3 - Marcus King, Ericka Polanco-Webb; District 4 - Paula McGowen, Mary FitzGerald Ozog; District 5 - Ian Holzhauer, Dawn DeSart; District 6 - Jesse Gutierrez, Melissa Martinez. Start date 7 December 2026: the county's own term dates and the State Board of Elections 2026 Candidates Guide ('Term begins: December 7, 2026', 55 ILCS 5/2-3009). Add winners, and drop the dates of re-elected incumbents, after the canvass is posted. The Zoning Board of Appeals roster is as the county lists it (it still shows Carl Schultz with a term that expired in 2023; Mary Dickson's term is listed to 1 December 2026). What the board can decide for a data center: the County Board zones only unincorporated DuPage County, voting on rezonings and conditional uses after the Zoning Board of Appeals hearing and its Development Committee. All four tracker places with undecided projects (Aurora, Lisle, Lombard, Naperville) are inside municipalities, where the city council or village board decides.",
+   "checked": "2026-11-26",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. The Chair and 12 of the 18 board seats (two in each district: one four-year and one two-year term) were on the 3 November 2026 ballot; the county's member page gives those holders 'Term Expires: 12/07/2026', so each carries until 2026-12-07 whoever won. The DuPage County Clerk's results site (dupageresults.gov) was still headed 'Unofficial Results' (last updated 17 November 2026) when read again on 26 November 2026, and the clerk's Election Results page still listed no canvass for this election ('Official results will be posted after the completion of canvassing'). Unofficial leaders, not recorded as winners: Chair - Deb Conroy (incumbent) 211,646 to Gary Grasso 124,223; District 1 - Michael L. Childress (4-year), Melissa Villanueva (2-year); District 2 - Christopher Espinoza, Mary Rada Walters; District 3 - Marcus King, Ericka Polanco-Webb; District 4 - Paula McGowen, Mary FitzGerald Ozog; District 5 - Ian Holzhauer, Dawn DeSart; District 6 - Jesse Gutierrez, Melissa Martinez. Start date 7 December 2026: the county's own term dates and the State Board of Elections 2026 Candidates Guide ('Term begins: December 7, 2026', 55 ILCS 5/2-3009). Add winners, and drop the dates of re-elected incumbents, after the canvass is posted. The Zoning Board of Appeals roster is as the county lists it (it still shows Carl Schultz with a term that expired in 2023; Mary Dickson's term is listed to 1 December 2026). What the board can decide for a data center: the County Board zones only unincorporated DuPage County, voting on rezonings and conditional uses after the Zoning Board of Appeals hearing and its Development Committee. All four tracker places with undecided projects (Aurora, Lisle, Lombard, Naperville) are inside municipalities, where the city council or village board decides.",
    "sources": [
     "https://www.dupagecounty.gov/government/county_board/county_board_members/index.php",
     "https://www.dupagecounty.gov/government/county_board/index.php",
@@ -419,8 +421,7 @@
      "title": "County Board Speaker, County Board Member, District 1",
      "party": "D",
      "email": "jvanduyne@willcounty.gov",
-     "url": "https://www.willcountyboard.com/joe-vanduyne.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/joe-vanduyne.html"
     },
     {
      "name": "Katie Deane-Schlottman",
@@ -429,6 +430,13 @@
      "email": "kdeaneschlottman@willcounty.gov",
      "url": "https://www.willcountyboard.com/katie-deane-schlottman.html",
      "until": "2026-12-07"
+    },
+    {
+     "name": "Debbie Militello",
+     "title": "County Board Member, District 1",
+     "party": "R",
+     "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2026GeneralElection/CanvassBook.pdf",
+     "from": "2026-12-07"
     },
     {
      "name": "Judy Ogalla",
@@ -443,24 +451,28 @@
      "title": "County Board Member, District 2",
      "party": "R",
      "email": "fpretzel@willcounty.gov",
-     "url": "https://www.willcountyboard.com/frankie-pretzel.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/frankie-pretzel.html"
+    },
+    {
+     "name": "Bob Howard",
+     "title": "County Board Member, District 2",
+     "party": "D",
+     "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2026GeneralElection/CanvassBook.pdf",
+     "from": "2026-12-07"
     },
     {
      "name": "Daniel J. Butler",
      "title": "County Board Member, District 3",
      "party": "R",
      "email": "dbutler@willcounty.gov",
-     "url": "https://www.willcountyboard.com/daniel-j-butler.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/daniel-j-butler.html"
     },
     {
      "name": "Sherry Newquist",
      "title": "County Board Member, District 3",
      "party": "D",
      "email": "snewquist@willcounty.gov",
-     "url": "https://www.willcountyboard.com/sherry-newquist.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/sherry-newquist.html"
     },
     {
      "name": "Steve Balich",
@@ -475,24 +487,28 @@
      "title": "Republican Leader, County Board Member, District 4",
      "party": "R",
      "email": "jrichmond@willcounty.gov",
-     "url": "https://www.willcountyboard.com/jim-richmond.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/jim-richmond.html"
+    },
+    {
+     "name": "Sheri Boniecki-Cooling",
+     "title": "County Board Member, District 4",
+     "party": "D",
+     "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2026GeneralElection/CanvassBook.pdf",
+     "from": "2026-12-07"
     },
     {
      "name": "David G. Oxley",
      "title": "County Board Member, District 5",
      "party": "R",
      "email": "doxley@willcounty.gov",
-     "url": "https://www.willcountyboard.com/david-g-oxley.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/david-g-oxley.html"
     },
     {
      "name": "Sherry Williams",
      "title": "Democratic Leader, County Board Member, District 5",
      "party": "D",
      "email": "swilliams@willcounty.gov",
-     "url": "https://www.willcountyboard.com/sherry-williams.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/sherry-williams.html"
     },
     {
      "name": "Herbert Brooks, Jr.",
@@ -527,16 +543,14 @@
      "title": "County Board Member, District 8",
      "party": "D",
      "email": "mfreeman@willcounty.gov",
-     "url": "https://www.willcountyboard.com/mica-freeman.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/mica-freeman.html"
     },
     {
      "name": "Mark V. Revis",
      "title": "County Board Member, District 8",
      "party": "R",
      "email": "markrevis@willcounty.gov",
-     "url": "https://www.willcountyboard.com/mark-v-revis.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/mark-v-revis.html"
     },
     {
      "name": "Raquel M. Mitchell",
@@ -551,8 +565,14 @@
      "title": "County Board Member, District 9",
      "party": "D",
      "email": "dortiz@willcounty.gov",
-     "url": "https://www.willcountyboard.com/destinee-ortiz.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/destinee-ortiz.html"
+    },
+    {
+     "name": "Alex Zapien",
+     "title": "County Board Member, District 9",
+     "party": "D",
+     "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2026GeneralElection/CanvassBook.pdf",
+     "from": "2026-12-07"
     },
     {
      "name": "Julie Berkowicz",
@@ -581,8 +601,14 @@
      "title": "County Board Member, District 11",
      "party": "D",
      "email": "jtraynere@willcounty.gov",
-     "url": "https://www.willcountyboard.com/jacqueline-traynere.html",
-     "until": "2026-12-07"
+     "url": "https://www.willcountyboard.com/jacqueline-traynere.html"
+    },
+    {
+     "name": "Sheldon L. Watts",
+     "title": "County Board Member, District 11",
+     "party": "D",
+     "url": "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2026GeneralElection/CanvassBook.pdf",
+     "from": "2026-12-07"
     }
    ],
    "bodies": [
@@ -602,7 +628,8 @@
     "label": "the Will County Board office"
    },
    "confidence": "high",
-   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. Both seats in board districts 1, 2, 3, 4, 5, 8, 9 and 11 (16 of the 22 seats) were on the 3 November 2026 ballot; districts 6, 7 and 10 and the County Executive were not. The Will County Clerk's results site is still headed 'Unofficial Results - Results will be official after canvassing no later than Tuesday, November 24, 2026' (last updated 18 November 2026) and the clerk's page links no canvass book yet, so the 16 holders carry until 2026-12-07 whoever won. Unofficial top two in each district, not recorded as winners: D1 Joe Van Duyne (D) and Debbie Militello (R); D2 Frankie Pretzel (R) and Bob Howard (D); D3 Sherry Newquist (D) and Daniel Butler (R); D4 James M. Richmond (R) and Sheri Boniecki-Cooling (D), with Stephen J. Balich (R) 12 votes behind; D5 Sherry Williams (D) and David G. Oxley (R); D8 Mica Freeman (D) and Mark V. Revis (R); D9 Destinee Ortiz (D) and Alex Zapien (D); D11 Sheldon L. Watts (D) and Jacqueline L. Traynere (D). Start date: State Board of Elections 2026 Candidates Guide, 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). The board picks its Speaker and party leaders again when it reorganizes in December. Party labels are as the board's own member pages give them. No Planning and Zoning Commission roster could be read (the county's boards directory is built by script), so only its contact details are given. What the board can decide for a data center: the County Board zones only unincorporated Will County, voting on map amendments and special use permits after the Planning and Zoning Commission hearing and its Land Use and Development Committee. The two tracker places with undecided projects (the Joliet site in Jackson Township, and New Lenox) are inside the City of Joliet and the Village of New Lenox, where the city council or village board decides.",
+   "checked": "2026-11-26",
+   "note": "Election: both seats in board districts 1, 2, 3, 4, 5, 8, 9 and 11 (16 of the 22 seats) were on the 3 November 2026 ballot; districts 6, 7 and 10 and the County Executive were not. The Will County Clerk's Election Canvass, certified by the clerk on 24 November 2026 and headed Official Results, was read on 26 November 2026 (the top two in each district are elected). Re-elected, no dates: Joe Van Duyne (D1), Frankie Pretzel (D2), Sherry Newquist and Daniel Butler (D3), James M. Richmond (D4), Sherry Williams and David G. Oxley (D5), Mica Freeman and Mark V. Revis (D8), Destinee Ortiz (D9), Jacqueline L. Traynere (D11). New from 2026-12-07: Debbie Militello (D1, 10,594, ahead of incumbent Katie Deane-Schlottman 7,661), Bob Howard (D2, 10,452, ahead of incumbent Judy Ogalla 10,174), Sheri Boniecki-Cooling (D4, 9,654, ahead of incumbent Stephen J. Balich 9,642: a 12-vote margin, so check for a discovery recount or election contest before relying on it), Alex Zapien (D9, 8,305, ahead of incumbent Raquel M. Mitchell 6,297) and Sheldon L. Watts (D11, 11,843; incumbent Elnalyn Costa was not on the ballot). Those five incumbents carry until 2026-12-07. Start date: State Board of Elections 2026 Candidates Guide, 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). The board chooses its Speaker and party leaders again when it reorganizes in December, so those titles may change. Party labels are as the board's own member pages and the canvass give them. No Planning and Zoning Commission roster could be read (the county's boards directory is built by script), so only its contact details are given. What the board can decide for a data center: the County Board zones only unincorporated Will County, voting on map amendments and special use permits after the Planning and Zoning Commission hearing and its Land Use and Development Committee. The two tracker places with undecided projects (the Joliet site in Jackson Township, and New Lenox) are inside the City of Joliet and the Village of New Lenox, where the city council or village board decides.",
    "sources": [
     "https://www.willcountyboard.com/board-members.html",
     "https://willcounty.gov/County-Executive",
@@ -610,6 +637,7 @@
     "https://willcounty.gov/County-Offices/Economic-Development/Will-County-Land-Use-Department/Development-Services-Division/Current-Planning-Zoning",
     "https://www.willcountyclerk.gov/elections/election-results/",
     "https://results.enr.clarityelections.com/IL/Will/127394/web.345435/#/summary",
+    "https://assets01.aws.connect.clarityelections.com/Assets/Connect/RootPublish/will-il.connect.clarityelections.com/Elections/2026GeneralElection/CanvassBook.pdf",
     "https://www.elections.il.gov/Main/Publications.aspx",
     "https://www.willcountyboard.com/joe-vanduyne.html",
     "https://www.willcountyboard.com/katie-deane-schlottman.html",
@@ -930,7 +958,8 @@
     "https://dekalbcountyclerkil.gov/election-results/",
     "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/11/11032026_Official_Results.pdf",
     "https://www.elections.il.gov/Main/Publications.aspx"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Madison County": {
    "seat": "Edwardsville",
@@ -1235,7 +1264,8 @@
     "https://www.madisoncountyil.gov/government/county_board/District_24.php",
     "https://www.madisoncountyil.gov/government/county_board/District_25.php",
     "https://www.madisoncountyil.gov/government/county_board/District_26.php"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Grundy County": {
    "seat": "Morris",
@@ -1466,7 +1496,8 @@
     "https://www.grundycountyil.gov/County%20Clerk/Elections/2026%20General/Grundy%20County%20Canvass%20-%20FINAL.pdf",
     "https://www.grundycountyil.gov/County%20Clerk/Elections/November%202024%20Notices/FINAL%20Canvass.pdf",
     "https://www.elections.il.gov/Main/Publications.aspx"
-   ]
+   ],
+   "checked": "2026-11-23"
   }
  },
  "munis": {
@@ -1899,7 +1930,8 @@
     "https://www.chicago.gov/city/en/about/wards/48.html",
     "https://www.chicago.gov/city/en/about/wards/49.html",
     "https://www.chicago.gov/city/en/about/wards/50.html"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Cook County|Elk Grove Village": {
    "municipality": "Village of Elk Grove Village",
@@ -1909,7 +1941,8 @@
    "note": "NO ROSTER READ. The village's website (www.elkgrove.org) refused every request made for this research on 23 November 2026 (HTTP 403 'Access Denied' from its content network), so the mayor and board of trustees, the Plan Commission and the Zoning Board of Appeals could not be read and no names or contact details are given. The example site (50 Northwest Point Blvd) is inside the Elk Grove Village limits on the US Census Bureau boundary file, so the Village Board of Trustees decides zoning there after the Plan Commission or Zoning Board of Appeals hearing; the Cook County Board has no zoning role inside the village. This is the Illinois place with the most undecided projects (6) and should be read by hand first.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9824&y=42.03374&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Cook County|Northlake": {
    "municipality": "City of Northlake",
@@ -1991,7 +2024,8 @@
     "https://northlakecity.com/contact",
     "https://northlakecity.com/government/boards-and-commissions",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9177&y=41.91402&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Cook County|Robbins": {
    "municipality": "Village of Robbins",
@@ -2066,7 +2100,8 @@
     "https://www.robbins-il.com/services/clerk.php",
     "https://www.robbins-il.com/services/building_zoning/index.php",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.70105&y=41.649864&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
-   ]
+   ],
+   "checked": "2026-11-23"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "state": "CA",
- "checked": "2026-11-23",
+ "checked": "2026-11-26",
  "counties": {
   "Santa Clara County": {
    "seat": "San Jose",
@@ -96,7 +96,8 @@
     "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors",
     "https://sccgov.iqm2.com/Citizens/Board/1366-Planning-Commission",
     "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=16066&Inline=True&f=agenda.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "San Mateo County": {
    "seat": "Redwood City",
@@ -205,7 +206,8 @@
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
     "https://smcacre.gov/elections/june-2-2026-election-results",
     "https://smcacre.gov/system/files/2026-06/51_ElectionSummaryReportFINAL.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   }
  },
  "munis": {
@@ -354,7 +356,8 @@
     "https://legistar.granicus.com/sanjose/attachments/fc08da89-5cc8-40b1-b99b-260956f449b6.pdf",
     "https://webapi.legistar.com/v1/sanjose/Matters/16111",
     "https://webapi.legistar.com/v1/sanjose/Matters/15429"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Santa Clara County|Santa Clara": {
    "municipality": "City of Santa Clara",
@@ -471,7 +474,8 @@
     "https://webapi.legistar.com/v1/santaclara/Matters/26410",
     "https://santaclara.legistar.com/Calendar.aspx",
     "https://santaclara.legistar.com/View.ashx?M=A&ID=1349165&GUID=62E1BA78-08CF-45A2-BCCA-980C5DEACBBC&f=agenda.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Santa Clara County|Gilroy": {
    "municipality": "City of Gilroy",
@@ -602,7 +606,8 @@
     "https://www.cityofgilroy.org/Directory.aspx?did=21",
     "https://www.cityofgilroy.org/362/Elections-Voter-Information",
     "https://www.cityofgilroy.org/1069/District-Based-Elections"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "Santa Clara County|Sunnyvale": {
    "municipality": "City of Sunnyvale",
@@ -707,7 +712,8 @@
     "https://webapi.legistar.com/v1/sunnyvaleca/Bodies/169/OfficeRecords",
     "https://webapi.legistar.com/v1/sunnyvaleca/Matters/16568",
     "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_A_City_Council_26-11-17_Notice_and_Agenda.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "San Mateo County|Brisbane": {
    "municipality": "City of Brisbane (site is unincorporated land the city proposes to annex)",
@@ -801,7 +807,8 @@
     "https://www.brisbaneca.gov/m/directory",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
     "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "San Mateo County|Daly City": {
    "municipality": "City of Daly City",
@@ -896,7 +903,8 @@
     "https://www.dalycity.org/Directory.aspx",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
     "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   },
   "San Mateo County|San Mateo": {
    "municipality": "City of San Mateo",
@@ -992,7 +1000,8 @@
     "https://www.cityofsanmateo.org/4658/2026-Election",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
     "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf"
-   ]
+   ],
+   "checked": "2026-11-23"
   }
  }
 }

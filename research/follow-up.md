@@ -6,22 +6,20 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (169)
+## No successor on file (154)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
 | 2026-12-01 | ND | State | House Majority Leader, North Dakota Legislative Assembly | Mike Lefor | not on file |
+| 2026-12-02 | NV | Clark County|Las Vegas / Las Vegas City Council | Councilwoman, Ward 2 (interim) | Kara Kelley | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Mayor | Lisa M. Gillmor | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Councilmember, District 2 | Raj Chahal | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Councilmember, District 3 | Karen Hardy | not on file |
-| 2026-12-07 | AK | State | Governor of Alaska | Mike Dunleavy | not on file |
-| 2026-12-07 | AK | State | Lieutenant Governor of Alaska | Nancy Dahlstrom | not on file |
 | 2026-12-07 | CA | Santa Clara County|Gilroy / Gilroy City Council | Council Member | Dion Bracco | not on file |
 | 2026-12-07 | CA | Santa Clara County|Gilroy / Gilroy City Council | Council Member | Tom Cline | not on file |
 | 2026-12-07 | CA | Santa Clara County|Gilroy / Gilroy City Council | Council Member | Carol Marques | not on file |
 | 2026-12-07 | CA | San Mateo County|San Mateo / San Mateo City Council | Mayor (District 5) | Adam Loraine | not on file |
 | 2026-12-07 | CA | San Mateo County|San Mateo / San Mateo City Council | Council Member (District 3) | Rob Newsom Jr. | not on file |
-| 2026-12-07 | HI | State | Lieutenant Governor of Hawaii | Sylvia Luke | not on file |
 | 2026-12-07 | IL | Cook County | County Board President | Toni Preckwinkle | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 1st District | Tara S. Stamps | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 2nd District | Michael Scott Jr. | not on file |
@@ -53,27 +51,14 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | DuPage County | County Board Member, District 5 | Dawn DeSart | not on file |
 | 2026-12-07 | IL | DuPage County | County Board Member, District 6 | Melissa Martinez | not on file |
 | 2026-12-07 | IL | DuPage County | County Board Member, District 6 | James Zay | not on file |
-| 2026-12-07 | IL | Will County | County Board Speaker, County Board Member, District 1 | Joe VanDuyne | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 1 | Katie Deane-Schlottman | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 2 | Judy Ogalla | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 2 | Frankie Pretzel | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 3 | Daniel J. Butler | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 3 | Sherry Newquist | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 4 | Steve Balich | not on file |
-| 2026-12-07 | IL | Will County | Republican Leader, County Board Member, District 4 | Jim Richmond | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 5 | David G. Oxley | not on file |
-| 2026-12-07 | IL | Will County | Democratic Leader, County Board Member, District 5 | Sherry Williams | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 8 | Mica Freeman | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 8 | Mark V. Revis | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 9 | Raquel M. Mitchell | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 9 | Destinee Ortiz | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 11 | Elnalyn Costa | not on file |
-| 2026-12-07 | IL | Will County | County Board Member, District 11 | Jacqueline Traynere | not on file |
 | 2026-12-07 | IL | DeKalb County | County Board Chair, County Board Member, District 12 | John Frieders | not on file |
 | 2026-12-07 | IL | DeKalb County / Planning and Zoning Committee of the DeKalb County Board | Chair | Tim Bagby | not on file |
 | 2026-12-07 | IL | Grundy County / Land Use Committee of the Grundy County Board | Vice Chair | Ann Gill | not on file |
 | 2026-12-07 | IL | Grundy County / Land Use Committee of the Grundy County Board | Member | Tina Jenkins | not on file |
 | 2026-12-17 | CA | San Mateo County|Brisbane / Brisbane City Council | City Councilmember | Terry O'Connell | not on file |
+| 2026-12-26 | LA | Caddo Parish|Shreveport / Shreveport City Council | Mayor | Tom Arceneaux | not on file |
+| 2026-12-26 | LA | Caddo Parish|Shreveport / Shreveport City Council | Council Member, District D | Grayson Boucher | not on file |
+| 2026-12-26 | LA | Caddo Parish|Shreveport / Shreveport City Council | Council Member, District F | James Green | not on file |
 | 2027-01-01 | CA | Santa Clara County|San Jose / San José City Council | Vice Mayor, Council Member, District 9 | Pam Foley | not on file |
 | 2027-01-01 | CA | Santa Clara County|San Jose / San José City Council | Council Member, District 5 | Peter Ortiz | not on file |
 | 2027-01-01 | CA | Santa Clara County|San Jose / San José City Council | Council Member, District 7 | Bien Doan | not on file |
@@ -90,9 +75,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Richard Rockwell | not on file |
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Michael Hughes | not on file |
 | 2027-01-01 | TX | Bexar County | County Judge | Peter Sakai | not on file |
-| 2027-01-01 | TX | Pecos County | County Judge | Joe Shuster | not on file |
-| 2027-01-01 | TX | Pecos County | Commissioner, Precinct 2 | Jerome Chavez | not on file |
-| 2027-01-01 | TX | Pecos County | Commissioner, Precinct 4 | Nathan Reeves | not on file |
 | 2027-01-01 | TX | Haskell County | County Judge | Kenny Thompson | not on file |
 | 2027-01-01 | TX | Haskell County | Commissioner, Precinct 2 | Bill Steele | not on file |
 | 2027-01-01 | TX | Haskell County | Commissioner, Precinct 4 | Russell Beakley | not on file |
@@ -150,6 +132,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 2, Position A | Kipperlyn Sinclair | not on file |
 | 2027-01-05 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 3, Position A | Olivia Alcaire | not on file |
 | 2027-01-05 | SD | State | Vice Chairperson, South Dakota Public Utilities Commission | Kristie Fiegen | not on file |
+| 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 1 | Alejandra Chávez | not on file |
+| 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 6 | Art Fierro | not on file |
+| 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 8 | Chris Canales | not on file |
 | 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | not on file |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Vice Mayor | Curtis Nielson | not on file |
 | 2027-01-11 | IL | State | Lieutenant Governor | Juliana Stratton | not on file |
@@ -180,12 +165,21 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (74)
+## Successor on file (90)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
 | 2026-12-01 | AZ | Maricopa County|Buckeye / Buckeye City Council | Councilmember, District 5 | Craig Heustis | James P. Subjack |
 | 2026-12-01 | AZ | Maricopa County|Phoenix / Buckeye City Council (decides the Tract site at S. Johnson Rd and W. Southern Ave) | Councilmember, District 5 | Craig Heustis | James P. Subjack |
+| 2026-12-01 | NV | Clark County|Las Vegas / North Las Vegas City Council (decides the Apex Industrial Park sites) | Mayor | Pamela Goynes-Brown | Daniele Monroe-Moreno |
+| 2026-12-07 | AK | State | Governor of Alaska | Mike Dunleavy | Jonathan S. Kreiss-Tomkins |
+| 2026-12-07 | AK | State | Lieutenant Governor of Alaska | Nancy Dahlstrom | Zac Johnson |
+| 2026-12-07 | HI | State | Lieutenant Governor of Hawaii | Sylvia Luke | Derek S.K. Kawakami |
+| 2026-12-07 | IL | Will County | County Board Member, District 1 | Katie Deane-Schlottman | Debbie Militello |
+| 2026-12-07 | IL | Will County | County Board Member, District 2 | Judy Ogalla | Bob Howard |
+| 2026-12-07 | IL | Will County | County Board Member, District 4 | Steve Balich | Sheri Boniecki-Cooling |
+| 2026-12-07 | IL | Will County | County Board Member, District 9 | Raquel M. Mitchell | Alex Zapien |
+| 2026-12-07 | IL | Will County | County Board Member, District 11 | Elnalyn Costa | Sheldon L. Watts |
 | 2026-12-07 | IL | DeKalb County | County Board Member, District 3 | Tim Bagby | Marc R. Doty |
 | 2026-12-07 | IL | DeKalb County | County Board Member, District 4 | Laurie Emmer | Joyce A. Klein-Munch |
 | 2026-12-07 | IL | DeKalb County | County Board Member, District 5 | Suzanne Fahnestock | Selma Saenz |
@@ -219,6 +213,11 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | Richmond County | Commissioner, District 6 | Tony Lewis | Tamika Bean |
 | 2027-01-01 | GA | Richmond County | Commissioner, District 8 | Brandon Garrett | Evett Williams |
 | 2027-01-01 | GA | Rockdale County | Commissioner, Post 2 | Doreen Williams | Melisa T. Mims |
+| 2027-01-01 | GA | Muscogee County | Mayor | B.H. "Skip" Henderson III | Isaiah Hugley, Sr. |
+| 2027-01-01 | GA | Muscogee County | Councilor, District 3 | Bruce Huff | Sherrie Aaron |
+| 2027-01-01 | GA | Muscogee County | Councilor, District 7 | JoAnne Cogle | Rebecca "Becca" Zajac |
+| 2027-01-01 | GA | Bulloch County | Commissioner, District 2 Seat B | Toby Conner | Ted Redman |
+| 2027-01-01 | GA | Bulloch County | Commissioner, District 2 Seat D | Timmy Rushing | Paul Roesel |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
 | 2027-01-01 | TX | Williamson County | County Judge | Steven Snell | Heather Jefts |
@@ -229,6 +228,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Tarrant County | Commissioner, Precinct 2 | Alisa Simmons | Jared Williams |
 | 2027-01-01 | TX | Tarrant County | Commissioner, Precinct 4 | Manny Ramirez | Nydia Cardenas |
 | 2027-01-01 | TX | Caldwell County | County Judge | Hoppy Haden | John G. Castillo |
+| 2027-01-01 | TX | Pecos County | County Judge | Joe Shuster | Remie A. Ramos |
 | 2027-01-01 | TX | Hill County | Commissioner, Precinct 4 | Martin Lake | Allan Awtrey |
 | 2027-01-01 | TX | Hunt County | County Judge | Bobby W. Stovall | Mark Hutchins |
 | 2027-01-01 | TX | El Paso County | Commissioner, Precinct 2 | David Stout | Miguel (Mike) Teran |
@@ -240,6 +240,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
 | 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Jill M. Spall |
 | 2027-01-04 | AZ | Maricopa County|Mesa / Mesa City Council | Councilmember, District 4 | Jennifer Duff | Nick Willis |
+| 2027-01-04 | NV | Clark County | Commissioner, District F | Justin Jones | Minja Yan |
 | 2027-01-04 | OR | Washington County | Commissioner, District 2 | Pam Treece | Felicita Monteblanco |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat A | Vicki Lyman | Kevin Don Morris |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat B | Trevor Johnson | Louis Howard Quackenbush II |

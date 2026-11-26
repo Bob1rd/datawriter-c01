@@ -1,6 +1,6 @@
 {
  "state": "AK",
- "checked": "2026-11-22",
+ "checked": "2026-11-26",
  "STATE": {
   "leaders": [
    {
@@ -12,12 +12,27 @@
     "until": "2026-12-07"
    },
    {
+    "name": "Jonathan S. Kreiss-Tomkins",
+    "title": "Governor of Alaska",
+    "party": "D",
+    "url": "https://www.elections.alaska.gov/election-results/e/?id=26genr",
+    "role": "Appoints the Attorney General, the Commerce Commissioner and the Regulatory Commission of…",
+    "from": "2026-12-07"
+   },
+   {
     "name": "Nancy Dahlstrom",
     "title": "Lieutenant Governor of Alaska",
     "photo": "ak-state-nancy-dahlstrom",
     "url": "https://ltgov.alaska.gov/",
     "role": "Oversees the Division of Elections and state regulations filing, is first in line to succ…",
     "until": "2026-12-07"
+   },
+   {
+    "name": "Zac Johnson",
+    "title": "Lieutenant Governor of Alaska",
+    "url": "https://www.elections.alaska.gov/election-results/e/?id=26genr",
+    "role": "Oversees the Division of Elections and state regulations filing, is first in line to succ…",
+    "from": "2026-12-07"
    },
    {
     "name": "John M. Espindola",
@@ -78,7 +93,7 @@
     "email": "attorney.general@alaska.gov"
    }
   ],
-  "note": "Checked Nov 22, 2026. Read today and unchanged: Governor Mike Dunleavy (gov.alaska.gov), Acting Attorney General Cori Mills (law.alaska.gov); Environmental Conservation Commissioner Randy Bates was added from dec.alaska.gov, read on Nov 19 (the page refused automated reading on Nov 22). Not re-verified, kept as bundled: Lieutenant Governor Nancy Dahlstrom (ltgov.alaska.gov fails its security certificate check), the five Regulatory Commission of Alaska members John M. Espindola, Steve D. DeVries, Mark A. Johnston, John C. Springsteen and Julie C. Vogler (rca.alaska.gov refuses automated reading) and Commerce Commissioner Julie Sande (commerce.alaska.gov refuses automated reading). Election of Nov 3, 2026: the Division of Elections still shows 'Results Status: Unofficial' on Nov 22, with a target certification date of Nov 25, so no winner has been added. The unofficial summary of Nov 18 lists four governor/lieutenant governor tickets (Bronson/Church, Kreiss-Tomkins/Johnson, Taylor/English, Wilson/Shower); Kreiss-Tomkins/Johnson has 51.08% of first choices and the race is not among those listed as needing ranked-choice tabulation. Neither Dunleavy nor Dahlstrom is on the ballot, so both carry an end date: the Alaska Constitution, Article III, sections 4 and 7, starts the governor's four-year term at noon on the first Monday in December (Dec 7, 2026) and gives the lieutenant governor the same term. Add the new governor and lieutenant governor once the election is certified. The attorney general and department commissioners are appointed by the governor and may change on or after Dec 7; re-check them then."
+  "note": "Checked Nov 22, 2026 (officials) and Nov 26, 2026 (election results). Read on Nov 22 and unchanged: Governor Mike Dunleavy (gov.alaska.gov), Acting Attorney General Cori Mills (law.alaska.gov); Environmental Conservation Commissioner Randy Bates was added from dec.alaska.gov, read on Nov 19 (the page refused automated reading on Nov 22). Not re-verified, kept as bundled: Lieutenant Governor Nancy Dahlstrom (ltgov.alaska.gov fails its security certificate check), the five Regulatory Commission of Alaska members John M. Espindola, Steve D. DeVries, Mark A. Johnston, John C. Springsteen and Julie C. Vogler (rca.alaska.gov refuses automated reading) and Commerce Commissioner Julie Sande (commerce.alaska.gov refuses automated reading). Election of Nov 3, 2026, re-read Nov 26, 2026: the Division of Elections' 2026 General Election page now shows 'Results Status: Official' (page last updated Nov 23, 2026), its Election Summary Report (printed Nov 23, 2026) is headed 'OFFICIAL RESULTS', and the Division's home page says '2026 General Election: Election Certified'. The pages read do not print the certification date itself: the Division's calendar gave Nov 25 as the target date, and the official status was posted on Nov 23. Governor / Lieutenant Governor, 400 of 400 precincts: Kreiss-Tomkins/Johnson (DEM/NON) 145,546 (51.09%), Wilson/Shower (REP) 79,363, Bronson/Church (REP) 38,785, Taylor/English (REP) 20,383, write-in 828; a first-choice majority, and the race is not among those listed as needing ranked-choice tabulation. The Division's candidate list gives the ticket as 'Kreiss-Tomkins, Jonathan S. \"JKT\" / Johnson, Zac (Registered Democrat / Nonpartisan)', so Jonathan S. Kreiss-Tomkins (party D, as stated there) was added as Governor and Zac Johnson (nonpartisan, so no party label) as Lieutenant Governor, both from 2026-12-07. The Division's calendar lists Nov 27, 2026 as the deadline to apply for a recount for Governor and Lieutenant Governor (AS 15.20.430); the results page lists no recount on Nov 26. Re-check after that date. Neither Dunleavy nor Dahlstrom was on the ballot, so both carry an end date: the Alaska Constitution, Article III, sections 4 and 7, starts the governor's four-year term at noon on the first Monday in December (Dec 7, 2026) and gives the lieutenant governor the same term. The attorney general and department commissioners are appointed by the governor and may change on or after Dec 7; re-check them then."
  },
  "registry": {
   "election": "Alaska voted for a new governor on Nov 3, 2026, who takes office on Dec 7, 2026; borough assemblies vote in October each year."
@@ -90,6 +105,9 @@
   "https://www.elections.alaska.gov/",
   "https://www.elections.alaska.gov/election-results/",
   "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
-  "https://akleg.gov/docs/pdf/citizens_guide.pdf"
+  "https://akleg.gov/docs/pdf/citizens_guide.pdf",
+  "https://www.elections.alaska.gov/election-results/e/?id=26genr",
+  "https://www.elections.alaska.gov/candidates/?election=26genr",
+  "https://www.elections.alaska.gov/calendar/"
  ]
 }

@@ -1,0 +1,368 @@
+{
+ "state": "NV",
+ "checked": "2026-11-26",
+ "counties": {
+  "Clark County": {
+   "seat": "Las Vegas",
+   "website": "https://www.clarkcountynv.gov/",
+   "leadershipPage": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php",
+   "governmentType": "Board of County Commissioners (7, elected by district on a partisan ballot)",
+   "leaders": [
+    {
+     "name": "Michael Naft",
+     "title": "Chairman, Commissioner, District A",
+     "email": "DistrictA@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php"
+    },
+    {
+     "name": "William McCurdy II",
+     "title": "Vice-Chairman, Commissioner, District D",
+     "email": "DistrictD@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php"
+    },
+    {
+     "name": "Marilyn Kirkpatrick",
+     "title": "Commissioner, District B",
+     "email": "DistrictB@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php"
+    },
+    {
+     "name": "April Becker",
+     "title": "Commissioner, District C",
+     "email": "DistrictC@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php"
+    },
+    {
+     "name": "Tick Segerblom",
+     "title": "Commissioner, District E",
+     "party": "D",
+     "email": "DistrictE@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php"
+    },
+    {
+     "name": "Justin Jones",
+     "title": "Commissioner, District F",
+     "email": "DistrictF@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Minja Yan",
+     "title": "Commissioner, District F",
+     "party": "D",
+     "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "James B. Gibson",
+     "title": "Commissioner, District G",
+     "party": "D",
+     "email": "DistrictG@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Clark County Planning Commission",
+     "role": "planning",
+     "url": "https://www.clarkcountynv.gov/government/departments/comprehensive_planning_department/boards_and_commissions/planning-commissioners",
+     "email": "zoning@ClarkCountyNV.gov",
+     "phone": "702-455-3113",
+     "address": "Clark County Current Planning Division, P.O. Box 551741, 500 S. Grand Central Pkwy., Las Vegas, NV 89155-1741",
+     "members": [
+      {
+       "name": "Edward Frasier III",
+       "title": "Chair"
+      },
+      {
+       "name": "Leslie Mujica",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Steve Kirk",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Vivian Kilarski",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Tyler Brady",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Michael G. Roitman",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Nelson Stone",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Kevin Schiller",
+     "title": "County Manager",
+     "email": "ccmgr@ClarkCountyNV.gov",
+     "url": "https://www.clarkcountynv.gov/government/county_managers_office/"
+    },
+    {
+     "name": "Jason Allswang",
+     "title": "Director, Comprehensive Planning",
+     "email": "zoning@clarkcountynv.gov",
+     "url": "https://www.clarkcountynv.gov/government/departments/comprehensive_planning_department/"
+    }
+   ],
+   "contact": {
+    "phone": "702-455-3500",
+    "address": "Clark County Commission Offices, 500 S. Grand Central Pkwy., Floor 6, Las Vegas, NV 89155",
+    "label": "the Clark County Commission Offices"
+   },
+   "confidence": "high",
+   "note": "ELECTION: commission districts E, F and G were on the 3 November 2026 ballot. Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. Tick Segerblom (District E) and Jim Gibson (District G) were re-elected; Minja Yan won District F, where Justin Jones's term ends. Commissioners elected in November take office on the first Monday of January, 4 January 2027 (NRS 244.030). Party is given only for the three seats on the 2026 list, which prints it. The chairman and vice-chairman are chosen by the board each January. On the Planning Commission page the terms of Leslie Mujica, Steve Kirk and Vivian Kilarski are printed as expiring on 4 January 2027; appointments are made in January of odd-numbered years. What the board decides for a data center: on unincorporated land (most of the Las Vegas valley outside the city limits, including Enterprise, and outlying towns such as Moapa) the Board of County Commissioners, sitting on zoning matters, decides zone changes and the larger special use permits after the Planning Commission and the local town advisory board have heard them (NRS 278.250, NRS 278.015). Inside Las Vegas, North Las Vegas, Henderson, Boulder City and Mesquite the city council decides.",
+   "sources": [
+    "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php",
+    "https://www.clarkcountynv.gov/government/county_managers_office/",
+    "https://www.clarkcountynv.gov/government/departments/comprehensive_planning_department/",
+    "https://www.clarkcountynv.gov/government/departments/comprehensive_planning_department/boards_and_commissions/planning-commissioners",
+    "https://www.clarkcountynv.gov/government/departments/elections/index.php",
+    "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+    "https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain",
+    "https://www.leg.state.nv.us/NRS/NRS-244.html"
+   ],
+   "checked": "2026-11-26"
+  }
+ },
+ "munis": {
+  "Clark County|Las Vegas": {
+   "municipality": "City of Las Vegas (two of the three undecided sites are in North Las Vegas and unincorporated Clark County)",
+   "type": "city",
+   "website": "https://www.lasvegasnevada.gov/",
+   "bodies": [
+    {
+     "name": "Las Vegas City Council",
+     "role": "governing",
+     "url": "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62672",
+     "phone": "702-229-6011",
+     "address": "495 S. Main St., Las Vegas, NV 89101",
+     "members": [
+      {
+       "name": "Shelley Berkley",
+       "title": "Mayor",
+       "url": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Mayor"
+      },
+      {
+       "name": "Olivia Díaz",
+       "title": "Mayor Pro Tem, Ward 3",
+       "url": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-3"
+      },
+      {
+       "name": "Brian Knudsen",
+       "title": "Councilman, Ward 1",
+       "url": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-1"
+      },
+      {
+       "name": "Kara Kelley",
+       "title": "Councilwoman, Ward 2 (interim)",
+       "url": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-2",
+       "until": "2026-12-02"
+      },
+      {
+       "name": "Shannon Nordstrom",
+       "title": "Councilwoman, Ward 2",
+       "url": "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62672",
+       "from": "2026-12-02"
+      },
+      {
+       "name": "Francis Allen-Palenske",
+       "title": "Councilwoman, Ward 4",
+       "url": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-4"
+      },
+      {
+       "name": "Shondra Summers-Armstrong",
+       "title": "Councilwoman, Ward 5",
+       "url": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-5"
+      },
+      {
+       "name": "Nancy E. Brune",
+       "title": "Councilwoman, Ward 6",
+       "url": "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62672"
+      }
+     ]
+    },
+    {
+     "name": "Las Vegas Planning Commission",
+     "role": "planning",
+     "url": "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62418",
+     "phone": "702-229-6011",
+     "address": "495 S. Main St., Las Vegas, NV 89101",
+     "members": [
+      {
+       "name": "Serena Kasama",
+       "title": "Chair"
+      },
+      {
+       "name": "Trinity Haven Schlottman",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Jeff Rogan",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Jennifer Taylor",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Louis De Salvio",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Lindsey Lebo",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Staci Walters",
+       "title": "Commissioner"
+      }
+     ]
+    },
+    {
+     "name": "North Las Vegas City Council (decides the Apex Industrial Park sites)",
+     "role": "governing",
+     "url": "https://cityofnorthlasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24418",
+     "address": "City Clerk's Office, 2250 Las Vegas Boulevard North, North Las Vegas, NV 89030",
+     "members": [
+      {
+       "name": "Pamela Goynes-Brown",
+       "title": "Mayor",
+       "url": "https://cityofnorthlasvegas.primegov.com/Public/CompiledDocument/24346",
+       "until": "2026-12-01"
+      },
+      {
+       "name": "Daniele Monroe-Moreno",
+       "title": "Mayor",
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+       "from": "2026-12-01"
+      },
+      {
+       "name": "Esmeralda Villeda",
+       "title": "Council Member, Ward 1",
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+       "from": "2026-12-01"
+      },
+      {
+       "name": "Ruth Garcia-Anderson",
+       "title": "Council Member, Ward 2",
+       "url": "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf"
+      },
+      {
+       "name": "Ida Zeiler",
+       "title": "Council Member, Ward 3",
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+       "from": "2026-12-01"
+      },
+      {
+       "name": "Richard J. Cherchio",
+       "title": "Council Member, Ward 4",
+       "url": "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mike Janssen",
+     "title": "City Manager",
+     "url": "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62672"
+    }
+   ],
+   "contact": {
+    "phone": "702-229-6011",
+    "address": "Las Vegas City Hall, 495 S. Main St., Las Vegas, NV 89101",
+    "label": "Las Vegas City Hall"
+   },
+   "confidence": "medium",
+   "note": "THREE GOVERNMENTS UNDER ONE POSTAL NAME; check the address. On the US Census Bureau boundary file the tracker's five Las Vegas records fall in three jurisdictions. (1) City of Las Vegas: Switch at 10020 W Cheyenne Ave (36.219, -115.314; undecided) is inside the city limits, so the Las Vegas City Council decides after its Planning Commission. (2) City of North Las Vegas: Novva site 2 in the Apex Industrial Park (undecided) and Novva at 6115 Nicco Way (the worklist's example address, already decided) are inside North Las Vegas, so the North Las Vegas City Council decides. (3) Unincorporated Clark County (Enterprise): Switch near 4746 W Richmar Ave (undecided) and the Switch CORE campus at 7135 S Decatur Blvd are outside every city, so the Clark County Board of County Commissioners decides after the Enterprise Town Advisory Board and the county Planning Commission (see the county record). LAS VEGAS: the roster was read on the city's council pages and on the agenda for the 2 December 2026 council meeting; no member emails are published on the pages read (each ward page offers a contact form), so the phone is City Hall's. ELECTION (Las Vegas): wards 2, 4 and 6 were up in 2026. The council certified the canvass of the 3 November 2026 municipal general election on 13 November 2026, and Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. Shannon Nordstrom won Ward 2, held since September 2025 by interim appointee Kara Kelley; Francis Allen-Palenske (Ward 4, unopposed) and Nancy Brune (Ward 6, elected at the primary) keep their seats. Elected officers take office on the day of the first regular council meeting after the canvass meeting (Las Vegas City Charter s. 5.100), which is 2 December 2026: that agenda carries the oath of office for 'Councilwoman Ward 2 Shannon Nordstrom'. NORTH LAS VEGAS: the city's website (www.cityofnorthlasvegas.com) refused every request, so the council was read on the city's meeting portal and on the Clark County Election Department's lists of candidates elected in 2024 and 2026; confidence for that council is lower and no phone, emails or planning commission roster were read. Mayor, Ward 1 and Ward 3 were on the 2026 ballot: Daniele Monroe-Moreno (mayor), Esmeralda Villeda (Ward 1) and Ida Zeiler (Ward 3, elected at the primary) were elected and take office on 1 December 2026, the first day of the month after the election (North Las Vegas City Charter s. 5.100; the 2 December agenda already lists Villeda and Zeiler by ward). The city's 13 November 2026 action report still shows Mayor Goynes-Brown, Mayor Pro Tempore Black and Councilmen Barron and Cherchio and Councilwoman Garcia-Anderson; Black and Barron are not listed here because their first names and wards were not on a page that could be read and their seats pass on 1 December.",
+   "sources": [
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Mayor",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-1",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-2",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-3",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-4",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-5",
+    "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-6",
+    "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62672",
+    "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62426",
+    "https://lasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=62418",
+    "https://www.leg.state.nv.us/CityCharters/CtyLasVegasCC.html",
+    "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+    "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf",
+    "https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain",
+    "https://cityofnorthlasvegas.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24418",
+    "https://cityofnorthlasvegas.primegov.com/Public/CompiledDocument/24346",
+    "https://cityofnorthlasvegas.primegov.com/Public/CompiledDocument/24419",
+    "https://www.leg.state.nv.us/CityCharters/CtyNLVCC.html",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-115.3135&y=36.219105&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-114.943&y=36.33975&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-115.20498&y=36.017166&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-115.048&y=36.2705&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-26"
+  },
+  "Clark County|Henderson": {
+   "municipality": "City of Henderson",
+   "type": "city",
+   "website": "https://www.cityofhenderson.com/",
+   "bodies": [
+    {
+     "name": "Henderson City Council",
+     "role": "governing",
+     "url": "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf",
+     "members": [
+      {
+       "name": "Jim Seebock",
+       "title": "Councilman, Ward I"
+      },
+      {
+       "name": "Monica \"Doc\" Larson",
+       "title": "Councilwoman, Ward II"
+      },
+      {
+       "name": "Dan H. Stewart",
+       "title": "Councilman, Ward IV"
+      }
+     ]
+    }
+   ],
+   "confidence": "low",
+   "note": "The tracker's Henderson site (Warm Springs Road, Southlands Business Park) is inside the Henderson city limits on the US Census Bureau boundary file, so the Henderson City Council decides zoning after its Planning Commission. THE CITY'S WEBSITE COULD NOT BE READ: www.cityofhenderson.com, which also hosts the council's agendas, refused every request made for this research on 23 and 26 November 2026, so no contact details, emails, planning commission roster or staff are given and confidence is low. The three names listed are the candidates the Clark County Election Department records as elected to four-year terms in 2024 (wards I, II and IV); they were not confirmed against a current city roster. ELECTION: the mayor and Ward III were on the 2026 ballot. Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. It records Michelle Romero elected mayor and Jennifer Atlas elected to Ward III. They are not listed as members because the holders of those two seats today could not be read on an official page, and because the start date is a meeting date that could not be read: under the Henderson City Charter (s. 5.100) those elected at the November general election take office at the first regular council meeting held in January 2027. Add both, and the outgoing Ward III member, once the city's site can be read.",
+   "sources": [
+    "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf",
+    "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+    "https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain",
+    "https://www.clarkcountynv.gov/government/departments/elections/index.php",
+    "https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/ceoindex",
+    "https://www.leg.state.nv.us/CityCharters/CtyHCC.html",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-114.98172&y=36.039524&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-26"
+  },
+  "Clark County|Moapa": {
+   "municipality": "Moapa (unincorporated Clark County)",
+   "type": "unincorporated community",
+   "website": "https://www.clarkcountynv.gov/",
+   "confidence": "high",
+   "note": "Moapa is an unincorporated town in northeastern Clark County. The tracker's site (Jet.AI, Curocee Rd) is in the Moapa Town census-designated place, outside every city and not on reservation land on the US Census Bureau boundary file, so the Clark County Board of County Commissioners decides zoning after the Moapa Town Advisory Board (an advisory body) and the county Planning Commission have heard it (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-114.62739&y=36.688816&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php",
+    "https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/tab"
+   ],
+   "checked": "2026-11-26"
+  }
+ }
+}

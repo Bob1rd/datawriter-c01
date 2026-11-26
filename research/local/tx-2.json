@@ -1,6 +1,6 @@
 {
   "state": "TX",
-  "checked": "2026-11-23",
+  "checked": "2026-11-26",
   "counties": {
     "Pecos County": {
       "seat": "Fort Stockton",
@@ -16,6 +16,12 @@
           "until": "2027-01-01"
         },
         {
+          "name": "Remie A. Ramos",
+          "title": "County Judge",
+          "url": "https://www.co.pecos.tx.us/wp-content/uploads/2026/11/20261103-Official-Results-for.pdf",
+          "from": "2027-01-01"
+        },
+        {
           "name": "Francisco Ramirez",
           "title": "Commissioner, Precinct 1",
           "email": "francisco.ramirez@co.pecos.tx.us",
@@ -25,8 +31,7 @@
           "name": "Jerome Chavez",
           "title": "Commissioner, Precinct 2",
           "email": "jerome.chavez@co.pecos.tx.us",
-          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/",
-          "until": "2027-01-01"
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/"
         },
         {
           "name": "Mickey Jack Perry",
@@ -38,8 +43,7 @@
           "name": "Nathan Reeves",
           "title": "Commissioner, Precinct 4",
           "email": "nathan.reeves@co.pecos.tx.us",
-          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/",
-          "until": "2027-01-01"
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/"
         }
       ],
       "contact": {
@@ -49,14 +53,14 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Election Information page posts only 'Unofficial Early Voting Results', 'Unofficial Combined Results For Pecos County' (a scanned image with no readable text) and a preliminary reconciliation of unofficial totals; no canvassed results were posted when read on 23 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. The Precinct 3 commissioner's published address is a personal mailbox, as printed on the county page. Precinct office phones: Pct 1 (432) 336-6261, Pct 2 (432) 336-5085, Pct 3 (432) 639-2841, Pct 4 (432) 336-6281. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The county's Election Information page now posts 'Official Results': the final summary report headed 'OFFICIAL RESULTS', with the canvassing board's signed certification that official results were presented to the Commissioners Court on 17 November 2026 (a scanned document read from the page images on 26 November 2026). It shows: County Judge - Remie A. Ramos (REP) 1,975 (57.90%), Santiago Cantu, Jr (DEM) 1,436 (Judge Joe Shuster was not on the ballot); Commissioner Precinct 2 - Jerome Chavez (REP, incumbent) 719 (76.49%), Ramon Sotelo (DEM) 221; Commissioner Precinct 4 - Nathan Reeves (REP, incumbent) 638, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's office mailbox. The Precinct 3 commissioner's published address is a personal mailbox, as printed on the county page. Precinct office phones: Pct 1 (432) 336-6261, Pct 2 (432) 336-5085, Pct 3 (432) 639-2841, Pct 4 (432) 336-6281. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.co.pecos.tx.us/",
         "https://www.co.pecos.tx.us/office/judge-commissioners/",
         "https://www.co.pecos.tx.us/election-information/",
-        "https://www.co.pecos.tx.us/wp-content/uploads/2026/11/20261103-Unofficial-Combined-Results-For-Pecos-County.pdf"
+        "https://www.co.pecos.tx.us/wp-content/uploads/2026/11/20261103-Official-Results-for.pdf"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     },
     "Hill County": {
       "seat": "Hillsboro",
@@ -222,14 +226,14 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial Election Results' (a scanned image with no readable text) and the hand-count audit certification; no canvassed results were posted when read on 23 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county's Commissioners Court page on 23 November 2026; the emails are the ones linked from that page. Phones: Pct 1 940-207-1336, Pct 2 940-207-9911, Pct 3 325-514-0255, Pct 4 940-207-9915. The county site has a 'Tax Abatement Information' page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial Election Results' (a scanned image with no readable text) and the hand-count audit certification; no canvassed results were posted when read again on 26 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county's Commissioners Court page on 23 November 2026; the emails are the ones linked from that page. Phones: Pct 1 940-207-1336, Pct 2 940-207-9911, Pct 3 325-514-0255, Pct 4 940-207-9915. The county site has a 'Tax Abatement Information' page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.haskellcountytx.gov/",
         "https://www.haskellcountytx.gov/1209/Commissioners-Court",
         "https://www.haskellcountytx.gov/1194/Elections",
         "https://www.haskellcountytx.gov/DocumentCenter/View/429/Unofficial-Election-Results-PDF"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     },
     "Willacy County": {
       "seat": "Raymondville",
@@ -276,14 +280,14 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Willacy County Elections page posts only unofficial documents for that election ('Unofficial Election Result Totals by Precinct', 'Unofficial Totals Early Voting and Election Day Combined', a preliminary reconciliation); no canvassed results were posted when read on 23 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails: the Precinct 2 link on the court page goes to the commissioners' administrative assistant (cindy.concha@willacy.gov), and the Precinct 4 link is mistyped on the page (a comma in place of the dot), so neither is recorded as the commissioner's own address. Commissioners' office: 576 W. Main Ave., Room #145, Raymondville, (956) 689-4214. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Willacy County Elections page posts only unofficial documents for that election ('Unofficial Election Result Totals by Precinct', 'Unofficial Totals Early Voting and Election Day Combined', a preliminary reconciliation); no canvassed results were posted when read again on 26 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails: the Precinct 2 link on the court page goes to the commissioners' administrative assistant (cindy.concha@willacy.gov), and the Precinct 4 link is mistyped on the page (a comma in place of the dot), so neither is recorded as the commissioner's own address. Commissioners' office: 576 W. Main Ave., Room #145, Raymondville, (956) 689-4214. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.willacy.gov/",
         "https://www.willacy.gov/page/willacy.Commissioners.Court",
         "https://www.willacy.gov/page/willacy.County.Judge",
         "https://www.willacy.gov/page/willacy.Elections"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     },
     "Angelina County": {
       "seat": "Lufkin",
@@ -461,7 +465,7 @@
         "https://www.epcounty.com/195/Commissioner-Precinct-2",
         "https://www.epcounty.com/196/Commissioner-Precinct-3",
         "https://www.epcounty.com/197/Commissioner-Precinct-4",
-        "https://epcountyvotes.com/",
+        "https://epcountyvotestx.gov/",
         "https://results.enr.clarityelections.com/TX/El_Paso/127348/"
       ],
       "checked": "2026-11-23"
@@ -650,7 +654,7 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Denton County Elections results site is still headed 'Final Unofficial Results' (last updated 10 November 2026) and no canvass was found on votedenton.gov when read on 23 November 2026. Unofficial returns: County Judge - Andy Eads (REP, incumbent) 193,218, Nick Pappas (DEM) 187,571; Commissioner Precinct 2 - Candace Valenzuela (DEM) 46,500, Kevin Falconer (REP, incumbent) 41,909; Commissioner Precinct 4 - David Wylie (REP) 58,357, Stephanie Draper (DEM) 47,174 (Dianne Edmondson is not a candidate on that ballot, so her term ends whoever wins). Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and each new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. No email is published for the judge or commissioners; each has a contact form. Phones: Pct 1 940-349-2810, Pct 3 972-434-4780, Pct 4 972-434-3960. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Denton County Elections results site is still headed 'Final Unofficial Results' (last updated 10 November 2026) and no canvass was found on votedenton.gov when read again on 26 November 2026. Unofficial returns: County Judge - Andy Eads (REP, incumbent) 193,218, Nick Pappas (DEM) 187,571; Commissioner Precinct 2 - Candace Valenzuela (DEM) 46,500, Kevin Falconer (REP, incumbent) 41,909; Commissioner Precinct 4 - David Wylie (REP) 58,357, Stephanie Draper (DEM) 47,174 (Dianne Edmondson is not a candidate on that ballot, so her term ends whoever wins). Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and each new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. No email is published for the judge or commissioners; each has a contact form. Phones: Pct 1 940-349-2810, Pct 3 972-434-4780, Pct 4 972-434-3960. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.dentoncounty.gov/",
         "https://www.dentoncounty.gov/165/Commissioners-Court",
@@ -663,7 +667,7 @@
         "https://www.votedenton.gov/election-results-and-maps/election-results/",
         "https://results.enr.clarityelections.com/TX/Denton/127398/"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     },
     "Travis County": {
       "seat": "Austin",
@@ -741,12 +745,12 @@
         "label": "the County Judge's office"
       },
       "confidence": "low",
-      "note": "COUNTY SITE COULD NOT BE READ: ONLY THE COUNTY JUDGE IS LISTED. The county's website (reevescounty.org) refused every scripted request ('Access Denied'), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If he was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "COUNTY SITE COULD NOT BE READ: ONLY THE COUNTY JUDGE IS LISTED. The county's website (reevescounty.org) refused every scripted request ('Access Denied') on 23 November and again on 26 November 2026, so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If he was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.reevescounty.org/",
         "https://www.sos.state.tx.us/elections/voter/judges.shtml"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     },
     "Childress County": {
       "seat": "Childress",
@@ -765,11 +769,11 @@
         "label": "the County Judge's office"
       },
       "confidence": "low",
-      "note": "NO COUNTY WEBSITE COULD BE FOUND OR READ: ONLY THE COUNTY JUDGE IS LISTED. No working official website for Childress County was found (the addresses tried did not resolve), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If she was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "NO COUNTY WEBSITE COULD BE FOUND OR READ: ONLY THE COUNTY JUDGE IS LISTED. No working official website for Childress County was found (the addresses tried did not resolve on 23 or 26 November 2026), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If she was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.sos.state.tx.us/elections/voter/judges.shtml"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     }
   },
   "munis": {
@@ -882,7 +886,7 @@
     "Reeves County|Pecos": {
       "municipality": "Unincorporated Reeves County (Pecos postal address)",
       "type": "unincorporated community",
-      "note": "1939 Farm to Market 2119 is about 10 miles north-west of the City of Pecos and falls outside every city on the US Census Bureau boundary file. Pecos is the postal name. No city zoning applies; the Reeves County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "note": "1939 Farm to Market 2119 is about 20 miles north-west of the City of Pecos and falls outside every city on the US Census Bureau boundary file. Pecos is the postal name. No city zoning applies; the Reeves County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
       "confidence": "high",
       "sources": [
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-103.80071&y=31.533497&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
@@ -912,7 +916,7 @@
     "Angelina County|Lufkin": {
       "municipality": "Unincorporated Angelina County, outside Lufkin",
       "type": "unincorporated community",
-      "note": "BOTH SITES ARE OUTSIDE THE LUFKIN CITY LIMITS on the boundary files. HyperDataGrid (Ben Dunn Rd and Hwy 103) is about 8 miles west of the city, far from any city limit. Project Lufkin / Amp Z (near Peoples St, east of the city) falls just outside, within about 500 m of the Lufkin limits. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. Unless the City of Lufkin has annexed the Amp Z land since those files, its council does not vote on zoning there; City of Lufkin officials were not collected. No city zoning applies; the Angelina County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "note": "BOTH SITES ARE OUTSIDE THE LUFKIN CITY LIMITS on the boundary files. HyperDataGrid (Ben Dunn Rd and Hwy 103) is about 9 miles west of the city, far from any city limit. Project Lufkin / Amp Z (near Peoples St, east of the city) falls just outside, within about 500 m of the Lufkin limits. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. Unless the City of Lufkin has annexed the Amp Z land since those files, its council does not vote on zoning there; City of Lufkin officials were not collected. No city zoning applies; the Angelina County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
       "confidence": "medium",
       "sources": [
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.87004&y=31.378511&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
@@ -933,7 +937,7 @@
     "Willacy County|near Lyford": {
       "municipality": "Unincorporated Willacy County, near Lyford",
       "type": "unincorporated community",
-      "note": "The tracker gives no address for Project Hedy and rates its location as low confidence; its point falls outside every city on the US Census Bureau boundary file, west of the City of Lyford. No city zoning applies; the Willacy County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "note": "The tracker gives no address for Project Hedy and rates its location as low confidence; its point falls outside every city on the US Census Bureau boundary file, south-east of the City of Lyford. No city zoning applies; the Willacy County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
       "confidence": "medium",
       "sources": [
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.585&y=26.32319&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
@@ -969,6 +973,715 @@
         "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.29096&y=33.01387&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
       ],
       "checked": "2026-11-23"
+    },
+    "El Paso County|El Paso": {
+      "municipality": "City of El Paso",
+      "type": "city",
+      "website": "https://www.elpasotexas.gov/",
+      "bodies": [
+        {
+          "name": "El Paso City Council",
+          "role": "governing",
+          "url": "https://www.elpasotexas.gov/government",
+          "phone": "(915) 212-0021",
+          "address": "El Paso City Hall, 300 N. Campbell, El Paso, Texas 79901",
+          "members": [
+            {
+              "name": "Renard U. Johnson",
+              "title": "Mayor",
+              "email": "mayor@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/mayor"
+            },
+            {
+              "name": "Alejandra Chávez",
+              "title": "City Representative, District 1",
+              "email": "district1@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-1",
+              "until": "2027-01-05"
+            },
+            {
+              "name": "Dr. Josh Acevedo",
+              "title": "City Representative, District 2",
+              "email": "district2@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-2"
+            },
+            {
+              "name": "Deanna Maldonado-Rocha",
+              "title": "City Representative, District 3",
+              "email": "district3@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-3"
+            },
+            {
+              "name": "Cynthia Boyar Trejo",
+              "title": "City Representative, District 4",
+              "email": "district4@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-4"
+            },
+            {
+              "name": "Ivan Niño",
+              "title": "City Representative, District 5",
+              "email": "district5@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-5"
+            },
+            {
+              "name": "Art Fierro",
+              "title": "City Representative, District 6",
+              "email": "district6@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-6",
+              "until": "2027-01-05"
+            },
+            {
+              "name": "Lily Limón",
+              "title": "City Representative, District 7",
+              "email": "district7@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-7"
+            },
+            {
+              "name": "Chris Canales",
+              "title": "City Representative, District 8",
+              "email": "district8@elpasotexas.gov",
+              "url": "https://www.elpasotexas.gov/government/district-8",
+              "until": "2027-01-05"
+            }
+          ]
+        },
+        {
+          "name": "El Paso City Plan Commission",
+          "role": "planning",
+          "url": "https://elpasotexas.granicus.com/boards/w/a2ff3b62c1919332/boards/36049",
+          "email": "RamirezEZ@elpasotexas.gov",
+          "phone": "(915) 212-1569",
+          "address": "City Plan Commission, Planning and Inspections, El Paso City Hall, 300 N. Campbell, El Paso, Texas 79901",
+          "members": [
+            {
+              "name": "John Bryan",
+              "title": "Member (District 1 appointee)"
+            },
+            {
+              "name": "Alfredo Borrego",
+              "title": "Member (District 2 appointee)"
+            },
+            {
+              "name": "Lauren Hanson",
+              "title": "Member (District 3 appointee)"
+            },
+            {
+              "name": "Rudy C Cavazos-Cavasier",
+              "title": "Member (District 4 appointee)"
+            },
+            {
+              "name": "Juan Uribe",
+              "title": "Member (District 5 appointee)"
+            },
+            {
+              "name": "Kim Reagan",
+              "title": "Member (District 7 appointee)"
+            },
+            {
+              "name": "Jim W. Dobrowolski",
+              "title": "Member (District 8 appointee)"
+            },
+            {
+              "name": "Elizabeth M Badillo",
+              "title": "Member (Mayor appointee)"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "email": "mayor@elpasotexas.gov",
+        "phone": "(915) 212-0021",
+        "address": "El Paso City Hall, 300 N. Campbell, El Paso, Texas 79901",
+        "label": "the Mayor's office"
+      },
+      "confidence": "high",
+      "note": "The example site (Meta Project Seafox, 7001 Stan Roberts Sr Ave, in the far north-east) is inside the El Paso city limits on the US Census Bureau boundary file, so the City Council decides the zoning after the City Plan Commission reports. THREE COUNCIL SEATS ARE IN A RUNOFF ON 12 DECEMBER 2026, NO WINNER ADDED. Districts 1, 5, 6 and 8 were on the 3 November 2026 ballot. The City Clerk's election page says no candidate won a majority in Districts 1, 6 and 8, that a runoff will be held on 12 December 2026, that Ivan Niño (incumbent) was elected in District 5, and that the four-year terms commence on 5 January 2027. The three incumbents in the runoff seats carry until 2027-01-05; all three are themselves in the runoff (District 1: Alejandra Chávez and Sam Armijo; District 6: Art Fierro and Jesse Moreno; District 8: Chris Canales and Matthew Guzman, on the county's official results), so the date should be removed for each one who wins and a new winner added with from 2027-01-05. Council emails are the office mailboxes linked from the city's government page; district office phones are (915) 212-0001 to 212-0008 by district number. The City Plan Commission has nine seats, one appointed by each council member and one by the mayor; the District 6 seat was vacant when read. The Zoning Board of Adjustment roster was not collected (for the largest cities the council and the planning commission are enough).",
+      "sources": [
+        "https://www.elpasotexas.gov/",
+        "https://www.elpasotexas.gov/government",
+        "https://www.elpasotexas.gov/government/mayor",
+        "https://www.elpasotexas.gov/government/district-1",
+        "https://www.elpasotexas.gov/government/district-5",
+        "https://www.elpasotexas.gov/government/district-6",
+        "https://www.elpasotexas.gov/government/district-8",
+        "https://www.elpasotexas.gov/city-clerk/boards-and-commissions",
+        "https://elpasotexas.granicus.com/boards/w/a2ff3b62c1919332/boards/36049",
+        "https://www2.elpasotexas.gov/municipal-clerk/CCElectionDocs/elections/",
+        "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-106.369095&y=31.98718&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "El Paso County|Fort Bliss": {
+      "municipality": "Fort Bliss (U.S. Army installation)",
+      "type": "federal military installation",
+      "note": "The tracker places this project on the Fort Bliss army base, with an approximate location. Its point falls inside the El Paso city limits on the US Census Bureau boundary file, but land on a federal military installation is not subject to city zoning or to county rules: the U.S. Army decides what is built on the post. No local board votes on the land use, so no officials are listed here. If part of the project is on land outside the installation, the City of El Paso (listed under the tracker's 'El Paso' place) would be the zoning body.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-106.4042&y=31.82617&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "El Paso County|Socorro": {
+      "municipality": "City of Socorro",
+      "type": "city",
+      "website": "https://costx.us/",
+      "bodies": [
+        {
+          "name": "Socorro City Council",
+          "role": "governing",
+          "url": "https://costx.us/city-manager-city-council/",
+          "phone": "(915) 858-2915",
+          "address": "City of Socorro, 124 S. Horizon Blvd., Socorro, TX 79927",
+          "members": [
+            {
+              "name": "Rudy Cruz Jr",
+              "title": "Mayor",
+              "email": "mayor@costx.us"
+            },
+            {
+              "name": "Ruben Reyes",
+              "title": "At-Large Representative",
+              "email": "atlarge@costx.us"
+            },
+            {
+              "name": "Cesar Nevarez",
+              "title": "District 1 Representative",
+              "email": "district1@costx.us"
+            },
+            {
+              "name": "Alejandro Garcia",
+              "title": "District 2 Representative",
+              "email": "district2@costx.us"
+            },
+            {
+              "name": "Maria \"Gina\" Cordero",
+              "title": "District 3 Representative",
+              "email": "district3@costx.us"
+            },
+            {
+              "name": "Irene Rojas",
+              "title": "District 4 Representative",
+              "email": "district4@costx.us"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Adriana Rodarte",
+          "title": "City Manager",
+          "email": "citymanager@costx.us",
+          "url": "https://costx.us/city-manager-city-council/"
+        },
+        {
+          "name": "Lorrine Quimiro",
+          "title": "City Planner",
+          "email": "lquimiro@costx.us",
+          "url": "https://costx.us/planning-zoning/"
+        },
+        {
+          "name": "Olivia Navarro",
+          "title": "City Clerk",
+          "email": "CityClerk@costx.us",
+          "url": "https://costx.us/boards-commission/"
+        }
+      ],
+      "contact": {
+        "email": "CityClerk@costx.us",
+        "phone": "(915) 858-2915",
+        "address": "City of Socorro, 124 S. Horizon Blvd., Socorro, TX 79927",
+        "label": "the City Clerk"
+      },
+      "confidence": "medium",
+      "note": "The example site (9879 N Loop Drive) is inside the Socorro city limits on the US Census Bureau boundary file, so the Socorro City Council decides the zoning after its Planning and Zoning Commission reports. PLANNING AND ZONING COMMISSION AND BOARD OF ADJUSTMENT ROSTERS LEFT OUT: the city's Boards & Commissions page prints two different member lists for each board, most with terms shown as expired on 1 December 2024, so it is not clear who serves now. The commission meets on the first and third Tuesday of the month at 5:30 p.m.; the City Planner and the City Clerk are listed as staff. The council roster and emails are from the city's council page. No City of Socorro race appears in El Paso County's official results for 3 November 2026, and the city's own election page could not be found, so the city's election schedule was not checked.",
+      "sources": [
+        "https://costx.us/",
+        "https://costx.us/city-manager-city-council/",
+        "https://costx.us/boards-commission/",
+        "https://costx.us/planning-zoning/",
+        "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-106.289&y=31.67769&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "Hill County|Hill County": {
+      "municipality": "City of Hillsboro",
+      "type": "city",
+      "website": "https://www.hillsborotx.org/",
+      "bodies": [
+        {
+          "name": "Hillsboro City Council",
+          "role": "governing",
+          "url": "https://www.hillsborotx.org/government/city_council/index.php",
+          "email": "citysecretary@hillsborotx.org",
+          "phone": "(254) 582-3271",
+          "address": "City Secretary's Office, 214 E Elm St., P.O. Box 568, Hillsboro, TX 76645",
+          "members": [
+            {
+              "name": "Scott Johnson",
+              "title": "Mayor (At-Large)"
+            },
+            {
+              "name": "Eric Fleming",
+              "title": "Council Member, Place 1"
+            },
+            {
+              "name": "Dana Robinson",
+              "title": "Council Member, Place 3"
+            },
+            {
+              "name": "Edgar Hernandez",
+              "title": "Council Member, Place 4"
+            },
+            {
+              "name": "Nelley Tapia-Browning",
+              "title": "Council Member, Place 5"
+            },
+            {
+              "name": "Brianna Garner",
+              "title": "Council Member, Place 6 (At-Large)"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Megan Henderson",
+          "title": "City Manager",
+          "email": "mhenderson@hillsborotx.org",
+          "url": "https://www.hillsborotx.org/departments/administration/city_manager.php"
+        },
+        {
+          "name": "Richard Reinhardt",
+          "title": "Planning Director",
+          "url": "https://www.hillsborotx.org/departments/administration/city_directory.php"
+        },
+        {
+          "name": "Levi Cottongame",
+          "title": "City Secretary",
+          "url": "https://www.hillsborotx.org/government/city_council/index.php"
+        }
+      ],
+      "contact": {
+        "email": "citysecretary@hillsborotx.org",
+        "phone": "(254) 582-3271",
+        "address": "City Secretary's Office, 214 E Elm St., P.O. Box 568, Hillsboro, TX 76645",
+        "label": "the City Secretary's office"
+      },
+      "confidence": "medium",
+      "note": "THE TRACKER'S POINT IS INSIDE THE HILLSBORO CITY LIMITS, BUT THE LOCATION IS APPROXIMATE. The tracker files Project Aquilla (Abbott Holding) under 'Hill County' with no street address ('along I-35 corridor, adjacent to Lake Aquilla', medium confidence). Its point, on the I-35 corridor south of downtown Hillsboro, falls inside the City of Hillsboro on both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer, so the Hillsboro City Council would decide the zoning after its Planning & Zoning Commission reports. If the real site is outside the city limits, the Hill County Commissioners Court is the local body instead (tax abatements, plats and road rules, no zoning). PLACE 2 LEFT OUT: THE CITY'S OWN PAGES DISAGREE. The council page lists George Beckwith in Place 2 (term 2026-2028), while the city's election page names Larry Lloyd as the only candidate who filed for Place 2 in the cancelled May 2026 election. The mayor votes only to break a tie. Council seats are elected in May (mayor and Places 1, 3, 5 in odd years; Places 2, 4, 6 in even years), so none was on the 3 November 2026 ballot. No emails are published for council members. The city has a Planning & Zoning Commission and a Zoning Board of Adjustment, but no member roster for either was found on the city site.",
+      "sources": [
+        "https://www.hillsborotx.org/",
+        "https://www.hillsborotx.org/government/city_council/index.php",
+        "https://www.hillsborotx.org/government/boards_commissions_committees.php",
+        "https://www.hillsborotx.org/government/elections_eleccion.php",
+        "https://www.hillsborotx.org/departments/city_planning/index.php",
+        "https://www.hillsborotx.org/departments/administration/city_manager.php",
+        "https://www.hillsborotx.org/departments/administration/city_directory.php",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.123825&y=31.96484&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "Travis County|Pflugerville": {
+      "municipality": "City of Pflugerville",
+      "type": "city",
+      "website": "https://www.pflugervilletx.gov/",
+      "bodies": [
+        {
+          "name": "Pflugerville City Council",
+          "role": "governing",
+          "url": "https://pflugerville.legistar.com/MainBody.aspx",
+          "form": "https://pflugervilletx-city-manager.form.transform.civicplus.com/45145",
+          "phone": "512-990-6148",
+          "address": "City of Pflugerville, City Municipal Building, 100 E Main Street, Pflugerville, TX",
+          "members": [
+            {
+              "name": "Doug Weiss",
+              "title": "Council Member"
+            },
+            {
+              "name": "Jonathan Coffman",
+              "title": "Council Member"
+            },
+            {
+              "name": "Kimberly Holiday",
+              "title": "Council Member"
+            },
+            {
+              "name": "Melody Ryan",
+              "title": "Council Member"
+            },
+            {
+              "name": "Ceasar Ruiz",
+              "title": "Council Member, Place 2",
+              "url": "https://pflugerville.legistar.com/People.aspx"
+            },
+            {
+              "name": "Oscar R. Mitchell",
+              "title": "Council Member, Place 6",
+              "url": "https://pflugerville.legistar.com/People.aspx"
+            }
+          ]
+        },
+        {
+          "name": "Pflugerville Planning and Zoning Commission",
+          "role": "planning",
+          "url": "https://pflugerville.legistar.com/DepartmentDetail.aspx?ID=11325&GUID=85D4472C-6ED4-44BD-A952-A50A5AD912C1",
+          "phone": "512-990-6148",
+          "address": "City of Pflugerville, City Municipal Building, 100 E Main Street, Pflugerville, TX",
+          "members": [
+            {
+              "name": "Andrew Crain",
+              "title": "Commissioner"
+            },
+            {
+              "name": "Chelsea Burkett",
+              "title": "Commissioner"
+            },
+            {
+              "name": "Keith Drown",
+              "title": "Commissioner"
+            },
+            {
+              "name": "Levi Murray",
+              "title": "Commissioner"
+            },
+            {
+              "name": "Robert Romig",
+              "title": "Commissioner"
+            },
+            {
+              "name": "Sally Decelis",
+              "title": "Commissioner"
+            },
+            {
+              "name": "Theresa Atkinson",
+              "title": "Commissioner"
+            }
+          ]
+        },
+        {
+          "name": "Pflugerville Board of Adjustment",
+          "role": "zoning",
+          "url": "https://pflugerville.legistar.com/DepartmentDetail.aspx?ID=12741&GUID=26BEA6F2-0A22-47C6-A541-D031EB6B880F",
+          "phone": "512-990-6148",
+          "address": "City of Pflugerville, City Municipal Building, 100 E Main Street, Pflugerville, TX",
+          "members": [
+            {
+              "name": "Gabriella Bermea",
+              "title": "Member"
+            },
+            {
+              "name": "Jesse Plaza",
+              "title": "Member"
+            },
+            {
+              "name": "Michael Davis",
+              "title": "Member"
+            },
+            {
+              "name": "Syed Kazmi",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Trista Evans",
+          "title": "City Secretary",
+          "url": "https://pflugerville.legistar.com/View.ashx?M=M&ID=1462779&GUID=CB06362B-2A77-4D77-A5CA-2FAEE352F33D"
+        }
+      ],
+      "contact": {
+        "form": "https://pflugervilletx-city-manager.form.transform.civicplus.com/45145",
+        "phone": "512-990-6148",
+        "address": "City of Pflugerville, City Municipal Building, 100 E Main Street, Pflugerville, TX",
+        "label": "the City Council (online form)"
+      },
+      "confidence": "medium",
+      "note": "The example site (Skybox Austin campus, 600 New Meister Ln / 2515 S Kenney Fort Blvd) is inside the Pflugerville city limits on the US Census Bureau boundary file, so the City Council decides the zoning after its Planning and Zoning Commission reports. MAYOR AND ONE COUNCIL SEAT LEFT OUT. The city's own council page is built by script and could not be read, so the rosters come from the city's legislative portal. Its council list shows only four members, without place numbers, and no mayor. Places 2, 4 and 6 were on the 3 November 2026 ballot. Travis County's official results show Place 2 - Ceasar Ruiz 12,732, David Rogers (incumbent) 8,943; Place 6 - Oscar Mitchell 16,248, unopposed; Place 4 - De Juana 'De J.' Lozada 8,970, Trent Barlow 6,750, Gregory Harrington 5,119, no majority. The council's 17 November 2026 agendas list the canvass, a service recognition for Councilmember David Rogers, the oath of office for Places 2 and 6, and a resolution ordering a runoff for Place 4 on 12 December 2026. Ruiz and Mitchell are therefore listed as seated (both names are on the portal's list of current people); this rests on the agenda, not on minutes, and the Travis County totals leave out any Pflugerville votes cast in Williamson County. The Place 4 seat is left out until the runoff is canvassed. The Board of Adjustment list shows four members. The phone is the city's meeting-access contact printed on council agendas, the address is the City Municipal Building named there (no ZIP code was read), and the form is the 'Email Us' link on the council page. Council meets at 1611 Pfennig Lane.",
+      "sources": [
+        "https://www.pflugervilletx.gov/city-council-mayor",
+        "https://pflugerville.legistar.com/MainBody.aspx",
+        "https://pflugerville.legistar.com/People.aspx",
+        "https://pflugerville.legistar.com/Departments.aspx",
+        "https://pflugerville.legistar.com/DepartmentDetail.aspx?ID=11325&GUID=85D4472C-6ED4-44BD-A952-A50A5AD912C1",
+        "https://pflugerville.legistar.com/DepartmentDetail.aspx?ID=12741&GUID=26BEA6F2-0A22-47C6-A541-D031EB6B880F",
+        "https://pflugerville.legistar.com/View.ashx?M=A&ID=1461291&GUID=85993C56-868B-41EF-8225-8034BFAE6E6D",
+        "https://pflugerville.legistar.com/View.ashx?M=A&ID=1463131&GUID=C5DAE62B-1921-490C-B7F9-64F1B70EAC76",
+        "https://results.enr.clarityelections.com/TX/Travis/127492/",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6246&y=30.48241&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "Denton County|Denton": {
+      "municipality": "City of Denton",
+      "type": "city",
+      "website": "https://www.cityofdenton.com/",
+      "bodies": [
+        {
+          "name": "Denton City Council",
+          "role": "governing",
+          "url": "https://denton-tx.legistar.com/DepartmentDetail.aspx?ID=23463&GUID=419C8461-85EC-41A2-AC9D-CA318D8CB849&Mode=MainBody",
+          "members": [
+            {
+              "name": "Chris Watts",
+              "title": "Mayor",
+              "email": "chris.watts@cityofdenton.com"
+            },
+            {
+              "name": "George Ferrie",
+              "title": "Council Member"
+            },
+            {
+              "name": "Joe Holland",
+              "title": "Council Member",
+              "email": "joe.holland@cityofdenton.com"
+            },
+            {
+              "name": "Jordan E. Villarreal",
+              "title": "Council Member",
+              "email": "jordan.villarreal@cityofdenton.com"
+            },
+            {
+              "name": "Nick Stevens",
+              "title": "Council Member",
+              "email": "nicholas.stevens@cityofdenton.com"
+            },
+            {
+              "name": "Suzi Rumohr",
+              "title": "Council Member"
+            }
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "note": "Both tracker sites (8171 Jim Christal Rd, operating, and the proposed Qumulus AI site south of Jim Christal Rd) are inside the Denton city limits on the US Census Bureau boundary file, so the City Council decides the zoning after its Planning and Zoning Commission reports. The city's main website refused every scripted request, so the council was read from the city's legislative portal instead. That list shows the mayor and five council members, without district or place numbers; the council has seven seats, so one appears to be missing from it. No phone or mailing address could be read, so none is given. The portal's Planning and Zoning Commission list shows only three commissioners (Eric Pruett, Erica Garland, Lisa Dyer) and its Zoning Board of Adjustment list is empty, so no board roster is recorded. The portal shows council terms running to May or June, so no city seat was on the 3 November 2026 ballot.",
+      "sources": [
+        "https://denton-tx.legistar.com/MainBody.aspx",
+        "https://denton-tx.legistar.com/DepartmentDetail.aspx?ID=23463&GUID=419C8461-85EC-41A2-AC9D-CA318D8CB849&Mode=MainBody",
+        "https://denton-tx.legistar.com/Departments.aspx",
+        "https://denton-tx.legistar.com/DepartmentDetail.aspx?ID=24052&GUID=FDE27C88-1500-4279-BB31-034AFCAE4BC3",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.2129&y=33.21948&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.180824&y=33.20929&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "Denton County|Fort Worth": {
+      "municipality": "City of Fort Worth",
+      "type": "city",
+      "website": "https://www.fortworthtexas.gov/",
+      "bodies": [
+        {
+          "name": "Fort Worth City Council",
+          "role": "governing",
+          "url": "https://fortworthgov.legistar.com/MainBody.aspx",
+          "members": [
+            {
+              "name": "Mattie Parker",
+              "title": "Mayor"
+            },
+            {
+              "name": "Alan Blaylock",
+              "title": "Council Member"
+            },
+            {
+              "name": "Carlos Flores",
+              "title": "Council Member"
+            },
+            {
+              "name": "Chris Nettles",
+              "title": "Council Member"
+            },
+            {
+              "name": "Deborah Peoples",
+              "title": "Council Member",
+              "email": "deborah.peoples@fortworthtexas.gov"
+            },
+            {
+              "name": "Elizabeth M Beck",
+              "title": "Council Member"
+            },
+            {
+              "name": "Jeanette Martinez",
+              "title": "Council Member",
+              "email": "jeannette.martinez@fortworthtexas.gov"
+            },
+            {
+              "name": "Macy Hill",
+              "title": "Council Member",
+              "email": "Macy.Hill@fortworthtexas.gov"
+            },
+            {
+              "name": "Mia Hall",
+              "title": "Council Member",
+              "email": "Mia.Hall@fortworthtexas.gov"
+            },
+            {
+              "name": "Michael D. Crain",
+              "title": "Council Member"
+            }
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "note": "The example site (14700 Heritage Pkwy, in the Alliance area) is in the part of the City of Fort Worth that lies in Denton County; it is inside the city limits on the US Census Bureau boundary file, so the Fort Worth City Council decides the zoning after its Zoning Commission reports. The city's main website refused every scripted request, so the council was read from the city's legislative portal instead. That list shows the mayor and nine council members, all with terms ending 11 May 2027, without district numbers; one council seat appears to be missing from it. No phone or mailing address could be read, and the Zoning Commission and City Plan Commission rosters are on the site that could not be read, so no boards are listed. City seats are elected in May, so none was on the 3 November 2026 ballot.",
+      "sources": [
+        "https://fortworthgov.legistar.com/MainBody.aspx",
+        "https://fortworthgov.legistar.com/Departments.aspx",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.29837&y=32.998272&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
+    },
+    "Guadalupe County|Marion": {
+      "municipality": "City of Cibolo (Marion is the postal name)",
+      "type": "city",
+      "website": "https://www.cibolotx.gov/",
+      "bodies": [
+        {
+          "name": "Cibolo City Council",
+          "role": "governing",
+          "url": "https://www.cibolotx.gov/government/city_council.php",
+          "phone": "210-658-9900",
+          "address": "City of Cibolo, 200 South Main Street, Cibolo, TX 78108",
+          "members": [
+            {
+              "name": "Kara Latimer",
+              "title": "Mayor"
+            },
+            {
+              "name": "Jeff McGlothin",
+              "title": "Council Member, Place 1"
+            },
+            {
+              "name": "Randy Roberts",
+              "title": "Council Member, Place 2"
+            },
+            {
+              "name": "Marissa-Ellen Patterson",
+              "title": "Council Member, Place 3"
+            },
+            {
+              "name": "Katie Cunningham",
+              "title": "Council Member, Place 4"
+            },
+            {
+              "name": "Norma Sanchez-Stephens",
+              "title": "Council Member, At-Large Place 5"
+            },
+            {
+              "name": "Donetta Roberts",
+              "title": "Council Member, At-Large Place 6"
+            },
+            {
+              "name": "Summer Marie Brown",
+              "title": "Council Member, At-Large Place 7"
+            }
+          ]
+        },
+        {
+          "name": "Cibolo Planning & Zoning Commission",
+          "role": "planning",
+          "url": "https://www.cibolotx.gov/government/boards___commissions/planning___zoning_commission.php",
+          "phone": "210-658-9900",
+          "address": "City of Cibolo, 200 South Main Street, Cibolo, TX 78108",
+          "members": [
+            {
+              "name": "Anthony Sharp",
+              "title": "Member, District 1",
+              "email": "PZDistrict1@cibolotx.gov"
+            },
+            {
+              "name": "Jennifer Greve",
+              "title": "Member, District 2",
+              "email": "PZDistrict2@cibolotx.gov"
+            },
+            {
+              "name": "Angela Dodd",
+              "title": "Member, District 3",
+              "email": "PZDistrict3@cibolotx.gov"
+            },
+            {
+              "name": "Jacqueline Garcia",
+              "title": "Member, District 4",
+              "email": "PZDistrict4@cibolotx.gov"
+            },
+            {
+              "name": "Maria Fishback",
+              "title": "Member, District 5",
+              "email": "PZDistrict5@cibolotx.gov"
+            },
+            {
+              "name": "Mark Browne",
+              "title": "Member, District 6",
+              "email": "PZDistrict6@cibolotx.gov"
+            },
+            {
+              "name": "Emma Hubbard",
+              "title": "Member, District 7",
+              "email": "PZDistrict7@cibolotx.gov"
+            },
+            {
+              "name": "Dr. Emmanuel Msengi, PhD",
+              "title": "Alternate 1",
+              "email": "PZAlt1@cibolotx.gov"
+            },
+            {
+              "name": "John Nelli",
+              "title": "Alternate 2",
+              "email": "PZAlt2@cibolotx.gov"
+            }
+          ]
+        },
+        {
+          "name": "Cibolo Zoning Board of Adjustment",
+          "role": "zoning",
+          "url": "https://www.cibolotx.gov/government/boards___commissions/zoning_board_of_adjustment.php",
+          "phone": "210-658-9900",
+          "address": "City of Cibolo, 200 South Main Street, Cibolo, TX 78108",
+          "members": [
+            {
+              "name": "Tammi Lambert",
+              "title": "Member"
+            },
+            {
+              "name": "James Langham",
+              "title": "Member"
+            },
+            {
+              "name": "Duncan Jones",
+              "title": "Member"
+            },
+            {
+              "name": "Angela Dodd",
+              "title": "Member"
+            },
+            {
+              "name": "Mark Bryant",
+              "title": "Member"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "phone": "210-658-9900",
+        "address": "City of Cibolo, 200 South Main Street, Cibolo, TX 78108",
+        "label": "City Hall"
+      },
+      "confidence": "high",
+      "note": "THE SITE IS IN THE CITY OF CIBOLO, NOT MARION. The tracker files the Legacy Data Center (1000 Bolton Rd) under Marion, its postal name, but the site falls inside the Cibolo city limits on both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer. The Cibolo City Council decides the zoning after its Planning & Zoning Commission reports. The council page gives terms ending in November 2027 or November 2028, and Guadalupe County's official results for 3 November 2026 show only a Cibolo sales tax proposition, so no council seat was on that ballot. No emails are published for council members; the planning commission's district mailboxes are from its page, whose rows are taken to run in district order 1 to 7 as the mailbox names do. The Zoning Board of Adjustment has two regular seats and both alternate seats vacant.",
+      "sources": [
+        "https://www.cibolotx.gov/",
+        "https://www.cibolotx.gov/government/city_council.php",
+        "https://www.cibolotx.gov/government/boards___commissions/planning___zoning_commission.php",
+        "https://www.cibolotx.gov/government/boards___commissions/zoning_board_of_adjustment.php",
+        "https://www.cibolotx.gov/government/election_information/index.php",
+        "https://www.guadalupetx.gov/upload/page/0349/docs/110326/Official%20Summary%20Report%2011.17.2026.pdf",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.154655&y=29.520437&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-26"
     }
   }
 }
