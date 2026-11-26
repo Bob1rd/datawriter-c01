@@ -426,7 +426,7 @@
         {
           "name": "Miguel (Mike) Teran",
           "title": "Commissioner, Precinct 2",
-          "url": "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+          "url": "https://ep-county-elections-production.s3.amazonaws.com/documents/files/000/007/011/original/OF_FIN_ELEC_RES.pdf",
           "from": "2027-01-01"
         },
         {
@@ -445,7 +445,7 @@
         {
           "name": "Annette Griego",
           "title": "Commissioner, Precinct 4",
-          "url": "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+          "url": "https://ep-county-elections-production.s3.amazonaws.com/documents/files/000/007/011/original/OF_FIN_ELEC_RES.pdf",
           "from": "2027-01-01"
         }
       ],
@@ -456,7 +456,7 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "COMMISSIONER PRECINCTS 2 AND 4 CHANGE ON 1 JANUARY 2027. The El Paso County Elections results site for the November 2026 General & Special Election is headed 'Official Final Election Results' (last updated 20 November 2026): County Judge - Ricardo Samaniego (DEM, incumbent) 146,970, Minerva Torres Shelton (REP) 66,297; Commissioner Precinct 2 - Miguel (Mike) Teran (DEM) 34,074, Matt Sistrunk (REP) 10,420 (David Stout was not on the ballot); Commissioner Precinct 4 - Annette Griego (DEM) 40,854, Leo Arcos (REP) 21,576 (Sergio Coronado was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are the office mailboxes published on each member's page. Office phones: Pct 1 915-273-3594, Pct 2 915-273-3599, Pct 4 915-273-3596. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "COMMISSIONER PRECINCTS 2 AND 4 CHANGE ON 1 JANUARY 2027. El Paso County Elections posts 'Official Final Election Results' for the 3 November 2026 General and Special Election in its election archive (a summary report headed 'OFFICIAL FINAL ELECTION RESULTS', read on 26 November 2026; its results site carries the same heading, last updated 20 November 2026): County Judge - Ricardo Samaniego (DEM, incumbent) 146,970, Minerva Torres Shelton (REP) 66,297; Commissioner Precinct 2 - Miguel (Mike) Teran (DEM) 34,074, Matt Sistrunk (REP) 10,420 (David Stout was not on the ballot); Commissioner Precinct 4 - Annette Griego (DEM) 40,854, Leo Arcos (REP) 21,576 (Sergio Coronado was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are the office mailboxes published on each member's page. Office phones: Pct 1 915-273-3594, Pct 2 915-273-3599, Pct 4 915-273-3596. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
       "sources": [
         "https://www.epcounty.com/",
         "https://www.epcounty.com/27/Government",
@@ -466,9 +466,11 @@
         "https://www.epcounty.com/196/Commissioner-Precinct-3",
         "https://www.epcounty.com/197/Commissioner-Precinct-4",
         "https://epcountyvotestx.gov/",
-        "https://results.enr.clarityelections.com/TX/El_Paso/127348/"
+        "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+        "https://epcountyvotestx.gov/election-archives",
+        "https://ep-county-elections-production.s3.amazonaws.com/documents/files/000/007/011/original/OF_FIN_ELEC_RES.pdf"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-11-26"
     },
     "Guadalupe County": {
       "seat": "Seguin",
@@ -1387,13 +1389,6 @@
           ]
         }
       ],
-      "staff": [
-        {
-          "name": "Trista Evans",
-          "title": "City Secretary",
-          "url": "https://pflugerville.legistar.com/View.ashx?M=M&ID=1462779&GUID=CB06362B-2A77-4D77-A5CA-2FAEE352F33D"
-        }
-      ],
       "contact": {
         "form": "https://pflugervilletx-city-manager.form.transform.civicplus.com/45145",
         "phone": "512-990-6148",
@@ -1412,7 +1407,8 @@
         "https://pflugerville.legistar.com/View.ashx?M=A&ID=1461291&GUID=85993C56-868B-41EF-8225-8034BFAE6E6D",
         "https://pflugerville.legistar.com/View.ashx?M=A&ID=1463131&GUID=C5DAE62B-1921-490C-B7F9-64F1B70EAC76",
         "https://results.enr.clarityelections.com/TX/Travis/127492/",
-        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6246&y=30.48241&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6246&y=30.48241&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://pflugerville.legistar.com/View.ashx?M=M&ID=1462779&GUID=CB06362B-2A77-4D77-A5CA-2FAEE352F33D"
       ],
       "checked": "2026-11-26"
     },
