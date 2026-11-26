@@ -1,0 +1,974 @@
+{
+  "state": "TX",
+  "checked": "2026-11-23",
+  "counties": {
+    "Pecos County": {
+      "seat": "Fort Stockton",
+      "website": "https://www.co.pecos.tx.us/",
+      "leadershipPage": "https://www.co.pecos.tx.us/office/judge-commissioners/",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Joe Shuster",
+          "title": "County Judge",
+          "email": "judge@co.pecos.tx.us",
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Francisco Ramirez",
+          "title": "Commissioner, Precinct 1",
+          "email": "francisco.ramirez@co.pecos.tx.us",
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/"
+        },
+        {
+          "name": "Jerome Chavez",
+          "title": "Commissioner, Precinct 2",
+          "email": "jerome.chavez@co.pecos.tx.us",
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Mickey Jack Perry",
+          "title": "Commissioner, Precinct 3",
+          "email": "perrymickey10@yahoo.com",
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/"
+        },
+        {
+          "name": "Nathan Reeves",
+          "title": "Commissioner, Precinct 4",
+          "email": "nathan.reeves@co.pecos.tx.us",
+          "url": "https://www.co.pecos.tx.us/office/judge-commissioners/",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "judge@co.pecos.tx.us",
+        "phone": "(432) 336-2792",
+        "address": "Pecos County Courthouse, 103 W. Callaghan, Fort Stockton, TX 79735",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Election Information page posts only 'Unofficial Early Voting Results', 'Unofficial Combined Results For Pecos County' (a scanned image with no readable text) and a preliminary reconciliation of unofficial totals; no canvassed results were posted when read on 23 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. The Precinct 3 commissioner's published address is a personal mailbox, as printed on the county page. Precinct office phones: Pct 1 (432) 336-6261, Pct 2 (432) 336-5085, Pct 3 (432) 639-2841, Pct 4 (432) 336-6281. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.co.pecos.tx.us/",
+        "https://www.co.pecos.tx.us/office/judge-commissioners/",
+        "https://www.co.pecos.tx.us/election-information/",
+        "https://www.co.pecos.tx.us/wp-content/uploads/2026/11/20261103-Unofficial-Combined-Results-For-Pecos-County.pdf"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hill County": {
+      "seat": "Hillsboro",
+      "website": "https://www.co.hill.tx.us/",
+      "leadershipPage": "https://www.co.hill.tx.us/page/hill.Commissioners.Court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Shane Brassell",
+          "title": "County Judge",
+          "url": "https://www.co.hill.tx.us/page/hill.County.Judge"
+        },
+        {
+          "name": "Jim Holcomb",
+          "title": "Commissioner, Precinct 1",
+          "url": "https://www.co.hill.tx.us/page/hill.Commissioner.Pct1"
+        },
+        {
+          "name": "Larry Crumpton",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.co.hill.tx.us/page/hill.Commissioner.Pct2"
+        },
+        {
+          "name": "Martin Dudik",
+          "title": "Commissioner, Precinct 3",
+          "email": "mdudik@co.hill.tx.us",
+          "url": "https://www.co.hill.tx.us/page/hill.Commissioner.Pct3"
+        },
+        {
+          "name": "Martin Lake",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.co.hill.tx.us/page/hill.Commissioner.Pct4",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Allan Awtrey",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.co.hill.tx.us/upload/page/7619/docs/2026/canvass%20general%2011.3.26.pdf",
+          "from": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "phone": "254-582-4020",
+        "address": "Hill County Judge, P.O. Box 457, Hillsboro, TX 76645 (Hill County Courthouse, 1 N Waco St)",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COMMISSIONER PRECINCT 4 CHANGES ON 1 JANUARY 2027. The Hill County Elections page posts the 'General Election Canvass Approved Report': Commissioners Court order 2026-5514 of 13 November 2026 approving the canvass of the 3 November 2026 general election, with the elections administrator's certification of results and the cumulative report attached (the report's own page header still reads 'Unofficial Results'). It shows: County Judge - Shane Brassell (REP, incumbent) 10,853, unopposed; Commissioner Precinct 2 - Larry Crumpton (REP, incumbent) 2,704, unopposed; Commissioner Precinct 3, unexpired term - Martin Dudik (REP, incumbent) 1,900 (71.78%), Sarah Martin (DEM) 747; Commissioner Precinct 4 - Allan Awtrey (REP) 2,320, unopposed (Martin Lake was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county pages publish an email only for the Precinct 3 commissioner; the judge and the others give a phone: Pct 1 254-479-5107, Pct 2 254-694-3787, Pct 3 254-283-6554, Pct 4 254-687-2711. Staff not collected (the county has a Development Services / OSSF Permits office). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.co.hill.tx.us/",
+        "https://www.co.hill.tx.us/page/hill.Commissioners.Court",
+        "https://www.co.hill.tx.us/page/hill.County.Judge",
+        "https://www.co.hill.tx.us/page/hill.Commissioner.Pct1",
+        "https://www.co.hill.tx.us/page/hill.Commissioner.Pct2",
+        "https://www.co.hill.tx.us/page/hill.Commissioner.Pct3",
+        "https://www.co.hill.tx.us/page/hill.Commissioner.Pct4",
+        "https://www.co.hill.tx.us/page/hill.Elections",
+        "https://www.co.hill.tx.us/upload/page/7619/docs/2026/canvass%20general%2011.3.26.pdf"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hale County": {
+      "seat": "Plainview",
+      "website": "https://www.halecounty.org/",
+      "leadershipPage": "https://www.halecounty.org/commissioners/index.php",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "David Mull",
+          "title": "County Judge",
+          "url": "https://www.halecounty.org/judges_for_hale_county/new_page.php"
+        },
+        {
+          "name": "Dan Schafer",
+          "title": "Commissioner, Precinct 1",
+          "email": "dschafer@halecounty.org",
+          "url": "https://www.halecounty.org/commissioners/commissioner_pct_1.php"
+        },
+        {
+          "name": "Jerry Bright",
+          "title": "Commissioner, Precinct 2",
+          "email": "jbright@halecounty.org",
+          "url": "https://www.halecounty.org/commissioners/commissioner_pct_2.php"
+        },
+        {
+          "name": "Tim Abel",
+          "title": "Commissioner, Precinct 3",
+          "email": "tabel@halecounty.org",
+          "url": "https://www.halecounty.org/commissioners/commissioner_pct_3.php"
+        },
+        {
+          "name": "Benny Cantwell",
+          "title": "Commissioner, Precinct 4",
+          "email": "bcantwell@halecounty.org",
+          "url": "https://www.halecounty.org/commissioners/commissioner_pct_4.php"
+        }
+      ],
+      "contact": {
+        "phone": "(806) 291-5214",
+        "address": "Hale County Courthouse, 500 Broadway, Plainview, Texas 79072",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "No seat changes. The county clerk's 'November 3, 2026 Election' page posts a cumulative report headed 'Official Results' (run 17 November 2026, 33 of 33 precincts) and a canvass report of the same date: County Judge - David Mull (REP, incumbent) 6,077, unopposed; Commissioner Precinct 2 - Jerry Bright (REP, incumbent) 933, unopposed; Commissioner Precinct 4 - Benny Cantwell (REP, incumbent) 1,650, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the county judge; his page gives the office phone and names the court coordinator. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.halecounty.org/",
+        "https://www.halecounty.org/commissioners/index.php",
+        "https://www.halecounty.org/judges_for_hale_county/new_page.php",
+        "https://www.halecounty.org/commissioners/commissioner_pct_1.php",
+        "https://www.halecounty.org/commissioners/commissioner_pct_2.php",
+        "https://www.halecounty.org/commissioners/commissioner_pct_3.php",
+        "https://www.halecounty.org/commissioners/commissioner_pct_4.php",
+        "https://www.halecounty.org/county_offices/november_3,_2026_election.php",
+        "https://www.halecounty.org/Cumulative%20Results-11-17-2026%2008-09-44%20AM.pdf",
+        "https://www.halecounty.org/Canvass%20Results-11-17-2026%2009-05-53%20AM.pdf"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Haskell County": {
+      "seat": "Haskell",
+      "website": "https://www.haskellcountytx.gov/",
+      "leadershipPage": "https://www.haskellcountytx.gov/1209/Commissioners-Court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Kenny Thompson",
+          "title": "County Judge",
+          "email": "kenny.thompson@haskellcountytx.gov",
+          "url": "https://www.haskellcountytx.gov/1209/Commissioners-Court",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Jerry Don Garcia",
+          "title": "Commissioner, Precinct 1",
+          "email": "jerry.garcia@haskellcountytx.gov",
+          "url": "https://www.haskellcountytx.gov/1209/Commissioners-Court"
+        },
+        {
+          "name": "Bill Steele",
+          "title": "Commissioner, Precinct 2",
+          "email": "bill.steele@haskellcountytx.gov",
+          "url": "https://www.haskellcountytx.gov/1209/Commissioners-Court",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Matt Sanders",
+          "title": "Commissioner, Precinct 3",
+          "email": "matt.sanders@haskellcountytx.gov",
+          "url": "https://www.haskellcountytx.gov/1209/Commissioners-Court"
+        },
+        {
+          "name": "Russell Beakley",
+          "title": "Commissioner, Precinct 4",
+          "email": "russell.beakley@haskellcountytx.gov",
+          "url": "https://www.haskellcountytx.gov/1209/Commissioners-Court",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "kenny.thompson@haskellcountytx.gov",
+        "phone": "940-864-2851",
+        "address": "Haskell County Courthouse, 1 Ave D, Haskell, TX 79521",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial Election Results' (a scanned image with no readable text) and the hand-count audit certification; no canvassed results were posted when read on 23 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county's Commissioners Court page on 23 November 2026; the emails are the ones linked from that page. Phones: Pct 1 940-207-1336, Pct 2 940-207-9911, Pct 3 325-514-0255, Pct 4 940-207-9915. The county site has a 'Tax Abatement Information' page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.haskellcountytx.gov/",
+        "https://www.haskellcountytx.gov/1209/Commissioners-Court",
+        "https://www.haskellcountytx.gov/1194/Elections",
+        "https://www.haskellcountytx.gov/DocumentCenter/View/429/Unofficial-Election-Results-PDF"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Willacy County": {
+      "seat": "Raymondville",
+      "website": "https://www.willacy.gov/",
+      "leadershipPage": "https://www.willacy.gov/page/willacy.Commissioners.Court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Aurelio \"Keter\" Guerra",
+          "title": "County Judge",
+          "email": "aurelio.guerra@willacy.gov",
+          "url": "https://www.willacy.gov/page/willacy.County.Judge",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Micaela \"Kelly\" Zamorano-Alaniz",
+          "title": "Commissioner, Precinct 1",
+          "email": "commissioner.one@willacy.gov",
+          "url": "https://www.willacy.gov/page/willacy.Commissioners.Court"
+        },
+        {
+          "name": "Mario Tijerina",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.willacy.gov/page/willacy.Commissioners.Court",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Henry De La Paz",
+          "title": "Commissioner, Precinct 3",
+          "email": "henry.delapaz@willacy.gov",
+          "url": "https://www.willacy.gov/page/willacy.Commissioners.Court"
+        },
+        {
+          "name": "Ernie Garcia",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.willacy.gov/page/willacy.Commissioners.Court",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "aurelio.guerra@willacy.gov",
+        "phone": "(956) 689-3393",
+        "address": "Willacy County Judge, 576 W. Main Ave., Room #152, Raymondville, Texas 78580",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Willacy County Elections page posts only unofficial documents for that election ('Unofficial Election Result Totals by Precinct', 'Unofficial Totals Early Voting and Election Day Combined', a preliminary reconciliation); no canvassed results were posted when read on 23 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails: the Precinct 2 link on the court page goes to the commissioners' administrative assistant (cindy.concha@willacy.gov), and the Precinct 4 link is mistyped on the page (a comma in place of the dot), so neither is recorded as the commissioner's own address. Commissioners' office: 576 W. Main Ave., Room #145, Raymondville, (956) 689-4214. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.willacy.gov/",
+        "https://www.willacy.gov/page/willacy.Commissioners.Court",
+        "https://www.willacy.gov/page/willacy.County.Judge",
+        "https://www.willacy.gov/page/willacy.Elections"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Angelina County": {
+      "seat": "Lufkin",
+      "website": "https://www.angelinacounty.net/",
+      "leadershipPage": "https://www.angelinacounty.net/comcourt/",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Keith Wright",
+          "title": "County Judge",
+          "url": "https://www.angelinacounty.net/cojudge/"
+        },
+        {
+          "name": "Tim Sprinkle",
+          "title": "Commissioner, Precinct 1",
+          "url": "https://www.angelinacounty.net/comcourt/"
+        },
+        {
+          "name": "Kermit Kennedy",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.angelinacounty.net/comcourt/"
+        },
+        {
+          "name": "Tom Berry",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.angelinacounty.net/comcourt/"
+        },
+        {
+          "name": "Kenneth Jeffrey",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.angelinacounty.net/comcourt/"
+        }
+      ],
+      "contact": {
+        "phone": "936-634-5413",
+        "address": "Angelina County Judge, Angelina County Courthouse, P.O. Box 908, Lufkin, Texas 75902-0908 (211 East Shepherd)",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "No seat changes. The Angelina County Elections page posts 'Official Results' for the 3 November 2026 general election (summary results per polling location, generated 13 November 2026; a scanned table read from the page images): County Judge - Keith Wright (REP, incumbent) 20,280, unopposed; Commissioner Precinct 1 - Tim Sprinkle (REP, incumbent) 6,291, unopposed; Commissioner Precinct 2 - Kermit A. Kennedy (DEM, incumbent) 2,751, Donnie G. Puckett (REP) 1,627; Commissioner Precinct 4 - Kenneth Jeffrey (REP, incumbent) 5,422, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email address could be read for the judge or the commissioners (the judge's page lists staff under 'Staff / Email' without a readable address). The County Judge's page posts the county's tax abatement guidelines, an application for economic development assistance and its reinvestment zone orders. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.angelinacounty.net/",
+        "https://www.angelinacounty.net/comcourt/",
+        "https://www.angelinacounty.net/cojudge/",
+        "https://www.angelinacounty.net/elections/",
+        "https://www.angelinacounty.net/files/pdf/elections/pdf/2026/110326/official_general_election_results_11032026.pdf"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hunt County": {
+      "seat": "Greenville",
+      "website": "https://www.huntcounty.net/",
+      "leadershipPage": "https://www.huntcounty.net/page/commissionerscourt",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Bobby W. Stovall",
+          "title": "County Judge",
+          "url": "https://www.huntcounty.net/page/countyjudge",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Mark Hutchins",
+          "title": "County Judge",
+          "url": "https://www.huntcounty.net/upload/page/0094/2026/OfficialResults-11-3-2026.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Daren Money",
+          "title": "Commissioner, Precinct 1",
+          "url": "https://www.huntcounty.net/page/commissioner1"
+        },
+        {
+          "name": "David Monroe",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.huntcounty.net/page/commissioner2"
+        },
+        {
+          "name": "Garry Smith",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.huntcounty.net/page/commissioner3"
+        },
+        {
+          "name": "Steven M. Harrison",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.huntcounty.net/page/commissioner4"
+        }
+      ],
+      "contact": {
+        "form": "https://www.huntcounty.net/page/countyjudge",
+        "phone": "(903) 408-4146",
+        "address": "Hunt County Judge, 2507 Lee St., 2nd Floor, Greenville, Texas 75401",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. Hunt County Elections links '11-03-2026 - Official Results' and its results site, headed 'Official Results' (last updated 23 November 2026; the PDF cumulative report was run on 17 November 2026 with 75 of 75 precincts, although its page header still prints 'Unofficial Results'). They show: County Judge - Mark Hutchins (REP) 27,298, unopposed (Judge Bobby W. Stovall was not on the ballot); Commissioner Precinct 1, unexpired term - Daren 'Peanut' Money (REP, incumbent) 5,797, unopposed; Commissioner Precinct 2 - David Monroe (REP, incumbent) 9,398, unopposed; Commissioner Precinct 4 - Steven M. Harrison (REP, incumbent) 4,264, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge or commissioners; each page has a contact form. Commissioners' office: 2507 Lee St., First Floor, Room 107, Greenville, (903) 408-4195. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.huntcounty.net/",
+        "https://www.huntcounty.net/page/commissionerscourt",
+        "https://www.huntcounty.net/page/countyjudge",
+        "https://www.huntcounty.net/page/commissioner1",
+        "https://www.huntcounty.net/page/commissioner2",
+        "https://www.huntcounty.net/page/commissioner3",
+        "https://www.huntcounty.net/page/commissioner4",
+        "https://www.huntcounty.net/page/election",
+        "https://www.huntcounty.net/upload/page/0094/2026/OfficialResults-11-3-2026.pdf",
+        "https://results.enr.clarityelections.com/TX/Hunt/127589/web.345435/#/summary"
+      ],
+      "checked": "2026-11-23"
+    },
+    "El Paso County": {
+      "seat": "El Paso",
+      "website": "https://www.epcounty.com/",
+      "leadershipPage": "https://www.epcounty.com/165/Commissioners-Court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Ricardo A. Samaniego",
+          "title": "County Judge",
+          "email": "CountyJudge@epcountytx.gov",
+          "url": "https://www.epcounty.com/206/County-Judge"
+        },
+        {
+          "name": "Jackie Butler",
+          "title": "Commissioner, Precinct 1",
+          "email": "Commissioner1@epcounty.com",
+          "url": "https://www.epcounty.com/194/Commissioner-Precinct-1"
+        },
+        {
+          "name": "David Stout",
+          "title": "Commissioner, Precinct 2",
+          "email": "Commissioner2@epcounty.com",
+          "url": "https://www.epcounty.com/195/Commissioner-Precinct-2",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Miguel (Mike) Teran",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Iliana Holguin",
+          "title": "Commissioner, Precinct 3",
+          "email": "commissioner3@epcounty.com",
+          "url": "https://www.epcounty.com/196/Commissioner-Precinct-3"
+        },
+        {
+          "name": "Sergio Coronado",
+          "title": "Commissioner, Precinct 4",
+          "email": "commissioner4@epcounty.com",
+          "url": "https://www.epcounty.com/197/Commissioner-Precinct-4",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Annette Griego",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://results.enr.clarityelections.com/TX/El_Paso/127348/",
+          "from": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "CountyJudge@epcountytx.gov",
+        "phone": "915-273-3591",
+        "address": "El Paso County Judge, 500 E San Antonio, Suite 301, El Paso, TX 79901",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COMMISSIONER PRECINCTS 2 AND 4 CHANGE ON 1 JANUARY 2027. The El Paso County Elections results site for the November 2026 General & Special Election is headed 'Official Final Election Results' (last updated 20 November 2026): County Judge - Ricardo Samaniego (DEM, incumbent) 146,970, Minerva Torres Shelton (REP) 66,297; Commissioner Precinct 2 - Miguel (Mike) Teran (DEM) 34,074, Matt Sistrunk (REP) 10,420 (David Stout was not on the ballot); Commissioner Precinct 4 - Annette Griego (DEM) 40,854, Leo Arcos (REP) 21,576 (Sergio Coronado was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are the office mailboxes published on each member's page. Office phones: Pct 1 915-273-3594, Pct 2 915-273-3599, Pct 4 915-273-3596. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.epcounty.com/",
+        "https://www.epcounty.com/27/Government",
+        "https://www.epcounty.com/206/County-Judge",
+        "https://www.epcounty.com/194/Commissioner-Precinct-1",
+        "https://www.epcounty.com/195/Commissioner-Precinct-2",
+        "https://www.epcounty.com/196/Commissioner-Precinct-3",
+        "https://www.epcounty.com/197/Commissioner-Precinct-4",
+        "https://epcountyvotes.com/",
+        "https://results.enr.clarityelections.com/TX/El_Paso/127348/"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Guadalupe County": {
+      "seat": "Seguin",
+      "website": "https://www.guadalupetx.gov/",
+      "leadershipPage": "https://www.guadalupetx.gov/page/commcourt.home",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Kyle Kutscher",
+          "title": "County Judge",
+          "email": "kyle.kutscher@guadalupetx.gov",
+          "url": "https://www.guadalupetx.gov/page/commcourt.home",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Michael R. Carpenter",
+          "title": "County Judge",
+          "url": "https://www.guadalupetx.gov/upload/page/0349/docs/110326/Official%20Summary%20Report%2011.17.2026.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Jacqueline \"Jackie\" Ott",
+          "title": "Commissioner, Precinct 1",
+          "email": "jacqueline.ott@guadalupetx.gov",
+          "url": "https://www.guadalupetx.gov/page/commcourt.home"
+        },
+        {
+          "name": "Drew Engelke",
+          "title": "Commissioner, Precinct 2",
+          "email": "drew.engelke@guadalupetx.gov",
+          "url": "https://www.guadalupetx.gov/page/commcourt.home",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Ronnie Clark",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.guadalupetx.gov/upload/page/0349/docs/110326/Official%20Summary%20Report%2011.17.2026.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Jim Wolverton",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.guadalupetx.gov/page/commcourt.home"
+        },
+        {
+          "name": "Stephen Germann",
+          "title": "Commissioner, Precinct 4",
+          "email": "stephen.germann@guadalupetx.gov",
+          "url": "https://www.guadalupetx.gov/page/commcourt.home"
+        }
+      ],
+      "contact": {
+        "email": "kyle.kutscher@guadalupetx.gov",
+        "phone": "830-303-8867",
+        "address": "Guadalupe County Judge, 101 East Court Street, Seguin, Texas 78155",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COUNTY JUDGE AND COMMISSIONER PRECINCT 2 CHANGE ON 1 JANUARY 2027. Guadalupe County Elections posts a summary report headed 'OFFICIAL RESULTS' for the 3 November 2026 General & Special Elections (run 17 November 2026; the page gives 9 November as the canvass date): County Judge - Michael R. Carpenter 45,383, unopposed (Judge Kyle Kutscher was not on the ballot); Commissioner Precinct 2 - Ronnie Clark 9,636, unopposed (Drew Engelke was not on the ballot); Commissioner Precinct 3, unexpired term - Jim Wolverton (REP, incumbent) 10,261, unopposed; Commissioner Precinct 4 - Stephen Germann (incumbent) 12,626, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the outgoing judge's own address and will go stale on 1 January 2027. No email is recorded for the Precinct 3 commissioner: the address shown on the court page for him links to a different mailbox. Commissioners' phone: (830) 303-8857 (press 1 to 4 for the precinct). The court's pages post the county's tax abatement notices. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.guadalupetx.gov/",
+        "https://www.guadalupetx.gov/page/commcourt.home",
+        "https://www.guadalupetx.gov/page/cojudge.home",
+        "https://www.guadalupetx.gov/page/elections.election1",
+        "https://www.guadalupetx.gov/page/elections.history",
+        "https://www.guadalupetx.gov/upload/page/0349/docs/110326/Official%20Summary%20Report%2011.17.2026.pdf"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Bell County": {
+      "seat": "Belton",
+      "website": "https://www.bellcountytx.com/",
+      "leadershipPage": "https://www.bellcountytx.com/county_government/commissioners_court/index.php",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "David Blackburn",
+          "title": "County Judge",
+          "email": "david.blackburn@bellcounty.texas.gov",
+          "url": "https://www.bellcountytx.com/county_government/commissioners_court/county_judge.php"
+        },
+        {
+          "name": "Russell Schneider",
+          "title": "Commissioner, Precinct 1",
+          "email": "russell.schneider@bellcounty.texas.gov",
+          "url": "https://www.bellcountytx.com/county_government/commissioners_court/precinct_1.php"
+        },
+        {
+          "name": "Bobby Whitson",
+          "title": "Commissioner, Precinct 2",
+          "email": "bobby.whitson@bellcounty.texas.gov",
+          "url": "https://www.bellcountytx.com/county_government/commissioners_court/precinct_2.php",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Stacey L. Wilson",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.bellcountytx.com/elections/Results/20261103_Summary_Report.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Greg Reynolds",
+          "title": "Commissioner, Precinct 3",
+          "email": "greg.reynolds@bellcounty.texas.gov",
+          "url": "https://www.bellcountytx.com/county_government/commissioners_court/precinct_3.php"
+        },
+        {
+          "name": "Louie Minor",
+          "title": "Commissioner, Precinct 4",
+          "email": "louie.minor@bellcounty.texas.gov",
+          "url": "https://www.bellcountytx.com/county_government/commissioners_court/precinct_4.php",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Ernest Wilkerson",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.bellcountytx.com/elections/Results/20261103_Summary_Report.pdf",
+          "from": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "david.blackburn@bellcounty.texas.gov",
+        "phone": "(254) 933-5105",
+        "address": "Bell County Judge, P.O. Box 768, Belton, Texas 76513 (101 E. Central Avenue)",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COMMISSIONER PRECINCTS 2 AND 4 CHANGE ON 1 JANUARY 2027. The Bell County Elections results archive posts the 3 November 2026 General Election summary report headed 'OFFICIAL RESULTS' (run 17 November 2026; a scanned document read from the page images, with the same totals as the county's election-night results site): County Judge - David Blackburn (REP, incumbent) 71,308, unopposed; Commissioner Precinct 2 - Stacey L. Wilson (DEM) 16,036, Bobby Whitson (REP, incumbent) 13,770; Commissioner Precinct 4 - Ernest Wilkerson (DEM) 12,968, Curtis Emmons (REP) 6,536 (Louie Minor was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Office phones: Pct 1 (254) 933-5101, Pct 2 (254) 933-5102, Pct 3 (254) 933-5103, Pct 4 (254) 933-5104. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.bellcountytx.com/",
+        "https://www.bellcountytx.com/county_government/commissioners_court/index.php",
+        "https://www.bellcountytx.com/county_government/commissioners_court/county_judge.php",
+        "https://www.bellcountytx.com/county_government/commissioners_court/precinct_1.php",
+        "https://www.bellcountytx.com/county_government/commissioners_court/precinct_2.php",
+        "https://www.bellcountytx.com/county_government/commissioners_court/precinct_3.php",
+        "https://www.bellcountytx.com/county_government/commissioners_court/precinct_4.php",
+        "https://www.bellcountytx.com/departments/elections/index.php",
+        "https://www.bellcountytx.com/departments/elections/elections_archive.php",
+        "https://www.bellcountytx.com/elections/Results/20261103_Summary_Report.pdf",
+        "https://results.enr.clarityelections.com/TX/Bell/127475/"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Denton County": {
+      "seat": "Denton",
+      "website": "https://www.dentoncounty.gov/",
+      "leadershipPage": "https://www.dentoncounty.gov/165/Commissioners-Court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Andy Eads",
+          "title": "County Judge",
+          "url": "https://www.dentoncounty.gov/167/Biography",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Ryan Williams",
+          "title": "Commissioner, Precinct 1",
+          "url": "https://www.dentoncounty.gov/1516/Ryan-Williams"
+        },
+        {
+          "name": "Kevin Falconer",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.dentoncounty.gov/240/Kevin-Falconer",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Bobbie J. Mitchell",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.dentoncounty.gov/251/Bobbie-J-Mitchell"
+        },
+        {
+          "name": "Dianne Edmondson",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.dentoncounty.gov/562/Dianne-Edmondson",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "form": "https://www.dentoncounty.gov/FormCenter/Contact-Forms-4/Commissioners-Court-County-Judge-49",
+        "phone": "940-349-2820",
+        "address": "Denton County Commissioners Court, 1 Courthouse Drive, Suite 3100, Denton, TX 76208",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Denton County Elections results site is still headed 'Final Unofficial Results' (last updated 10 November 2026) and no canvass was found on votedenton.gov when read on 23 November 2026. Unofficial returns: County Judge - Andy Eads (REP, incumbent) 193,218, Nick Pappas (DEM) 187,571; Commissioner Precinct 2 - Candace Valenzuela (DEM) 46,500, Kevin Falconer (REP, incumbent) 41,909; Commissioner Precinct 4 - David Wylie (REP) 58,357, Stephanie Draper (DEM) 47,174 (Dianne Edmondson is not a candidate on that ballot, so her term ends whoever wins). Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and each new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. No email is published for the judge or commissioners; each has a contact form. Phones: Pct 1 940-349-2810, Pct 3 972-434-4780, Pct 4 972-434-3960. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.dentoncounty.gov/",
+        "https://www.dentoncounty.gov/165/Commissioners-Court",
+        "https://www.dentoncounty.gov/167/Biography",
+        "https://www.dentoncounty.gov/1516/Ryan-Williams",
+        "https://www.dentoncounty.gov/240/Kevin-Falconer",
+        "https://www.dentoncounty.gov/251/Bobbie-J-Mitchell",
+        "https://www.dentoncounty.gov/562/Dianne-Edmondson",
+        "https://www.dentoncounty.gov/1021/Elections",
+        "https://www.votedenton.gov/election-results-and-maps/election-results/",
+        "https://results.enr.clarityelections.com/TX/Denton/127398/"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Travis County": {
+      "seat": "Austin",
+      "website": "https://www.traviscountytx.gov/",
+      "leadershipPage": "https://www.traviscountytx.gov/commissioners-court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Andy Brown",
+          "title": "County Judge",
+          "email": "Judge@TravisCountytx.gov",
+          "url": "https://www.traviscountytx.gov/commissioners-court/county-judge"
+        },
+        {
+          "name": "Jeff Travillion",
+          "title": "Commissioner, Precinct 1",
+          "email": "Jeffrey.Travillion@traviscountytx.gov",
+          "url": "https://www.traviscountytx.gov/commissioners-court/precinct-one"
+        },
+        {
+          "name": "Brigid Shea",
+          "title": "Commissioner, Precinct 2",
+          "email": "Brigid.Shea@traviscountytx.gov",
+          "url": "https://www.traviscountytx.gov/commissioners-court/precinct-two"
+        },
+        {
+          "name": "Ann Howard",
+          "title": "Commissioner, Precinct 3",
+          "email": "Precinct3Constituents@traviscountytx.gov",
+          "url": "https://www.traviscountytx.gov/commissioners-court/precinct-three"
+        },
+        {
+          "name": "George Morales",
+          "title": "Commissioner, Precinct 4",
+          "email": "george.morales@traviscountytx.gov",
+          "url": "https://www.traviscountytx.gov/commissioners-court/precinct-four"
+        }
+      ],
+      "contact": {
+        "email": "Judge@TravisCountytx.gov",
+        "phone": "(512) 854-9555",
+        "address": "Travis County Judge, P.O. Box 1748, Austin, TX 78767 (700 Lavaca, Austin, TX 78701)",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "No seat changes. The Travis County Clerk's results site for the 3 November 2026 Joint General and Special Elections is headed 'Official Results' (201 of 201 vote centers; last updated 10 November 2026), and the clerk has posted the 'Election Reconciliation - Official Totals': County Judge - Andy Brown (DEM, incumbent) 404,762, unopposed; Commissioner Precinct 2 - Brigid Shea (DEM, incumbent) 101,512, unopposed; Commissioner Precinct 4 - George Morales III (DEM, incumbent) 87,798, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The judge's address is his office's general mailbox and the Precinct 3 address is that office's constituent mailbox, both as published. Office phones: Pct 1 (512) 854-9111, Pct 2 (512) 854-9222, Pct 3 512-854-9333, Pct 4 (512) 854-9444. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.traviscountytx.gov/",
+        "https://www.traviscountytx.gov/commissioners-court",
+        "https://www.traviscountytx.gov/commissioners-court/county-judge",
+        "https://www.traviscountytx.gov/commissioners-court/precinct-one",
+        "https://www.traviscountytx.gov/commissioners-court/precinct-two",
+        "https://www.traviscountytx.gov/commissioners-court/precinct-three",
+        "https://www.traviscountytx.gov/commissioners-court/precinct-four",
+        "https://votetravis.gov/current-election-information/election-results-and-reconciliation-forms/",
+        "https://results.enr.clarityelections.com/TX/Travis/127492/"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Reeves County": {
+      "seat": "Pecos",
+      "website": "https://www.reevescounty.org/",
+      "leadershipPage": "https://www.sos.state.tx.us/elections/voter/judges.shtml",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Leo Hung",
+          "title": "County Judge",
+          "url": "https://www.sos.state.tx.us/elections/voter/judges.shtml",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "address": "Reeves County Judge, P.O. Box 867, Pecos, TX 79772",
+        "label": "the County Judge's office"
+      },
+      "confidence": "low",
+      "note": "COUNTY SITE COULD NOT BE READ: ONLY THE COUNTY JUDGE IS LISTED. The county's website (reevescounty.org) refused every scripted request ('Access Denied'), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If he was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.reevescounty.org/",
+        "https://www.sos.state.tx.us/elections/voter/judges.shtml"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Childress County": {
+      "seat": "Childress",
+      "leadershipPage": "https://www.sos.state.tx.us/elections/voter/judges.shtml",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Kimberly R. Jones",
+          "title": "County Judge",
+          "url": "https://www.sos.state.tx.us/elections/voter/judges.shtml",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "address": "Childress County Judge, Courthouse, Box 1, Childress, TX 79201",
+        "label": "the County Judge's office"
+      },
+      "confidence": "low",
+      "note": "NO COUNTY WEBSITE COULD BE FOUND OR READ: ONLY THE COUNTY JUDGE IS LISTED. No working official website for Childress County was found (the addresses tried did not resolve), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If she was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.sos.state.tx.us/elections/voter/judges.shtml"
+      ],
+      "checked": "2026-11-23"
+    }
+  },
+  "munis": {
+    "Childress County|Childress": {
+      "municipality": "Unincorporated Childress County, east of Childress",
+      "type": "unincorporated community",
+      "note": "The tracker's Childress projects are not in the City of Childress. All three sites (620 FM 1033, County Road AA and 525 B County Road 23) fall outside every city on the US Census Bureau boundary file, with no city limit within 4 km; Childress is the postal name. No city zoning applies; the Childress County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.056885&y=34.383278&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.053&y=34.37564&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.04022&y=34.36878&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Childress County|near Childress": {
+      "municipality": "Unincorporated Childress County, near Childress",
+      "type": "unincorporated community",
+      "note": "The tracker gives no street address for Project Fei; its point falls outside every city on the US Census Bureau boundary file, several miles east of the City of Childress. No city zoning applies; the Childress County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.094&y=34.37431&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Pecos County|Fort Stockton": {
+      "municipality": "Unincorporated Pecos County (Fort Stockton postal address)",
+      "type": "unincorporated community",
+      "note": "Neither tracker project is inside the City of Fort Stockton. 6000 TX-18 is about 11 miles north of the city and Project Horizon (King Rd) is far to the south-east; both fall outside every city on the US Census Bureau boundary file. Fort Stockton is the postal name. No city zoning applies; the Pecos County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-102.88877&y=31.05237&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-102.509315&y=30.421732&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Pecos County|Pecos County": {
+      "municipality": "Unincorporated Pecos County",
+      "type": "unincorporated community",
+      "note": "The GW Ranch site (given as 6000 Texas State Highway 18, an approximate location) falls outside every city on the US Census Bureau boundary file. No city zoning applies; the Pecos County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-102.89146&y=31.147247&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hill County|Hillsboro": {
+      "municipality": "Unincorporated Hill County, north of Hillsboro (Airport Blvd)",
+      "type": "unincorporated community",
+      "note": "THE SITE IS OUTSIDE THE HILLSBORO CITY LIMITS on the boundary files: 1000 Airport Blvd, by the Hillsboro airport about 5 miles north of downtown, falls outside every city, with the nearest city limit more than 1.5 km away. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. A Texas city zones only inside its limits. Unless the City of Hillsboro has annexed the land since those files, its council does not vote on zoning there. The city's officials are listed under the tracker's 'Hill County' place, whose site is inside the city. No city zoning applies; the Hill County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.09979&y=32.08659&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hill County|Hubbard": {
+      "municipality": "Unincorporated Hill County, near Hubbard",
+      "type": "unincorporated community",
+      "note": "357 HCR 3372 is a county-road address outside the City of Hubbard; it falls outside every city on the US Census Bureau boundary file. Hubbard is the postal name. No city zoning applies; the Hill County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.74779&y=31.823338&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Travis County|Mustang Ridge": {
+      "municipality": "Unincorporated Travis County, next to Mustang Ridge",
+      "type": "unincorporated community",
+      "note": "LOCATION UNCERTAIN. The tracker gives no address for Project Mockingbird and rates its location as low confidence. Its point falls outside every city on the boundary files, roughly 1 km from the City of Mustang Ridge limits. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. If the real site turns out to be inside Mustang Ridge, that city's council decides the zoning instead; its officials were not collected. No city zoning applies; the Travis County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "low",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.6772&y=30.05179&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Bell County|Temple": {
+      "municipality": "Unincorporated Bell County, south-east of Temple (Bob White Rd)",
+      "type": "unincorporated community",
+      "note": "THE TWO UNDECIDED SITES ARE OUTSIDE THE TEMPLE CITY LIMITS on the boundary files: Rowan AUS01 (1601 Bob White Rd) and Rowan AUS02 (1855 Bob White Rd) fall outside every city, a few hundred metres from the Temple limits, in the area where a city reviews plats but cannot zone. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. The tracker's third Temple record, the operating Meta data center at 3103 Industrial Boulevard, is inside the City of Temple. Unless Temple has annexed the Bob White Rd land since those files, the city council does not vote on zoning there; City of Temple officials were not collected. No city zoning applies; the Bell County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.2875&y=31.06445&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.29487&y=31.065372&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.3644&y=31.13252&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hale County|Abernathy": {
+      "municipality": "Unincorporated Hale County, by Abernathy",
+      "type": "unincorporated community",
+      "note": "Project Caprock (1498 County Road 315) is north of the City of Abernathy and outside every city on the boundary files. The tracker gives no address for the Google Abernathy project and rates its location as low confidence; its point also falls outside the city, within about 500 m of the Abernathy limits. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. If the Google site turns out to be inside Abernathy, that city's council decides the zoning instead; its officials were not collected. No city zoning applies; the Hale County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.85285&y=33.86355&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.85482&y=33.8333&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Reeves County|Between Odessa and Pecos": {
+      "municipality": "Unincorporated Reeves County (near the Waha gas hub)",
+      "type": "unincorporated community",
+      "note": "The tracker gives only an approximate location ('close to Waha Gas Hub', low confidence); its point falls outside every city on the US Census Bureau boundary file, in open country far from any city limit. No city zoning applies; the Reeves County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-103.10906&y=31.316566&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Reeves County|Pecos": {
+      "municipality": "Unincorporated Reeves County (Pecos postal address)",
+      "type": "unincorporated community",
+      "note": "1939 Farm to Market 2119 is about 10 miles north-west of the City of Pecos and falls outside every city on the US Census Bureau boundary file. Pecos is the postal name. No city zoning applies; the Reeves County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-103.80071&y=31.533497&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Haskell County|Haskell": {
+      "municipality": "Unincorporated Haskell County (Haskell postal address)",
+      "type": "unincorporated community",
+      "note": "1362 Red Creek Rd is about 10 miles east of the City of Haskell and falls outside every city on the US Census Bureau boundary file. Haskell is the postal name. No city zoning applies; the Haskell County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-99.56995&y=33.13765&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Haskell County|Lueders": {
+      "municipality": "Unincorporated Haskell County, north of Lueders",
+      "type": "unincorporated community",
+      "note": "The Bean Rd site is in the south of Haskell County and falls outside every city on the US Census Bureau boundary file. Lueders is the postal name; the City of Lueders itself is across the county line in Jones County. No city zoning applies; the Haskell County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-99.5673&y=32.98045&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Angelina County|Lufkin": {
+      "municipality": "Unincorporated Angelina County, outside Lufkin",
+      "type": "unincorporated community",
+      "note": "BOTH SITES ARE OUTSIDE THE LUFKIN CITY LIMITS on the boundary files. HyperDataGrid (Ben Dunn Rd and Hwy 103) is about 8 miles west of the city, far from any city limit. Project Lufkin / Amp Z (near Peoples St, east of the city) falls just outside, within about 500 m of the Lufkin limits. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. Unless the City of Lufkin has annexed the Amp Z land since those files, its council does not vote on zoning there; City of Lufkin officials were not collected. No city zoning applies; the Angelina County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.87004&y=31.378511&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.677475&y=31.3579&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Guadalupe County|Zorn": {
+      "municipality": "Zorn (unincorporated Guadalupe County)",
+      "type": "unincorporated community",
+      "note": "Zorn is an unincorporated community on State Highway 123 north of Seguin. The site (Hwy 123, about 0.3 miles south-west of FM 1979) falls outside every city on the US Census Bureau boundary file; the nearest city limit, San Marcos, is more than 1.5 km away. No city zoning applies; the Guadalupe County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.98925&y=29.74312&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Willacy County|near Lyford": {
+      "municipality": "Unincorporated Willacy County, near Lyford",
+      "type": "unincorporated community",
+      "note": "The tracker gives no address for Project Hedy and rates its location as low confidence; its point falls outside every city on the US Census Bureau boundary file, west of the City of Lyford. No city zoning applies; the Willacy County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.585&y=26.32319&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Willacy County|Santa Monica": {
+      "municipality": "Santa Monica (unincorporated Willacy County)",
+      "type": "unincorporated community",
+      "note": "Santa Monica is an unincorporated community, not a city government. The site (WC County Line Rd and FM 1420) falls outside every city on the US Census Bureau boundary file. No city zoning applies; the Willacy County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.5874&y=26.37778&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hunt County|Quinlan": {
+      "municipality": "Unincorporated Hunt County (Quinlan postal address)",
+      "type": "unincorporated community",
+      "note": "4642 County Road 3508 is north-east of the City of Quinlan and falls outside every city on the US Census Bureau boundary file, with no city limit within 4 km. Quinlan is the postal name. No city zoning applies; the Hunt County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.08421&y=32.988132&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    },
+    "Hunt County|Royse City": {
+      "municipality": "Unincorporated Hunt County, east of Royse City",
+      "type": "unincorporated community",
+      "note": "THE SITE IS OUTSIDE THE ROYSE CITY LIMITS on the boundary files: 4989 County Road 2656 falls outside every city, within about 500 m of the Royse City limits. Both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer were checked. Unless Royse City has annexed the land since those files, its council does not vote on zoning there; Royse City officials were not collected. No city zoning applies; the Hunt County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.29096&y=33.01387&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+      ],
+      "checked": "2026-11-23"
+    }
+  }
+}
