@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (159)
+## No successor on file (161)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -123,6 +123,8 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | CA | San Mateo County | Supervisor, District 5 | David Canepa | not on file |
 | 2027-01-04 | CA | Solano County | Supervisor, District 4 | John M. Vasquez | not on file |
 | 2027-01-04 | NV | Storey County | Chairman, Commissioner, District 2 (Virginia City Highlands) | Jay Carmona | not on file |
+| 2027-01-04 | NV | Lyon County | Chair, Commissioner, District 2 | Scott Keller | not on file |
+| 2027-01-04 | NV | Lyon County | Commissioner, District 5 | Dave Hockaday | not on file |
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |

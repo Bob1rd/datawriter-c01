@@ -46,7 +46,10 @@ function checkPerson(p, where, ctx) {
   if (!isObj(p) || typeof p.name !== 'string' || !p.name.trim()) { errors.push(`${where}: a person needs a name`); return; }
   const at = `${where} / ${p.name}`;
   if (/not verified|unknown|vacant|tbd/i.test(p.name)) errors.push(`${at}: a placeholder is not a name; leave the seat out and say so in the note`);
+  // A letter is addressed with the name and the title as written, so both must be the real thing.
+  if (/^(supervisor|commissioner|council\s?(member|man|woman)?|mayor|judge|chair(man|woman)?|trustee|alder\w*|director)\s/i.test(p.name) || p.name.trim().split(/\s+/).length < 2) errors.push(`${at}: give the full name (a surname alone, or a title in the name, cannot address a letter); leave the person out if it was not read`);
   if (p.title != null && typeof p.title !== 'string') errors.push(`${at}: title must be text`);
+  if (typeof p.title === 'string' && /not read|not verified|unknown/i.test(p.title)) errors.push(`${at}: the title holds a research remark; put remarks in the record's note`);
   if (p.email != null && !isEmail(p.email)) errors.push(`${at}: "${p.email}" is not a plain email address`);
   if (p.url != null && !isUrl(p.url)) errors.push(`${at}: url must be a web address`);
   for (const k of ['from', 'until']) if (p[k] != null && !isDate(p[k])) errors.push(`${at}: ${k} must be YYYY-MM-DD`);

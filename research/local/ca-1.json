@@ -1,6 +1,6 @@
 {
  "state": "CA",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "counties": {
   "Santa Clara County": {
    "seat": "San Jose",
@@ -97,7 +97,7 @@
     "https://sccgov.iqm2.com/Citizens/Board/1366-Planning-Commission",
     "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=16066&Inline=True&f=agenda.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "San Mateo County": {
    "seat": "Redwood City",
@@ -219,26 +219,6 @@
      "name": "Phillip Peters",
      "title": "Chairman, Board of Supervisors",
      "url": "https://kern.granicus.com/DocumentViewer.php?file=kern_1b5b2d8f5b4f0a324d5c9544ce67189d.pdf"
-    },
-    {
-     "name": "Supervisor Parlier",
-     "title": "Supervisor (first name and district not read)",
-     "url": "https://kern.granicus.com/DocumentViewer.php?file=kern_1b5b2d8f5b4f0a324d5c9544ce67189d.pdf"
-    },
-    {
-     "name": "Supervisor Flores",
-     "title": "Supervisor (first name and district not read)",
-     "url": "https://kern.granicus.com/DocumentViewer.php?file=kern_1b5b2d8f5b4f0a324d5c9544ce67189d.pdf"
-    },
-    {
-     "name": "Supervisor Couch",
-     "title": "Supervisor (first name and district not read)",
-     "url": "https://kern.granicus.com/DocumentViewer.php?file=kern_1b5b2d8f5b4f0a324d5c9544ce67189d.pdf"
-    },
-    {
-     "name": "Supervisor Perez",
-     "title": "Supervisor (first name and district not read)",
-     "url": "https://kern.granicus.com/DocumentViewer.php?file=kern_1b5b2d8f5b4f0a324d5c9544ce67189d.pdf"
     }
    ],
    "bodies": [
@@ -288,7 +268,7 @@
     "label": "the Planning and Natural Resources Department (the Board's own phone and email were not read)"
    },
    "confidence": "low",
-   "note": "ROSTER INCOMPLETE. The county's website (kerncounty.com) and its elections site (kernvote.com) refused every scripted request (HTTP 403), so the Board's own pages were not read. The five supervisors are taken from the Board's Summary of Proceedings for 17 November 2026 on the county's meeting portal (kern.granicus.com), which gives surnames only ('Supervisors: Peters, Parlier, Flores, Couch, Perez') and the signature of Phillip Peters as Chairman. First names and district numbers for the other four were not read and are not given; add them from the Board's page when it can be opened. The contact shown is the planning department's line with the Board's meeting address; the Clerk of the Board's phone and email were not read. ELECTION NOT READ, NO DATES SET: which supervisor seats were on the 2026 ballot, and the results, could not be read on any official page, and without district numbers no holder can be matched to a seat. A supervisor's term in a California general-law county begins at noon on the first Monday after 1 January (4 January 2027), so check this roster again then. What the board can decide for a data center: on unincorporated land (which covers Inyokern, Tupman and the Elk Hills oil field) the Board of Supervisors decides general plan amendments and zone changes on the Planning Commission's advice; the Planning Commission itself acts on conditional use permits. The Board hears planning items on Tuesdays at 2:00 p.m.",
+   "note": "ROSTER INCOMPLETE. The county's website (kerncounty.com) and its elections site (kernvote.com) refused every scripted request (HTTP 403), so the Board's own pages were not read. The five supervisors are taken from the Board's Summary of Proceedings for 17 November 2026 on the county's meeting portal (kern.granicus.com), which gives surnames only ('Supervisors: Peters, Parlier, Flores, Couch, Perez') and the signature of Phillip Peters as Chairman. First names and district numbers for the other four were not read and are not given; add them from the Board's page when it can be opened. The contact shown is the planning department's line with the Board's meeting address; the Clerk of the Board's phone and email were not read. ELECTION NOT READ, NO DATES SET: which supervisor seats were on the 2026 ballot, and the results, could not be read on any official page, and without district numbers no holder can be matched to a seat. A supervisor's term in a California general-law county begins at noon on the first Monday after 1 January (4 January 2027), so check this roster again then. What the board can decide for a data center: on unincorporated land (which covers Inyokern, Tupman and the Elk Hills oil field) the Board of Supervisors decides general plan amendments and zone changes on the Planning Commission's advice; the Planning Commission itself acts on conditional use permits. The Board hears planning items on Tuesdays at 2:00 p.m. Edited at merge: the four supervisors read by surname only (Parlier, Flores, Couch, Perez) are left out of the roster until their full names are read on an official page; a surname alone is not enough to address a letter.",
    "sources": [
     "https://kern.granicus.com/ViewPublisher.php?view_id=56",
     "https://kern.granicus.com/DocumentViewer.php?file=kern_1b5b2d8f5b4f0a324d5c9544ce67189d.pdf",
@@ -297,7 +277,7 @@
     "https://kernplanning.com/hearings/kern-county-board-supervisors-planning-items/",
     "https://kernplanning.com/contact-us/"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Los Angeles County": {
    "seat": "Los Angeles",
@@ -362,7 +342,7 @@
     "label": "the Executive Office of the Board of Supervisors"
    },
    "confidence": "medium",
-   "note": "The county's sites sit behind a bot filter that let some requests through and refused others. Read on 23 November 2026: the Board's home page (names and district numbers), the First, Third and Fifth District sites (emails; the First District site calls Hilda L. Solis 'Board Chair') and the Regional Planning leadership page. Read on 26 November 2026: the county's legislative portal (lacounty.legistar.com office records for the Board: Solis, Chair; Mitchell, Chair Pro Tem), and the Second and Fourth District sites (emails). The Regional Planning Commission's roster page and the Chief Executive Officer's page could not be opened, so the commission is listed with the department's contact details and no members; confidence is medium for that reason. ELECTION RESULT NOT READ, NO WINNER ADDED: the First District (Solis, in office since 1 December 2014) and Third District (Horvath, since December 2022) four-year terms end in December 2026, so both seats were up in 2026 (primary 2 June, run-off 3 November if nobody won a majority). The Registrar-Recorder's sites (lavote.gov, results.lavote.gov) refused every request, so who ran and who won was not read, and both holders carry 'until'; remove the date for a re-elected incumbent. The date, 7 December 2026, is the first Monday in December, when Los Angeles County supervisors take office under the county charter; the charter could not be opened this session, and the office records show earlier terms starting in the first week of December. The Board also elects a new Chair each December. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Regional Planning Commission acts on conditional use permits. Inside a city (Pasadena, Vernon, El Segundo, Monterey Park) the city council decides.",
+   "note": "The county's sites sit behind a bot filter that let some requests through and refused others. Read on 23 November 2026: the Board's home page (names and district numbers), the First, Third and Fifth District sites (emails; the First District site calls Hilda L. Solis 'Board Chair') and the Regional Planning leadership page. Read on 26 November 2026: the county's legislative portal (lacounty.legistar.com office records for the Board: Solis, Chair; Mitchell, Chair Pro Tem), and the Second and Fourth District sites (emails). Re-read on 28 November 2026: the legislative portal's office records, unchanged; the Board's and Regional Planning's own sites refused that day. The Regional Planning Commission's roster page and the Chief Executive Officer's page could not be opened, so the commission is listed with the department's contact details and no members; confidence is medium for that reason. ELECTION RESULT NOT READ, NO WINNER ADDED: the First District (Solis, in office since 1 December 2014) and Third District (Horvath, since December 2022) four-year terms end in December 2026, so both seats were up in 2026 (primary 2 June, run-off 3 November if nobody won a majority). The Registrar-Recorder's sites (lavote.gov, results.lavote.gov) refused every request, so who ran and who won was not read, and both holders carry 'until'; remove the date for a re-elected incumbent. The date, 7 December 2026, is the first Monday in December, when Los Angeles County supervisors take office under the county charter; the charter could not be opened this session, and the office records show earlier terms starting in the first week of December. The Board also elects a new Chair each December. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Regional Planning Commission acts on conditional use permits. Inside a city (Pasadena, Vernon, El Segundo, Monterey Park) the city council decides.",
    "sources": [
     "https://bos.lacounty.gov/",
     "https://lacounty.legistar.com/People.aspx",
@@ -375,7 +355,7 @@
     "https://planning.lacounty.gov/leadership/",
     "https://planning.lacounty.gov/"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Solano County": {
    "seat": "Fairfield",
@@ -471,7 +451,7 @@
     "label": "the Clerk of the Board"
    },
    "confidence": "high",
-   "note": "Chair and Vice Chair are from the cover of the Board's 10 November 2026 agenda (Monica Brown, Chair; Cassandra R. James, Vice Chair); Supervisor Mashburn's own page still describes him as Chair, which is out of date. Supervisor emails are from the county's legislative portal (solano.legistar.com). ELECTION: DISTRICT 4 CHANGES HANDS, RESULT NOT YET OFFICIAL, NO WINNER ADDED. District 3: Wanda Williams was re-elected outright at the 2 June 2026 primary with 52.25% (official results certified 30 June 2026), so she carries no date. District 4: John M. Vasquez was not a candidate; the 3 November 2026 run-off was between Michael 'Mike' Silva and John Carli. The Registrar's count is still headed 'Unofficial Results' (run 25 November 2026: Silva 17,452, Carli 13,936), and the Registrar says the final official results will be posted on 1 December 2026; add the winner then with 'from' 2027-01-04. That date, the 'until' given to Vasquez, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors decides rezonings and general plan amendments on the Planning Commission's recommendation; the Planning Commission decides conditional use permits. Inside a city (Fairfield, Vallejo) the city council decides.",
+   "note": "Chair and Vice Chair are from the cover of the Board's 10 November 2026 agenda (Monica Brown, Chair; Cassandra R. James, Vice Chair); Supervisor Mashburn's own page still describes him as Chair, which is out of date. Supervisor emails are from the county's legislative portal (solano.legistar.com). ELECTION: DISTRICT 4 CHANGES HANDS, RESULT NOT YET OFFICIAL, NO WINNER ADDED. District 3: Wanda Williams was re-elected outright at the 2 June 2026 primary with 52.25% (official results certified 30 June 2026), so she carries no date. District 4: John M. Vasquez was not a candidate; the 3 November 2026 run-off was between Michael 'Mike' Silva and John Carli. The Registrar's count is still headed 'Unofficial Results' (run 25 November 2026, still unofficial when re-read on 28 November: Silva 17,452, Carli 13,936), and the Registrar says the final official results will be posted on 1 December 2026; add the winner then with 'from' 2027-01-04. That date, the 'until' given to Vasquez, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors decides rezonings and general plan amendments on the Planning Commission's recommendation; the Planning Commission decides conditional use permits. Inside a city (Fairfield, Vallejo) the city council decides.",
    "sources": [
     "https://www.solanocounty.gov/government/board-supervisors",
     "https://www.solanocounty.gov/government/board-supervisors/board-members",
@@ -487,7 +467,7 @@
     "https://content.solanocounty.gov/sites/default/files/2026-09/HTML_Cumulative_Results-2026_November_General_Election-9-2-2026_13-15-29_PM.html",
     "https://content.solanocounty.gov/sites/default/files/2026-06/Summary_Results_Report_with_Certification-_SIGNED-6-30-2026_10-59-17_AM.pdf"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   }
  },
  "munis": {
@@ -637,7 +617,7 @@
     "https://webapi.legistar.com/v1/sanjose/Matters/16111",
     "https://webapi.legistar.com/v1/sanjose/Matters/15429"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "Santa Clara County|Santa Clara": {
    "municipality": "City of Santa Clara",
@@ -755,7 +735,7 @@
     "https://santaclara.legistar.com/Calendar.aspx",
     "https://santaclara.legistar.com/View.ashx?M=A&ID=1349165&GUID=62E1BA78-08CF-45A2-BCCA-980C5DEACBBC&f=agenda.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "Santa Clara County|Gilroy": {
    "municipality": "City of Gilroy",
@@ -887,7 +867,7 @@
     "https://www.cityofgilroy.org/362/Elections-Voter-Information",
     "https://www.cityofgilroy.org/1069/District-Based-Elections"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "Santa Clara County|Sunnyvale": {
    "municipality": "City of Sunnyvale",
@@ -993,7 +973,7 @@
     "https://webapi.legistar.com/v1/sunnyvaleca/Matters/16568",
     "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_A_City_Council_26-11-17_Notice_and_Agenda.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "San Mateo County|Brisbane": {
    "municipality": "City of Brisbane (site is unincorporated land the city proposes to annex)",
@@ -1291,7 +1271,7 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-117.93109&y=34.912052&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Kern County|Inyokern": {
    "municipality": "Inyokern (unincorporated Kern County)",
@@ -1302,7 +1282,7 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-117.8052&y=35.651802&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://kernplanning.com/hearings/planning-commission/"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Kern County|Tupman": {
    "municipality": "Tupman / Elk Hills oil field (unincorporated Kern County)",
@@ -1313,7 +1293,7 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.3995&y=35.273212&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://kernplanning.com/hearings/planning-commission/"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Los Angeles County|Pasadena": {
    "municipality": "City of Pasadena",
@@ -1443,7 +1423,7 @@
     "https://www.cityofpasadena.net/city-clerk/wp-content/uploads/sites/21/2026-06-02-Primary-Municipal-Election.pdf",
     "https://www.cityofpasadena.net/city-clerk/wp-content/uploads/sites/21/2026-General-Election-Notice-of-Election.pdf"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Los Angeles County|Vernon": {
    "municipality": "City of Vernon",
@@ -1494,7 +1474,7 @@
     "https://cityofvernon.primegov.com/public/portal",
     "https://cityofvernon.primegov.com/Portal/Meeting?meetingTemplateId=2840"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Solano County|Fairfield": {
    "municipality": "City of Fairfield",
@@ -1557,7 +1537,7 @@
     "https://www.solanocounty.gov/unofficial-election-results",
     "https://content.solanocounty.gov/sites/default/files/2026-09/HTML_Cumulative_Results-2026_November_General_Election-9-2-2026_13-15-29_PM.html"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   },
   "Solano County|Vallejo": {
    "municipality": "City of Vallejo",
@@ -1677,7 +1657,7 @@
     "https://www.solanocounty.gov/unofficial-election-results",
     "https://content.solanocounty.gov/sites/default/files/2026-09/HTML_Cumulative_Results-2026_November_General_Election-9-2-2026_13-15-29_PM.html"
    ],
-   "checked": "2026-11-26"
+   "checked": "2026-11-28"
   }
  }
 }

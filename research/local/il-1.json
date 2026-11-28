@@ -1498,6 +1498,16 @@
     "https://www.elections.il.gov/Main/Publications.aspx"
    ],
    "checked": "2026-11-23"
+  },
+  "Kendall County": {
+   "website": "https://www.kendallcountyil.gov/",
+   "checked": "2026-11-28",
+   "governmentType": "County Board",
+   "confidence": "low",
+   "note": "NO ROSTER READ. The county's website (www.kendallcountyil.gov), which also carries the County Clerk's election pages, refused every request made for this research on 23, 26 and 28 November 2026 (HTTP 403 'Access Denied' from its content network), so the county board members, the planning and zoning bodies, staff, contact details and the 3 November 2026 county board results could not be read; no names, no contact details and no winners are given. County board seats were on that ballot and new terms begin on 7 December 2026 (State Board of Elections 2026 Candidates Guide, 'Term begins: December 7, 2026', 55 ILCS 5/2-3009), so the roster must be read by hand after that date. What the board can decide for a data center: an Illinois county board zones only unincorporated land. Both tracker projects in this county are at Yorkville, inside the United City of Yorkville (see that record), where the city council decides.",
+   "sources": [
+    "https://www.elections.il.gov/Main/Publications.aspx"
+   ]
   }
  },
  "munis": {
@@ -2862,6 +2872,569 @@
     "https://www.cityofdekalb.com/210/Planning-Zoning-Commission",
     "https://www.cityofdekalb.com/250/City-Manager",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.7238&y=41.89183&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Madison County|Alton": {
+   "municipality": "City of Alton",
+   "type": "city",
+   "website": "https://cityofaltonil.gov/",
+   "checked": "2026-11-28",
+   "bodies": [
+    {
+     "name": "Alton City Council",
+     "role": "governing",
+     "url": "https://cityofaltonil.gov/city-of-alton-elected-officals/",
+     "phone": "618-463-3500",
+     "address": "City Hall, 101 E. Third Street, Alton, IL 62002",
+     "members": [
+      {
+       "name": "David A. Goins",
+       "title": "Mayor",
+       "email": "dgoins@cityofaltonil.gov"
+      },
+      {
+       "name": "Chris Bohn",
+       "title": "Alderman, Ward 1",
+       "email": "cbohn@cityofaltonil.gov"
+      },
+      {
+       "name": "Martha R Pfister",
+       "title": "Alderwoman, Ward 2",
+       "email": "mpfister@cityofaltonil.gov"
+      },
+      {
+       "name": "Michael Velloff",
+       "title": "Alderman, Ward 3",
+       "email": "mvelloff@cityofaltonil.gov"
+      },
+      {
+       "name": "Rosetta L. Brown",
+       "title": "Alderwoman, Ward 4",
+       "email": "rbrown@cityofaltonil.gov"
+      },
+      {
+       "name": "John Meehan",
+       "title": "Alderman, Ward 5",
+       "email": "jmeehan@cityofaltonil.gov"
+      },
+      {
+       "name": "Stephanie J. Elliott",
+       "title": "Alderwoman, Ward 6 (Mayor Pro Tem)",
+       "email": "selliott@cityofaltonil.gov"
+      },
+      {
+       "name": "Patricia Ford",
+       "title": "Alderwoman, Ward 7",
+       "email": "pford@cityofaltonil.gov"
+      }
+     ]
+    },
+    {
+     "name": "Alton City Plan Commission",
+     "role": "planning",
+     "url": "https://cityofaltonil.gov/city-plan-commission/",
+     "email": "acampbell@cityofaltonil.gov",
+     "phone": "618-463-3500",
+     "address": "Planning and Development Office, 101 E. Third Street, Alton, IL 62002",
+     "members": [
+      {
+       "name": "Timothy Lolley",
+       "title": "Chair"
+      },
+      {
+       "name": "Shondalyn Williamson",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Mark Hackworth",
+       "title": "Member"
+      },
+      {
+       "name": "Martha Kane",
+       "title": "Member"
+      },
+      {
+       "name": "Eric Shultis",
+       "title": "Member"
+      },
+      {
+       "name": "Robert Wayne Harris",
+       "title": "Member"
+      },
+      {
+       "name": "Sharon Jackson",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Batchelor",
+       "title": "Member"
+      },
+      {
+       "name": "Tim Busse",
+       "title": "Member"
+      },
+      {
+       "name": "Rick Lauschke",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Alton Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://cityofaltonil.gov/zoning-board-of-appeals/",
+     "email": "acampbell@cityofaltonil.gov",
+     "phone": "618-463-3500",
+     "address": "Planning and Development Office, 101 E. Third Street, Alton, IL 62002",
+     "members": [
+      {
+       "name": "Phillip Hamilton",
+       "title": "Chairman"
+      },
+      {
+       "name": "Earl Brown",
+       "title": "Member"
+      },
+      {
+       "name": "Todd Harpole",
+       "title": "Member"
+      },
+      {
+       "name": "Maxine Caldwell",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Andi Campbell",
+     "title": "Director of Planning and Development",
+     "email": "acampbell@cityofaltonil.gov",
+     "url": "https://cityofaltonil.gov/planning-and-development/"
+    },
+    {
+     "name": "Lauren C Wilson",
+     "title": "City Clerk",
+     "email": "lwilson@cityofaltonil.gov",
+     "url": "https://cityofaltonil.gov/city-of-alton-elected-officals/"
+    }
+   ],
+   "contact": {
+    "email": "lwilson@cityofaltonil.gov",
+    "phone": "618-463-3500",
+    "address": "City of Alton, 101 E. Third Street, Alton, IL 62002",
+    "label": "Alton City Hall (City Clerk)"
+   },
+   "confidence": "high",
+   "note": "The example site (5 Cut St, Riverbend Technology Center) is inside the Alton city limits on the US Census Bureau boundary file, so the City Council (the mayor and seven ward aldermen) decides zoning after the City Plan Commission's recommendation; the Zoning Board of Appeals hears appeals and variances. The city's site answered only intermittently (it returned a browser check on 23 and 26 November 2026) and was read on 28 November 2026. City offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://cityofaltonil.gov/city-of-alton-elected-officals/",
+    "https://cityofaltonil.gov/city-council/",
+    "https://cityofaltonil.gov/city-plan-commission/",
+    "https://cityofaltonil.gov/zoning-board-of-appeals/",
+    "https://cityofaltonil.gov/planning-and-development/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-90.14592&y=38.88492&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Madison County|Troy": {
+   "municipality": "City of Troy",
+   "type": "city",
+   "website": "https://www.troyil.us/",
+   "checked": "2026-11-28",
+   "bodies": [
+    {
+     "name": "Troy City Council",
+     "role": "governing",
+     "url": "https://www.troyil.us/129/Elected-OfficialsCommittees",
+     "email": "mayor@troyil.us",
+     "phone": "618-667-9924",
+     "address": "Troy Municipal Building, 116 E. Market Street, Troy, IL 62294",
+     "members": [
+      {
+       "name": "David Nonn",
+       "title": "Mayor",
+       "email": "mayor@troyil.us",
+       "url": "https://www.troyil.us/131/Mayor"
+      },
+      {
+       "name": "Elizabeth Hellrung",
+       "title": "Alderman, Ward I",
+       "email": "ehellrung@troyil.us"
+      },
+      {
+       "name": "Heather Stirling",
+       "title": "Alderman, Ward I",
+       "email": "hstirling@troyil.us"
+      },
+      {
+       "name": "Sam Italiano",
+       "title": "Alderman, Ward II",
+       "email": "locksmithsam@aol.com"
+      },
+      {
+       "name": "Troy Turner",
+       "title": "Alderman, Ward II",
+       "email": "tturner@troyil.us"
+      },
+      {
+       "name": "Dan Dawson",
+       "title": "Alderman, Ward III",
+       "email": "ddawson@troyil.us"
+      },
+      {
+       "name": "Tim Flint",
+       "title": "Alderman, Ward III",
+       "email": "tflint@troyil.us"
+      },
+      {
+       "name": "Nathan Henderson",
+       "title": "Alderman, Ward IV",
+       "email": "nhenderson@troyil.us"
+      },
+      {
+       "name": "Debbie Knoll",
+       "title": "Alderman, Ward IV",
+       "email": "dknoll@troyil.us"
+      }
+     ]
+    },
+    {
+     "name": "Troy Planning Commission",
+     "role": "planning",
+     "url": "https://www.troyil.us/120/Planning-Commission",
+     "phone": "618-667-8734",
+     "address": "Troy Municipal Building, 116 E. Market Street, Troy, IL 62294",
+     "members": [
+      {
+       "name": "Liz Compton",
+       "title": "Chair"
+      },
+      {
+       "name": "Rachel Lybarger",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Danielle Bogue",
+       "title": "Secretary"
+      },
+      {
+       "name": "Rich Curtis",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Mattingly",
+       "title": "Member"
+      },
+      {
+       "name": "Shane McBride",
+       "title": "Member"
+      },
+      {
+       "name": "Mike Niermann",
+       "title": "Member"
+      },
+      {
+       "name": "Matt Reiter",
+       "title": "Member"
+      },
+      {
+       "name": "Eric Patton",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jay Keeven",
+     "title": "City Administrator",
+     "email": "jkeeven@troyil.us",
+     "url": "https://www.troyil.us/208/City-Administrator"
+    },
+    {
+     "name": "Luke Behme",
+     "title": "Zoning Officer",
+     "url": "https://www.troyil.us/124/Zoning-Board-of-Appeals"
+    }
+   ],
+   "contact": {
+    "email": "mayor@troyil.us",
+    "phone": "618-667-9924",
+    "address": "The City of Troy, 116 E Market Street, Troy, IL 62294",
+    "label": "Troy City Hall (the mayor's mailbox; the City Clerk is at 618-667-6741 ext. 513)"
+   },
+   "confidence": "high",
+   "note": "The tracker gives no street address (between Collinsville and Formosa Roads); its coordinates fall inside the Troy city limits on the US Census Bureau boundary file, so the City Council (the mayor and eight aldermen, two per ward) decides zoning after the Planning Commission's hearing and recommendation. The city has no sitting zoning board of appeals: its page says a Zoning Officer reviews bulk and area variances. Planning commissioners are reached through the Building and Zoning Office (618-667-8734 ext. 554). One alderman publishes a personal email address. City offices were not on the 3 November 2026 ballot; the listed terms end in 2027 and 2029.",
+   "sources": [
+    "https://www.troyil.us/129/Elected-OfficialsCommittees",
+    "https://www.troyil.us/125/City-Council",
+    "https://www.troyil.us/131/Mayor",
+    "https://www.troyil.us/120/Planning-Commission",
+    "https://www.troyil.us/124/Zoning-Board-of-Appeals",
+    "https://www.troyil.us/208/City-Administrator",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-89.909645&y=38.725338&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Grundy County|Minooka": {
+   "municipality": "Village of Minooka",
+   "type": "village",
+   "website": "https://www.minooka.com/",
+   "checked": "2026-11-28",
+   "bodies": [
+    {
+     "name": "Minooka Village Board of Trustees",
+     "role": "governing",
+     "url": "https://www.minooka.com/our-government/village-board/",
+     "email": "info@minooka.com",
+     "phone": "815-467-2151",
+     "address": "Village of Minooka, 121 E. McEvilly Road, Minooka, IL 60447",
+     "members": [
+      {
+       "name": "Ric Offerman",
+       "title": "Village President",
+       "email": "ric.offerman@minooka.com"
+      },
+      {
+       "name": "Josh Stell",
+       "title": "Trustee",
+       "email": "josh.stell@minooka.com"
+      },
+      {
+       "name": "Dennis Martin",
+       "title": "Trustee",
+       "email": "dennis.martin@minooka.com"
+      },
+      {
+       "name": "Gabriela Martinez",
+       "title": "Trustee",
+       "email": "gabriela.martinez@minooka.com"
+      },
+      {
+       "name": "Ray Mason",
+       "title": "Trustee",
+       "email": "ray.mason@minooka.com"
+      },
+      {
+       "name": "Barry Thompson",
+       "title": "Trustee",
+       "email": "barry.thompson@minooka.com"
+      },
+      {
+       "name": "Robin White",
+       "title": "Trustee",
+       "email": "robin.white@minooka.com"
+      }
+     ]
+    },
+    {
+     "name": "Minooka Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.minooka.com/our-government/boards-committees/",
+     "email": "info@minooka.com",
+     "phone": "815-467-2151",
+     "address": "Village of Minooka, 121 E. McEvilly Road, Minooka, IL 60447",
+     "members": [
+      {
+       "name": "Dan Friant",
+       "title": "Chairman"
+      },
+      {
+       "name": "Bob Wilson",
+       "title": "Member"
+      },
+      {
+       "name": "Casey McCollum",
+       "title": "Member"
+      },
+      {
+       "name": "Dan Wittenkeller",
+       "title": "Member"
+      },
+      {
+       "name": "Bob White",
+       "title": "Member"
+      },
+      {
+       "name": "Mark Skwarczynski",
+       "title": "Member"
+      },
+      {
+       "name": "Steve Bryce",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Daniel Duffy",
+     "title": "Village Administrator (staff liaison to the Planning and Zoning Commission)",
+     "email": "dan.duffy@minooka.com",
+     "url": "https://www.minooka.com/our-government/village-administrator/"
+    },
+    {
+     "name": "Orsola Filus",
+     "title": "Village Clerk",
+     "email": "orsola.evola@minooka.com",
+     "url": "https://www.minooka.com/our-government/contact-us/"
+    }
+   ],
+   "contact": {
+    "email": "info@minooka.com",
+    "phone": "815-467-2151",
+    "address": "Village of Minooka, 121 E. McEvilly Road, Minooka, IL 60447",
+    "label": "Minooka Village Hall"
+   },
+   "confidence": "high",
+   "note": "The example site (Ridge Road and Holt Road) is inside the Minooka village limits on the US Census Bureau boundary file, in the Grundy County part of the village (Minooka also extends into Kendall and Will counties), so the Village Board of Trustees decides zoning after the Planning and Zoning Commission considers the request; that one commission also hears zoning appeals and variances. Village offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.minooka.com/our-government/village-board/",
+    "https://www.minooka.com/our-government/boards-committees/",
+    "https://www.minooka.com/our-government/village-administrator/",
+    "https://www.minooka.com/our-government/contact-us/",
+    "https://www.minooka.com/business-development/planning-and-zoning/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.2842&y=41.45592&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Grundy County|Morris": {
+   "municipality": "City of Morris",
+   "type": "city",
+   "website": "https://www.morrisil.org/",
+   "checked": "2026-11-28",
+   "confidence": "low",
+   "note": "NO ROSTER READ. The city's website (www.morrisil.org) answered every request made for this research on 23, 26 and 28 November 2026 with a browser challenge (HTTP 403), so the mayor and aldermen, the plan commission and the zoning board could not be read and no names or contact details are given. The example site (Morris Technology Park, County Rd 2000 E) is inside the Morris city limits on the US Census Bureau boundary file, so the Morris City Council decides zoning there, not the Grundy County Board.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.37636&y=41.39786&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Kendall County|Yorkville": {
+   "municipality": "United City of Yorkville",
+   "type": "city",
+   "website": "https://www.yorkville.il.us/",
+   "checked": "2026-11-28",
+   "bodies": [
+    {
+     "name": "Yorkville City Council",
+     "role": "governing",
+     "url": "https://www.yorkville.il.us/320/City-Council",
+     "phone": "630-553-4350",
+     "address": "City Hall, 651 Prairie Pointe Drive, Yorkville, IL 60560",
+     "members": [
+      {
+       "name": "John Purcell",
+       "title": "Mayor",
+       "email": "jpurcell@yorkville.il.us"
+      },
+      {
+       "name": "Daniel V. Transier",
+       "title": "Alderman, Ward 1",
+       "email": "dvtward1@gmail.com"
+      },
+      {
+       "name": "Ken Koch",
+       "title": "Alderman, Ward 1",
+       "email": "kenkoch80@gmail.com"
+      },
+      {
+       "name": "Craig Soling",
+       "title": "Alderman, Ward 2",
+       "email": "c.solingward2@gmail.com"
+      },
+      {
+       "name": "Arden Joe Plocher",
+       "title": "Alderman, Ward 2",
+       "email": "plocherward2@gmail.com"
+      },
+      {
+       "name": "Chris Funkhouser",
+       "title": "Alderman, Ward 3",
+       "email": "Funkhouser.ward3@gmail.com"
+      },
+      {
+       "name": "Matt Marek",
+       "title": "Alderman, Ward 3",
+       "email": "mattmarekward3@gmail.com"
+      },
+      {
+       "name": "Rusty Hyett",
+       "title": "Alderman, Ward 4",
+       "email": "Rustyhyettaldermanward4@gmail.com"
+      },
+      {
+       "name": "Rusty Corneils",
+       "title": "Alderman, Ward 4",
+       "email": "corneilsward4@gmail.com"
+      }
+     ]
+    },
+    {
+     "name": "Yorkville Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.yorkville.il.us/532/Planning-and-Zoning-Commission",
+     "email": "knoble@yorkville.il.us",
+     "phone": "630-553-8573",
+     "address": "City Hall, 651 Prairie Pointe Drive, Yorkville, IL 60560",
+     "members": [
+      {
+       "name": "Richard Vinyard",
+       "title": "Member"
+      },
+      {
+       "name": "Ryan Forristall",
+       "title": "Member"
+      },
+      {
+       "name": "Chad Green",
+       "title": "Member"
+      },
+      {
+       "name": "Marge Linnane",
+       "title": "Member"
+      },
+      {
+       "name": "Daniel Williams",
+       "title": "Member"
+      },
+      {
+       "name": "Wally Werderich",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Crouch",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Bart Olson",
+     "title": "City Administrator",
+     "email": "bolson@yorkville.il.us",
+     "url": "https://www.yorkville.il.us/149/Administration"
+    },
+    {
+     "name": "Krysti Barksdale-Noble",
+     "title": "Community Development Director",
+     "email": "knoble@yorkville.il.us",
+     "url": "https://www.yorkville.il.us/366/Community-Development"
+    }
+   ],
+   "contact": {
+    "email": "bolson@yorkville.il.us",
+    "phone": "630-553-4350",
+    "address": "United City of Yorkville, 651 Prairie Pointe Drive, Yorkville, IL 60560",
+    "label": "Yorkville City Hall (City Administrator)"
+   },
+   "confidence": "high",
+   "note": "The example site (11709 Faxon Rd) is inside the Yorkville city limits on the US Census Bureau boundary file, so the City Council (the mayor and eight aldermen, two per ward) decides zoning after the Planning and Zoning Commission's public hearing and recommendation; that one commission also handles variances. The aldermen publish ward addresses on personal mail services, as printed on the council page. City offices were not on the 3 November 2026 ballot; the listed terms run to May 2027 and May 2029.",
+   "sources": [
+    "https://www.yorkville.il.us/320/City-Council",
+    "https://www.yorkville.il.us/532/Planning-and-Zoning-Commission",
+    "https://www.yorkville.il.us/366/Community-Development",
+    "https://www.yorkville.il.us/149/Administration",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.4834&y=41.6759&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ]
   }
  }
