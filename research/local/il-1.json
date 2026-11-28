@@ -1,6 +1,6 @@
 {
  "state": "IL",
- "checked": "2026-11-26",
+ "checked": "2026-11-28",
  "counties": {
   "Cook County": {
    "seat": "Chicago",
@@ -2102,6 +2102,767 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.70105&y=41.649864&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ],
    "checked": "2026-11-23"
+  },
+  "DuPage County|Aurora": {
+   "municipality": "City of Aurora",
+   "type": "city",
+   "website": "https://www.aurora.il.us/",
+   "bodies": [
+    {
+     "name": "Aurora City Council",
+     "role": "governing",
+     "url": "https://aurora-il.legistar.com/People.aspx",
+     "phone": "630-256-3070",
+     "address": "City Hall, 44 East Downer Place, Aurora, IL 60505",
+     "members": [
+      {
+       "name": "John Laesch",
+       "title": "Mayor",
+       "email": "LaeschJ@aurora.il.us"
+      },
+      {
+       "name": "Keith Larson",
+       "title": "Alderman-At-Large"
+      },
+      {
+       "name": "Will White",
+       "title": "Alderman-At-Large",
+       "email": "WhiteW@aurora.il.us"
+      },
+      {
+       "name": "Daniel Barreiro",
+       "title": "Alderman",
+       "email": "BarreiroD@aurora.il.us"
+      },
+      {
+       "name": "Juany Garza",
+       "title": "Alderwoman",
+       "email": "jgarza@aurora-il.org"
+      },
+      {
+       "name": "Ted Mesiacos",
+       "title": "Alderman",
+       "email": "tmesiacos@aurora-il.org"
+      },
+      {
+       "name": "Jonathan Núñez",
+       "title": "Alderman"
+      },
+      {
+       "name": "Carl Franco",
+       "title": "Alderman",
+       "email": "cfranco@aurora-il.org"
+      },
+      {
+       "name": "Mike Saville",
+       "title": "Alderman",
+       "email": "msaville@aurora-il.org"
+      },
+      {
+       "name": "Javier Bañuelos",
+       "title": "Alderman"
+      },
+      {
+       "name": "Patty Smith",
+       "title": "Alderwoman",
+       "email": "pcsmith@aurora-il.org"
+      },
+      {
+       "name": "Edward J. Bugg",
+       "title": "Alderman",
+       "email": "ebugg@aurora-il.org"
+      },
+      {
+       "name": "Shweta Baid",
+       "title": "Alderwoman"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "630-256-3070",
+    "address": "City Clerk's Office, City Hall, 44 East Downer Place, Aurora, IL 60505",
+    "label": "the Aurora City Clerk's Office"
+   },
+   "confidence": "medium",
+   "note": "The city's main website (www.aurora.il.us) refused every request made for this research (HTTP 403 on 23 and 26 November 2026), so this record rests on the city's own legislative portal (aurora-il.legistar.com), which the city uses for council agendas: its People page lists the current members and their emails, and its council membership records give the titles (mayor, two aldermen-at-large and ten ward aldermen). The portal does not say which ward each alderman represents, so no ward numbers are given; the planning commission, zoning board and staff could not be read. The address and the City Clerk's phone are from the council's 24 November 2026 agenda. The example site (2835 Bilter Road) is inside the Aurora city limits on the US Census Bureau boundary file, in the DuPage County part of the city, so the City Council decides zoning (cases go through its Building, Zoning, and Economic Development Committee). City offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://aurora-il.legistar.com/People.aspx",
+    "https://webapi.legistar.com/v1/aurora-il/OfficeRecords?$filter=OfficeRecordBodyName%20eq%20%27City%20Council%27",
+    "https://aurora-il.legistar.com/Departments.aspx",
+    "https://aurora-il.legistar.com/View.ashx?M=A&ID=1363799&GUID=F19A4C55-105D-45AD-849C-94740E386D5D",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.24102&y=41.80707&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "DuPage County|Lisle": {
+   "municipality": "Village of Lisle",
+   "type": "village",
+   "website": "https://www.villageoflisle.org/",
+   "checked": "2026-11-26",
+   "bodies": [
+    {
+     "name": "Lisle Village Board of Trustees",
+     "role": "governing",
+     "url": "https://www.villageoflisle.org/207/Board-of-Trustees",
+     "email": "electedofficials@villageoflisle.org",
+     "phone": "630-271-4100",
+     "address": "Village Hall, 925 Burlington Avenue, Lisle, IL 60532",
+     "members": [
+      {
+       "name": "Mary Jo Mullen",
+       "title": "Mayor",
+       "email": "mmullen@villageoflisle.org"
+      },
+      {
+       "name": "Thomas Duffy",
+       "title": "Trustee",
+       "email": "tduffy@villageoflisle.org"
+      },
+      {
+       "name": "Kristy Grau",
+       "title": "Trustee",
+       "email": "kgrau@villageoflisle.org"
+      },
+      {
+       "name": "Christy McGovern",
+       "title": "Trustee",
+       "email": "cmcgovern@villageoflisle.org"
+      },
+      {
+       "name": "Edward McQuillan",
+       "title": "Trustee",
+       "email": "emcquillan@villageoflisle.org"
+      },
+      {
+       "name": "Michael Olson",
+       "title": "Trustee",
+       "email": "molson@villageoflisle.org"
+      },
+      {
+       "name": "Meg Sima",
+       "title": "Trustee",
+       "email": "msima@villageoflisle.org"
+      }
+     ]
+    },
+    {
+     "name": "Lisle Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.villageoflisle.org/156/Planning-Zoning-Commission",
+     "email": "devservices@villageoflisle.org",
+     "phone": "630-271-4150",
+     "address": "Village Hall, 925 Burlington Ave., Lisle, IL 60532",
+     "members": [
+      {
+       "name": "MaryLynn Zajdel",
+       "title": "Chair"
+      },
+      {
+       "name": "Mark Boyle",
+       "title": "Member"
+      },
+      {
+       "name": "Susan Quasney",
+       "title": "Member"
+      },
+      {
+       "name": "Sangita Santhanam",
+       "title": "Member"
+      },
+      {
+       "name": "Philip Modaff",
+       "title": "Member"
+      },
+      {
+       "name": "Debbie Pawlowicz",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jeff Cook",
+     "title": "Village Manager",
+     "email": "jcook@villageoflisle.org",
+     "url": "https://www.villageoflisle.org/215/Village-Manager"
+    },
+    {
+     "name": "Michael Smetana",
+     "title": "Development Services Director",
+     "email": "devservices@villageoflisle.org",
+     "url": "https://www.villageoflisle.org/133/Development-Services"
+    }
+   ],
+   "contact": {
+    "email": "electedofficials@villageoflisle.org",
+    "phone": "630-271-4100",
+    "address": "Village of Lisle, 925 Burlington Avenue, Lisle, IL 60532",
+    "label": "Lisle Village Hall (the Village Board's shared mailbox)"
+   },
+   "confidence": "high",
+   "note": "The example site (711 Ogden Avenue) is inside the Lisle village limits on the US Census Bureau boundary file, so the Village Board of Trustees decides zoning after the Planning and Zoning Commission's public hearing and recommendation; one body serves as both plan commission and zoning board, and one of its seven seats is listed as open. The commission asks that members not be contacted directly about pending cases (ex parte communication is prohibited), so comments go through Development Services. Village offices were not on the 3 November 2026 ballot; the board page lists terms ending in 2027 and 2029.",
+   "sources": [
+    "https://www.villageoflisle.org/207/Board-of-Trustees",
+    "https://www.villageoflisle.org/156/Planning-Zoning-Commission",
+    "https://www.villageoflisle.org/215/Village-Manager",
+    "https://www.villageoflisle.org/133/Development-Services",
+    "https://www.villageoflisle.org/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.06276&y=41.801693&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "DuPage County|Lombard": {
+   "municipality": "Village of Lombard",
+   "type": "village",
+   "website": "https://www.villageoflombard.org/",
+   "checked": "2026-11-26",
+   "bodies": [
+    {
+     "name": "Lombard Village Board of Trustees",
+     "role": "governing",
+     "url": "https://www.villageoflombard.org/550/Meet-Your-Village-Board-of-Trustees",
+     "phone": "630-620-5700",
+     "address": "Lombard Village Hall, 255 E Wilson Avenue, Lombard, IL 60148",
+     "members": [
+      {
+       "name": "Anthony Puccio",
+       "title": "Village President",
+       "email": "puccioa@villageoflombard.org"
+      },
+      {
+       "name": "Brian LaVaque",
+       "title": "Trustee, District 1",
+       "email": "lavaqueb@villageoflombard.org"
+      },
+      {
+       "name": "Jessie Hammersmith",
+       "title": "Trustee, District 2",
+       "email": "hammersmithj@villageoflombard.org"
+      },
+      {
+       "name": "Bernie Dudek",
+       "title": "Trustee, District 3",
+       "email": "dudekb@villageoflombard.org"
+      },
+      {
+       "name": "Patrick Egan",
+       "title": "Trustee, District 4",
+       "email": "egan@villageoflombard.org"
+      },
+      {
+       "name": "Dan Militello",
+       "title": "Trustee, District 5",
+       "email": "militellod@villageoflombard.org"
+      },
+      {
+       "name": "Bob Bachner",
+       "title": "Trustee, District 6",
+       "email": "bachnerb@villageoflombard.org"
+      }
+     ]
+    },
+    {
+     "name": "Lombard Plan Commission",
+     "role": "planning",
+     "url": "https://www.villageoflombard.org/373/Plan-Commission",
+     "email": "cd@villageoflombard.org",
+     "phone": "630-620-5749",
+     "address": "Lombard Village Hall, 255 E Wilson Avenue, Lombard, IL 60148"
+    },
+    {
+     "name": "Lombard Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.villageoflombard.org/374/Zoning-Board-of-Appeals",
+     "email": "cd@villageoflombard.org",
+     "phone": "630-620-5749",
+     "address": "Lombard Village Hall, 255 E Wilson Avenue, Lombard, IL 60148"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ranya Elkhatib",
+     "title": "Village Clerk",
+     "email": "elkhatibr@villageoflombard.org",
+     "url": "https://www.villageoflombard.org/550/Meet-Your-Village-Board-of-Trustees"
+    }
+   ],
+   "contact": {
+    "email": "elkhatibr@villageoflombard.org",
+    "phone": "630-620-5700",
+    "address": "Village of Lombard, 255 E Wilson Avenue, Lombard, IL 60148",
+    "label": "Lombard Village Hall (Village Clerk)"
+   },
+   "confidence": "high",
+   "note": "The example site (1850 Springer Dr) is inside the Lombard village limits on the US Census Bureau boundary file, so the Village Board of Trustees (a president and six district trustees) decides zoning: the Plan Commission hears rezonings, conditional uses and planned developments and the Zoning Board of Appeals hears variations, and both only recommend to the board. Neither page publishes a member roster, so only their contact details are given. Village offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.villageoflombard.org/550/Meet-Your-Village-Board-of-Trustees",
+    "https://www.villageoflombard.org/373/Plan-Commission",
+    "https://www.villageoflombard.org/374/Zoning-Board-of-Appeals",
+    "https://www.villageoflombard.org/158/Community-Development-and-Building",
+    "https://www.villageoflombard.org/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.0291&y=41.84915&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "DuPage County|Naperville": {
+   "municipality": "City of Naperville",
+   "type": "city",
+   "website": "https://www.naperville.il.us/",
+   "checked": "2026-11-26",
+   "bodies": [
+    {
+     "name": "Naperville City Council",
+     "role": "governing",
+     "url": "https://www.naperville.il.us/267/City-Council",
+     "phone": "630-548-2983",
+     "address": "Naperville Municipal Center, 400 S Eagle Street, Naperville, IL 60540",
+     "members": [
+      {
+       "name": "Scott A. Wehrli",
+       "title": "Mayor"
+      },
+      {
+       "name": "Mary Gibson",
+       "title": "Councilwoman"
+      },
+      {
+       "name": "Ian Holzhauer",
+       "title": "Councilman"
+      },
+      {
+       "name": "Supna Jain",
+       "title": "Councilwoman"
+      },
+      {
+       "name": "Patrick Kelly",
+       "title": "Councilman"
+      },
+      {
+       "name": "Josh McBroom",
+       "title": "Councilman"
+      },
+      {
+       "name": "Ashfaq Syed",
+       "title": "Councilman"
+      },
+      {
+       "name": "Benjamin M. White",
+       "title": "Councilman"
+      },
+      {
+       "name": "Nate Wilson",
+       "title": "Councilman"
+      }
+     ]
+    },
+    {
+     "name": "Naperville Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.naperville.il.us/279/Planning-Zoning-Commission",
+     "email": "planning@naperville.il.us",
+     "phone": "630-420-6694",
+     "address": "Naperville Municipal Center, 400 S Eagle Street, Naperville, IL 60540"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Anna Franco",
+     "title": "Planning and Zoning Commission liaison (TED Business Group)",
+     "email": "FrancoA@naperville.il.us",
+     "url": "https://www.naperville.il.us/279/Planning-Zoning-Commission"
+    }
+   ],
+   "contact": {
+    "email": "planning@naperville.il.us",
+    "phone": "630-548-2983",
+    "address": "City Council, Naperville Municipal Center, 400 S Eagle Street, Naperville, IL 60540",
+    "label": "the City Council office (the email is the Planning staff mailbox)"
+   },
+   "confidence": "high",
+   "note": "The example site (1960 Lucent Lane) is inside the Naperville city limits on the US Census Bureau boundary file, so the City Council (the mayor and eight members elected at large) decides zoning after the Planning and Zoning Commission's public hearing. The city says commissioners have no individual emails and cannot be contacted directly, and publishes no roster on the commission page; written comments go to the Planning staff. Council members' own emails are on directory pages that timed out, so none are given. City offices were not on the 3 November 2026 ballot, but Councilman Ian Holzhauer was a candidate for DuPage County Board District 5 and led the unofficial count; if the canvass confirms it he would join the county board on 7 December 2026 and his council seat would need to be re-checked.",
+   "sources": [
+    "https://www.naperville.il.us/267/City-Council",
+    "https://www.naperville.il.us/279/Planning-Zoning-Commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.1191&y=41.81113&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Will County|Jackson Twp/ Joliet": {
+   "municipality": "City of Joliet",
+   "type": "city",
+   "website": "https://www.joliet.gov/",
+   "bodies": [
+    {
+     "name": "Joliet City Council",
+     "role": "governing",
+     "url": "https://joliet.legistar1.com/joliet/meetings/2026/11/2679_M_City_Council_Meeting__26-11-02_Meeting_Minutes.pdf",
+     "email": "publiccomment@joliet.gov",
+     "phone": "815-724-3780",
+     "address": "City of Joliet, 150 West Jefferson Street, Joliet, IL 60432",
+     "members": [
+      {
+       "name": "Terry D'Arcy",
+       "title": "Mayor",
+       "email": "tdarcy@joliet.gov"
+      },
+      {
+       "name": "Cesar Cardenas",
+       "title": "Councilman (Mayor Pro-Tem to 31 December 2026)",
+       "email": "ccardenas@joliet.gov"
+      },
+      {
+       "name": "Joe Clement",
+       "title": "Councilman",
+       "email": "jclement@joliet.gov"
+      },
+      {
+       "name": "Larry E. Hug",
+       "title": "Councilman",
+       "email": "lhug@joliet.gov"
+      },
+      {
+       "name": "Suzanna Ibarra",
+       "title": "Councilwoman",
+       "email": "sIbarra@joliet.gov"
+      },
+      {
+       "name": "Juan Moreno",
+       "title": "Councilman",
+       "email": "jmoreno@joliet.gov"
+      },
+      {
+       "name": "Pat Mudron",
+       "title": "Councilman",
+       "email": "pmudron@joliet.gov"
+      },
+      {
+       "name": "Jan Hallums Quillman",
+       "title": "Councilwoman",
+       "email": "jquillman@joliet.gov"
+      },
+      {
+       "name": "Sherri Reardon",
+       "title": "Councilwoman",
+       "email": "sreardon@joliet.gov"
+      }
+     ]
+    },
+    {
+     "name": "Joliet Plan Commission",
+     "role": "planning",
+     "url": "https://joliet.legistar1.com/joliet/meetings/2026/9/2689_M_Plan_Commission_26-09-17_Meeting_Minutes.pdf",
+     "email": "PlanCom@joliet.gov",
+     "phone": "815-724-3780",
+     "address": "City of Joliet, 150 West Jefferson Street, Joliet, IL 60432",
+     "members": [
+      {
+       "name": "Debbie Radakovich",
+       "title": "Member"
+      },
+      {
+       "name": "Jason Cox",
+       "title": "Member"
+      },
+      {
+       "name": "Jeff Crompton",
+       "title": "Member"
+      },
+      {
+       "name": "Luis Leon",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Eulitz",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Turk",
+       "title": "Member"
+      },
+      {
+       "name": "Scott Hammac",
+       "title": "Member"
+      },
+      {
+       "name": "Wendell Martin",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Joliet Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://webapi.legistar.com/v1/joliet/Bodies/229/OfficeRecords",
+     "phone": "815-724-3780",
+     "address": "City of Joliet, 150 West Jefferson Street, Joliet, IL 60432",
+     "members": [
+      {
+       "name": "Ralph Bias",
+       "title": "Member"
+      },
+      {
+       "name": "Jesse Stiff",
+       "title": "Member"
+      },
+      {
+       "name": "Bob Nachtrieb",
+       "title": "Member"
+      },
+      {
+       "name": "Jane McGrath Schmig",
+       "title": "Member"
+      },
+      {
+       "name": "Scott Ness",
+       "title": "Member"
+      },
+      {
+       "name": "Debbie Radakovich",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Beth Beatty",
+     "title": "City Manager",
+     "url": "https://joliet.legistar1.com/joliet/meetings/2026/11/2679_M_City_Council_Meeting__26-11-02_Meeting_Minutes.pdf"
+    },
+    {
+     "name": "Lauren O'Hara",
+     "title": "City Clerk",
+     "url": "https://joliet.legistar1.com/joliet/meetings/2026/11/2679_M_City_Council_Meeting__26-11-02_Meeting_Minutes.pdf"
+    }
+   ],
+   "contact": {
+    "email": "publiccomment@joliet.gov",
+    "phone": "815-724-3780",
+    "address": "City Clerk's Office, 150 West Jefferson Street, Joliet, IL 60432",
+    "label": "the Joliet City Clerk's Office (the email is the council's public-comment mailbox)"
+   },
+   "confidence": "medium",
+   "note": "THE SITE IS IN THE CITY OF JOLIET, NOT UNINCORPORATED JACKSON TOWNSHIP. The example site (S Rowell Rd and W Bernhard Rd) is inside the Joliet city limits on the US Census Bureau boundary file (it lies in Jackson Township, which has no zoning power), so the Joliet City Council decides zoning after its Plan Commission hearing; the Will County Board does not. The city's main website (www.joliet.gov) refused every request made for this research (HTTP 403 on 23 and 26 November 2026), so the record rests on the city's own legislative portal (joliet.legistar.com): the council roster, city manager and clerk are from the council's minutes of 2 November 2026 and agenda of 17 November 2026, council emails from the portal's People page, the Plan Commission roster from its minutes of 17 September 2026 (the portal's membership records also show Felipe J. Gloria appointed on 20 October 2026), and the Zoning Board of Appeals roster from the portal's membership records (Ralph Bias's term is listed to 31 December 2026). Council districts and at-large seats are not shown there, so none are given. City offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://joliet.legistar1.com/joliet/meetings/2026/11/2679_M_City_Council_Meeting__26-11-02_Meeting_Minutes.pdf",
+    "https://joliet.legistar1.com/joliet/meetings/2026/11/2680_A_City_Council_Meeting__26-11-17_Meeting_Agenda.pdf",
+    "https://joliet.legistar1.com/joliet/meetings/2026/9/2689_M_Plan_Commission_26-09-17_Meeting_Minutes.pdf",
+    "https://joliet.legistar.com/People.aspx",
+    "https://webapi.legistar.com/v1/joliet/Bodies/227/OfficeRecords",
+    "https://webapi.legistar.com/v1/joliet/Bodies/229/OfficeRecords",
+    "https://webapi.legistar.com/v1/joliet/Bodies/138/OfficeRecords",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.06284&y=41.465225&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-23"
+  },
+  "Will County|New Lenox": {
+   "municipality": "Village of New Lenox",
+   "type": "village",
+   "website": "https://www.newlenox.net/",
+   "checked": "2026-11-26",
+   "bodies": [
+    {
+     "name": "New Lenox Village Board of Trustees",
+     "role": "governing",
+     "url": "https://www.newlenox.net/295/Board-of-Trustees",
+     "email": "electedofficials@newlenox.net",
+     "phone": "815-462-6400",
+     "address": "Village of New Lenox, 1 Veterans Parkway, New Lenox, IL 60451",
+     "members": [
+      {
+       "name": "Tim Baldermann",
+       "title": "Mayor",
+       "email": "tbaldermann@newlenox.net"
+      },
+      {
+       "name": "Katie Christopherson",
+       "title": "Trustee"
+      },
+      {
+       "name": "Amy Gugliuzza",
+       "title": "Trustee"
+      },
+      {
+       "name": "Keith Madsen",
+       "title": "Trustee"
+      },
+      {
+       "name": "Lindsay Scalise",
+       "title": "Trustee"
+      },
+      {
+       "name": "Bryan Reiser",
+       "title": "Trustee"
+      },
+      {
+       "name": "Jim Wilson",
+       "title": "Trustee"
+      }
+     ]
+    },
+    {
+     "name": "New Lenox Plan Commission / Zoning Board of Appeals",
+     "role": "planning",
+     "url": "https://www.newlenox.net/227/Planning-Commission-Zoning-Board-of-Appe",
+     "email": "planning@newlenox.net",
+     "phone": "815-462-6490",
+     "address": "1 Veterans Parkway, New Lenox, IL 60451",
+     "members": [
+      {
+       "name": "Mark Muehlnickel",
+       "title": "Chair"
+      },
+      {
+       "name": "Theresa Berkey",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Matthew Blackburn",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Rebecca Dalseth",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Stephen Pons",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Martin Hawrysko",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Kevin Wheeler",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "electedofficials@newlenox.net",
+    "phone": "815-462-6400",
+    "address": "Village of New Lenox, 1 Veterans Parkway, New Lenox, IL 60451",
+    "label": "New Lenox Village Hall (the Village Board's shared mailbox)"
+   },
+   "confidence": "high",
+   "note": "The example site (South Gougar Road and West Haven Avenue) is inside the New Lenox village limits on the US Census Bureau boundary file, so the Village Board of Trustees (the mayor and six trustees elected at large) decides zoning after the Plan Commission's recommendation; the same seven members sit as the Zoning Board of Appeals. Only the mayor's email is printed on the board page; the trustees are reached through the board's shared mailbox. Village offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.newlenox.net/295/Board-of-Trustees",
+    "https://www.newlenox.net/227/Planning-Commission-Zoning-Board-of-Appe",
+    "https://www.newlenox.net/281/Planning-Services",
+    "https://www.newlenox.net/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.969&y=41.51055&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "DeKalb County|DeKalb": {
+   "municipality": "City of DeKalb",
+   "type": "city",
+   "website": "https://www.cityofdekalb.com/",
+   "checked": "2026-11-26",
+   "bodies": [
+    {
+     "name": "DeKalb City Council",
+     "role": "governing",
+     "url": "https://www.cityofdekalb.com/333/City-Council",
+     "phone": "815-748-2090",
+     "address": "City of DeKalb, 164 East Lincoln Highway, DeKalb, IL 60115",
+     "members": [
+      {
+       "name": "Cohen Barnes",
+       "title": "Mayor"
+      },
+      {
+       "name": "Carolyn Zasada",
+       "title": "Alderman, Ward 1"
+      },
+      {
+       "name": "Barb Larson",
+       "title": "Alderman, Ward 2"
+      },
+      {
+       "name": "Tracy Smith",
+       "title": "Alderman, Ward 3"
+      },
+      {
+       "name": "Justin Carlson",
+       "title": "Alderman, Ward 4"
+      },
+      {
+       "name": "Andre Powell",
+       "title": "Alderman, Ward 5"
+      },
+      {
+       "name": "Mike Verbic",
+       "title": "Alderman, Ward 6"
+      },
+      {
+       "name": "John Walker",
+       "title": "Alderman, Ward 7"
+      }
+     ]
+    },
+    {
+     "name": "DeKalb Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.cityofdekalb.com/210/Planning-Zoning-Commission",
+     "email": "dan.olson@cityofdekalb.com",
+     "phone": "815-748-2361",
+     "address": "City of DeKalb, 164 East Lincoln Highway, DeKalb, IL 60115",
+     "members": [
+      {
+       "name": "Bill McMahon",
+       "title": "Chair"
+      },
+      {
+       "name": "Thomas Fellabaum",
+       "title": "Member"
+      },
+      {
+       "name": "Catherine Murray",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Scholle",
+       "title": "Member"
+      },
+      {
+       "name": "Scott Sisler",
+       "title": "Member"
+      },
+      {
+       "name": "Jerry Wright",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Bill Nicklas",
+     "title": "City Manager",
+     "url": "https://www.cityofdekalb.com/250/City-Manager"
+    },
+    {
+     "name": "Dan Olson",
+     "title": "Planning Director",
+     "email": "dan.olson@cityofdekalb.com",
+     "url": "https://www.cityofdekalb.com/210/Planning-Zoning-Commission"
+    }
+   ],
+   "contact": {
+    "email": "dan.olson@cityofdekalb.com",
+    "phone": "815-748-2090",
+    "address": "City Manager's Office, 164 East Lincoln Highway, Room 210, DeKalb, IL 60115",
+    "label": "the City Manager's Office (the email is the Planning Director's)"
+   },
+   "confidence": "high",
+   "note": "The example site (the Meta campus, 2002 E Gurler Rd) is inside the DeKalb city limits on the US Census Bureau boundary file, so the City Council (the mayor and seven ward aldermen) decides zoning; the Planning and Zoning Commission holds the public hearing and recommends on everything except variations. Council members' emails are on directory pages that timed out, so none are given; mail for the council goes through the City Manager's Office. City offices were not on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.cityofdekalb.com/333/City-Council",
+    "https://www.cityofdekalb.com/210/Planning-Zoning-Commission",
+    "https://www.cityofdekalb.com/250/City-Manager",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.7238&y=41.89183&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
   }
  }
 }

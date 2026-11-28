@@ -1,6 +1,6 @@
 {
   "state": "OH",
-  "checked": "2026-11-22",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -72,7 +72,7 @@
         "role": "Chairs the OPSB, which issues certificates for major electric generation (including natur…"
       }
     ],
-    "note": "NEEDS FOLLOW-UP after certification. Checked 22 Nov 2026. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. The Secretary of State's sites (ohiosos.gov and its live results) refused automated access, so statewide results could not be read and no winner is recorded. The Franklin County Board of Elections' official candidate list for the general election shows the tickets Amy Acton and David Pepper (Democratic), Vivek Ramaswamy and Robert A. McColley (Republican) and Don Kissick and James L. Mills (Libertarian), plus write-ins; its results, now marked official, cover Franklin County only and do not decide the statewide race. Mike DeWine and Jim Tressel are not candidates, so both offices change hands on 11 January 2027: Ohio Constitution, Article III, Section 2 sets four-year terms commencing on the second Monday of January. Add the winners with \"from\": \"2027-01-11\" once the Secretary of State certifies the result. The PUCO commissioners, the Ohio EPA director and the Development director are appointed by the governor; the five PUCO members and their term end dates were read on each commissioner's PUCO page (French 2029, Conway 2027, Deters 2031, Friedeman 2030, Williams 2028)."
+    "note": "NEEDS FOLLOW-UP after certification. Checked 22 Nov 2026. Re-checked 28 Nov 2026: ohiosos.gov and its live results site still block automated access with a notice that its security service 'has detected suspicious activity' (also on 26 Nov), so the statewide results and their certification status could not be read and nothing was changed. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. The Secretary of State's sites (ohiosos.gov and its live results) refused automated access, so statewide results could not be read and no winner is recorded. The Franklin County Board of Elections' official candidate list for the general election shows the tickets Amy Acton and David Pepper (Democratic), Vivek Ramaswamy and Robert A. McColley (Republican) and Don Kissick and James L. Mills (Libertarian), plus write-ins; its results, now marked official, cover Franklin County only and do not decide the statewide race. Mike DeWine and Jim Tressel are not candidates, so both offices change hands on 11 January 2027: Ohio Constitution, Article III, Section 2 sets four-year terms commencing on the second Monday of January. Add the winners with \"from\": \"2027-01-11\" once the Secretary of State certifies the result. The PUCO commissioners, the Ohio EPA director and the Development director are appointed by the governor; the five PUCO members and their term end dates were read on each commissioner's PUCO page (French 2029, Conway 2027, Deters 2031, Friedeman 2030, Williams 2028)."
   },
   "registry": {
     "election": "Ohio voted for governor and county commissioner seats on Nov 3, 2026; the new governor takes office on Jan 11, 2027; city councils were elected in November 2025."

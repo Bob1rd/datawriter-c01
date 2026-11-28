@@ -1,6 +1,6 @@
 {
   "state": "MI",
-  "checked": "2026-11-22",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -56,7 +56,7 @@
         "role": "Runs the MEDC and chairs the Michigan Strategic Fund board, which award the business ince…"
       }
     ],
-    "note": "NEEDS FOLLOW-UP after certification. Checked 22 Nov 2026. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. Results are not yet certified: the Board of State Canvassers' agenda for 23 November 2026 lists \"Canvass and certification of the November 3, 2026 general election\", and the state results site (mielections.us) could not be reached, so no winner is recorded. The Department of State's official candidate listing shows the Governor / Lt. Governor tickets Jocelyn Benson / Winnie Brinks (Democratic), John James / Jay DeBoyer (Republican), Anthony Hudson / Beau Parmenter (Libertarian), Donna Brandenburg / Robert Donald Cowper II (U.S. Taxpayers) and Douglas Campbell / Bobbie Clay (Green). Gretchen Whitmer and Garlin Gilchrist II are not on any of them, so both offices change hands on 1 January 2027: Michigan Constitution of 1963, Article XI, section 2 starts the terms of elective state officers at noon on the first day of January after their election. Add the winners with \"from\": \"2027-01-01\" once the canvassers certify. All three MPSC members are listed (Scripps, chair; Peretick, term ends 2 July 2027; Myers, term ends 2 July 2031); the commission publishes one shared mailbox for its commissioners. Not re-verified: Quentin L. Messer, Jr. (MEDC CEO), because michiganbusiness.org refused automated access; he is kept as bundled."
+    "note": "NEEDS FOLLOW-UP: certified, but the certified result could not be read. Checked 22 Nov 2026. Re-checked 28 Nov 2026: the Department of State's release of 23 Nov 2026 says the Board of State Canvassers voted that day to certify the 2026 General Election results, and the Board's recount memo of the same date gives 25 Nov 2026, 5 p.m., as the deadline for recount petitions. The certified results are published only on the Department's results sites (mvic.sos.state.mi.us, linked from mi.gov/electionresults, and mielections.us); on 26 and 28 Nov both refused automated access (a browser check page; a reset connection), and the release names no winner. The certified result for Governor and Lieutenant Governor therefore could not be read, no winner is recorded, and nothing else was changed. 3 November 2026 election: governor and lieutenant governor were elected on a joint ticket. On 22 Nov the results were not yet certified: the Board of State Canvassers' agenda for 23 November 2026 lists \"Canvass and certification of the November 3, 2026 general election\", and the state results site (mielections.us) could not be reached, so no winner is recorded. The Department of State's official candidate listing shows the Governor / Lt. Governor tickets Jocelyn Benson / Winnie Brinks (Democratic), John James / Jay DeBoyer (Republican), Anthony Hudson / Beau Parmenter (Libertarian), Donna Brandenburg / Robert Donald Cowper II (U.S. Taxpayers) and Douglas Campbell / Bobbie Clay (Green). Gretchen Whitmer and Garlin Gilchrist II are not on any of them, so both offices change hands on 1 January 2027: Michigan Constitution of 1963, Article XI, section 2 starts the terms of elective state officers at noon on the first day of January after their election. Add the winners with \"from\": \"2027-01-01\" once the certified results can be read. All three MPSC members are listed (Scripps, chair; Peretick, term ends 2 July 2027; Myers, term ends 2 July 2031); the commission publishes one shared mailbox for its commissioners. Not re-verified: Quentin L. Messer, Jr. (MEDC CEO), because michiganbusiness.org refused automated access; he is kept as bundled."
   },
   "registry": {
     "election": "Michigan voted for governor and county commissioners on Nov 3, 2026; the new governor takes office on Jan 1, 2027; township boards were elected in 2024."
@@ -73,6 +73,8 @@
     "https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/2026/20261123-Meeting-Agenda.pdf",
     "https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=GEN&electionYear=2026",
     "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-XI-2",
-    "https://www.michigan.gov/sos/elections/election-results-and-data"
+    "https://www.michigan.gov/sos/elections/election-results-and-data",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/2026/20261123-Recount-memo.pdf"
   ]
 }

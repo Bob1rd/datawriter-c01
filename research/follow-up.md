@@ -6,11 +6,10 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (162)
+## No successor on file (159)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
-| 2026-12-01 | ND | State | House Majority Leader, North Dakota Legislative Assembly | Mike Lefor | not on file |
 | 2026-12-02 | NV | Clark County|Las Vegas / Las Vegas City Council | Councilwoman, Ward 2 (interim) | Kara Kelley | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Mayor | Lisa M. Gillmor | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Councilmember, District 2 | Raj Chahal | not on file |
@@ -123,8 +122,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | CA | Santa Clara County | Supervisor, District 4 | Susan Ellenberg | not on file |
 | 2027-01-04 | CA | San Mateo County | Supervisor, District 5 | David Canepa | not on file |
 | 2027-01-04 | CA | Solano County | Supervisor, District 4 | John M. Vasquez | not on file |
-| 2027-01-04 | MN | State | Governor | Tim Walz | not on file |
-| 2027-01-04 | MN | State | Lieutenant Governor | Peggy Flanagan | not on file |
+| 2027-01-04 | NV | Storey County | Chairman, Commissioner, District 2 (Virginia City Highlands) | Jay Carmona | not on file |
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |
@@ -141,7 +139,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 1 | Alejandra Chávez | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 6 | Art Fierro | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 8 | Chris Canales | not on file |
-| 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | not on file |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Vice Mayor | Curtis Nielson | not on file |
 | 2027-01-11 | IL | State | Lieutenant Governor | Juliana Stratton | not on file |
 | 2027-01-11 | KS | State | Governor | Laura Kelly | not on file |
@@ -173,12 +170,13 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (90)
+## Successor on file (96)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
 | 2026-12-01 | AZ | Maricopa County|Buckeye / Buckeye City Council | Councilmember, District 5 | Craig Heustis | James P. Subjack |
 | 2026-12-01 | AZ | Maricopa County|Phoenix / Buckeye City Council (decides the Tract site at S. Johnson Rd and W. Southern Ave) | Councilmember, District 5 | Craig Heustis | James P. Subjack |
+| 2026-12-01 | ND | State | House Majority Leader, North Dakota Legislative Assembly | Mike Lefor | Robin Weisz |
 | 2026-12-01 | NV | Clark County|Las Vegas / North Las Vegas City Council (decides the Apex Industrial Park sites) | Mayor | Pamela Goynes-Brown | Daniele Monroe-Moreno |
 | 2026-12-07 | AK | State | Governor of Alaska | Mike Dunleavy | Jonathan S. Kreiss-Tomkins |
 | 2026-12-07 | AK | State | Lieutenant Governor of Alaska | Nancy Dahlstrom | Zac Johnson |
@@ -248,7 +246,11 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
 | 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Jill M. Spall |
 | 2027-01-04 | AZ | Maricopa County|Mesa / Mesa City Council | Councilmember, District 4 | Jennifer Duff | Nick Willis |
+| 2027-01-04 | MN | State | Governor | Tim Walz | Amy Klobuchar |
+| 2027-01-04 | MN | State | Lieutenant Governor | Peggy Flanagan | Ben Schierer |
 | 2027-01-04 | NV | Clark County | Commissioner, District F | Justin Jones | Minja Yan |
+| 2027-01-04 | NV | Washoe County | Commissioner, District 2 | Michael Clark | Marie Rodriguez |
+| 2027-01-04 | NV | Washoe County | Commissioner, District 5 | Jeanne Herman | Brian Wadsworth |
 | 2027-01-04 | OR | Washington County | Commissioner, District 2 | Pam Treece | Felicita Monteblanco |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat A | Vicki Lyman | Kevin Don Morris |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat B | Trevor Johnson | Louis Howard Quackenbush II |
@@ -263,6 +265,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | GA | Clarke County | Commissioner, District 5 | Dexter Fisher | Craig Topple |
 | 2027-01-05 | GA | Clarke County | Commissioner, District 7 | John Culpepper | Ed Tolley |
 | 2027-01-05 | GA | Clarke County | Commissioner, District 9 | Ovita Thornton | Tracy Smith |
+| 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | Hannah M. Pingree |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Tina Conde | Natosha Edmonds |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |
 | 2027-01-13 | SC | State | Governor of South Carolina | Henry Dargan McMaster | Alan Wilson |

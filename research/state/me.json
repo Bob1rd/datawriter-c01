@@ -1,6 +1,6 @@
 {
  "state": "ME",
- "checked": "2026-11-22",
+ "checked": "2026-11-28",
  "STATE": {
   "leaders": [
    {
@@ -10,6 +10,14 @@
     "url": "https://www.maine.gov/governor/mills/",
     "role": "Appoints the Public Utilities Commission and agency heads (DEP, DECD, Department of Energ…",
     "until": "2027-01-06"
+   },
+   {
+    "name": "Hannah M. Pingree",
+    "title": "Governor of Maine",
+    "party": "D",
+    "url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+    "role": "Appoints the Public Utilities Commission and agency heads (DEP, DECD, Department of Energ…",
+    "from": "2027-01-06"
    },
    {
     "name": "Matthea Elisabeth Larsen Daughtry",
@@ -53,7 +61,7 @@
     "role": "Leads the cabinet-level agency (successor to the Governor's Energy Office) that sets stat…"
    }
   ],
-  "note": "Checked Nov 22, 2026. Everyone listed was read on maine.gov or legislature.maine.gov today and is unchanged. The Public Utilities Commission page lists only two sitting members, Acting Chair Patrick J. Scully and Commissioner Carolyn C. Gilbert (added); the third seat is not shown as filled. Election of Nov 3, 2026: Governor Janet T. Mills was not on the ballot (the Secretary of State's general election candidate list names Rick Bennett, Robert B. Charles and Hannah M. Pingree), so her term ends when her successor is sworn in. Maine Constitution, Article V, Part First, Section 2 sets the Governor's term from the first Wednesday after the first Tuesday of January, which is Jan 6, 2027; Mills carries that end date. The Secretary of State's results page had still posted only the ranked-choice tabulation for Congress on Nov 22, and no official result for Governor, so the winner is not named or added here; add the new governor once the official tabulation is published. Maine has no lieutenant governor. The new Legislature convenes on Dec 2, 2026 (Constitution, Article IV, Part Third, Section 1) and the Senate chooses its President then; Matthea Daughtry was a candidate for re-election to the Senate, the result was not read, and her listing should be re-checked after Dec 2. The agency heads are appointed and may change with the new administration."
+  "note": "Checked Nov 22, 2026 (officials) and Nov 28, 2026 (election results). Everyone listed except the incoming governor was read on maine.gov or legislature.maine.gov on Nov 22 and is unchanged. The Public Utilities Commission page lists only two sitting members, Acting Chair Patrick J. Scully and Commissioner Carolyn C. Gilbert (added); the third seat is not shown as filled. Election of Nov 3, 2026: Governor Janet T. Mills was not on the ballot (the Secretary of State's general election candidate list names Rick Bennett, Robert B. Charles and Hannah M. Pingree), so her term ends when her successor is sworn in. Maine Constitution, Article V, Part First, Section 2 sets the Governor's term from the first Wednesday after the first Tuesday of January, which is Jan 6, 2027; Mills carries that end date. Re-read Nov 28, 2026: the Secretary of State's release 'Official results of November 2026 General Election' (Nov 23, 2026) says the Secretary 'today communicated the official tabulation of the votes cast for the November 3, 2026 General Election to Governor Janet Mills', so the official tabulation dates from Nov 23, 2026. The results page now posts the tabulation for Governor (file 'Governor - FINAL', under Non-Ranked Choice Offices): Hannah M. Pingree (Democratic, North Haven) 391,364; Robert B. Charles (Republican, Leeds) 272,710; Rick Bennett (Independent, Oxford) 58,241; others 109; blank 9,062; total ballots cast 731,486. Hannah M. Pingree was therefore added as Governor from 2027-01-06, with party D as printed in the tabulation. Maine has no lieutenant governor. The new Legislature convenes on Dec 2, 2026 (Constitution, Article IV, Part Third, Section 1) and the Senate chooses its President then; Matthea Daughtry was a candidate for re-election to the Senate, the result was not read, and her listing should be re-checked after Dec 2. The agency heads are appointed and may change with the new administration."
  },
  "registry": {
   "election": "Maine voted for a new governor on Nov 3, 2026, who takes office on Jan 6, 2027; town boards are elected at annual town meetings or in November."
@@ -68,6 +76,8 @@
   "https://www.maine.gov/sos/elections-voting/election-results-data",
   "https://www.maine.gov/sos/elections-voting/upcoming-elections",
   "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/2026%20General%20Candidate%20List%20-%20FINAL.xlsx",
-  "https://legislature.maine.gov/ros/LawsOfMaine/#Const"
+  "https://legislature.maine.gov/ros/LawsOfMaine/#Const",
+  "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Governor%20-%20FINAL.xlsx",
+  "https://www.maine.gov/sos/news/official-results-november-2026-general-election"
  ]
 }

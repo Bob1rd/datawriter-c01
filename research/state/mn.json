@@ -1,6 +1,6 @@
 {
   "state": "MN",
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -11,11 +11,27 @@
         "until": "2027-01-04"
       },
       {
+        "name": "Amy Klobuchar",
+        "title": "Governor",
+        "party": "D",
+        "url": "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt",
+        "role": "Appoints the Public Utilities Commission and the agency commissioners, and signs or vetoes state laws on data centers.",
+        "from": "2027-01-04"
+      },
+      {
         "name": "Peggy Flanagan",
         "title": "Lieutenant Governor",
         "url": "https://mn.gov/governor/",
         "role": "Works with the governor on the administration's priorities and takes over if the governor's office becomes vacant.",
         "until": "2027-01-04"
+      },
+      {
+        "name": "Ben Schierer",
+        "title": "Lieutenant Governor",
+        "party": "D",
+        "url": "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt",
+        "role": "Works with the governor on the administration's priorities and takes over if the governor's office becomes vacant.",
+        "from": "2027-01-04"
       },
       {
         "name": "Katie Sieben",
@@ -68,7 +84,7 @@
         "role": "Leads the state's economic development agency, which recruits large projects such as data centers and administers business incentives."
       }
     ],
-    "note": "3 November 2026 election: Governor and Lieutenant Governor were on the ballot. The Secretary of State's 2026 General Election Results page was still headed \"Unofficial Results as of 11/9/2026\" when read on 19 November 2026 (about 1 p.m. Central); the State Canvassing Board was scheduled to certify the official results report on 19 November 2026 at 2 p.m. No winner is added because the results were not yet official when read; re-check after certification and then add the new governor and lieutenant governor with \"from\": \"2027-01-04\". Tim Walz and Peggy Flanagan are given an end date because the tickets listed for Governor and Lieutenant Governor on that page (Klobuchar/Schierer, Demuth/Wilson, Young/Kirby) do not include them, so both seats change hands whoever is certified. Date: Minn. Const. art. VII, s. 7, the official year commences on the first Monday in January and all terms of office terminate at that time, which is 4 January 2027 (art. V, s. 2: four-year term and until a successor is chosen and qualified). The Public Utilities Commission is appointed by the Governor; party labels are those printed on the PUC page (Dem, Rep). Pollution Control Agency and DEED: the agency sites answered with a bot-check page (pca.state.mn.us) or 404, so the names were read on the Governor's Cabinet page, which lists each person against the agency without printing a title; \"Commissioner\" is the standard title for those agency heads. Minnesota has no separate energy facility siting board; the PUC page cites Minnesota Statutes chapters 216E-G for its siting and routing duties.",
+    "note": "3 November 2026 election: Governor and Lieutenant Governor were on the ballot. The Secretary of State's 2026 General Election Results page was still headed \"Unofficial Results as of 11/9/2026\" when read on 19 November 2026 (about 1 p.m. Central); the State Canvassing Board was scheduled to certify the official results report on 19 November 2026 at 2 p.m. Re-read 28 November 2026: the Secretary of State's own pages (sos.mn.gov and electionresults.sos.mn.gov) now answer with a captcha page and could not be read. Certification was read on the Minnesota House of Representatives' site instead: Session Daily of 19 November 2026 reports that the State Canvassing Board unanimously certified the 2026 General Election results that day, including state offices. The vote totals were read in the Secretary of State's results file for Governor & Lt Governor (electionresultsfiles.sos.mn.gov, last modified 24 November 2026): Amy Klobuchar and Ben Schierer (DFL) 1,570,672 votes (55.48%), Lisa Demuth and Ryan Wilson (R) 1,206,705 (42.62%), Steven Young and Jane Kirby (GP) 51,432, write-in 2,458. Amy Klobuchar was therefore added as Governor and Ben Schierer as Lieutenant Governor, both from 2027-01-04, with party D for the DFL label printed in the results file. Tim Walz and Peggy Flanagan carry an end date because the tickets listed for Governor and Lieutenant Governor (Klobuchar/Schierer, Demuth/Wilson, Young/Kirby) do not include them. Date: Minn. Const. art. VII, s. 7, the official year commences on the first Monday in January and all terms of office terminate at that time, which is 4 January 2027 (art. V, s. 2: four-year term and until a successor is chosen and qualified). The Public Utilities Commission is appointed by the Governor; party labels are those printed on the PUC page (Dem, Rep). Pollution Control Agency and DEED: the agency sites answered with a bot-check page (pca.state.mn.us) or 404, so the names were read on the Governor's Cabinet page, which lists each person against the agency without printing a title; \"Commissioner\" is the standard title for those agency heads. Minnesota has no separate energy facility siting board; the PUC page cites Minnesota Statutes chapters 216E-G for its siting and routing duties.",
     "contact": {
       "form": "https://mn.gov/governor/connect/contact-us/contact-form.jsp",
       "phone": "651-201-3400",
@@ -98,6 +114,8 @@
     "https://www.revisor.mn.gov/constitution/",
     "https://www.revisor.mn.gov/statutes/cite/394.21",
     "https://www.revisor.mn.gov/statutes/cite/462.357",
-    "https://www.mncounties.org/"
+    "https://www.mncounties.org/",
+    "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt",
+    "https://www.house.mn.gov/sessiondaily/Story/19215"
   ]
 }

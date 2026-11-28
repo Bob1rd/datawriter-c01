@@ -133,6 +133,233 @@
     "https://www.leg.state.nv.us/NRS/NRS-244.html"
    ],
    "checked": "2026-11-26"
+  },
+  "Storey County": {
+   "seat": "Virginia City",
+   "website": "https://www.storeycounty.org/",
+   "leadershipPage": "https://www.storeycounty.org/214/Board-of-Commissioners",
+   "governmentType": "Board of County Commissioners (3, one from each district, elected countywide)",
+   "leaders": [
+    {
+     "name": "Jay Carmona",
+     "title": "Chairman, Commissioner, District 2 (Virginia City Highlands)",
+     "email": "jcarmona@storeycounty.org",
+     "url": "https://www.storeycounty.org/directory.aspx?EID=141",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "DebeeAnn Formentini",
+     "title": "Commissioner, District 2",
+     "party": "R",
+     "url": "https://www.storeycounty.org/DocumentCenter/View/23417",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Clay Mitchell",
+     "title": "Vice-Chairman, Commissioner, District 1 (Virginia City and Gold Hill)",
+     "email": "cmitchell@storeycounty.org",
+     "url": "https://www.storeycounty.org/directory.aspx?EID=170"
+    },
+    {
+     "name": "Donald Gilman",
+     "title": "Commissioner, District 3 (Rainbow Bend, Lockwood and Mark Twain)",
+     "email": "dgilman@storeycounty.org",
+     "url": "https://www.storeycounty.org/directory.aspx?EID=71"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Storey County Planning Commission",
+     "role": "planning",
+     "url": "https://www.storeycounty.org/299/Planning-Commission",
+     "email": "planning@storeycounty.org",
+     "phone": "775-847-1144",
+     "address": "Storey County Planning Department, 26 South B Street, P.O. Box 176, Virginia City, NV 89440",
+     "members": [
+      {
+       "name": "Alexia Sober",
+       "title": "Chairman"
+      },
+      {
+       "name": "Lee Sterrett",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Kristen Brown",
+       "title": "Planning Commissioner"
+      },
+      {
+       "name": "Rachel Holderread",
+       "title": "Planning Commissioner"
+      },
+      {
+       "name": "Carlos Negrete",
+       "title": "Planning Commissioner"
+      },
+      {
+       "name": "James Umbach",
+       "title": "Planning Commissioner"
+      },
+      {
+       "name": "Denise Victorine",
+       "title": "Planning Commissioner"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Austin Osborne",
+     "title": "County Manager",
+     "url": "https://www.storeycounty.org/597/County-Manager"
+    },
+    {
+     "name": "Kathy Canfield",
+     "title": "Planning Director",
+     "email": "kcanfield@storeycounty.org",
+     "url": "https://www.storeycounty.org/283/Planning"
+    }
+   ],
+   "contact": {
+    "phone": "775-847-0968",
+    "address": "Storey County Board of Commissioners, 26 South B Street, P.O. Box 176, Virginia City, NV 89440",
+    "label": "the Storey County Commissioners' Office"
+   },
+   "confidence": "high",
+   "note": "ELECTION: only Commissioner District 2 was on the 2026 ballot. The county's results are official: its Election Summary Report is headed 'Official Results' and the Clerk's page says they were canvassed and accepted by the board at a special meeting on 12 November 2026. DebeeAnn Formentini (REP) won District 2 with 1,949 votes, unopposed in the general election after winning the Republican primary; the seat is held by Chairman Jay Carmona, who was not on the primary or general ballot for it. She takes office on the first Monday of January, 4 January 2027 (NRS 244.030), and the board will choose a new chairman then. What the board decides for a data center: Storey County has no incorporated city, so the Board of County Commissioners decides zoning, special use permits and development agreements everywhere in the county after the Planning Commission has heard them (NRS 278.250, NRS 278.015). That includes the Tahoe-Reno Industrial Center along USA Parkway, where most of the county's data center sites are and where addresses carry the postal names Sparks or McCarran.",
+   "sources": [
+    "https://www.storeycounty.org/214/Board-of-Commissioners",
+    "https://www.storeycounty.org/directory.aspx?EID=141",
+    "https://www.storeycounty.org/directory.aspx?EID=170",
+    "https://www.storeycounty.org/directory.aspx?EID=71",
+    "https://www.storeycounty.org/299/Planning-Commission",
+    "https://www.storeycounty.org/597/County-Manager",
+    "https://www.storeycounty.org/283/Planning",
+    "https://www.storeycounty.org/174/Clerk",
+    "https://www.storeycounty.org/208/Election-Information",
+    "https://www.storeycounty.org/DocumentCenter/View/23417",
+    "https://www.storeycounty.org/DocumentCenter/View/23107",
+    "https://www.storeycounty.org/DocumentCenter/View/23103",
+    "https://www.leg.state.nv.us/NRS/NRS-244.html"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Washoe County": {
+   "seat": "Reno",
+   "website": "https://www.washoecounty.gov/",
+   "leadershipPage": "https://www.washoecounty.gov/bcc/index.php",
+   "governmentType": "Board of County Commissioners (5, elected by district on a partisan ballot)",
+   "leaders": [
+    {
+     "name": "Clara Andriola",
+     "title": "Chair, Commissioner, District 4",
+     "email": "candriola@washoecounty.gov",
+     "url": "https://www.washoecounty.gov/bcc/index.php"
+    },
+    {
+     "name": "Mariluz Garcia",
+     "title": "Vice Chair, Commissioner, District 3",
+     "party": "D",
+     "email": "mcgarcia@washoecounty.gov",
+     "url": "https://www.washoecounty.gov/bcc/index.php"
+    },
+    {
+     "name": "Alexis Hill",
+     "title": "Commissioner, District 1",
+     "email": "ahill@washoecounty.gov",
+     "url": "https://www.washoecounty.gov/bcc/index.php"
+    },
+    {
+     "name": "Michael Clark",
+     "title": "Commissioner, District 2",
+     "email": "meclark@washoecounty.gov",
+     "url": "https://www.washoecounty.gov/bcc/index.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Marie Rodriguez",
+     "title": "Commissioner, District 2",
+     "party": "D",
+     "url": "https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Jeanne Herman",
+     "title": "Commissioner, District 5",
+     "email": "jherman@washoecounty.gov",
+     "url": "https://www.washoecounty.gov/bcc/index.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Brian Wadsworth",
+     "title": "Commissioner, District 5",
+     "party": "D",
+     "url": "https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf",
+     "from": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Washoe County Planning Commission",
+     "role": "planning",
+     "url": "https://www.washoecounty.gov/csd/planning_and_development/files-planning_and_development/PC-ROSTER-PUBLIC-09-30-2026.pdf",
+     "phone": "775-328-6100",
+     "address": "Community Services Department, Planning and Building Division, 1001 E. Ninth Street, Reno, NV 89512",
+     "members": [
+      {
+       "name": "Dan Lazzareschi",
+       "title": "Chair (District 1)"
+      },
+      {
+       "name": "Linda Kennedy",
+       "title": "Vice Chair (District 5)"
+      },
+      {
+       "name": "Kate S. Nelson",
+       "title": "Commissioner (District 2)"
+      },
+      {
+       "name": "Amy Owens",
+       "title": "Commissioner (At Large, District 3)"
+      },
+      {
+       "name": "Wendy Leonard",
+       "title": "Commissioner (At Large, north of the river)"
+      },
+      {
+       "name": "Jim Barnes",
+       "title": "Commissioner (At Large, south of the river)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Kate Thomas",
+     "title": "County Manager",
+     "url": "https://www.washoecounty.gov/mgrsoff/index.php"
+    }
+   ],
+   "contact": {
+    "email": "commissionersupport@washoecounty.gov",
+    "phone": "775-328-2003",
+    "address": "Washoe County Board of County Commissioners, 1001 E. Ninth Street, Reno, NV 89512",
+    "label": "Commission Support at Washoe County"
+   },
+   "confidence": "high",
+   "note": "ELECTION: commission districts 2, 3 and 5 were on the 3 November 2026 ballot. Washoe County's results are official: the Board of County Commissioners approved the canvass on 13 November 2026 and the county's summary report is headed 'FINAL OFFICIAL RESULTS'. District 2: Marie Rodriguez (DEM) 23,661, Jon Killoran (REP) 23,113; incumbent Michael Clark was not on the general election ballot. District 3: Mariluz Garcia (DEM) was re-elected. District 5: Brian Wadsworth (DEM) 20,971, Rob Pierce (REP) 16,969, Lisa Lee (LPN) 1,416; incumbent Jeanne Herman was not on the general election ballot. The county's notice said defeated candidates could demand a recount by 18 November 2026 (NRS 293.403); no recount notice was found on the county's election pages on 26 November 2026, but District 2 was decided by 548 votes, so check before relying on it. Commissioners take office on the first Monday of January, 4 January 2027 (NRS 244.030). Party is given only where the results report prints it. The chair and vice chair are chosen by the board each January. The Planning Commission roster is the county's PDF dated 5 August 2026; its District 4 seat is vacant, and members' personal email addresses printed there are left out. What the board decides for a data center: on unincorporated land (for example the Reno Technology Park east of Sparks) the Board of County Commissioners decides master plan and zoning changes after the Planning Commission; inside Reno or Sparks the city council decides (NRS 278.250, NRS 278.015).",
+   "sources": [
+    "https://www.washoecounty.gov/bcc/index.php",
+    "https://www.washoecounty.gov/mgrsoff/index.php",
+    "https://www.washoecounty.gov/csd/planning_and_development/board_commission/planning_commission/index.php",
+    "https://www.washoecounty.gov/csd/planning_and_development/files-planning_and_development/PC-ROSTER-PUBLIC-09-30-2026.pdf",
+    "https://www.washoecounty.gov/voters/index.php",
+    "https://www.washoecounty.gov/voters/results/2026data.php",
+    "https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf",
+    "https://washoelife.washoecounty.gov/washoe-county/board-of-county-commissioners-certifies-results-of-2026-general-election/",
+    "https://www.leg.state.nv.us/NRS/NRS-244.html"
+   ],
+   "checked": "2026-11-26"
   }
  },
  "munis": {
@@ -285,7 +512,7 @@
     "label": "Las Vegas City Hall"
    },
    "confidence": "medium",
-   "note": "THREE GOVERNMENTS UNDER ONE POSTAL NAME; check the address. On the US Census Bureau boundary file the tracker's five Las Vegas records fall in three jurisdictions. (1) City of Las Vegas: Switch at 10020 W Cheyenne Ave (36.219, -115.314; undecided) is inside the city limits, so the Las Vegas City Council decides after its Planning Commission. (2) City of North Las Vegas: Novva site 2 in the Apex Industrial Park (undecided) and Novva at 6115 Nicco Way (the worklist's example address, already decided) are inside North Las Vegas, so the North Las Vegas City Council decides. (3) Unincorporated Clark County (Enterprise): Switch near 4746 W Richmar Ave (undecided) and the Switch CORE campus at 7135 S Decatur Blvd are outside every city, so the Clark County Board of County Commissioners decides after the Enterprise Town Advisory Board and the county Planning Commission (see the county record). LAS VEGAS: the roster was read on the city's council pages and on the agenda for the 2 December 2026 council meeting; no member emails are published on the pages read (each ward page offers a contact form), so the phone is City Hall's. ELECTION (Las Vegas): wards 2, 4 and 6 were up in 2026. The council certified the canvass of the 3 November 2026 municipal general election on 13 November 2026, and Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. Shannon Nordstrom won Ward 2, held since September 2025 by interim appointee Kara Kelley; Francis Allen-Palenske (Ward 4, unopposed) and Nancy Brune (Ward 6, elected at the primary) keep their seats. Elected officers take office on the day of the first regular council meeting after the canvass meeting (Las Vegas City Charter s. 5.100), which is 2 December 2026: that agenda carries the oath of office for 'Councilwoman Ward 2 Shannon Nordstrom'. NORTH LAS VEGAS: the city's website (www.cityofnorthlasvegas.com) refused every request, so the council was read on the city's meeting portal and on the Clark County Election Department's lists of candidates elected in 2024 and 2026; confidence for that council is lower and no phone, emails or planning commission roster were read. Mayor, Ward 1 and Ward 3 were on the 2026 ballot: Daniele Monroe-Moreno (mayor), Esmeralda Villeda (Ward 1) and Ida Zeiler (Ward 3, elected at the primary) were elected and take office on 1 December 2026, the first day of the month after the election (North Las Vegas City Charter s. 5.100; the 2 December agenda already lists Villeda and Zeiler by ward). The city's 13 November 2026 action report still shows Mayor Goynes-Brown, Mayor Pro Tempore Black and Councilmen Barron and Cherchio and Councilwoman Garcia-Anderson; Black and Barron are not listed here because their first names and wards were not on a page that could be read and their seats pass on 1 December.",
+   "note": "THREE GOVERNMENTS UNDER ONE POSTAL NAME; check the address. On the US Census Bureau boundary file the tracker's five Las Vegas records fall in three jurisdictions. (1) City of Las Vegas: Switch at 10020 W Cheyenne Ave (36.219, -115.314; undecided) is inside the city limits, so the Las Vegas City Council decides after its Planning Commission. (2) City of North Las Vegas: Novva site 2 in the Apex Industrial Park (undecided) and Novva at 6115 Nicco Way (the worklist's example address, already decided) are inside North Las Vegas, so the North Las Vegas City Council decides. (3) Unincorporated Clark County (Enterprise): Switch near 4746 W Richmar Ave (undecided) and the Switch CORE campus at 7135 S Decatur Blvd are outside every city, so the Clark County Board of County Commissioners decides after the area's town advisory board and the county Planning Commission (see the county record). LAS VEGAS: the roster was read on the city's council pages and on the agenda for the 2 December 2026 council meeting; no member emails are published on the pages read (each ward page offers a contact form), so the phone is City Hall's. ELECTION (Las Vegas): wards 2, 4 and 6 were up in 2026. The council certified the canvass of the 3 November 2026 municipal general election on 13 November 2026, and Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. Shannon Nordstrom won Ward 2, held since September 2025 by interim appointee Kara Kelley; Francis Allen-Palenske (Ward 4, unopposed) and Nancy Brune (Ward 6, elected at the primary) keep their seats. Elected officers take office on the day of the first regular council meeting after the canvass meeting (Las Vegas City Charter, Article V, on canvass of returns and entry of officers upon duties), which is 2 December 2026: that agenda carries the oath of office for 'Councilwoman Ward 2 Shannon Nordstrom'. NORTH LAS VEGAS: the city's website (www.cityofnorthlasvegas.com) refused every request, so the council was read on the city's meeting portal and on the Clark County Election Department's lists of candidates elected in 2024 and 2026; confidence for that council is lower and no phone, emails or planning commission roster were read. Mayor, Ward 1 and Ward 3 were on the 2026 ballot: Daniele Monroe-Moreno (mayor), Esmeralda Villeda (Ward 1) and Ida Zeiler (Ward 3, elected at the primary) were elected and take office on 1 December 2026, the first day of the month after the election (North Las Vegas City Charter, Article V, on canvass of returns and entry of officers upon duties; the 2 December agenda already lists Villeda and Zeiler by ward). The city's 13 November 2026 action report still shows Mayor Goynes-Brown, Mayor Pro Tempore Black and Councilmen Barron and Cherchio and Councilwoman Garcia-Anderson; Black and Barron are not listed here because their first names and wards were not on a page that could be read and their seats pass on 1 December.",
    "sources": [
     "https://www.lasvegasnevada.gov/Government/Mayor-City-Council",
     "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Mayor",
@@ -339,7 +566,7 @@
     }
    ],
    "confidence": "low",
-   "note": "The tracker's Henderson site (Warm Springs Road, Southlands Business Park) is inside the Henderson city limits on the US Census Bureau boundary file, so the Henderson City Council decides zoning after its Planning Commission. THE CITY'S WEBSITE COULD NOT BE READ: www.cityofhenderson.com, which also hosts the council's agendas, refused every request made for this research on 23 and 26 November 2026, so no contact details, emails, planning commission roster or staff are given and confidence is low. The three names listed are the candidates the Clark County Election Department records as elected to four-year terms in 2024 (wards I, II and IV); they were not confirmed against a current city roster. ELECTION: the mayor and Ward III were on the 2026 ballot. Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. It records Michelle Romero elected mayor and Jennifer Atlas elected to Ward III. They are not listed as members because the holders of those two seats today could not be read on an official page, and because the start date is a meeting date that could not be read: under the Henderson City Charter (s. 5.100) those elected at the November general election take office at the first regular council meeting held in January 2027. Add both, and the outgoing Ward III member, once the city's site can be read.",
+   "note": "The tracker's Henderson site (Warm Springs Road, Southlands Business Park) is inside the Henderson city limits on the US Census Bureau boundary file, so the Henderson City Council decides zoning after its Planning Commission. THE CITY'S WEBSITE COULD NOT BE READ: www.cityofhenderson.com, which also hosts the council's agendas, refused every request made for this research on 23 and 26 November 2026, so no contact details, emails, planning commission roster or staff are given and confidence is low. The three names listed are the candidates the Clark County Election Department records as elected to four-year terms in 2024 (wards I, II and IV); they were not confirmed against a current city roster. ELECTION: the mayor and Ward III were on the 2026 ballot. Clark County's results are marked 'Official Results' (updated 13 November 2026) and the Election Department's list 'Candidates Elected in the 2026 Elections in Clark County, Nevada' is dated 18 November 2026. It records Michelle Romero elected mayor and Jennifer Atlas elected to Ward III. They are not listed as members because the holders of those two seats today could not be read on an official page, and because the start date is a meeting date that could not be read: under the Henderson City Charter (Article V, on canvass of returns and entry of officers upon duties) those elected at the November general election take office at the first regular council meeting held in January 2027. Add both, and the outgoing Ward III member, once the city's site can be read.",
    "sources": [
     "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf",
     "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
@@ -361,6 +588,134 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-114.62739&y=36.688816&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.clarkcountynv.gov/government/board_of_county_commissioners/index.php",
     "https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/tab"
+   ],
+   "checked": "2026-11-26"
+  },
+  "Storey County|Sparks": {
+   "municipality": "Tahoe-Reno Industrial Center (unincorporated Storey County; Sparks is the postal name)",
+   "type": "unincorporated community",
+   "website": "https://www.storeycounty.org/",
+   "confidence": "high",
+   "note": "SPARKS IS ONLY THE POSTAL NAME. The tracker's three sites here (100 Electric Ave, 1995 Peru Dr and 9000 USA Pkwy) are in the Tahoe-Reno Industrial Center in Storey County, about 15 km east of the City of Sparks and outside every city on the US Census Bureau boundary file. The Sparks City Council (Washoe County) has no say. The Storey County Board of County Commissioners decides after the Storey County Planning Commission (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.474&y=39.55287&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.49811&y=39.540768&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.435585&y=39.51259&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.storeycounty.org/214/Board-of-Commissioners",
+    "https://www.storeycounty.org/283/Planning"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Storey County|Silver Springs": {
+   "municipality": "USA Parkway (unincorporated Storey County; Silver Springs is the postal name)",
+   "type": "unincorporated community",
+   "website": "https://www.storeycounty.org/",
+   "confidence": "high",
+   "note": "The tracker's coordinates for this Tract site on USA Parkway (39.47083, -119.40618) fall in unincorporated Storey County on the US Census Bureau boundary file, close to the Lyon County line; the community of Silver Springs itself is in Lyon County. On those coordinates the Storey County Board of County Commissioners decides after the Storey County Planning Commission (see the county record). If the parcel proves to lie across the line, the Lyon County Board of Commissioners decides instead.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.40618&y=39.47083&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.storeycounty.org/214/Board-of-Commissioners"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Washoe County|Reno": {
+   "municipality": "City of Reno",
+   "type": "city",
+   "website": "https://www.reno.gov/",
+   "bodies": [
+    {
+     "name": "Reno City Council",
+     "role": "governing",
+     "url": "https://reno.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23781",
+     "phone": "775-334-2030",
+     "address": "Reno City Hall, 1 East First Street, P.O. Box 1900, Reno, NV 89505",
+     "members": [
+      {
+       "name": "Kate Marshall",
+       "title": "Mayor"
+      },
+      {
+       "name": "Kathleen Taylor",
+       "title": "Council Member, Ward 1"
+      },
+      {
+       "name": "Matt Johnson",
+       "title": "Council Member, Ward 2"
+      },
+      {
+       "name": "Miguel Martinez",
+       "title": "Council Member, Ward 3"
+      },
+      {
+       "name": "Eddie Gomez",
+       "title": "Council Member, Ward 4"
+      },
+      {
+       "name": "Devon Reese",
+       "title": "Council Member, Ward 5"
+      },
+      {
+       "name": "Brandi Anderson",
+       "title": "Council Member, Ward 6"
+      }
+     ]
+    },
+    {
+     "name": "Reno City Planning Commission",
+     "role": "planning",
+     "url": "https://reno.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23800",
+     "phone": "775-334-4636",
+     "address": "Reno City Hall, 1 East First Street, P.O. Box 1900, Reno, NV 89505",
+     "members": [
+      {
+       "name": "David Giacomin",
+       "title": "Chair"
+      },
+      {
+       "name": "Jacob Williams",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Alex Velto",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Manny Becerra",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Christina Del Villar",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Sean McCoy",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Jan Mackenzie",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "775-334-2030",
+    "address": "Reno City Clerk's Office, 1 East First Street, P.O. Box 1900, Reno, NV 89505",
+    "label": "the Reno City Clerk's Office"
+   },
+   "confidence": "high",
+   "note": "All four of the tracker's Reno sites (265 Keystone Ave, 148 Gardner St, 9745 and 9805 N Virginia St) are inside the Reno city limits on the US Census Bureau boundary file, so the Reno City Council decides zoning and master plan changes after the Reno City Planning Commission; the commission's own final actions can be appealed to the council. THE COUNCIL HAS ALREADY CHANGED: the mayor and wards 2 and 4 were on the 3 November 2026 ballot, the council canvassed the returns and swore in the newly elected officials at a special meeting on 13 November 2026 (the Reno City Charter has them take office at the first regular council meeting after the election), and the agenda for the 2 December 2026 meeting lists the new council: Mayor Kate Marshall (succeeding Hillary Schieve), Matt Johnson in Ward 2 (succeeding Naomi Duerr) and Eddie Gomez in Ward 4 (succeeding Meghan Ebert). Washoe County's results are official: the Board of County Commissioners approved the canvass on 13 November 2026 and the county's summary report is headed 'FINAL OFFICIAL RESULTS'. Ward 4 was decided by 102 votes (Gomez 5,882, Ebert 5,780). The council elects a vice mayor at the 2 December 2026 meeting, so none is shown. The member list on the city's own council page (www.reno.gov/government/city-council) was empty when read, so the roster comes from the city's agenda portal and no member emails are given; the phone is the City Clerk's Office and the general line is 775-334-4636.",
+   "sources": [
+    "https://reno.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23781",
+    "https://reno.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23678",
+    "https://reno.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23541",
+    "https://reno.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23800",
+    "https://www.reno.gov/government/city-council",
+    "https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf",
+    "https://washoelife.washoecounty.gov/washoe-county/board-of-county-commissioners-certifies-results-of-2026-general-election/",
+    "https://www.leg.state.nv.us/CityCharters/CtyRCC.html",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.82659&y=39.525772&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.877&y=39.61418&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ],
    "checked": "2026-11-26"
   }

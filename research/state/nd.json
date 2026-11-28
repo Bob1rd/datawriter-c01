@@ -1,6 +1,6 @@
 {
  "state": "ND",
- "checked": "2026-11-22",
+ "checked": "2026-11-28",
  "STATE": {
   "leaders": [
    {
@@ -82,9 +82,18 @@
     "role": "Leads the House majority caucus and helps set the House agenda on tax, energy and economi…",
     "email": "mlefor@ndlegis.gov",
     "until": "2026-12-01"
+   },
+   {
+    "name": "Robin Weisz",
+    "title": "House Majority Leader, North Dakota Legislative Assembly",
+    "party": "R",
+    "url": "https://ndlegis.gov/biography/robin-weisz",
+    "role": "Leads the House majority caucus and helps set the House agenda on tax, energy and economi…",
+    "email": "rweisz@ndlegis.gov",
+    "from": "2026-12-01"
    }
   ],
-  "note": "Checked Nov 22, 2026. Everyone listed was read on an official nd.gov or ndlegis.gov page today and holds the same title; Jennifer Turnbow, Director of the Department of Environmental Quality, was added from deq.nd.gov. Election of Nov 3, 2026: the Secretary of State's results page is headed 'General Election Official Results' and the results site (resultsnd.sos.nd.gov) flags them official, following the State Canvassing Board meeting of Nov 18, 2026. The governor and lieutenant governor were not on the ballot (elected in 2024). Public Service Commissioner Sheri Haugen-Hoffart was re-elected (61.19%), Commissioner Jill Kringstad was elected to the unexpired two-year term (61.71%) and Attorney General Drew H. Wrigley was re-elected (63.76%); Randy Christmann's seat was not up. No executive or PSC seat in this list changes hands. House Majority Leader Mike Lefor was not a candidate in House District 37, where Kylan Klauzer and Vicky Steiner were elected; under the North Dakota Constitution, Article IV, section 7, new legislative terms begin on the first day of December, so he carries an end date of Dec 1, 2026. The 70th Legislative Assembly chooses its leaders at its December organizational session; the new House majority leader is not yet known, and David Hogue's page shows him as Senate Majority Leader for the 69th Assembly only, so re-check both after that session. North Dakota has no separate siting board: the Public Service Commission sites large energy facilities."
+  "note": "Checked Nov 22, 2026 (officials) and Nov 28, 2026 (legislative leadership). Everyone listed except the incoming House Majority Leader was read on an official nd.gov or ndlegis.gov page on Nov 22 and holds the same title; Jennifer Turnbow, Director of the Department of Environmental Quality, was added from deq.nd.gov. Election of Nov 3, 2026: the Secretary of State's results page is headed 'General Election Official Results' and the results site (resultsnd.sos.nd.gov) flags them official, following the State Canvassing Board meeting of Nov 18, 2026. The governor and lieutenant governor were not on the ballot (elected in 2024). Public Service Commissioner Sheri Haugen-Hoffart was re-elected (61.19%), Commissioner Jill Kringstad was elected to the unexpired two-year term (61.71%) and Attorney General Drew H. Wrigley was re-elected (63.76%); Randy Christmann's seat was not up. No executive or PSC seat in this list changes hands. House Majority Leader Mike Lefor was not a candidate in House District 37, where Kylan Klauzer and Vicky Steiner were elected; under the North Dakota Constitution, Article IV, section 7, new legislative terms begin on the first day of December, so he carries an end date of Dec 1, 2026. Re-read Nov 28, 2026: the Legislative Branch's '70th Legislative Assembly Leadership Members' page now lists Robin Weisz (District 14, Republican) as House Majority Leader and David Hogue (District 38, Republican) as Senate Majority Leader, and Weisz's own page shows 'Majority Leader' under the 70th Legislative Assembly (2027) and gives his email. This is the legislature's own roster, not an election result. Robin Weisz was therefore added as House Majority Leader from 2026-12-01, the day Lefor's term ends and the day of the organizational session on the legislature's calendar; Hogue stays listed without dates. Re-check both after the organizational session. North Dakota has no separate siting board: the Public Service Commission sites large energy facilities."
  },
  "registry": {
   "election": "North Dakota elected county commissioners on Nov 3, 2026; the governor was elected in 2024."
@@ -102,6 +111,8 @@
   "https://www.sos.nd.gov/elections/election-results",
   "https://resultsnd.sos.nd.gov/#election=348",
   "https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW",
-  "https://ndlegis.gov/constit/a04.pdf"
+  "https://ndlegis.gov/constit/a04.pdf",
+  "https://ndlegis.gov/assembly/70-2027/regular/members/leadership",
+  "https://ndlegis.gov/biography/robin-weisz"
  ]
 }

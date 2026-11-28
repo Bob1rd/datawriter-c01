@@ -1,6 +1,6 @@
 {
   "state": "PA",
-  "checked": "2026-11-22",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -65,7 +65,7 @@
         "role": "Leads state incentives and site programs that attract data center projects"
       }
     ],
-    "note": "Checked 22 Nov 2026. 3 November 2026 election: governor and lieutenant governor were on the ballot. Results are not yet certified: the Department of State's 13 Nov 2026 release says the race for governor is under a risk-limiting audit and that counties must certify their results to the Department by 23 Nov 2026, which is still ahead. The state results site (electionreturns.pa.gov) refused automated access, so the unofficial totals were not read and no winner is recorded; Josh Shapiro and Austin Davis are shown as the sitting Governor and Lieutenant Governor on pa.gov and carry no dates. Re-check after certification. All five Public Utility Commission members are listed as shown on the PUC's commissioners page; the PUC, DEP and DCED heads are appointed, not elected.",
+    "note": "Checked 22 Nov 2026. Re-checked 26 and 28 Nov 2026: the Department of State's returns site (electionreturns.pa.gov) answered one data request on 26 Nov and refused the rest, including on 28 Nov. Its statewide summary for the 2026 General Election shows Josh Shapiro (DEM), running mate Austin Davis, with 3,040,772 votes (60.57%), Stacy Garrity (REP), running mate Jason L. Richey, with 1,914,618 (38.14%) and Ken Krawchuk (LIB), running mate John C. Thomas, with 65,021 (1.30%). The data read does not say whether these returns are official, and no certification notice for the general election was read on pa.gov, so the result is treated as not yet certified. The sitting Governor and Lieutenant Governor are the leading ticket, carry no dates and need none if the result is certified as it stands; no one was added and nothing else was changed. 3 November 2026 election: governor and lieutenant governor were on the ballot. On 22 Nov the results were not yet certified: the Department of State's 13 Nov 2026 release says the race for governor is under a risk-limiting audit and that counties must certify their results to the Department by 23 Nov 2026, which is still ahead. On 22 Nov the state results site (electionreturns.pa.gov) refused automated access, so the totals were not read then; Josh Shapiro and Austin Davis are shown as the sitting Governor and Lieutenant Governor on pa.gov and carry no dates. Re-check after certification. All five Public Utility Commission members are listed as shown on the PUC's commissioners page; the PUC, DEP and DCED heads are appointed, not elected.",
     "contact": {
       "form": "https://www.pa.gov/form/governor/contact.html",
       "phone": "717-787-2500",
@@ -81,6 +81,7 @@
     "https://www.pa.gov/governor/administration/cabinet/dced",
     "https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election",
     "https://www.pa.gov/agencies/vote/elections/election-results",
-    "https://www.electionreturns.pa.gov/"
+    "https://www.electionreturns.pa.gov/",
+    "https://www.electionreturns.pa.gov/api/ElectionReturn/GET?methodName=GetSummaryData&electionid=undefined&electiontype=undefined&isactive=undefined"
   ]
 }

@@ -187,7 +187,7 @@
     "label": "the Clerk of the Board (County Executive's Office)"
    },
    "confidence": "high",
-   "note": "ELECTION: DISTRICT 5 CHANGES HANDS, RESULT NOT YET CERTIFIED, NO WINNER ADDED. Supervisor David Canepa was elected Assessor-County Clerk-Recorder on 2 June 2026 and filed an irrevocable resignation from the District 5 seat effective 4 January 2027 (Board file 26-612, adopted 7 July 2026), which is his 'until' date. The special election for the rest of the District 5 term (to January 2029) was on the 3 November 2026 ballot between Juslyn Cabrera Manalo and Mark Nagales; the county's results are 'Semi-Official' (16 November 2026 report: Manalo 19,692, Nagales 16,328) and the elections office says they will be certified on 3 December 2026. The winner must be added once certified. Districts 2 and 3 were decided at the 2 June 2026 primary, certified 30 June 2026: Noelia Corzo and Ray Mueller were both re-elected (official results), so they carry no dates; their new terms start in January 2027. No email is published on Supervisor Mueller's page (District 3 office: 500 County Center, 5th Floor). The Planning Commission roster page lists Matthew Burrows' partial term as ending 31 December 2026. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on permits and recommends on rezonings. Inside a city the city council decides.",
+   "note": "ELECTION: DISTRICT 5 CHANGES HANDS, RESULT NOT YET CERTIFIED, NO WINNER ADDED. Supervisor David Canepa was elected Assessor-County Clerk-Recorder on 2 June 2026 and filed an irrevocable resignation from the District 5 seat effective 4 January 2027 (Board file 26-612, adopted 7 July 2026), which is his 'until' date. The special election for the rest of the District 5 term (to January 2029) was on the 3 November 2026 ballot between Juslyn Cabrera Manalo and Mark Nagales; the county's results are 'Semi-Official' (23 November 2026 report, read 28 November: Manalo 19,718, Nagales 16,351) and the elections office says they will be certified on 3 December 2026. The winner must be added once certified. Districts 2 and 3 were decided at the 2 June 2026 primary, certified 30 June 2026: Noelia Corzo and Ray Mueller were both re-elected (official results), so they carry no dates; their new terms start in January 2027. No email is published on Supervisor Mueller's page (District 3 office: 500 County Center, 5th Floor). The Planning Commission roster page lists Matthew Burrows' partial term as ending 31 December 2026. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on permits and recommends on rezonings. Inside a city the city council decides.",
    "sources": [
     "https://www.smcgov.org/bos",
     "https://www.smcgov.org/district-1",
@@ -202,12 +202,12 @@
     "https://sanmateocounty.granicus.com/boards/w/1adda2d08e9b063b/boards/17378",
     "https://webapi.legistar.com/v1/sanmateocounty/Matters/95017",
     "https://smcacre.gov/elections/november-3-2026-election-results",
-    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf",
+    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
     "https://smcacre.gov/elections/june-2-2026-election-results",
     "https://smcacre.gov/system/files/2026-06/51_ElectionSummaryReportFINAL.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "Kern County": {
    "seat": "Bakersfield",
@@ -1075,7 +1075,7 @@
     "label": "the City Council and City Clerk"
    },
    "confidence": "high",
-   "note": "THE SITE IS OUTSIDE THE CITY LIMITS TODAY. The Guadalupe Quarry (near Quarry Road) is unincorporated San Mateo County land on the US Census Bureau boundary file, but the City of Brisbane is processing the project (now called the Quarry Innovation Center): a General Plan Amendment, pre-zoning, a design permit and annexation of about 104 acres into the city, with the city preparing the environmental impact report. So the Brisbane City Council votes on the land-use applications after its Planning Commission; the County of San Mateo must approve the mine closure and reclamation plan, and annexation also needs the San Mateo Local Agency Formation Commission. The city's project page describes a light fabrication building with a 49.9 megawatt substation, not a data center. ELECTION NOT CERTIFIED, NO WINNER ADDED: two council seats (the terms of Madison Davis and Terry O'Connell, 'Term End Date: December 2026') were on the 3 November 2026 ballot. O'Connell is not on the county's roster of candidates, so that seat changes hands; 'until' is 17 December 2026, the council's first regular meeting (1st and 3rd Thursdays) after the county's 3 December certification date. The city does not publish the swearing-in date, so this date is an estimate. Davis is a candidate and is second of five for two seats in the county's semi-official count of 16 November 2026 (Julie Sims 961, Madison Davis 893, Charles Spencer 456), so she carries no date. The council shares one mailbox; the page publishes personal phone numbers only. The staff directory lists both a Community Development Director (Julia Ayres) and an Interim Community Development Director (Kevin Gardiner), so neither is recorded.",
+   "note": "THE SITE IS OUTSIDE THE CITY LIMITS TODAY. The Guadalupe Quarry (near Quarry Road) is unincorporated San Mateo County land on the US Census Bureau boundary file, but the City of Brisbane is processing the project (now called the Quarry Innovation Center): a General Plan Amendment, pre-zoning, a design permit and annexation of about 104 acres into the city, with the city preparing the environmental impact report. So the Brisbane City Council votes on the land-use applications after its Planning Commission; the County of San Mateo must approve the mine closure and reclamation plan, and annexation also needs the San Mateo Local Agency Formation Commission. The city's project page describes a light fabrication building with a 49.9 megawatt substation, not a data center. ELECTION NOT CERTIFIED, NO WINNER ADDED: two council seats (the terms of Madison Davis and Terry O'Connell, 'Term End Date: December 2026') were on the 3 November 2026 ballot. O'Connell is not on the county's roster of candidates, so that seat changes hands; 'until' is 17 December 2026, the council's first regular meeting (1st and 3rd Thursdays) after the county's 3 December certification date. The city does not publish the swearing-in date, so this date is an estimate. Davis is a candidate and is second of five for two seats in the county's semi-official count of 23 November 2026 (Julie Sims 961, Madison Davis 893, Charles Spencer 456), so she carries no date. The council shares one mailbox; the page publishes personal phone numbers only. The staff directory lists both a Community Development Director (Julia Ayres) and an Interim Community Development Director (Kevin Gardiner), so neither is recorded.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.416&y=37.68586&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.brisbaneca.gov/Facilities/Facility/Details/Quarry-Innovation-Center-Project-29",
@@ -1086,9 +1086,9 @@
     "https://www.brisbaneca.gov/m/directory/department?did=10",
     "https://www.brisbaneca.gov/m/directory",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
-    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf"
+    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "San Mateo County|Daly City": {
    "municipality": "City of Daly City",
@@ -1174,7 +1174,7 @@
     "label": "the City Council office"
    },
    "confidence": "high",
-   "note": "The example site (Cow Palace, 2600 Geneva Avenue) is inside the Daly City limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The Cow Palace is state-owned fairground land (a district agricultural association), so the state fair board also has a say over any lease; that was not researched. ELECTION NOT CERTIFIED, NO WINNER ADDED: three council seats were on the 3 November 2026 ballot. The three incumbents who ran, Teresa Proaño, Rod Daus-Magbual and Pamela DiGiovanni, hold the top three places in the county's semi-official count of 16 November 2026 (14,241, 12,973 and 9,895 votes; fourth place 6,973), so no dates are set; the county certifies on 3 December 2026. Councilmember Juslyn C. Manalo leads the same count for San Mateo County Supervisor, District 5, a seat that falls vacant on 4 January 2027; if that result is certified she will leave the council, so check this roster again in January 2027. The Mayor and Vice Mayor rotate each year ('Term Expires: November annually'), so those two titles may change in December 2026. The council publishes one shared mailbox.",
+   "note": "The example site (Cow Palace, 2600 Geneva Avenue) is inside the Daly City limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The Cow Palace is state-owned fairground land (a district agricultural association), so the state fair board also has a say over any lease; that was not researched. ELECTION NOT CERTIFIED, NO WINNER ADDED: three council seats were on the 3 November 2026 ballot. The three incumbents who ran, Teresa Proaño, Rod Daus-Magbual and Pamela DiGiovanni, hold the top three places in the county's semi-official count of 23 November 2026 (14,257, 12,991 and 9,905 votes; fourth place 6,983), so no dates are set; the county certifies on 3 December 2026. Councilmember Juslyn C. Manalo leads the same count for San Mateo County Supervisor, District 5, a seat that falls vacant on 4 January 2027; if that result is certified she will leave the council, so check this roster again in January 2027. The Mayor and Vice Mayor rotate each year ('Term Expires: November annually'), so those two titles may change in December 2026. The council publishes one shared mailbox.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.41972&y=37.707058&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.dalycity.org/409/City-Council",
@@ -1182,9 +1182,9 @@
     "https://www.dalycity.org/369/Planning-Commission",
     "https://www.dalycity.org/Directory.aspx",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
-    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf"
+    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "San Mateo County|San Mateo": {
    "municipality": "City of San Mateo",
@@ -1270,7 +1270,7 @@
     "label": "the City Council office"
    },
    "confidence": "high",
-   "note": "The example site (San Mateo County Event Center, 1346 Saratoga Drive) is inside the City of San Mateo limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The Event Center is county-owned fairground land run by the San Mateo County Exposition and Fair Association, so the county also has a say as landowner; that was not researched. ELECTION NOT CERTIFIED, NO WINNER ADDED: council Districts 1, 3 and 5 were on the 3 November 2026 ballot. County semi-official count of 16 November 2026 (certification due 3 December): District 1 - Lisa Diaz Nash (incumbent) 5,197, Taso Zografos 3,095, so she carries no date; District 3 - Seema Patel 4,293, Rob Newsom Jr. (incumbent) 2,412, so Newsom carries 'until'; District 5 - Adam Loraine (incumbent) 3,191, Dana Yates Sahae 3,045, Dave Johnson 1,662, too close to treat as settled, so Loraine carries 'until' and must be restored without a date if the certified result confirms him. The 'until' date, 7 December 2026, is the council's first regular meeting in December; the city does not publish the swearing-in date on the pages read, so the date is an estimate. The mayor is chosen by the council each year, so titles may change in December. The Planning Commission page lists two of five seats as vacant; the phone given for it is the Community Development Director's line.",
+   "note": "The example site (San Mateo County Event Center, 1346 Saratoga Drive) is inside the City of San Mateo limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The Event Center is county-owned fairground land run by the San Mateo County Exposition and Fair Association, so the county also has a say as landowner; that was not researched. ELECTION NOT CERTIFIED, NO WINNER ADDED: council Districts 1, 3 and 5 were on the 3 November 2026 ballot. County semi-official count of 23 November 2026 (certification due 3 December): District 1 - Lisa Diaz Nash (incumbent) 5,202, Taso Zografos 3,097, so she carries no date; District 3 - Seema Patel 4,297, Rob Newsom Jr. (incumbent) 2,414, so Newsom carries 'until'; District 5 - Adam Loraine (incumbent) 3,193, Dana Yates Sahae 3,045, Dave Johnson 1,663, too close to treat as settled, so Loraine carries 'until' and must be restored without a date if the certified result confirms him. The 'until' date, 7 December 2026, is the council's first regular meeting in December; the city does not publish the swearing-in date on the pages read, so the date is an estimate. The mayor is chosen by the council each year, so titles may change in December. The Planning Commission page lists two of five seats as vacant; the phone given for it is the Community Development Director's line.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.30192&y=37.545677&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.cityofsanmateo.org/166/Meet-Your-Council",
@@ -1279,9 +1279,9 @@
     "https://www.cityofsanmateo.org/Directory.aspx",
     "https://www.cityofsanmateo.org/4658/2026-Election",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
-    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-16.pdf"
+    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-28"
   },
   "Kern County|Edwards": {
    "municipality": "Edwards Air Force Base (unincorporated Kern County, federal land)",
