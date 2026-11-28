@@ -155,6 +155,182 @@
     "https://www.maricopa.gov/797/Planning-Development",
     "https://www.azleg.gov/ars/11/00211.htm"
    ]
+  },
+  "Pima County": {
+   "seat": "Tucson",
+   "website": "https://www.pima.gov/",
+   "leadershipPage": "https://www.pima.gov/board-of-supervisors",
+   "governmentType": "Board of Supervisors (5, elected by district)",
+   "leaders": [
+    {
+     "name": "Jennifer Allen",
+     "title": "Chair, Supervisor, District 3",
+     "url": "https://www.pima.gov/board-of-supervisors"
+    },
+    {
+     "name": "Matt Heinz",
+     "title": "Vice Chair, Supervisor, District 2",
+     "url": "https://www.pima.gov/board-of-supervisors"
+    },
+    {
+     "name": "Rex Scott",
+     "title": "Supervisor, District 1",
+     "url": "https://www.pima.gov/board-of-supervisors"
+    },
+    {
+     "name": "Steve Christy",
+     "title": "Supervisor, District 4",
+     "url": "https://www.pima.gov/board-of-supervisors"
+    },
+    {
+     "name": "Andrés Cano",
+     "title": "Supervisor, District 5",
+     "url": "https://www.pima.gov/board-of-supervisors"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Pima County Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.pima.gov/2334/Planning-Zoning-Commission",
+     "phone": "520-724-8800",
+     "address": "Pima County Development Services, c/o 130 W. Congress St., Tucson, AZ 85701",
+     "members": [
+      {
+       "name": "David Hook",
+       "title": "Chair (District 4)"
+      },
+      {
+       "name": "Tom Tronsdal",
+       "title": "Vice Chair (District 3)"
+      },
+      {
+       "name": "Mark Hanna",
+       "title": "Member (District 1)"
+      },
+      {
+       "name": "Jan Truitt",
+       "title": "Member (District 1)"
+      },
+      {
+       "name": "Barbara Becker",
+       "title": "Member (District 2)"
+      },
+      {
+       "name": "Valerie Lane",
+       "title": "Member (District 2)"
+      },
+      {
+       "name": "Ryan Maese",
+       "title": "Member (District 3)"
+      },
+      {
+       "name": "Steven Eddy",
+       "title": "Member (District 4)"
+      },
+      {
+       "name": "Robert Cook",
+       "title": "Member (District 5)"
+      },
+      {
+       "name": "Bruce Gungle",
+       "title": "Member (District 5; loyalty oath pending on the county's page)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jan Lesher",
+     "title": "County Administrator",
+     "url": "https://www.pima.gov/county-administrator"
+    }
+   ],
+   "contact": {
+    "phone": "520-724-8051",
+    "address": "Pima County Board of Supervisors, 130 W. Congress St., Tucson, AZ 85701",
+    "label": "the Board Chair's office (District 3)"
+   },
+   "confidence": "high",
+   "note": "No supervisor seat was on the 3 November 2026 ballot: Arizona supervisors are elected in presidential years and the board next changes on 1 January 2029 (A.R.S. s. 11-211). The board's page prints a phone for each district office and no email: District 1 520-724-2738, District 2 520-724-2702, District 3 520-724-8051, District 4 520-724-8094, District 5 520-724-8126; the Clerk of the Board is at the same address, 1st floor. The chair and vice chair are chosen by the board each January. The county's Administration page reports that on 28 October 2026 the board named Deputy County Administrator Carmine DeBonis Jr. as the next County Administrator; the page still lists Jan Lesher as County Administrator and gives no handover date. What the board decides for a data center: on unincorporated land (for example the Project Blue site on E Brekke Rd south-east of Tucson) it votes on rezonings, comprehensive plan amendments and specific plans after a hearing by the Planning and Zoning Commission (A.R.S. s. 11-813 and s. 11-814). Inside Tucson, Marana, Oro Valley, Sahuarita or South Tucson the city or town council decides.",
+   "sources": [
+    "https://www.pima.gov/board-of-supervisors",
+    "https://www.pima.gov/clerk-of-the-board",
+    "https://www.pima.gov/county-administrator",
+    "https://www.pima.gov/2334/Planning-Zoning-Commission",
+    "https://www.pima.gov/development-services",
+    "https://www.azleg.gov/ars/11/00211.htm"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Coconino County": {
+   "seat": "Flagstaff",
+   "website": "https://www.coconino.az.gov/",
+   "governmentType": "Board of Supervisors (5, elected by district)",
+   "confidence": "low",
+   "note": "NO ROSTER COULD BE READ. The county's website (www.coconino.az.gov), which also hosts its agenda centre, refused every request made for this research on 23 and 28 November 2026 and no other official page naming the supervisors was found, so no names or contact details are given. No supervisor seat was on the 3 November 2026 ballot: Arizona supervisors are elected in presidential years and the board next changes on 1 January 2029 (A.R.S. s. 11-211). What the board decides for a data center: on unincorporated land it votes on rezonings and conditional uses after the county Planning and Zoning Commission (A.R.S. s. 11-813 and s. 11-814). The tracker's one Coconino County site is inside the City of Page, where the Page City Council decides (see the Page record).",
+   "sources": [
+    "https://www.azleg.gov/ars/11/00211.htm",
+    "https://www.azleg.gov/ars/11/00813.htm"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Pinal County": {
+   "seat": "Florence",
+   "website": "https://www.pinal.gov/",
+   "leadershipPage": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf",
+   "governmentType": "Board of Supervisors (5, elected by district)",
+   "leaders": [
+    {
+     "name": "Jeffrey McClure",
+     "title": "Chairman, Supervisor, District 4",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    },
+    {
+     "name": "Jeff Serdy",
+     "title": "Vice-Chairman, Supervisor, District 5",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    },
+    {
+     "name": "Rich Vitiello",
+     "title": "Supervisor, District 1",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    },
+    {
+     "name": "Mike Goodman",
+     "title": "Supervisor, District 2",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    },
+    {
+     "name": "Stephen Q. Miller",
+     "title": "Supervisor, District 3",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Leo Lew",
+     "title": "County Manager",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    },
+    {
+     "name": "Natasha Kennedy",
+     "title": "Clerk of the Board",
+     "url": "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+    }
+   ],
+   "contact": {
+    "address": "Pinal County Board of Supervisors, Pinal County Administrative Complex, 135 N. Pinal Street, Florence, AZ 85132",
+    "label": "the Clerk of the Board"
+   },
+   "confidence": "medium",
+   "note": "The county's website (www.pinal.gov) refused every request made for this research on 23 and 28 November 2026, so the roster was read on the county's official agenda host: the board's minutes of 1 July 2026 (the latest that could be found) and of 10 December 2025, when the board appointed Jeffrey McClure chairman and Jeff Serdy vice-chairman for 1 January to 31 December 2026. Both offices are chosen again for 2027. No phone, emails or Planning and Zoning Commission roster could be read, so only the mailing address printed on the minutes is given. No supervisor seat was on the 3 November 2026 ballot: Arizona supervisors are elected in presidential years and the board next changes on 1 January 2029 (A.R.S. s. 11-211). What the board decides for a data center: on unincorporated land (for example Red Rock) it votes on rezonings, planned area developments and comprehensive plan amendments after a hearing and recommendation by the Planning and Zoning Commission (A.R.S. s. 11-813 and s. 11-814); inside a city or town the council decides.",
+   "sources": [
+    "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf",
+    "https://public.destinyhosted.com/pinaldocs/2025/BOS/20251210_125/120_2025%2012.10%20Regular%20Minutes.pdf",
+    "https://www.azleg.gov/ars/11/00211.htm"
+   ],
+   "checked": "2026-11-28"
   }
  },
  "munis": {
@@ -285,7 +461,7 @@
     {
      "name": "Mesa City Council",
      "role": "governing",
-     "url": "https://mesa.legistar.com/View.ashx?M=A&ID=1336049&GUID=E8115BB2-48CF-4C31-98BD-5C27DAC07A96",
+     "url": "https://mesa.legistar.com/View.ashx?M=A&ID=1336049&GUID=E8115BB2-48CF-4C31-98BD-5C27DAC07A96&doc=file.pdf",
      "phone": "480-644-3333",
      "address": "City Hall, 20 East Main Street, Mesa, AZ",
      "members": [
@@ -329,7 +505,7 @@
     {
      "name": "Mesa Planning and Zoning Board",
      "role": "planning",
-     "url": "https://mesa.legistar.com/View.ashx?M=M&ID=1456932&GUID=330A83DF-05EB-4A75-9D5C-1D6DC54B044B",
+     "url": "https://mesa.legistar.com/View.ashx?M=M&ID=1456932&GUID=330A83DF-05EB-4A75-9D5C-1D6DC54B044B&doc=file.pdf",
      "phone": "480-644-2385",
      "address": "City Hall, 20 East Main Street, Mesa, AZ",
      "members": [
@@ -374,7 +550,7 @@
     {
      "name": "Mesa Board of Adjustment",
      "role": "zoning",
-     "url": "https://mesa.legistar.com/View.ashx?M=M&ID=1455912&GUID=0E423501-BAFF-4446-876F-C14EAC248EC6",
+     "url": "https://mesa.legistar.com/View.ashx?M=M&ID=1455912&GUID=0E423501-BAFF-4446-876F-C14EAC248EC6&doc=file.pdf",
      "phone": "480-644-2385",
      "address": "City Hall, 20 East Main Street, Mesa, AZ",
      "members": [
@@ -418,10 +594,10 @@
    "note": "All seven of the tracker's Mesa sites, including the four undecided ones (10464 E Pecos Rd, the Elliot and Signal Butte roads site, 7610 E Elliot Rd and 22000-21794 E Pecos Rd), are inside the Mesa city limits on the US Census Bureau boundary file, so the Mesa City Council decides rezonings after a hearing and recommendation by the Planning and Zoning Board. The city's own website (www.mesaaz.gov) refused every request made for this research on 23 November 2026, so the rosters were read on the city's official legislative portal (mesa.legistar.com): the council from the agenda of its 16 November 2026 meeting, the Planning and Zoning Board from its action minutes of 18 November 2026 and the Board of Adjustment from its action minutes of 4 November 2026. That is why no emails are given and the address has no ZIP code; the phone numbers are the City Manager's Office and the Planning Division as printed on those agendas. ELECTION: council districts 4, 5 and 6 were on the 2026 ballot. At the 21 July 2026 primary Nick Willis won District 4 and Scott Somers was re-elected in District 6 (Resolution No. 12562, adopted 10 August 2026). District 5 went to the 3 November general election, where Alicia Goforth was re-elected (Resolution No. 12591, the city's official canvass on Maricopa County's final official results, on the council's 16 November 2026 agenda). Both resolutions give a term 'commencing on or after the first Monday in January 2027', which is 4 January 2027, so Jennifer Duff's District 4 seat passes to Nick Willis on or shortly after that date. The vice mayor is chosen by the council and may change in January.",
    "sources": [
     "https://mesa.legistar.com/Calendar.aspx",
-    "https://mesa.legistar.com/View.ashx?M=A&ID=1336049&GUID=E8115BB2-48CF-4C31-98BD-5C27DAC07A96",
-    "https://mesa.legistar.com/View.ashx?M=M&ID=1456932&GUID=330A83DF-05EB-4A75-9D5C-1D6DC54B044B",
+    "https://mesa.legistar.com/View.ashx?M=A&ID=1336049&GUID=E8115BB2-48CF-4C31-98BD-5C27DAC07A96&doc=file.pdf",
+    "https://mesa.legistar.com/View.ashx?M=M&ID=1456932&GUID=330A83DF-05EB-4A75-9D5C-1D6DC54B044B&doc=file.pdf",
     "https://mesa.legistar.com/View.ashx?M=A&ID=1456932&GUID=330A83DF-05EB-4A75-9D5C-1D6DC54B044B",
-    "https://mesa.legistar.com/View.ashx?M=M&ID=1455912&GUID=0E423501-BAFF-4446-876F-C14EAC248EC6",
+    "https://mesa.legistar.com/View.ashx?M=M&ID=1455912&GUID=0E423501-BAFF-4446-876F-C14EAC248EC6&doc=file.pdf",
     "https://mesa.legistar.com/LegislationDetail.aspx?ID=8316169&GUID=EF2002D4-C389-4881-B547-89721504EB06&Options=&Search=",
     "https://mesa.legistar.com/View.ashx?M=F&ID=16143779&GUID=FEEFD700-5F40-40CB-86D7-AA3F5AE42DDF",
     "https://legistar1.granicus.com/Mesa/attachments/d595085d-d9a4-4924-bd2e-0c74b87ee039.pdf",
@@ -941,7 +1117,7 @@
     {
      "name": "Avondale City Council",
      "role": "governing",
-     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=false)",
+     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=true)",
      "phone": "623-333-1000",
      "address": "11465 West Civic Center Drive, Avondale, AZ 85323",
      "members": [
@@ -980,26 +1156,26 @@
        "name": "Natosha Edmonds",
        "title": "Councilmember",
        "from": "2027-01-11",
-       "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=false)"
+       "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=true)"
       },
       {
        "name": "Patti Nielson",
        "title": "Councilmember",
        "from": "2027-01-11",
-       "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=false)"
+       "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=true)"
       },
       {
        "name": "Ramon Sanchez",
        "title": "Councilmember",
        "from": "2027-01-11",
-       "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=false)"
+       "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=true)"
       }
      ]
     },
     {
      "name": "Avondale Planning Commission",
      "role": "planning",
-     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7803,plainText=false)",
+     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7803,plainText=true)",
      "phone": "623-333-1000",
      "address": "11465 West Civic Center Drive, Avondale, AZ 85323",
      "members": [
@@ -1036,7 +1212,7 @@
     {
      "name": "Avondale Board of Adjustment",
      "role": "zoning",
-     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=false)",
+     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=true)",
      "phone": "623-333-1000",
      "address": "11465 West Civic Center Drive, Avondale, AZ 85323"
     }
@@ -1045,17 +1221,17 @@
     {
      "name": "Ron Corbin",
      "title": "City Manager",
-     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=false)"
+     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=true)"
     },
     {
      "name": "Marcella Sarmiento",
      "title": "City Clerk",
-     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=false)"
+     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=true)"
     },
     {
      "name": "Catherine Lorbeer",
      "title": "Deputy Director of Planning",
-     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=false)"
+     "url": "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=true)"
     }
    ],
    "contact": {
@@ -1068,16 +1244,16 @@
    "sources": [
     "https://avondaleaz.portal.civicclerk.com/",
     "https://avondaleaz.api.civicclerk.com/v1/Events",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7813,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7810,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7622,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5307,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4999,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7803,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7818,plainText=false)",
-    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=false)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7806,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7813,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7810,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7553,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7622,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5307,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4999,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7803,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7818,plainText=true)",
+    "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=true)",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-112.30683&y=33.41237&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ]
   },
@@ -1091,6 +1267,239 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-112.775&y=33.49648&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.maricopa.gov/224/Board-of-Supervisors"
    ]
+  },
+  "Pima County|Tucson": {
+   "municipality": "City of Tucson (one of the two sites is in unincorporated Pima County)",
+   "type": "city",
+   "website": "https://www.tucsonaz.gov/",
+   "bodies": [
+    {
+     "name": "Tucson Mayor and Council",
+     "role": "governing",
+     "url": "https://tucsonaz.hylandcloud.com/221agendaonline/Documents/ViewDocument/Mayor___Council_-_Regular_1961_Minutes_10_20_2026_5_30_00_PM.pdf?meetingId=1961&documentType=Minutes&itemId=0&publishId=0&isSection=false",
+     "address": "City Hall, 255 W. Alameda, Tucson, AZ",
+     "members": [
+      {
+       "name": "Regina Romero",
+       "title": "Mayor"
+      },
+      {
+       "name": "Lane Santa Cruz",
+       "title": "Vice Mayor"
+      },
+      {
+       "name": "Paul Cunningham",
+       "title": "Council Member"
+      },
+      {
+       "name": "Kevin Dahl",
+       "title": "Council Member"
+      },
+      {
+       "name": "Nikki Lee",
+       "title": "Council Member"
+      },
+      {
+       "name": "Selina Barajas",
+       "title": "Council Member"
+      },
+      {
+       "name": "Miranda Schubert",
+       "title": "Council Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Timothy M. Thomure",
+     "title": "City Manager",
+     "url": "https://tucsonaz.hylandcloud.com/221agendaonline/Documents/ViewDocument/Mayor___Council_-_Regular_1961_Minutes_10_20_2026_5_30_00_PM.pdf?meetingId=1961&documentType=Minutes&itemId=0&publishId=0&isSection=false"
+    },
+    {
+     "name": "Marisa Stoller",
+     "title": "City Clerk",
+     "url": "https://tucsonaz.hylandcloud.com/221agendaonline/Documents/ViewDocument/Mayor___Council_-_Regular_1961_Minutes_10_20_2026_5_30_00_PM.pdf?meetingId=1961&documentType=Minutes&itemId=0&publishId=0&isSection=false"
+    }
+   ],
+   "contact": {
+    "address": "City Clerk, City Hall, 255 W. Alameda, Tucson, AZ",
+    "label": "the Tucson City Clerk"
+   },
+   "confidence": "medium",
+   "note": "TWO GOVERNMENTS UNDER ONE POSTAL NAME. On the US Census Bureau boundary file the site at South Alvernon Way and East Escalante Road (by Davis-Monthan Air Force Base) is inside the Tucson city limits, so the Tucson Mayor and Council decide rezonings there. Project Blue Tucson at 10098 E Brekke Rd is outside every city, in unincorporated Pima County, so the Pima County Board of Supervisors decides it (see the county record) unless the land is annexed. The city's website (www.tucsonaz.gov) refused every request made for this research on 23 and 28 November 2026, so the roster was read on the city's official agenda portal, from the legal action report of the 20 October 2026 regular meeting; it gives no wards, emails or phone, and no planning commission roster was read. Whether any Tucson seat was on the 3 November 2026 ballot could not be checked on an official page, so no election change is recorded.",
+   "sources": [
+    "https://tucsonaz.hylandcloud.com/221agendaonline/",
+    "https://tucsonaz.hylandcloud.com/221agendaonline/Documents/ViewDocument/Mayor___Council_-_Regular_1961_Minutes_10_20_2026_5_30_00_PM.pdf?meetingId=1961&documentType=Minutes&itemId=0&publishId=0&isSection=false",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-110.86484&y=32.164318&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-110.783&y=32.05091&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Pima County|Marana": {
+   "municipality": "Town of Marana",
+   "type": "town",
+   "website": "https://www.maranaaz.gov/",
+   "bodies": [
+    {
+     "name": "Marana Town Council",
+     "role": "governing",
+     "url": "https://public.destinyhosted.com/marandocs/2026/CCREG/20261117_3226/3224_11-17-2026%20Regular%20Council%20Meeting%20Summary%20Minutes.pdf",
+     "phone": "520-382-1999",
+     "address": "11555 W. Civic Center Drive, Marana, AZ 85653",
+     "members": [
+      {
+       "name": "Jon Post",
+       "title": "Mayor"
+      },
+      {
+       "name": "Roxanne Ziegler",
+       "title": "Vice Mayor"
+      },
+      {
+       "name": "Patrick Cavanaugh",
+       "title": "Council Member"
+      },
+      {
+       "name": "Herb Kai",
+       "title": "Council Member"
+      },
+      {
+       "name": "Jackie McGuire",
+       "title": "Council Member"
+      },
+      {
+       "name": "Teri Murphy",
+       "title": "Council Member"
+      },
+      {
+       "name": "John Officer",
+       "title": "Council Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Terry Rozema",
+     "title": "Town Manager",
+     "url": "https://public.destinyhosted.com/marandocs/2026/CCREG/20261117_3226/3224_11-17-2026%20Regular%20Council%20Meeting%20Summary%20Minutes.pdf"
+    }
+   ],
+   "contact": {
+    "phone": "520-382-1999",
+    "address": "Town Clerk, 11555 W. Civic Center Drive, Marana, AZ 85653",
+    "label": "the Marana Town Clerk"
+   },
+   "confidence": "high",
+   "note": "The tracker's Marana site (Project Blue Marana, 14990 W Hardin Rd) is inside the Marana town limits on the US Census Bureau boundary file, so the Marana Town Council decides rezonings after a hearing by the town's Planning Commission. The town's own website (www.maranaaz.gov) refused every request made for this research, so the roster was read on the town's official agenda portal, from the summary minutes of the 17 November 2026 regular council meeting. ELECTION: those minutes record that council members elected in 2026 took their oaths of office earlier that evening and that the council then selected Roxanne Ziegler as vice mayor for the next two years, so the roster above is the newly seated council; the canvass itself was not read, so which seats were contested is not recorded. The council is elected at large. No emails or Planning Commission roster were read; the phone is the Town Clerk's number printed on the agenda.",
+   "sources": [
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=62726",
+    "https://public.destinyhosted.com/marandocs/2026/CCREG/20261117_3226/3224_11-17-2026%20Regular%20Council%20Meeting%20Summary%20Minutes.pdf",
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=62726&mt=ALL&get_month=11&get_year=2026&dsp=ag&seq=3226",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-111.28652&y=32.4929&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Coconino County|Page": {
+   "municipality": "City of Page",
+   "type": "city",
+   "website": "https://cityofpage.org/",
+   "bodies": [
+    {
+     "name": "Page City Council",
+     "role": "governing",
+     "url": "https://cityofpage.org/page-seats-new-mayor-councilmember-and-vice-mayor/",
+     "email": "cityclerk@pageaz.gov",
+     "phone": "928-645-8861",
+     "address": "City Hall, 697 Vista Ave., P.O. Box 1180, Page, AZ 86040",
+     "members": [
+      {
+       "name": "Bill Diak",
+       "title": "Mayor"
+      },
+      {
+       "name": "Kenna Hettinger",
+       "title": "Vice Mayor",
+       "email": "khettinger@pageaz.gov"
+      },
+      {
+       "name": "John Kocjan",
+       "title": "Councilor",
+       "email": "jkocjan@pageaz.gov"
+      },
+      {
+       "name": "Cody Woods",
+       "title": "Councilor"
+      },
+      {
+       "name": "Tom Preller",
+       "title": "Councilor",
+       "email": "tpreller@pageaz.gov",
+       "url": "https://cityofpage.org/government/council-members/"
+      },
+      {
+       "name": "Amanda Hammond",
+       "title": "Councilor",
+       "email": "ahammond@pageaz.gov",
+       "url": "https://cityofpage.org/government/council-members/"
+      },
+      {
+       "name": "Debi Roundtree",
+       "title": "Councilor",
+       "email": "droundtree@pageaz.gov",
+       "url": "https://cityofpage.org/government/council-members/"
+      }
+     ]
+    },
+    {
+     "name": "Page Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://cityofpage.org/government/boards-commissions/",
+     "phone": "928-645-8861",
+     "address": "City Hall, 697 Vista Ave., P.O. Box 1180, Page, AZ 86040"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Frank Marbury",
+     "title": "City Manager",
+     "url": "https://cityofpage.org/page-seats-new-mayor-councilmember-and-vice-mayor/"
+    },
+    {
+     "name": "Cindy Scott",
+     "title": "City Clerk",
+     "url": "https://cityofpage.org/page-seats-new-mayor-councilmember-and-vice-mayor/"
+    }
+   ],
+   "contact": {
+    "email": "cityclerk@pageaz.gov",
+    "phone": "928-645-8861",
+    "address": "City of Page, 697 Vista Ave., P.O. Box 1180, Page, AZ 86040",
+    "label": "Page City Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker's site (near Horseshoe Bend) is inside the Page city limits on the US Census Bureau boundary file, so the Page City Council decides zoning after its Planning and Zoning Commission, seven council-appointed residents whose names are not on the page read. THE COUNCIL HAS ALREADY CHANGED: the city's notice of 19 November 2026 says the outgoing council canvassed the 3 November 2026 general election (Resolution 1357-26) at a special meeting on 18 November 2026 and the new members were sworn in at the same meeting: Bill Diak as mayor (succeeding Steven Kidman), Cody Woods as councilmember, and Kenna Hettinger and John Kocjan for new terms; the new council then appointed Kenna Hettinger vice mayor (succeeding Mike Farrow) for a term ending November 2028. The city's council page still showed the old roster when read, so it was used only for the three members whose terms run to November 2028 and for the published emails; no emails for Bill Diak or Cody Woods were on a page read.",
+   "sources": [
+    "https://cityofpage.org/",
+    "https://cityofpage.org/government/council-members/",
+    "https://cityofpage.org/page-seats-new-mayor-councilmember-and-vice-mayor/",
+    "https://cityofpage.org/government/boards-commissions/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-111.483154&y=36.898376&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Pinal County|Red Rock": {
+   "municipality": "Red Rock (unincorporated Pinal County)",
+   "type": "unincorporated community",
+   "website": "https://www.pinal.gov/",
+   "confidence": "high",
+   "note": "Red Rock is an unincorporated community beside Interstate 10 between Marana and Eloy. The tracker's site is in the Red Rock census-designated place, outside every city and town on the US Census Bureau boundary file, so the Pinal County Board of Supervisors decides rezonings after a hearing by the county Planning and Zoning Commission (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-111.452&y=32.55145&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://public.destinyhosted.com/pinaldocs/2026/BOS/20260826_233/1960_2026%2007.01%20Regular%20Minutes.pdf"
+   ],
+   "checked": "2026-11-28"
   }
  }
 }
