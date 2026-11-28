@@ -1121,7 +1121,10 @@
   // A board or commission, collapsed unless it is the one that decides.
   function board(b, open, ctx) {
     const members = seated(b.members);
-    if (!members.length) return '';
+    // A board whose every seat is between holders is still shown, with its contact line and the notices,
+    // so the office can be reached and the reader knows why no names are listed.
+    const dated = (Array.isArray(b.members) ? b.members : []).some((p) => p && (p.from || p.until));
+    if (!members.length && !dated) return '';
     const bctx = { ...ctx, body: b, role: b.role };
     return html`<details class="board" ${open ? 'open' : ''}>
       <summary><b>${b.name}</b> <span class="cnt">${members.length}</span>${b.url ? html` <a href="${safeHref(b.url)}" target="_blank" rel="noopener" class="blink">${t('panel.board_count_link')}</a>` : ''}</summary>

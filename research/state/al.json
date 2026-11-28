@@ -1,6 +1,6 @@
 {
   "state": "AL",
-  "checked": "2026-11-22",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -12,12 +12,28 @@
         "until": "2027-01-18"
       },
       {
+        "name": "Tommy Tuberville",
+        "title": "Governor of Alabama",
+        "party": "R",
+        "url": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+        "role": "Appoints agency heads and Public Service Commission vacancies, directs state economic dev…",
+        "from": "2027-01-18"
+      },
+      {
         "name": "Will Ainsworth",
         "title": "Lieutenant Governor of Alabama",
         "photo": "al-state-will-ainsworth",
         "url": "https://ltgov.alabama.gov/",
         "role": "Presides over the State Senate, is first in line to succeed the Governor, and influences …",
         "until": "2027-01-18"
+      },
+      {
+        "name": "John Wahl",
+        "title": "Lieutenant Governor of Alabama",
+        "party": "R",
+        "url": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+        "role": "Presides over the State Senate, is first in line to succeed the Governor, and influences …",
+        "from": "2027-01-18"
       },
       {
         "name": "Cynthia Lee Almond",
@@ -34,11 +50,27 @@
         "until": "2027-01-18"
       },
       {
+        "name": "Matt Gentry",
+        "title": "Commissioner, Place 1, Alabama Public Service Commission",
+        "party": "R",
+        "url": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+        "role": "One of the elected PSC members who vote on Alabama Power rates and on new power plants that serve data centers.",
+        "from": "2027-01-18"
+      },
+      {
         "name": "Chris V. Beeker III",
         "title": "Commissioner, Place 2, Alabama Public Service Commission",
         "url": "https://psc.alabama.gov/chris-chip-beeker-commissioner-place-2/",
         "role": "One of the elected PSC members who vote on Alabama Power rates and on new power plants that serve data centers.",
         "until": "2027-01-18"
+      },
+      {
+        "name": "Jim Zig Zeigler",
+        "title": "Commissioner, Place 2, Alabama Public Service Commission",
+        "party": "R",
+        "url": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+        "role": "One of the elected PSC members who vote on Alabama Power rates and on new power plants that serve data centers.",
+        "from": "2027-01-18"
       },
       {
         "name": "Ron Burgess",
@@ -83,7 +115,7 @@
         "email": "ellen.mcnair@commerce.alabama.gov"
       }
     ],
-    "note": "Checked Nov 22, 2026 on official pages. Alabama voted on Nov 3, 2026 for governor, lieutenant governor and Public Service Commission Places 1 and 2. None of the four current holders (Gov. Kay Ivey, Lt. Gov. Will Ainsworth, Commissioners Jeremy H. Oden and Chris V. Beeker III) was a candidate in those general election contests, so all four seats change hands; each carries until 2027-01-18. The new terms begin on the first Monday after the second Tuesday in January, which is Jan 18, 2027 (Alabama Constitution sec. 116 for governor and lieutenant governor; Code of Alabama 37-1-3(c)(1) for PSC members elected after June 1, 2026). The winners are NOT listed: the Secretary of State offers only 'Unofficial Election Night Results' (all 67 counties; Tommy Tuberville (R) 51.79% over Doug Jones (D) for governor, John Wahl (R) ahead of Phillip Ensler (D) for lieutenant governor, Matt Gentry (R) ahead for PSC Place 1 and Jim Zig Zeigler (R) ahead for PSC Place 2), and its 2026 election page shows no State Canvassing Board certification of the general election as of Nov 22, 2026. Add the winners with from 2027-01-18 once certified. Code of Alabama 37-1-3 (as amended in 2026) expands the PSC to seven members: the Governor's office announced on June 17, 2026 the appointment of Ron Burgess, Fred Johnson, Demarcus Joiner and Quinton T. Ross, Jr., effective Jan 18, 2027; they are listed with from 2027-01-18 on the strength of that release (the PSC site does not list them yet). Cynthia Lee Almond remains PSC President; ADEM Director Edward F. Poolos and Commerce Secretary Ellen McNair are confirmed on their agency pages, but a new governor may replace appointed agency heads in 2027."
+    "note": "Checked Nov 22, 2026 on official pages; the election result was re-checked on Nov 26 and 28, 2026. Alabama voted on Nov 3, 2026 for governor, lieutenant governor and Public Service Commission Places 1 and 2. None of the four current holders (Gov. Kay Ivey, Lt. Gov. Will Ainsworth, Commissioners Jeremy H. Oden and Chris V. Beeker III) was a candidate in those general election contests, so all four seats change hands; each carries until 2027-01-18. The new terms begin on the first Monday after the second Tuesday in January, which is Jan 18, 2027 (Alabama Constitution sec. 116 for governor and lieutenant governor; Code of Alabama 37-1-3(c)(1) for PSC members elected after June 1, 2026). The results are official: the Secretary of State's 2026 election page lists the 'State Certification of General Election Results (certified by State Canvassing Board 11/23/2026)', and that document (a scanned PDF read as page images; each results page is marked 'Certified by the State Canvassing Board November 23, 2026') gives these statewide totals: Governor, Tommy Tuberville (R) 872,910 to Doug Jones (D) 806,868; Lieutenant Governor, John Wahl (R) 911,656 to Phillip Ensler (D) 765,811; Public Service Commission Place 1, Matt Gentry (R) 915,188 to James O. Gordon (D) 745,561; Public Service Commission Place 2, Jim Zig Zeigler (R) 910,235 to Sheila D. McNeil (D) 751,934. The four winners are listed from 2027-01-18, with the party label and the spelling of the name as printed in the certification. Code of Alabama 37-1-3 (as amended in 2026) expands the PSC to seven members: the Governor's office announced on June 17, 2026 the appointment of Ron Burgess, Fred Johnson, Demarcus Joiner and Quinton T. Ross, Jr., effective Jan 18, 2027; they are listed with from 2027-01-18 on the strength of that release (the PSC site does not list them yet). Cynthia Lee Almond remains PSC President; ADEM Director Edward F. Poolos and Commerce Secretary Ellen McNair are confirmed on their agency pages, but a new governor may replace appointed agency heads in 2027."
   },
   "registry": {
     "election": "Alabama voted for governor and county commissions on Nov 3, 2026 (state results not yet certified on Nov 22, 2026); the new governor takes office Jan 18, 2027."
@@ -102,6 +134,7 @@
     "https://www.sos.alabama.gov/alabama-votes/voter/election-data",
     "https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305",
     "https://alison.legislature.state.al.us/code-of-alabama?section=37-1-3",
-    "https://alison.legislature.state.al.us/constitution?section=116"
+    "https://alison.legislature.state.al.us/constitution?section=116",
+    "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf"
   ]
 }

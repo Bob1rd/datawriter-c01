@@ -1,6 +1,6 @@
 {
  "state": "SD",
- "checked": "2026-11-22",
+ "checked": "2026-11-28",
  "STATE": {
   "leaders": [
    {
@@ -37,6 +37,14 @@
     "until": "2027-01-05"
    },
    {
+    "name": "Don Haggar",
+    "title": "Commissioner, South Dakota Public Utilities Commission",
+    "party": "R",
+    "url": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
+    "role": "Votes on PUC rate cases, large-load and data center electric service contracts, and facil…",
+    "from": "2027-01-05"
+   },
+   {
     "name": "Gary Hanson",
     "title": "Commissioner, South Dakota Public Utilities Commission",
     "party": "R",
@@ -67,6 +75,14 @@
     "until": "2027-01-04"
    },
    {
+    "name": "Lance Russell",
+    "title": "Attorney General of South Dakota",
+    "party": "R",
+    "url": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
+    "role": "State's chief legal officer; advises state officials and certain local officials, enforce…",
+    "from": "2027-01-04"
+   },
+   {
     "name": "Chris Karr",
     "title": "President Pro Tempore, South Dakota Senate",
     "party": "R",
@@ -84,7 +100,7 @@
     "until": "2027-01-12"
    }
   ],
-  "note": "Checked Nov 22, 2026. Everyone listed was read on an official page today and holds the same title; Hunter Roberts (Department of Agriculture and Natural Resources, the state environmental permitting agency) was added. Election of Nov 3, 2026: the Secretary of State's results site (electionresults.sd.gov) is still headed 'Unofficial Results' on Nov 22, so no winner has been added. Unofficial returns (671 of 671 precincts) show Governor Larry Rhoden and Lieutenant Governor Tony Venhuizen ahead, 193,335 to 111,161; if that stands they continue and need no dates. Three people in this list were not candidates for their current office and carry end dates. Public Utilities Commissioner Kristie Fiegen: the seat on the ballot is led by Don Haggar, and SDCL 49-1-2 starts the new six-year term on the first Tuesday after the first Monday in January (Jan 5, 2027). Attorney General Marty Jackley: Lance Russell is the only candidate for the office, and SDCL 3-1-2 has state officers take office on the first Monday of January (Jan 4, 2027), or optionally the Saturday before the second Tuesday (Jan 9, 2027); the earlier date is used. House Speaker Jon Hansen was not a candidate for House District 25; the Legislature convenes and elects its officers on the second Tuesday of January (Constitution, Article III, section 7: Jan 12, 2027). Add Haggar and Russell once the state canvass makes the results official. Senate President Pro Tempore Chris Karr leads his District 11 race by 35 votes and the site flags a possible recount; re-check him and the new legislative leaders in January 2027."
+  "note": "Checked Nov 22, 2026; the election result was re-checked on Nov 26 and 28, 2026. Everyone listed was read on an official page on Nov 22 and holds the same title; Hunter Roberts (Department of Agriculture and Natural Resources, the state environmental permitting agency) was added. Election of Nov 3, 2026: the result is official. The Secretary of State's 'Upcoming Elections' page links the '2026 General Election State Canvass and Certificate', in which the State Board of Canvassers certifies the record of votes (sworn and filed Nov 10, 2026; a scanned PDF read as page images). The results site (electionresults.sd.gov) is still headed 'Unofficial Results' and shows the same totals. Governor Larry Rhoden and Lieutenant Governor Tony Venhuizen (REP) were re-elected, 193,335 to 111,161 for Dan Ahlers and Steven McCleerey (DEM); they continue and need no dates. Public Utilities Commissioner: Don Haggar (REP) won with 174,568 votes to 115,225 for Frank Kloucek (DEM); he is listed from 2027-01-05, when Kristie Fiegen's term ends (SDCL 49-1-2 starts the new six-year term on the first Tuesday after the first Monday in January). He is listed as 'Commissioner' and not under Fiegen's title of Vice Chairperson, because the commission chooses its own officers and its 2027 officers are not known. Attorney General: Lance Russell (REP), the only candidate, received 193,279 votes; he is listed from 2027-01-04, when Marty Jackley's term ends (SDCL 3-1-2 has state officers take office on the first Monday of January, Jan 4, 2027, or optionally the Saturday before the second Tuesday, Jan 9, 2027; the earlier date is used). Party labels on the two incoming officials are as printed in the canvass. House Speaker Jon Hansen was not a candidate for House District 25; the Legislature convenes and elects its officers on the second Tuesday of January (Constitution, Article III, section 7: Jan 12, 2027), so his successor is not known yet and that seat stays open. Senate President Pro Tempore Chris Karr won Senate District 11 in the canvass by 35 votes (4,210 to 4,175 for Aaron Matson); the results site flagged a possible recount; re-check him and the new legislative leaders in January 2027."
  },
  "registry": {
   "election": "South Dakota voted for governor and county commissioners on Nov 3, 2026."
@@ -108,6 +124,8 @@
   "https://sdlegislature.gov/api/Statutes/49-1-2.html",
   "https://sdlegislature.gov/api/Statutes/3-1-2.html",
   "https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf",
-  "https://sdsos.gov/elections-voting/default.aspx"
+  "https://sdsos.gov/elections-voting/default.aspx",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/default.aspx",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf"
  ]
 }

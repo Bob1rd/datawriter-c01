@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (161)
+## No successor on file (157)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -163,16 +163,12 @@ change date, then a notice that the seat changed hands.
 | 2027-01-12 | SD | State | Speaker of the House, South Dakota House of Representatives | Jon Hansen | not on file |
 | 2027-01-12 | TN | State | Governor of Tennessee, Office of the Governor | Bill Lee | not on file |
 | 2027-01-12 | TN | State | Lieutenant Governor and Speaker of the Senate, Tennessee General Assembly (Senate) | Randy McNally | not on file |
-| 2027-01-18 | AL | State | Governor of Alabama | Kay Ivey | not on file |
-| 2027-01-18 | AL | State | Lieutenant Governor of Alabama | Will Ainsworth | not on file |
-| 2027-01-18 | AL | State | Commissioner, Place 1, Alabama Public Service Commission | Jeremy H. Oden | not on file |
-| 2027-01-18 | AL | State | Commissioner, Place 2, Alabama Public Service Commission | Chris V. Beeker III | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoenix / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoenix / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (96)
+## Successor on file (100)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -272,3 +268,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |
 | 2027-01-13 | SC | State | Governor of South Carolina | Henry Dargan McMaster | Alan Wilson |
 | 2027-01-13 | SC | State | Lieutenant Governor of South Carolina | Pamela S. Evette | Mike Reichenbach |
+| 2027-01-18 | AL | State | Governor of Alabama | Kay Ivey | Tommy Tuberville |
+| 2027-01-18 | AL | State | Lieutenant Governor of Alabama | Will Ainsworth | John Wahl |
+| 2027-01-18 | AL | State | Commissioner, Place 1, Alabama Public Service Commission | Jeremy H. Oden | Matt Gentry |
+| 2027-01-18 | AL | State | Commissioner, Place 2, Alabama Public Service Commission | Chris V. Beeker III | Jim Zig Zeigler |

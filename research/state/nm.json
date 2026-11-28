@@ -1,19 +1,37 @@
 {
   "state": "NM",
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
         "name": "Michelle Lujan Grisham",
         "title": "Governor",
         "url": "https://www.governor.state.nm.us/contact-the-governor/",
-        "role": "Appoints the Public Regulation Commission and the cabinet secretaries, and signs or vetoes state laws on data centers."
+        "role": "Appoints the Public Regulation Commission and the cabinet secretaries, and signs or vetoes state laws on data centers.",
+        "until": "2027-01-01"
+      },
+      {
+        "name": "Deb Haaland",
+        "title": "Governor",
+        "party": "D",
+        "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY",
+        "role": "Appoints the Public Regulation Commission and the cabinet secretaries, and signs or vetoes state laws on data centers.",
+        "from": "2027-01-01"
       },
       {
         "name": "Howie Morales",
         "title": "Lieutenant Governor",
         "url": "https://www.governor.state.nm.us/our-leadership/",
-        "role": "Presides over the state Senate, where data center and energy bills are voted on, and acts as governor when the governor is away."
+        "role": "Presides over the state Senate, where data center and energy bills are voted on, and acts as governor when the governor is away.",
+        "until": "2027-01-01"
+      },
+      {
+        "name": "Stephanie Garcia Richard",
+        "title": "Lieutenant Governor",
+        "party": "D",
+        "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY",
+        "role": "Presides over the state Senate, where data center and energy bills are voted on, and acts as governor when the governor is away.",
+        "from": "2027-01-01"
       },
       {
         "name": "Patrick O'Connell",
@@ -46,7 +64,7 @@
         "role": "Leads the state's economic development agency, which recruits large projects such as data centers and administers business incentives."
       }
     ],
-    "note": "3 November 2026 election: the Secretary of State's site labels the 2026 General Election results \"Unofficial Results\" and announces that the State Canvassing Board will meet on Tuesday 24 November 2026 to certify them (agenda read). No winners are added and no end dates are set; re-check the governor and lieutenant governor after 24 November 2026. The Secretary of State's results application (electionresults.sos.nm.gov) refused the request (HTTP 403) and was not read. The Public Regulation Commission and the cabinet secretaries are appointed. The Lieutenant Governor's own site (ltgov.state.nm.us) could not be reached, so that name was read on the Governor's \"Our Leadership\" page, which also lists James Kenney under the Environment Department; the Environment Department's own site did not show a leadership page. No separate state energy facility siting board was found. The registry.election sentence reflects New Mexico's general and regular local election cycle and was not read on an official page this session.",
+    "note": "3 November 2026 election: the result is official. The Secretary of State's results site (electionresults.sos.nm.gov) is headed 'Official Results' for GENERAL 2026 (results last updated 24 November 2026, the day the State Canvassing Board met to certify them; its agenda was read earlier), and the Secretary of State's home page links it as the '2026 New Mexico General Election Official Results'. Governor and Lieutenant Governor, elected jointly (2,204 of 2,204 precincts): Deb Haaland and Stephanie Garcia Richard (Democrat) 416,455 votes to 309,547 for Greggory D Hull and David M Gallegos (Republican). Michelle Lujan Grisham and Howie Morales were not on the ballot, so both seats change hands. Date: N.M. Const. art. V, s. 1 (Secretary of State's 2025 edition) has the governor and lieutenant governor 'elected for terms of four years beginning on the first day of January next after their election', so Lujan Grisham and Morales carry until 2027-01-01 and Deb Haaland and Stephanie Garcia Richard are listed from 2027-01-01, with the party label shown on the results site (the site prints the names in capitals). Read on 28 November 2026; the results site answered once a full browser user-agent was sent. A new governor may replace the appointed commissioners and cabinet secretaries listed here. The Public Regulation Commission and the cabinet secretaries are appointed. The Lieutenant Governor's own site (ltgov.state.nm.us) could not be reached, so that name was read on the Governor's \"Our Leadership\" page, which also lists James Kenney under the Environment Department; the Environment Department's own site did not show a leadership page. No separate state energy facility siting board was found. The registry.election sentence reflects New Mexico's general and regular local election cycle and was not read on an official page this session.",
     "contact": {
       "form": "https://www.governor.state.nm.us/contact-the-governor/",
       "phone": "(505) 476-2200",
@@ -74,6 +92,10 @@
     "https://www.sos.nm.gov/voting-and-elections/",
     "https://www.sos.nm.gov/wp-content/uploads/2026/11/IT-1357-1A1E6A69998-0B20613FA21A200129-2026-General-Election-State-Canvassing-Board-Agenda.pdf",
     "https://www.nmlegis.gov/Sessions/15%20Regular/bills/senate/SB0421.PDF",
-    "https://www.nmcounties.org/"
+    "https://www.nmcounties.org/",
+    "https://electionresults.sos.nm.gov/",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY",
+    "https://www.sos.nm.gov/legislation-and-lobbying/legal-resources/nm-constitution/",
+    "https://www.sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf"
   ]
 }
