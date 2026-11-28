@@ -1,6 +1,6 @@
 {
   "state": "AZ",
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -52,7 +52,7 @@
         "role": "Chairs the committee that holds hearings on power plants of 100 megawatts or more and high-voltage lines, and recommends certificates to the Corporation Commission."
       }
     ],
-    "note": "ELECTION RESULT NOT OFFICIAL AND NOT READ, WINNERS NOT ADDED. The Governor (with, for the first time, a Lieutenant Governor on a joint ticket: Arizona Constitution Art. 5, s. 1) and Corporation Commission seats were on the 3 November 2026 ballot. The state canvass is held on the third Monday after the general election, 23 November 2026 (A.R.S. s. 16-648), so nothing is official yet. The Secretary of State sites (azsos.gov, apps.azsos.gov, results.arizona.vote) answered every request with a bot check (HTTP 403), so neither the candidates nor any vote totals were read; no incumbent has been given \"until\". New terms for the Governor and Lieutenant Governor begin on the first Monday of January, 4 January 2027 (Art. 5, s. 1); Corporation Commission terms are four years and also turn over on the first Monday in January (Art. 15, s. 1). The commissioner biographies show that Nick Myers (elected 2022) and Kevin Thompson (sworn in January 2023 to a four-year term) hold the two seats whose terms end in January 2027; whether they were re-elected is not known. No Lieutenant Governor is listed because no official page read names one in office today; the first one takes office with the Governor in January 2027. The Director of the Arizona Department of Environmental Quality is left out: azdeq.gov and az.gov answered with a bot check (HTTP 403) and no Governor's release from October 2025 to November 2026 names the director. azcommerce.com was blocked the same way; the Commerce Authority head was read in the Governor's release of 16 November 2026. No email is recorded for the siting committee chair: the page publishes only a staff contact for the Office of the Chairman (Tod.Brewer@azag.gov, phone (602) 542-7663, 15 S. 15th Ave, Phoenix, AZ 85007). Party labels are omitted because the pages read do not state them.",
+    "note": "ELECTION RESULT NOT OFFICIAL AND NOT READ, WINNERS NOT ADDED. The Governor (with, for the first time, a Lieutenant Governor on a joint ticket: Arizona Constitution Art. 5, s. 1) and Corporation Commission seats were on the 3 November 2026 ballot. The state canvass is held on the third Monday after the general election, 23 November 2026 (A.R.S. s. 16-648), so nothing is official yet. The Secretary of State sites (azsos.gov, apps.azsos.gov, results.arizona.vote) answered every request with a bot check (HTTP 403), so neither the candidates nor any vote totals were read; no incumbent has been given \"until\". New terms for the Governor and Lieutenant Governor begin on the first Monday of January, 4 January 2027 (Art. 5, s. 1); Corporation Commission terms are four years and also turn over on the first Monday in January (Art. 15, s. 1). The commissioner biographies show that Nick Myers (elected 2022) and Kevin Thompson (sworn in January 2023 to a four-year term) hold the two seats whose terms end in January 2027; whether they were re-elected is not known. No Lieutenant Governor is listed because no official page read names one in office today; the first one takes office with the Governor in January 2027. The Director of the Arizona Department of Environmental Quality is left out: azdeq.gov and az.gov answered with a bot check (HTTP 403) and no Governor's release from October 2025 to November 2026 names the director. azcommerce.com was blocked the same way; the Commerce Authority head was read in the Governor's release of 16 November 2026. No email is recorded for the siting committee chair: the page publishes only a staff contact for the Office of the Chairman (Tod.Brewer@azag.gov, phone (602) 542-7663, 15 S. 15th Ave, Phoenix, AZ 85007). Party labels are omitted because the pages read do not state them. Re-checked 26 and 28 November 2026: STILL NOT READ, nothing changed. The Secretary of State sites (azsos.gov, apps.azsos.gov, results.arizona.vote, apps.arizona.vote) still answer every request with a bot check (HTTP 403), so neither the state canvass due on 23 November 2026 nor any result could be read. The Governor's home page and the Corporation Commission's news page (both read on 26 November) carry nothing about the election result. No winner was added and no end date was set for the Governor or for Commissioners Nick Myers and Kevin Thompson.",
     "contact": {
       "form": "https://azgovernor.gov/office-arizona-governor/form/contact-governor-hobbs",
       "phone": "602-542-4331",
@@ -98,6 +98,7 @@
     "https://www.azleg.gov/ars/40/00360-01.htm",
     "https://www.azleg.gov/ars/40/00360-07.htm",
     "https://www.countysupervisors.org/counties",
-    "https://www.countysupervisors.org/county-profiles"
+    "https://www.countysupervisors.org/county-profiles",
+    "https://www.azcc.gov/news"
   ]
 }

@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (157)
+## No successor on file (151)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -128,7 +128,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |
-| 2027-01-04 | SD | State | Attorney General of South Dakota | Marty Jackley | not on file |
 | 2027-01-05 | CA | Santa Clara County|Sunnyvale / Sunnyvale City Council | Vice Mayor | Richard Mehlinger | not on file |
 | 2027-01-05 | CA | Santa Clara County|Sunnyvale / Sunnyvale City Council | Councilmember | Murali Srinivasan | not on file |
 | 2027-01-05 | CA | Santa Clara County|Sunnyvale / Sunnyvale City Council | Councilmember | Linda Sell | not on file |
@@ -137,7 +136,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | CA | Solano County|Fairfield / Fairfield City Council | Councilmember, District 3 | Doug Carr | not on file |
 | 2027-01-05 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 2, Position A | Kipperlyn Sinclair | not on file |
 | 2027-01-05 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 3, Position A | Olivia Alcaire | not on file |
-| 2027-01-05 | SD | State | Vice Chairperson, South Dakota Public Utilities Commission | Kristie Fiegen | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 1 | Alejandra Chávez | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 6 | Art Fierro | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 8 | Chris Canales | not on file |
@@ -156,10 +154,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-11 | OR | Washington County|Forest Grove / Forest Grove City Council | Councilor | Mariana Valenzuela | not on file |
 | 2027-01-12 | CA | Solano County|Vallejo / Vallejo City Council | Council Member, District 4 | Charles Palmares | not on file |
 | 2027-01-12 | CA | Solano County|Vallejo / Vallejo City Council | Council Member, District 5 | Peter Bregenzer | not on file |
-| 2027-01-12 | CO | State | Governor | Jared Polis | not on file |
-| 2027-01-12 | CO | State | Lieutenant Governor | Dianne Primavera | not on file |
-| 2027-01-12 | IA | State | Governor of Iowa | Kim Reynolds | not on file |
-| 2027-01-12 | IA | State | Lieutenant Governor of Iowa | Chris Cournoyer | not on file |
 | 2027-01-12 | SD | State | Speaker of the House, South Dakota House of Representatives | Jon Hansen | not on file |
 | 2027-01-12 | TN | State | Governor of Tennessee, Office of the Governor | Bill Lee | not on file |
 | 2027-01-12 | TN | State | Lieutenant Governor and Speaker of the Senate, Tennessee General Assembly (Senate) | Randy McNally | not on file |
@@ -168,7 +162,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (100)
+## Successor on file (108)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -224,6 +218,8 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | Bulloch County | Commissioner, District 2 Seat D | Timmy Rushing | Paul Roesel |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
+| 2027-01-01 | NM | State | Governor | Michelle Lujan Grisham | Deb Haaland |
+| 2027-01-01 | NM | State | Lieutenant Governor | Howie Morales | Stephanie Garcia Richard |
 | 2027-01-01 | TX | Williamson County | County Judge | Steven Snell | Heather Jefts |
 | 2027-01-01 | TX | Williamson County | Commissioner, Precinct 2 | Cynthia Long | David McDonald |
 | 2027-01-01 | TX | Williamson County | Commissioner, Precinct 4 | Russ Boles | Harmon Rhea |
@@ -250,6 +246,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | NV | Washoe County | Commissioner, District 2 | Michael Clark | Marie Rodriguez |
 | 2027-01-04 | NV | Washoe County | Commissioner, District 5 | Jeanne Herman | Brian Wadsworth |
 | 2027-01-04 | OR | Washington County | Commissioner, District 2 | Pam Treece | Felicita Monteblanco |
+| 2027-01-04 | SD | State | Attorney General of South Dakota | Marty Jackley | Lance Russell |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat A | Vicki Lyman | Kevin Don Morris |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat B | Trevor Johnson | Louis Howard Quackenbush II |
 | 2027-01-04 | UT | Utah County | Commissioner, Seat A | Amelia Powers Gardner | Michelle Kaufusi |
@@ -263,9 +260,14 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | GA | Clarke County | Commissioner, District 5 | Dexter Fisher | Craig Topple |
 | 2027-01-05 | GA | Clarke County | Commissioner, District 7 | John Culpepper | Ed Tolley |
 | 2027-01-05 | GA | Clarke County | Commissioner, District 9 | Ovita Thornton | Tracy Smith |
+| 2027-01-05 | SD | State | Vice Chairperson, South Dakota Public Utilities Commission | Kristie Fiegen | Don Haggar |
 | 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | Hannah M. Pingree |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Tina Conde | Natosha Edmonds |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |
+| 2027-01-12 | CO | State | Governor | Jared Polis | Phil Weiser |
+| 2027-01-12 | CO | State | Lieutenant Governor | Dianne Primavera | Lesley Dahlkemper |
+| 2027-01-12 | IA | State | Governor of Iowa | Kim Reynolds | Rob Sand |
+| 2027-01-12 | IA | State | Lieutenant Governor of Iowa | Chris Cournoyer | Dave Muhlbauer |
 | 2027-01-13 | SC | State | Governor of South Carolina | Henry Dargan McMaster | Alan Wilson |
 | 2027-01-13 | SC | State | Lieutenant Governor of South Carolina | Pamela S. Evette | Mike Reichenbach |
 | 2027-01-18 | AL | State | Governor of Alabama | Kay Ivey | Tommy Tuberville |

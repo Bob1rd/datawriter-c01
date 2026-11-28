@@ -32,6 +32,8 @@ The roster must be right on the day a letter is written, so people carry dates.
   Where a city publishes only the month, use the body's first regular meeting after the term expires and
   say in `note` that the day is an estimate.
 - Give full names. A surname read from minutes is not a name: leave the person out and say so in `note`.
+- If the incoming person's title differs from the outgoing holder's (a vice chair's seat passes to a plain
+  commissioner), add `"succeeds": "<outgoing holder's name>"` to the incoming person.
 - A re-elected incumbent needs no dates. If the seat was on the ballot and the official result could not be
   read, give the holder `until` and say so in `note`: the panel then says the term on file has ended, which is
   true whoever won.

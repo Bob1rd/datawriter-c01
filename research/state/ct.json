@@ -1,6 +1,6 @@
 {
  "state": "CT",
- "checked": "2026-11-22",
+ "checked": "2026-11-28",
  "STATE": {
   "leaders": [
    {
@@ -74,7 +74,7 @@
     "email": "siting.council@ct.gov"
    }
   ],
-  "note": "Checked Nov 22, 2026. Everyone listed was read on CT.gov today and is unchanged; the four other PURA members (Vice Chairman David Arconti, Commissioners Janice Beecher, Holly Cheeseman and Everett Smith) were added from PURA's biographies page. The Lieutenant Governor's page moved to portal.ct.gov/lt-governor (the old address returns an error page). The Siting Council chair seat is still shown as vacant, with John Morissette as Vice Chair. Election of Nov 3, 2026 (governor and lieutenant governor on the ballot): the Secretary of the State's site still labels the results unofficial on Nov 22, so nothing has been added or dated. The unofficial statewide tally read today (169 of 169 towns) shows the incumbents Ned Lamont and Susan Bysiewicz ahead of Ryan Fazio and Matt Corey, about 772,000 votes to 524,000 across party lines. If that stands once the results are official, no seat in this list changes hands; re-check when the Secretary of the State posts official results."
+  "note": "Checked Nov 22, 2026. Everyone listed was read on CT.gov today and is unchanged; the four other PURA members (Vice Chairman David Arconti, Commissioners Janice Beecher, Holly Cheeseman and Everett Smith) were added from PURA's biographies page. The Lieutenant Governor's page moved to portal.ct.gov/lt-governor (the old address returns an error page). The Siting Council chair seat is still shown as vacant, with John Morissette as Vice Chair. Election of Nov 3, 2026 (governor and lieutenant governor on the ballot): the Secretary of the State's site still labels the results unofficial on Nov 22, so nothing has been added or dated. The unofficial statewide tally read today (169 of 169 towns) shows the incumbents Ned Lamont and Susan Bysiewicz ahead of Ryan Fazio and Matt Corey, about 772,000 votes to 524,000 across party lines. If that stands once the results are official, no seat in this list changes hands; re-check when the Secretary of the State posts official results. Re-checked Nov 28, 2026: the Secretary of the State's release of Nov 25, 2026 ('Connecticut Completes Official Canvass of 2026 General Election Results') says the Secretary, Treasurer and Comptroller that day declared the candidates with the greatest number of votes duly elected; it names no winners and says the Statement of Vote with official totals will be posted in early 2027. The public reporting site is still not flagged 'Official Results'; its statewide tally (169 of 169 towns) gives Ned Lamont and Susan Bysiewicz 772,249 votes on two party lines to 524,233 for Ryan Fazio and Matt Corey on two party lines. On those figures the incumbents were re-elected, so no seat in this list changes hands; nothing was added or dated."
  },
  "registry": {
   "election": "Connecticut towns elected their boards in November 2025; the next municipal elections are November 2027. The state voted for governor on Nov 3, 2026."
@@ -89,6 +89,9 @@
   "https://portal.ct.gov/CSC/Membership/Membership/Council-Membership---Energy",
   "https://portal.ct.gov/sots",
   "https://portal.ct.gov/sots/election-services/election-results/election-results",
-  "https://ctemspublic.tgstg.net/"
+  "https://ctemspublic.tgstg.net/",
+  "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results",
+  "https://ctemspublic.tgstg.net/ng-app/data/election/108/57398/stateVotes_Electiondata.json",
+  "https://ctemspublic.tgstg.net/ng-app/data/election/108/57398/reports_Electiondata.json"
  ]
 }

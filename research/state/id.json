@@ -1,6 +1,6 @@
 {
   "state": "ID",
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -47,7 +47,7 @@
         "role": "Leads the state's economic development agency, which recruits large projects such as data centers and administers business incentives."
       }
     ],
-    "note": "3 November 2026 election: statewide offices were on the ballot, but the Secretary of State's VoteIdaho site labels the 3 November 2026 general election results \"Unofficial Results\" as read on 19 November 2026 (the May primary is labelled \"Official Results\"). The state board of canvassers must meet within 21 days after the general election (Idaho Code 34-1211). No winners are added and no end dates are set until the canvass is posted; re-check the governor and lieutenant governor then. The Public Utilities Commission, DEQ director and Commerce director are appointed, not elected. Commerce: commerce.idaho.gov refused the request (HTTP 403), so the director's name was read on the Governor's cabinet page. No state energy facility siting board was found for Idaho.",
+    "note": "3 November 2026 election: the result is official and both incumbents won, so no seat in this list changes hands and no dates are needed. The Secretary of State's results site (results.voteidaho.gov, linked from VoteIdaho's Election Results page as the 'Statewide Results Page') marks the General Election of 3 November 2026 as official results (published 23 November 2026, 44 of 44 counties reporting). Governor: Brad Little (Republican) 408,547 of 717,758 votes, ahead of Terri Pickens (Democratic) 231,485, John R. Stegner (Independent) 54,860, Paul Sand (Libertarian) 11,568 and Pro-Life (Constitution) 9,508. Lieutenant Governor: Scott Bedke (Republican) 447,233 to 257,364 for Eric Myricks (Democratic). Read on 26 and 28 November 2026. The state board of canvassers must meet within 21 days after the general election (Idaho Code 34-1211); the day it met was not read. The Public Utilities Commission, DEQ director and Commerce director are appointed, not elected. Commerce: commerce.idaho.gov refused the request (HTTP 403), so the director's name was read on the Governor's cabinet page. No state energy facility siting board was found for Idaho.",
     "contact": {
       "email": "governor@gov.idaho.gov",
       "form": "https://gov.idaho.gov/contact/contact-us/",
@@ -80,6 +80,9 @@
     "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH65/SECT67-6504/",
     "https://legislature.idaho.gov/statutesrules/idstat/Title31/T31CH7/SECT31-703/",
     "https://legislature.idaho.gov/statutesrules/idstat/Title50/T50CH4/SECT50-405/",
-    "https://idcounties.org/"
+    "https://idcounties.org/",
+    "https://results.voteidaho.gov/results/public/id/elections/nov2026",
+    "https://results.voteidaho.gov/results/public/api/elections/id/nov2026",
+    "https://results.voteidaho.gov/results/public/api/elections/id/nov2026/ballot-items"
   ]
 }

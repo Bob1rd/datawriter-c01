@@ -980,7 +980,10 @@
     const now = todayIso();
     const all = Array.isArray(list) ? list : [];
     const held = new Set(seated(all).map((p) => norm(p.title)));
-    const gone = all.filter((p) => p && p.until && p.until <= now && !held.has(norm(p.title)));
+    // An incoming person may name whom they succeed, for when the two titles differ (a vice chair's seat
+    // passes to a plain commissioner).
+    const succeeded = new Set(all.filter((p) => p && p.succeeds && (!p.from || p.from <= now)).map((p) => norm(p.succeeds)));
+    const gone = all.filter((p) => p && p.until && p.until <= now && !held.has(norm(p.title)) && !succeeded.has(norm(p.name)));
     const seen = new Set();
     const lines = gone.filter((p) => !seen.has(norm(p.title)) && seen.add(norm(p.title)));
     if (!lines.length) return '';

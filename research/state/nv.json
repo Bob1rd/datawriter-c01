@@ -1,6 +1,6 @@
 {
   "state": "NV",
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "STATE": {
     "leaders": [
       {
@@ -46,7 +46,7 @@
         "role": "Leads the state office that recruits large projects, including data centers, and manages state incentives."
       }
     ],
-    "note": "ELECTION RESULT NOT OFFICIAL AND NOT READ, WINNERS NOT ADDED. Governor and Lieutenant Governor were on the 3 November 2026 ballot (the Governor is chosen every fourth year from 1866, NRS 223.020). The Supreme Court justices canvass the statewide vote on the fourth Tuesday of November, 24 November 2026 (NRS 293.395), so nothing is official yet. The Secretary of State site (nvsos.gov) and the state results site (silverstateelection.nv.gov) answered every request with a bot check (HTTP 403), so neither the candidates nor any vote totals were read; no incumbent has been given \"until\". A newly elected Governor takes the oath on the first Monday of January after the election, 4 January 2027 (NRS 223.030); the Lieutenant Governor has the same term (Nevada Constitution, Art. 5). This file must be updated after the canvass. PUC commissioners, the NDEP Administrator and the GOED Executive Director are appointed and were not on the ballot; a new Governor may change them. The environment entry is the Administrator of the Division of Environmental Protection, which sits inside the Department of Conservation and Natural Resources (Director: Vinson Guthreau, same page). No separate energy facility siting board was found on the pages read. Party labels are omitted because the pages read do not state them.",
+    "note": "ELECTION RESULT NOT OFFICIAL AND NOT READ, WINNERS NOT ADDED. Governor and Lieutenant Governor were on the 3 November 2026 ballot (the Governor is chosen every fourth year from 1866, NRS 223.020). The Supreme Court justices canvass the statewide vote on the fourth Tuesday of November, 24 November 2026 (NRS 293.395), so nothing is official yet. The Secretary of State site (nvsos.gov) and the state results site (silverstateelection.nv.gov) answered every request with a bot check (HTTP 403), so neither the candidates nor any vote totals were read; no incumbent has been given \"until\". A newly elected Governor takes the oath on the first Monday of January after the election, 4 January 2027 (NRS 223.030); the Lieutenant Governor has the same term (Nevada Constitution, Art. 5). This file must be updated after the canvass. PUC commissioners, the NDEP Administrator and the GOED Executive Director are appointed and were not on the ballot; a new Governor may change them. The environment entry is the Administrator of the Division of Environmental Protection, which sits inside the Department of Conservation and Natural Resources (Director: Vinson Guthreau, same page). No separate energy facility siting board was found on the pages read. Party labels are omitted because the pages read do not state them. Re-checked 26 and 28 November 2026: STILL NOT READ, nothing changed. The Secretary of State site and the state results site (nvsos.gov, silverstateelection.nv.gov) still answer with a bot check, and the Supreme Court's site (nvcourts.gov) refused the request (HTTP 403), so the canvass due on 24 November 2026 and the results could not be read. The Governor's press release list (read on 26 November 2026; newest item dated 19 November 2026) has no release about the election result. No winner was added and no end date was set.",
     "contact": {
       "form": "https://gov.nv.gov/constituent-services/contacting-the-governor/share-your-thoughts-with-the-governor/",
       "phone": "(775) 684-5670",
@@ -82,6 +82,7 @@
     "https://www.leg.state.nv.us/NRS/NRS-244.html",
     "https://www.leg.state.nv.us/NRS/NRS-278.html",
     "https://www.leg.state.nv.us/const/nvconst.html",
-    "https://nvnaco.org/resources/county-directory.php"
+    "https://nvnaco.org/resources/county-directory.php",
+    "https://www.gov.nv.gov/press-releases/"
   ]
 }

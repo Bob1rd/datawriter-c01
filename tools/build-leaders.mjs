@@ -53,6 +53,7 @@ function checkPerson(p, where, ctx) {
   if (p.email != null && !isEmail(p.email)) errors.push(`${at}: "${p.email}" is not a plain email address`);
   if (p.url != null && !isUrl(p.url)) errors.push(`${at}: url must be a web address`);
   for (const k of ['from', 'until']) if (p[k] != null && !isDate(p[k])) errors.push(`${at}: ${k} must be YYYY-MM-DD`);
+  if (p.succeeds != null && (typeof p.succeeds !== 'string' || !p.from)) errors.push(`${at}: succeeds names the outgoing holder and needs a from date`);
   if (p.from && p.until && p.from >= p.until) errors.push(`${at}: from is not before until`);
   if (ctx.needUrl && !p.url) errors.push(`${at}: needs the url of the page that was read`);
   if (p.url) {

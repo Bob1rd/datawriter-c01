@@ -42,7 +42,8 @@
     "party": "R",
     "url": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
     "role": "Votes on PUC rate cases, large-load and data center electric service contracts, and facil…",
-    "from": "2027-01-05"
+    "from": "2027-01-05",
+    "succeeds": "Kristie Fiegen"
    },
    {
     "name": "Gary Hanson",

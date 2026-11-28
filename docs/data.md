@@ -87,7 +87,7 @@ A person may carry `from` and `until` (YYYY-MM-DD). The panel shows someone only
 - `STATE`: `{ leaders: [person], note, contact, contactNote, checked }`.
 - `COUNTIES["Name County"]`: `{ seat, website, leadershipPage, governmentType, leaders: [person], bodies: [board], staff: [person], contact, confidence, note, sources, checked }`.
 - `MUNIS["County|Town"]`: `{ municipality, type, website, bodies: [board], staff: [person], contact, confidence, note, sources, checked }`. `Town` is the tracker's place name. A place with no government of its own has `type: "unincorporated community"` and no bodies; the county decides.
-- `person`: `{ name, title, party?, email?, url?, photo?, role?, from?, until? }`.
+- `person`: `{ name, title, party?, email?, url?, photo?, role?, from?, until?, succeeds? }`. `succeeds` names the outgoing holder when the two titles differ.
 - `board`: `{ name, role: 'governing'|'planning'|'zoning'|'staff', url?, email?, form?, phone?, address?, members: [person] }`.
 - `contact`: `{ email?, form?, phone?, address?, label? }`.
 - `confidence`: anything but `"high"` makes the panel show "check the official website".

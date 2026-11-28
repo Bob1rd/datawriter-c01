@@ -18,7 +18,9 @@ function scan(state, where, list) {
   const taken = new Set();
   for (const p of all) {
     if (!p || !p.until) continue;
-    const next = all.find((q) => q && q.from && !taken.has(q) && norm(q.title) === norm(p.title) && q.from >= p.until);
+    // `succeeds` on the incoming person pairs the two when their titles differ.
+    const next = all.find((q) => q && q.from && !taken.has(q) && norm(q.succeeds) === norm(p.name))
+      || all.find((q) => q && q.from && !q.succeeds && !taken.has(q) && norm(q.title) === norm(p.title) && q.from >= p.until);
     if (next) taken.add(next);
     (next ? filled : open).push({ state, where, title: p.title || '', name: p.name, until: p.until, next: next ? next.name : '', url: p.url || '' });
   }
