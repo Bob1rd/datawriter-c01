@@ -81,6 +81,168 @@
     "https://www.enr-scvotes.org/SC/Cherokee/127311/385890/json/en/summary.json",
     "https://www.scstatehouse.gov/code/t04c009.php"
    ]
+  },
+  "Colleton County": {
+   "seat": "Walterboro",
+   "website": "https://www.colletoncounty.org/",
+   "leadershipPage": "https://www.colletoncounty.org/county-council",
+   "governmentType": "County Council (5), council-administrator form",
+   "leaders": [
+    {
+     "name": "Scott Biering",
+     "title": "Council Chairman, Seat #2 Eastern",
+     "email": "sbiering@colletoncounty.org",
+     "url": "https://www.colletoncounty.org/county-council",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Art Williams",
+     "title": "Council Member, District 23 (Eastern)",
+     "party": "D",
+     "url": "https://www.enr-scvotes.org/SC/Colleton/127315/web.385934/#/summary",
+     "from": "2027-01-01",
+     "succeeds": "Scott Biering"
+    },
+    {
+     "name": "Bubba Trippe",
+     "title": "Vice Chairman, Seat at Large",
+     "email": "btrippe@colletoncounty.org",
+     "url": "https://www.colletoncounty.org/county-council",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Bubba Trippe",
+     "title": "Council Member, District 45 (Western)",
+     "party": "R",
+     "email": "btrippe@colletoncounty.org",
+     "url": "https://www.enr-scvotes.org/SC/Colleton/127315/web.385934/#/summary",
+     "from": "2027-01-01",
+     "succeeds": "Steven D. Murdaugh"
+    },
+    {
+     "name": "Steven D. Murdaugh",
+     "title": "Council Member, Seat #4 Western",
+     "email": "sdmurdaugh@colletoncounty.org",
+     "url": "https://www.colletoncounty.org/county-council",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Phillip M. Taylor, Sr.",
+     "title": "Council Member, Seat #3 Eastern",
+     "email": "ptaylor@colletoncounty.org",
+     "url": "https://www.colletoncounty.org/county-council"
+    },
+    {
+     "name": "Johnny Frank",
+     "title": "Council Member, Seat #5 Western",
+     "email": "jfrank@colletoncounty.org",
+     "url": "https://www.colletoncounty.org/county-council"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Colleton County Planning Commission",
+     "role": "planning",
+     "url": "https://www.colletoncounty.org/boards-commissions-and-committees/planning-commission",
+     "email": "hspade@colletoncounty.org",
+     "phone": "843-549-1709",
+     "address": "Planning & Development, 109 Benson Street, P.O. Box 157, Walterboro, SC 29488",
+     "members": [
+      {
+       "name": "William Ponds, Sr.",
+       "title": "Member"
+      },
+      {
+       "name": "John S. Rogers",
+       "title": "Member"
+      },
+      {
+       "name": "Frank Santorella",
+       "title": "Member"
+      },
+      {
+       "name": "Benjamin Scott Cook",
+       "title": "Member"
+      },
+      {
+       "name": "Ian M. Saunders",
+       "title": "Member"
+      },
+      {
+       "name": "Maryann Blake",
+       "title": "Member"
+      },
+      {
+       "name": "R. Ian Padgett",
+       "title": "Member"
+      },
+      {
+       "name": "Adam Bishop",
+       "title": "Member"
+      },
+      {
+       "name": "Steven Baker",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Colleton County Land Use Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.colletoncounty.org/boards-commissions-and-committees/land-use-zoning-board-appeals",
+     "email": "hspade@colletoncounty.org",
+     "phone": "843-549-1709",
+     "address": "Planning & Development, 109 Benson Street, P.O. Box 157, Walterboro, SC 29488",
+     "members": [
+      {
+       "name": "Anthony Bunton",
+       "title": "Member"
+      },
+      {
+       "name": "William Drawdy",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Shane Moody",
+       "title": "Member"
+      },
+      {
+       "name": "Phillip Austin Rizer",
+       "title": "Member"
+      },
+      {
+       "name": "Mark Wysong",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Heather Spade",
+     "title": "Zoning Administrator, Planning & Development",
+     "email": "hspade@colletoncounty.org",
+     "url": "https://www.colletoncounty.org/planning-development"
+    }
+   ],
+   "contact": {
+    "email": "administration@colletoncounty.org",
+    "phone": "843-549-1725",
+    "address": "Clerk to Council, 109 Benson Street, P.O. Box 157, Walterboro, SC 29488",
+    "label": "the Clerk to Council"
+   },
+   "confidence": "high",
+   "note": "THREE SEATS CHANGE ON 1 JANUARY 2027 AND ONE RESULT IS IN A RECOUNT. The county page gives terms expiring 31 December 2026 for Scott Biering (Chairman, Seat #2 Eastern), Bubba Trippe (Vice Chairman, Seat at Large) and Steven D. Murdaugh (Seat #4 Western), and 31 December 2028 for Phillip M. Taylor, Sr. and Johnny Frank. County results on the State Election Commission's site are headed Official Results (last updated 6 November 2026): County Council District 23 - Art Williams (DEM) 4,041, Kevin Williams (REP) 3,147; County Council District 45 - Bubba Trippe (REP) 4,138, write-ins 592; County Council At Large - Jessie Gooding (DEM) 6,530, Scott Biering (REP) 6,487, write-ins 582. THE AT-LARGE RACE IS FLAGGED FOR A RECOUNT in the results data (a 43-vote margin, no winner marked), so no at-large winner is added: from 1 January 2027 the at-large member will be Jessie Gooding or Scott Biering, and it must be added once the recount result is published. The results name the districts 23 and 45; the county page calls the seats Eastern and Western, and the match of District 23 to the expiring Eastern seat and District 45 to the expiring Western seat is read from the two pages together, so Art Williams is entered as succeeding Scott Biering and Bubba Trippe (who moves from the at-large seat) as succeeding Steven D. Murdaugh. Terms begin on the first of January after the election (S.C. Code s. 4-9-610, council-administrator form; the county page gives 12/31/2026 expiry). Chairman and vice chairman for 2027 are not yet chosen. The county administrator is not named on the administration page. The Zoning Board of Appeals page shows Michael Shane Moody's term as expiring July 2026 but still lists him. What the council can decide: Colleton County has a zoning ordinance for the unincorporated area; the County Council decides rezonings and plan changes after the Planning Commission's recommendation, and the Zoning Board of Appeals decides variances and special exceptions. Inside Walterboro or another town the municipal council zones.",
+   "sources": [
+    "https://www.colletoncounty.org/county-council",
+    "https://www.colletoncounty.org/administration",
+    "https://www.colletoncounty.org/planning-development",
+    "https://www.colletoncounty.org/boards-commissions-and-committees/planning-commission",
+    "https://www.colletoncounty.org/boards-commissions-and-committees/land-use-zoning-board-appeals",
+    "https://www.enr-scvotes.org/SC/Colleton/127315/web.385934/#/summary",
+    "https://www.enr-scvotes.org/SC/Colleton/127315/385934/json/en/summary.json",
+    "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
   }
  },
  "munis": {
@@ -92,6 +254,15 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-81.5961&y=35.07913&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://cherokeecountysc.gov/capital-and-planning-projects/zoning/"
+   ]
+  },
+  "Colleton County|Walterboro": {
+   "municipality": "Unincorporated Colleton County (Walterboro postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "WALTERBORO IS ONLY THE POSTAL NAME. The example site (near Cooks Hill Rd, 32.84068, -80.60291) is outside every city and town on the US Census Bureau boundary file, so the Walterboro City Council does not zone it. The Colleton County Council decides rezonings there after the county Planning Commission's recommendation. See the Colleton County record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.60291&y=32.84068&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ]
   }
  }

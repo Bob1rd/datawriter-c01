@@ -243,5 +243,206 @@
    "checked": "2026-11-29"
   }
  },
- "munis": {}
+ "munis": {
+  "Dodge County|Beaver Dam": {
+   "municipality": "City of Beaver Dam",
+   "type": "city",
+   "website": "https://www.ci.beaverdam.wi.gov/",
+   "bodies": [
+    {
+     "name": "Beaver Dam Mayor and Common Council",
+     "role": "governing",
+     "url": "https://www.ci.beaverdam.wi.gov/356/Mayor-Common-Council",
+     "email": "communications@ci.beaverdam.wi.gov",
+     "phone": "920-887-4600",
+     "address": "City Hall, 205 S Lincoln Avenue, Beaver Dam, WI 53916",
+     "members": [
+      {
+       "name": "Bobbi Marck",
+       "title": "Mayor",
+       "email": "mayor@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Nancy Wild",
+       "title": "Alderperson, District 1",
+       "email": "district1@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Bart Radke",
+       "title": "Alderperson, District 2",
+       "email": "district2@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Frank Ferree",
+       "title": "Alderperson, District 3",
+       "email": "fferree@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Cris Olson",
+       "title": "Alderperson, District 4",
+       "email": "colson@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Mick Fischer",
+       "title": "Alderperson, District 5",
+       "email": "mfischer@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Jeff Bierman",
+       "title": "Alderperson, District 6",
+       "email": "district6@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Jack Yuds",
+       "title": "Alderperson, District 7",
+       "email": "jyuds@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Julie Wendt",
+       "title": "Alderperson, District 8",
+       "email": "district8@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Monica Keel",
+       "title": "Alderperson, District 9",
+       "email": "mkeel@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Andrew Perkins",
+       "title": "Alderperson, District 10",
+       "email": "aperkins@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Chris Ganske",
+       "title": "Alderperson, District 11",
+       "email": "district11@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Zach Zopp",
+       "title": "Alderperson, District 12",
+       "email": "zzopp@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Kevin Burnett",
+       "title": "Alderperson, District 13",
+       "email": "kburnett@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Jennifer Hiley",
+       "title": "Alderperson, District 14",
+       "email": "jhiley@ci.beaverdam.wi.gov"
+      }
+     ]
+    },
+    {
+     "name": "Beaver Dam Plan Commission",
+     "role": "planning",
+     "url": "https://www.ci.beaverdam.wi.gov/360/Plan-Commission",
+     "email": "tjanssen@ci.beaverdam.wi.gov",
+     "phone": "920-887-4600",
+     "address": "City Hall, 205 S Lincoln Avenue, Beaver Dam, WI 53916",
+     "members": [
+      {
+       "name": "Bobbi Marck",
+       "title": "Chair (Mayor)",
+       "email": "mayor@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Jack Yuds",
+       "title": "Council representative, Alderperson, District 7"
+      },
+      {
+       "name": "Monica Keel",
+       "title": "Council representative, Alderperson, District 9"
+      },
+      {
+       "name": "Todd Janssen",
+       "title": "Staff representative, Director of Engineering",
+       "email": "tjanssen@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "John Moosreiner",
+       "title": "Staff representative, Building Inspector",
+       "email": "inspector@ci.beaverdam.wi.gov"
+      },
+      {
+       "name": "Bev Beal-Loeck",
+       "title": "Member"
+      },
+      {
+       "name": "Mike Wissell",
+       "title": "Member"
+      },
+      {
+       "name": "Bill Schwartz",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Beaver Dam Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.ci.beaverdam.wi.gov/278/Board-of-Appeals",
+     "email": "tferron@ci.beaverdam.wi.gov",
+     "phone": "920-887-4600",
+     "address": "City Hall, 205 S Lincoln Avenue, Beaver Dam, WI 53916",
+     "members": [
+      {
+       "name": "Robert Ballweg",
+       "title": "Chair"
+      },
+      {
+       "name": "Jim Hill",
+       "title": "Member"
+      },
+      {
+       "name": "Joe Bonnett",
+       "title": "Member"
+      },
+      {
+       "name": "Katy Kraemer",
+       "title": "Member"
+      },
+      {
+       "name": "Wayne Schneider",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Larry Bierke",
+     "title": "City Administrator",
+     "email": "lbierke@ci.beaverdam.wi.gov",
+     "url": "https://www.ci.beaverdam.wi.gov/directory.aspx"
+    },
+    {
+     "name": "Todd Janssen",
+     "title": "Director of Engineering",
+     "email": "tjanssen@ci.beaverdam.wi.gov",
+     "url": "https://www.ci.beaverdam.wi.gov/360/Plan-Commission"
+    }
+   ],
+   "contact": {
+    "email": "communications@ci.beaverdam.wi.gov",
+    "phone": "920-887-4600",
+    "address": "City Hall, 205 S Lincoln Avenue, Beaver Dam, WI 53916",
+    "label": "Beaver Dam City Hall"
+   },
+   "confidence": "high",
+   "note": "The Meta data center site (8715-8773 County Road A) is inside the City of Beaver Dam: the U.S. Census geocoder places the coordinates in the city, and the city publishes its own 'Beaver Dam's Meta Data Center: Key Facts and Resources' page. So the Common Council decides, after the Plan Commission; Dodge County has no zoning say inside the city. Beaver Dam elects the mayor (three-year term) and alderpersons (two-year terms, even districts in even years) at the April spring election, so nothing was on the 3 November 2026 ballot and no dates are set. The roster is as the city's page shows it on 29 November 2026; that page still prints 'Term: Apr 2026' beside the mayor and the District 4, 10, 12 and 14 alderpersons, dates already past, which looks like an un-updated term line rather than a vacancy (Districts 2, 6 and 8 show terms to April 2028); confirm those four seats and the mayor's term with the city clerk (920-887-4600 ext. 338) if it matters. The council president is not identified on the page. The Plan Commission member Bev Beal-Loeck is shown with a term of May 2026, also past. The city hall phone is the switchboard number used in the staff extensions.",
+   "sources": [
+    "https://www.ci.beaverdam.wi.gov/356/Mayor-Common-Council",
+    "https://www.ci.beaverdam.wi.gov/288/Common-Council",
+    "https://www.ci.beaverdam.wi.gov/360/Plan-Commission",
+    "https://www.ci.beaverdam.wi.gov/278/Board-of-Appeals",
+    "https://www.ci.beaverdam.wi.gov/376/City-Administrator",
+    "https://www.ci.beaverdam.wi.gov/directory.aspx",
+    "https://www.ci.beaverdam.wi.gov/CivicAlerts.aspx?AID=90",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.8214&y=43.51469&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-29"
+  }
+ }
 }
