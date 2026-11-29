@@ -1,57 +1,489 @@
 {
- "checked": "2026-11-22",
- "found": 300,
- "notFound": [],
+ "checked": "2026-11-28",
+ "found": 3218,
+ "notFound": [
+  {
+   "file": "research/state/me.json",
+   "where": "state",
+   "name": "Hannah M. Pingree",
+   "title": "Governor of Maine",
+   "url": "https://www.maine.gov/sos/elections-voting/election-results-data"
+  },
+  {
+   "file": "research/state/sc.json",
+   "where": "state",
+   "name": "Mike Reichenbach",
+   "title": "Lieutenant Governor of South Carolina",
+   "url": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary"
+  },
+  {
+   "file": "research/local/ca-1.json",
+   "where": "Solano County|Fairfield / Fairfield City Council",
+   "name": "Rick Vaccaro",
+   "title": "Mayor (appointed 16 June 2026)",
+   "url": "https://www.solanocounty.gov/government/registrar-voters/elected-appointed-officials"
+  },
+  {
+   "file": "research/local/ca-1.json",
+   "where": "Solano County|Fairfield / Fairfield City Council",
+   "name": "Manveer Sandhu",
+   "title": "Councilmember, District 6",
+   "url": "https://www.solanocounty.gov/government/registrar-voters/elected-appointed-officials"
+  },
+  {
+   "file": "research/local/tx-1.json",
+   "where": "Cameron County|Harlingen / Harlingen Planning and Zoning Commission",
+   "name": "Wandy E. Cruz-Velazquez",
+   "title": "Member",
+   "url": "https://www.harlingentx.gov/government/boards___committees/planning_and_zoning_commission/index.php"
+  }
+ ],
  "unread": {
-  "https://www.appomattoxcountyva.gov/m/directory/employee?eid=86": {
+  "https://ltgov.alaska.gov/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 1
+  },
+  "https://rca.alaska.gov/RCAWeb/AboutRCA/Commissioners.aspx": {
+   "why": "The requested URL returned error: 403",
+   "people": 5
+  },
+  "https://www.commerce.alaska.gov/web/commissionersoffice": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://dec.alaska.gov/commish/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf": {
+   "why": "page has no readable text (built by script?)",
+   "people": 4
+  },
+  "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://floridapsc.com/meet-the-commissioners": {
+   "why": "page has no readable text (built by script?)",
+   "people": 5
+  },
+  "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=192&year=2026": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=100&year=2026": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://voterportal.sos.la.gov/graphical": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://www.mass.gov/person/maura-healey-governor": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/the-dpu-commission": {
+   "why": "The requested URL returned error: 403",
+   "people": 3
+  },
+  "https://www.mass.gov/person/kim-driscoll-lieutenant-governor": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/governors-cabinet#rebecca-tepper-energy-and-environmental-affairs": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/person/bonnie-heiple-commissioner-massdep": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.mass.gov/info-details/governors-cabinet#eric-paley-economic-development": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.michiganbusiness.org/about-medc/medc-leadership/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://www.psc.ms.gov/central/commissioner": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.ms.gov/north/commissioner": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.ms.gov/south/commissioner": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://mississippi.org/about/leadership/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.sos.ms.gov/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://psc.mt.gov/About-Us/Commissioners/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 5
+  },
+  "https://deq.mt.gov/about/": {
+   "why": "SSL certificate problem: unable to get local issuer certificate\nMore details her",
+   "people": 1
+  },
+  "https://gc.nh.gov/senate/members/webpages/district14.aspx": {
+   "why": "Empty reply from server",
+   "people": 1
+  },
+  "https://www.des.nh.gov/about/leadership": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.governor.nh.gov/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.puc.nh.gov/about-us/commissioners-and-staff": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.energy.nh.gov/about-us": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://sdlegislature.gov/Legislators/Profile/4773/Detail": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://sdlegislature.gov/Legislators/Profile/4758/Detail": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.tva.com/about-tva/our-leadership": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.psc.state.wv.us/Bios/default.htm": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
+  },
+  "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7815,plainText=true)": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://avondaleaz.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7803,plainText=true)": {
+   "why": "page has no readable text (built by script?)",
+   "people": 7
+  },
+  "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors": {
+   "why": "Empty reply from server",
+   "people": 5
+  },
+  "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=16066&Inline=True&f=agenda.pdf": {
+   "why": "Empty reply from server\nSyntax Error: Document stream is empty",
+   "people": 1
+  },
+  "https://sccgov.iqm2.com/Citizens/Board/1366-Planning-Commission": {
+   "why": "Empty reply from server",
+   "people": 7
+  },
+  "https://planning.lacounty.gov/leadership/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.cityofpasadena.net/mayor/all-districts/": {
+   "why": "The requested URL returned error: 403",
+   "people": 8
+  },
+  "https://www.cityofpasadena.net/city-manager/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.cityofpasadena.net/commissions/planning-commission/": {
+   "why": "The requested URL returned error: 403",
+   "people": 9
+  },
+  "https://results.sos.ga.gov/results/public/fulton-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 4
+  },
+  "https://results.sos.ga.gov/results/public/douglas-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/floyd-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://results.sos.ga.gov/results/public/newton-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://results.sos.ga.gov/results/public/coweta-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/cobb-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/fayette-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/columbia-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 3
+  },
+  "https://results.sos.ga.gov/results/public/henry-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 4
+  },
+  "https://results.sos.ga.gov/results/public/troup-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.douglascountyga.gov/740/Interim-County-Administrator-Chief-of-St": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.romega.us/208/City-Managers-Office": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.romega.us/601/Victor-Hixon": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.cartersvillega.gov/261/City-Council": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 6
+  },
+  "https://www.cityofcovington.org/index.php?section=boards_of_adjustments_and_appeals": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 9
+  },
+  "https://www.mariettaga.gov/169/Board-of-Zoning-Appeals": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 7
+  },
+  "https://results.sos.ga.gov/results/public/whitfield-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/clayton-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/monroe-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/carroll-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/clarke-county-ga/elections/06162026GeneralPrimaryRunoff": {
+   "why": "page has no readable text (built by script?)",
+   "people": 3
+  },
+  "https://results.sos.ga.gov/results/public/clarke-county-ga/elections/GeneralPrimary51926": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/richmond-county-ga/elections/06162026GeneralPrimaryRunoff": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://results.sos.ga.gov/results/public/richmond-county-ga/elections/GeneralPrimary51926": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/rockdale-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.accgov.com/8669/District-10": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/muscogee-county-ga/elections/GeneralPrimary51926": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://results.sos.ga.gov/results/public/muscogee-county-ga/elections/06162026GeneralPrimaryRunoff": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://results.sos.ga.gov/results/public/bulloch-county-ga/elections/11032026GeneralAndSpecialElection": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://dekalbcounty.org/government/county-board/county-board-members/": {
+   "why": "The requested URL returned error: 403",
+   "people": 24
+  },
+  "https://dekalbcounty.org/departments/administration-office/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://dekalbcounty.org/departments/community-development/": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://dekalbcounty.org/government/county-boards-commissions/planning-zoning/": {
+   "why": "The requested URL returned error: 403",
+   "people": 7
+  },
+  "https://www.villageoflisle.org/156/Planning-Zoning-Commission": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 6
+  },
+  "https://www.villageoflombard.org/550/Meet-Your-Village-Board-of-Trustees": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 8
+  },
+  "https://www.troyil.us/208/City-Administrator": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.troyil.us/129/Elected-OfficialsCommittees": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 8
+  },
+  "https://www.yorkville.il.us/320/City-Council": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 9
+  },
+  "https://www.clarkcountynv.gov/assets/documents/government/departments/elections/elected-cands-2024.pdf": {
+   "why": "Syntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error: Couldn't",
+   "people": 5
+  },
+  "https://www.storeycounty.org/directory.aspx?EID=141": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.storeycounty.org/283/Planning": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://results.enr.clarityelections.com/TX/Williamson/127488/": {
+   "why": "page has no readable text (built by script?)",
+   "people": 3
+  },
+  "https://www.elliscountytx.gov/125/Precinct-Two": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.lancaster-tx.com/133/Planning-Zoning-Commission": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.midlothian.tx.us/72/Zoning-Board-of-Adjustments": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 7
+  },
+  "https://www.redoaktx.org/143/City-Council-Place-4": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.redoaktx.org/150/Zoning-Board-of-Adjustments": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
+  },
+  "https://www.westlake-tx.org/268/Zoning-Board-of-Adjustments": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 12
+  },
+  "https://www.castrovilletx.gov/2334/Planning-Zoning-Commission": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
+  },
+  "https://rockdaletx.gov/66/City-Council": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 7
+  },
+  "https://www.co.pecos.tx.us/wp-content/uploads/2026/11/20261103-Official-Results-for.pdf": {
+   "why": "page has no readable text (built by script?)",
+   "people": 1
+  },
+  "https://www.bellcountytx.com/elections/Results/20261103_Summary_Report.pdf": {
+   "why": "page has no readable text (built by script?)",
+   "people": 2
+  },
+  "https://co.caroline.va.us/Directory.aspx?EID=97": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.kinggeorgecountyva.gov/180/County-Administrator": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.kinggeorgecountyva.gov/521/Board-of-Zoning-Appeals-BZA": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
+  },
+  "https://www.roanokecountyva.gov/2877/Richard-L-Caywood-County-Administrator": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.ashlandva.gov/526/Town-Elections": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://www.appomattoxcountyva.gov/m/directory/employee?eid=52": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://hopewellva.gov/m/directory/employee?eid=67": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://hopewellva.gov/m/directory/employee?eid=71": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 1
+  },
+  "https://hopewellva.gov/1062/Planning-CommissionWetlands-Board": {
+   "why": "Recv failure: Connection reset by peer",
+   "people": 5
   },
   "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors": {
    "why": "The requested URL returned error: 403",
    "people": 9
   },
-  "https://www.co.prince-edward.va.us/Departments/Community-Development/Planning-Zoning": {
-   "why": "The requested URL returned error: 403",
-   "people": 1
-  },
   "https://www.co.prince-edward.va.us/Government/Boards-Commissions": {
    "why": "The requested URL returned error: 403",
    "people": 13
   },
-  "https://hopewellva.gov/169/City-Clerk": {
+  "https://www.co.prince-edward.va.us/Departments/Community-Development/Planning-Zoning": {
+   "why": "The requested URL returned error: 403",
+   "people": 1
+  },
+  "https://www.scottcountyva.gov/165/Building-Permits": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   },
-  "https://www.scottcountyva.gov/284/County-Administration": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.orangecountyva.gov/600/district-five": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.orangecountyva.gov/595/district-three": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.orangecountyva.gov/597/district-four": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.powhatanva.gov/285/Planning-Zoning": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.franklincountyva.gov/540/Boone-District-Supervisor": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.franklincountyva.gov/534/Blackwater-District-Supervisor": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.surrycountyva.gov/m/directory/department?did=11": {
+  "https://www.franklincountyva.gov/537/Rocky-Mount-District-Supervisor": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   },
@@ -59,29 +491,9 @@
    "why": "Recv failure: Connection reset by peer",
    "people": 1
   },
-  "https://www.wisecounty.org/327/JH-Rivers": {
+  "https://www.wisecounty.org/329/Rusty%20Peters": {
    "why": "Recv failure: Connection reset by peer",
    "people": 1
-  },
-  "https://www.wisecounty.org/325/Robert-R-Adkins": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.wisecounty.org/Directory.aspx?EID=13": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.farmvilleva.com/194/Adam-Yoelin": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.farmvilleva.com/193/Thomas-M-Pairet": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 1
-  },
-  "https://www.rockymountva.org/191/Board-of-Zoning-Appeals": {
-   "why": "Recv failure: Connection reset by peer",
-   "people": 5
   }
  },
  "noUrl": 0

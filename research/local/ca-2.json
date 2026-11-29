@@ -1,0 +1,165 @@
+{
+ "state": "CA",
+ "checked": "2026-11-28",
+ "counties": {
+  "Alameda County": {
+   "seat": "Oakland",
+   "website": "https://www.acgov.org/",
+   "leadershipPage": "https://bos.acgov.org/",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "David Haubert",
+     "title": "President, Supervisor, District 1",
+     "url": "https://bos.acgov.org/"
+    },
+    {
+     "name": "Elisa Márquez",
+     "title": "Supervisor, District 2",
+     "email": "District2@acgov.org",
+     "url": "https://district2.acgov.org/contact/"
+    },
+    {
+     "name": "Lena Tam",
+     "title": "Vice President, Supervisor, District 3",
+     "email": "BOS.District3@acgov.org",
+     "url": "https://district3.acgov.org/"
+    },
+    {
+     "name": "Nate Miley",
+     "title": "Supervisor, District 4",
+     "email": "district4@acgov.org",
+     "url": "https://district4.acgov.org/"
+    },
+    {
+     "name": "Nikki Fortunato Bas",
+     "title": "Supervisor, District 5",
+     "url": "https://bos.acgov.org/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Alameda County Planning Commission",
+     "role": "planning",
+     "url": "https://www.acgov.org/cda/planning/board/board-links.htm",
+     "email": "PlanningInfo@acgov.org",
+     "phone": "510-670-5400",
+     "address": "Planning Department, 224 W. Winton Avenue, Rm 111, Hayward, CA 94544"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Susan S. Muranishi",
+     "title": "County Administrator",
+     "url": "https://www.acgov.org/cao/"
+    },
+    {
+     "name": "Sandra Rivera",
+     "title": "Director, Community Development Agency",
+     "url": "https://www.acgov.org/cda/planning/"
+    },
+    {
+     "name": "Albert Lopez",
+     "title": "Planning Director",
+     "url": "https://www.acgov.org/cda/planning/"
+    }
+   ],
+   "contact": {
+    "phone": "(510) 208-4949",
+    "address": "Clerk, Board of Supervisors, 1221 Oak Street, Suite 536, Oakland, CA 94612",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "Roster, President and Vice President read on the Board's own page; district mailboxes on each supervisor's site (Districts 1 and 5 publish staff addresses only, so none is given; District 1 office (510) 272-6691, District 5 office (510) 272-6695). The Planning Commission's roster is published only through the county's boards-and-commissions application, which is built by script and could not be read, so the commission is listed with the Planning Department's contact details and no members; the county also has East County and West County Boards of Zoning Adjustments, whose rosters sit in the same application. ELECTION: NO SEAT CHANGES HANDS. Districts 2 and 3 were decided at the 2 June 2026 primary (Registrar of Voters, 'Certified Final Results', last updated 26 June 2026): Elisa Márquez was re-elected with 68.65% and Lena Tam was unopposed, so neither carries a date; no supervisor contest was on the 3 November 2026 ballot. What the board can decide for a data center: on unincorporated land (Castro Valley, San Lorenzo, Sunol, rural east county) the Board of Supervisors adopts the general plan and zoning and hears appeals, after the Planning Commission and the Boards of Zoning Adjustments. Inside a city (Oakland, Fremont, Hayward) the city council decides.",
+   "sources": [
+    "https://bos.acgov.org/",
+    "https://district1.acgov.org/contact/",
+    "https://district2.acgov.org/contact/",
+    "https://district3.acgov.org/",
+    "https://district4.acgov.org/",
+    "https://district5.acgov.org/contact/",
+    "https://www.acgov.org/government/elected.htm",
+    "https://www.acgov.org/clerk/contactus.htm",
+    "https://www.acgov.org/cao/",
+    "https://www.acgov.org/cda/planning/",
+    "https://www.acgov.org/cda/planning/contactus.htm",
+    "https://www.acgov.org/cda/planning/board/board-links.htm",
+    "https://alamedacountyca.gov/rov_app/electedofficials",
+    "https://alamedacountyca.gov/rovresults/259",
+    "https://alamedacountyca.gov/rovresults/260"
+   ],
+   "checked": "2026-11-28"
+  }
+ },
+ "munis": {
+  "Alameda County|Oakland": {
+   "municipality": "City of Oakland",
+   "type": "city",
+   "website": "https://www.oaklandca.gov/",
+   "bodies": [
+    {
+     "name": "Oakland Mayor and City Council",
+     "role": "governing",
+     "url": "https://alamedacountyca.gov/rov_app/electedofficials",
+     "email": "cityclerk@oaklandca.gov",
+     "phone": "(510) 238-6406",
+     "address": "Office of the City Clerk, 1 Frank H. Ogawa Plaza, 1st and 2nd Floor, Oakland, CA 94612",
+     "members": [
+      {
+       "name": "Barbara Lee",
+       "title": "Mayor"
+      },
+      {
+       "name": "Kevin Jenkins",
+       "title": "Council President, Councilmember, District 6"
+      },
+      {
+       "name": "Zac Unger",
+       "title": "Councilmember, District 1"
+      },
+      {
+       "name": "Charlene Wang",
+       "title": "Councilmember, District 2"
+      },
+      {
+       "name": "Carroll Fife",
+       "title": "Councilmember, District 3"
+      },
+      {
+       "name": "Janani Ramachandran",
+       "title": "Councilmember, District 4"
+      },
+      {
+       "name": "Noel Gallo",
+       "title": "Councilmember, District 5"
+      },
+      {
+       "name": "Ken Houston",
+       "title": "Councilmember, District 7"
+      },
+      {
+       "name": "Rowena Brown",
+       "title": "Councilmember, At Large"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "cityclerk@oaklandca.gov",
+    "phone": "(510) 238-6406",
+    "address": "Office of the City Clerk, 1 Frank H. Ogawa Plaza, 1st and 2nd Floor, Oakland, CA 94612",
+    "label": "the Office of the City Clerk (Agenda Management Unit)"
+   },
+   "confidence": "medium",
+   "note": "The example site (415 20th Street / Thomas L. Berkley Way) is inside the Oakland city limits on the US Census Bureau boundary file, so the City of Oakland decides: the Planning Commission acts on major permits and the City Council on rezonings and appeals. The city's website (oaklandca.gov) refused every scripted request (HTTP 403), so the Mayor and Council with their districts were read on the Alameda County Registrar of Voters' list of elected officials, and the eight councilmembers were confirmed on the roll call of the Council's 10 November 2026 minutes on the city's legislative portal (oakland.legistar.com), which also name Kevin Jenkins as Council President. The Planning Commission roster, the City Administrator, the planning director and individual email addresses could not be read, so they are left out and confidence is medium; the City Clerk's mailbox is given. ELECTION: NO SEAT CHANGES HANDS. The Mayor and Council Districts 2, 4 and 6 were on the 3 November 2026 ballot (ranked-choice). The Registrar's 'Certified Final Results' (last updated 25 November 2026) show each incumbent with a first-choice majority: Barbara Lee, Mayor, 85.17%; Charlene Wang, District 2, 60.16%; Janani Ramachandran, District 4, unopposed; Kevin E. Jenkins, District 6, 84.12%. All four hold the seats now, so none carries a date. The Council chooses its President again in January.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.26759&y=37.80867&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://alamedacountyca.gov/rov_app/electedofficials",
+    "https://alamedacountyca.gov/rovresults/260",
+    "https://oakland.legistar1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes.pdf",
+    "https://oakland.legistar1.com/oakland/meetings/2026/12/9622_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-12-01__Agenda.pdf"
+   ],
+   "checked": "2026-11-28"
+  }
+ }
+}

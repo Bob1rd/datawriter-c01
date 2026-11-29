@@ -1,0 +1,290 @@
+{
+ "state": "WA",
+ "checked": "2026-11-28",
+ "counties": {
+  "King County": {
+   "seat": "Seattle",
+   "website": "https://kingcounty.gov/",
+   "leadershipPage": "https://kingcounty.gov/en/dept/council",
+   "governmentType": "Metropolitan King County Council (9 members elected by district) with a separately elected County Executive; home-rule charter",
+   "leaders": [
+    {
+     "name": "Girmay Zahilay",
+     "title": "County Executive",
+     "email": "kcexec@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/executive"
+    },
+    {
+     "name": "Rod Dembowski",
+     "title": "Councilmember, District 1",
+     "email": "rod.dembowski@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Rhonda Lewis",
+     "title": "Councilmember, District 2",
+     "email": "rhonda.lewis@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+     "until": "2026-11-24"
+    },
+    {
+     "name": "Rebecca Saldaña",
+     "title": "Councilmember, District 2",
+     "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/final-results.pdf?rev=c7761d90b2a047428443593eba946b73&hash=F453CB3C8EDC6BD123E8DCE710D1169E",
+     "from": "2026-11-24"
+    },
+    {
+     "name": "Sarah Perry",
+     "title": "Council Chair, Councilmember, District 3",
+     "email": "sarah.perry@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Jorge L. Barón",
+     "title": "Council Vice Chair, Councilmember, District 4",
+     "email": "jorge.baron@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Steffanie Fain",
+     "title": "Councilmember, District 5",
+     "email": "steffanie.fain@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Claudia Balducci",
+     "title": "Councilmember, District 6",
+     "email": "claudia.balducci@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Pete von Reichbauer",
+     "title": "Councilmember, District 7",
+     "email": "pete.vonreichbauer@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Teresa Mosqueda",
+     "title": "Councilmember, District 8",
+     "email": "teresa.mosqueda@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    },
+    {
+     "name": "Reagan Dunn",
+     "title": "Council Vice Chair, Councilmember, District 9",
+     "email": "reagan.dunn@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Melani Hay",
+     "title": "Clerk of the Council",
+     "email": "clerk@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/clerk-of-the-council"
+    },
+    {
+     "name": "Leon Richardson",
+     "title": "Director, Department of Local Services (permits and planning for unincorporated King County)",
+     "email": "AskLocalServices@kingcounty.gov",
+     "url": "https://kingcounty.gov/en/dept/local-services"
+    }
+   ],
+   "contact": {
+    "email": "clerk@kingcounty.gov",
+    "form": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+    "phone": "206-477-1000",
+    "address": "516 Third Ave, Room 1200, Seattle, WA 98104",
+    "label": "the King County Council"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026). Council Districts 2, 4, 6 and 8 were on the ballot. King County Elections' final results PDF is headed 'Official Final Election Results' (the county certified on 24 November 2026). District 2: Rebecca Saldaña 62,607 (61.48%), Toshiko Grace Hasegawa 38,698; the seat changes hands. Rhonda Lewis was appointed on 9 December 2025 and the council's roster gives her term as '9 Dec. 2025 through Nov. 2026 election certification', so she is given an end date of 24 November 2026 and Saldaña starts the same day; King County Charter s. 680.10 says an appointee serves until the successor 'has been elected and qualified'. The day Saldaña took the oath was not read: the council's website still showed Lewis on 28 November 2026, but the council's agenda for 1 December 2026 lists Rebecca Saldaña among the nine councilmembers and not Lewis. No email is published yet for Saldaña. District 4 Jorge L. Barón (unopposed), District 6 Claudia Balducci (unopposed) and District 8 Teresa Mosqueda (70.26%) were re-elected. Districts 1, 3, 5, 7 and 9 and the Executive were not on the ballot. The council's home page names Sarah Perry as Chair and Jorge L. Barón and Reagan Dunn as Vice Chairs. Emails are those published on the council's roster page; the Local Services address is the department mailbox. King County has no planning commission; the Hearing Examiner (hearingexaminer@kingcounty.gov, 206-477-0860) hears permit appeals and some applications. What the council can decide for a data center: on unincorporated land it adopts the Comprehensive Plan and zoning code and votes on rezones after the Hearing Examiner's recommendation; the Executive's Department of Local Services issues permits. Inside a city (Seattle, Tukwila, Kent) the city decides.",
+   "sources": [
+    "https://kingcounty.gov/en/dept/council",
+    "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+    "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/final-results.pdf?rev=c7761d90b2a047428443593eba946b73&hash=F453CB3C8EDC6BD123E8DCE710D1169E",
+    "https://kingcounty.gov/en/dept/elections/results/2026/november-general",
+    "https://mkcclegisearch.kingcounty.gov/View.ashx?M=A&ID=1469173&GUID=0A9621E0-3F3F-4B63-B05E-B91427BDCB32",
+    "https://aqua.kingcounty.gov/council/clerk/code/03_Charter.htm",
+    "https://kingcounty.gov/en/dept/executive",
+    "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/clerk-of-the-council",
+    "https://kingcounty.gov/en/dept/local-services",
+    "https://kingcounty.gov/en/independents/governance-and-leadership/government-oversight/hearing-examiner"
+   ]
+  }
+ },
+ "munis": {
+  "King County|Seattle": {
+   "municipality": "City of Seattle",
+   "type": "city",
+   "website": "https://www.seattle.gov/",
+   "bodies": [
+    {
+     "name": "Mayor and Seattle City Council",
+     "role": "governing",
+     "url": "https://www.seattle.gov/council/members",
+     "email": "council@seattle.gov",
+     "phone": "(206) 684-8888",
+     "address": "Seattle City Hall, 600 4th Ave, 2nd Floor, Seattle, WA 98104 (mail: PO Box 34025, Seattle, WA 98124-4025)",
+     "members": [
+      {
+       "name": "Katie B. Wilson",
+       "title": "Mayor",
+       "url": "https://www.seattle.gov/mayor"
+      },
+      {
+       "name": "Rob Saka",
+       "title": "Councilmember, District 1",
+       "email": "rob.saka@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Eddie Lin",
+       "title": "Councilmember, District 2",
+       "email": "eddie.lin@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Joy Hollingsworth",
+       "title": "Council President, District 3",
+       "email": "joy.hollingsworth@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Maritza Rivera",
+       "title": "Councilmember, District 4",
+       "email": "maritza.rivera@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Nilu Jenks",
+       "title": "Councilmember, District 5",
+       "email": "nilu.jenks@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Dan Strauss",
+       "title": "Councilmember, District 6",
+       "email": "dan.strauss@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Robert Kettle",
+       "title": "Councilmember, District 7",
+       "email": "robert.kettle@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Alexis Mercedes Rinck",
+       "title": "Councilmember, Position 8 (citywide)",
+       "email": "AlexisMercedes.Rinck@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      },
+      {
+       "name": "Dionne Foster",
+       "title": "Councilmember, Position 9 (citywide)",
+       "email": "dionne.foster@seattle.gov",
+       "url": "https://www.seattle.gov/council/members"
+      }
+     ]
+    },
+    {
+     "name": "Seattle Planning Commission",
+     "role": "planning",
+     "url": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+     "email": "Robin.Magonegil@seattle.gov",
+     "phone": "(206) 684-8694",
+     "address": "600 4th Ave, 5th floor, Seattle, WA (mail: PO Box 94788, Seattle, WA 98124-7088)",
+     "members": [
+      {
+       "name": "Xio Alvarez",
+       "title": "Co-Chair"
+      },
+      {
+       "name": "Nicholas Whipple",
+       "title": "Co-Chair"
+      },
+      {
+       "name": "Cecelia Black",
+       "title": "Member"
+      },
+      {
+       "name": "Rebecca Brunn",
+       "title": "Member"
+      },
+      {
+       "name": "McCaela Daffern",
+       "title": "Member"
+      },
+      {
+       "name": "Andrew Dannenberg",
+       "title": "Member"
+      },
+      {
+       "name": "Amir Ehsaei",
+       "title": "Member"
+      },
+      {
+       "name": "Dylan Glosecki",
+       "title": "Member"
+      },
+      {
+       "name": "Hailey Karcher",
+       "title": "Member"
+      },
+      {
+       "name": "Rose Lew Tsai-Le Whitson",
+       "title": "Member"
+      },
+      {
+       "name": "Dhyana Quintanar Solares",
+       "title": "Member"
+      },
+      {
+       "name": "Dylan Stevenson",
+       "title": "Member"
+      },
+      {
+       "name": "T.J. Stutman",
+       "title": "Member"
+      },
+      {
+       "name": "Patrick Taylor",
+       "title": "Member"
+      },
+      {
+       "name": "Kelabe Tewolde",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Vanessa Murdock",
+     "title": "Executive Director, Seattle Planning Commission",
+     "url": "https://www.seattle.gov/seattle-planning-commission"
+    }
+   ],
+   "contact": {
+    "email": "council@seattle.gov",
+    "phone": "(206) 684-8888",
+    "address": "Seattle City Hall, 600 4th Ave, 2nd Floor, Seattle, WA 98104 (mail: PO Box 34025, Seattle, WA 98124-4025)",
+    "label": "the Seattle City Council"
+   },
+   "confidence": "high",
+   "note": "WHICH GOVERNMENT. The tracker files seven King County records under 'Seattle'. The two undecided ones, 301 Virginia Street/1930 3rd Ave and 2401 Utah Ave S, are inside the City of Seattle on the US Census Bureau boundary file, so the Seattle City Council decides zoning there and the city's Department of Construction and Inspections (206-684-8850) issues the permits. The worklist's example address, 12101 Tukwila International Blvd, is an operating site inside the City of Tukwila, not Seattle; Tukwila's officials are not recorded because the tracker shows nothing undecided there. ELECTION (3 November 2026). Council District 5 was the only city seat on the ballot: Nilu Jenks 28,586 (59.26%), Julie Kang 19,501, in King County Elections' 'Official Final Election Results'. The council's own roster already lists Nilu Jenks for District 5, so she carries no dates. The mayor and the other eight seats were not on the ballot. The Planning Commission is advisory (16 seats, 15 named on its page); the council's home page names Joy Hollingsworth as Council President. The mayor's page publishes no email: phone (206) 684-4000, mail PO Box 94749, Seattle, WA 98124-4749.",
+   "sources": [
+    "https://www.seattle.gov/council/members",
+    "https://www.seattle.gov/council",
+    "https://www.seattle.gov/mayor",
+    "https://www.seattle.gov/council/meetings/visiting-city-hall",
+    "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+    "https://www.seattle.gov/seattle-planning-commission",
+    "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/final-results.pdf?rev=c7761d90b2a047428443593eba946b73&hash=F453CB3C8EDC6BD123E8DCE710D1169E",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.340096&y=47.61257&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.294&y=47.49397&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  }
+ }
+}

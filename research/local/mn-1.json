@@ -1,0 +1,419 @@
+{
+ "state": "MN",
+ "checked": "2026-11-28",
+ "counties": {
+  "Dakota County": {
+   "seat": "Hastings",
+   "website": "https://dakotacountymn.gov/",
+   "leadershipPage": "https://dakotacountymn.gov/government/board-of-commissioners",
+   "governmentType": "Board of Commissioners (7)",
+   "leaders": [
+    {
+     "name": "Mike Slavik",
+     "title": "Commissioner, District 1",
+     "email": "mike.slavik@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district1"
+    },
+    {
+     "name": "Joe Atkins",
+     "title": "Commissioner, District 2",
+     "email": "joe.atkins@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district2"
+    },
+    {
+     "name": "Laurie Halverson",
+     "title": "Chair, Commissioner, District 3",
+     "email": "laurie.halverson@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district3"
+    },
+    {
+     "name": "William Droste",
+     "title": "Vice Chair, Commissioner, District 4",
+     "email": "bill.droste@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district4"
+    },
+    {
+     "name": "Liz Workman",
+     "title": "Commissioner, District 5",
+     "email": "liz.workman@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district5"
+    },
+    {
+     "name": "Mary Liz Holberg",
+     "title": "Commissioner, District 6",
+     "email": "maryliz.holberg@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district6"
+    },
+    {
+     "name": "Mary Hamann-Roland",
+     "title": "Commissioner, District 7",
+     "email": "mary.hamann-roland@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/board-of-commissioners/district7"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Dakota County Planning Commission",
+     "role": "planning",
+     "url": "https://services.co.dakota.mn.us/Committeeapplication/boards/8",
+     "email": "planning@co.dakota.mn.us",
+     "phone": "952-891-7000",
+     "address": "Dakota County Administration Center, 1590 Highway 55, Hastings, MN 55033-2343",
+     "members": [
+      {
+       "name": "James Guttmann",
+       "title": "Chair, District 6"
+      },
+      {
+       "name": "Dennis Peine",
+       "title": "Member, District 1"
+      },
+      {
+       "name": "Jerry Rich",
+       "title": "Member, District 1"
+      },
+      {
+       "name": "Amy Hunting",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Lori Hansen",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Jill Smith",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "Barry Graham",
+       "title": "Member, District 4"
+      },
+      {
+       "name": "Michael Reed",
+       "title": "Member, District 4"
+      },
+      {
+       "name": "Abdinasir Ibrahim",
+       "title": "Member, District 5"
+      },
+      {
+       "name": "Andrea Vaubel",
+       "title": "Member, District 5"
+      },
+      {
+       "name": "Stephen Shurts",
+       "title": "Member, District 6"
+      },
+      {
+       "name": "Anthony Nelson",
+       "title": "Member, District 7"
+      },
+      {
+       "name": "Kelly Kausel",
+       "title": "Member, District 7"
+      }
+     ]
+    },
+    {
+     "name": "Dakota County Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://services.co.dakota.mn.us/Committeeapplication/boards/11",
+     "email": "countyadmin@co.dakota.mn.us",
+     "phone": "651-438-4418",
+     "address": "Dakota County Administration Center, 1590 Highway 55, Hastings, MN 55033-2343",
+     "members": [
+      {
+       "name": "James Guttmann",
+       "title": "Member"
+      },
+      {
+       "name": "Patrick Ramel",
+       "title": "Member"
+      },
+      {
+       "name": "Robert Pirro",
+       "title": "Member"
+      },
+      {
+       "name": "Robert Schuneman",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Heidi Welsch",
+     "title": "County Manager",
+     "email": "countyadmin@co.dakota.mn.us",
+     "url": "https://dakotacountymn.gov/government/manager"
+    }
+   ],
+   "contact": {
+    "email": "board@co.dakota.mn.us",
+    "phone": "651-438-4418",
+    "address": "Dakota County Administration Center, 1590 Highway 55, Hastings, MN 55033-2343",
+    "label": "the Board of Commissioners, care of the Office of the County Manager"
+   },
+   "confidence": "high",
+   "note": "Districts 1, 2, 3 and 6 were on the 3 November 2026 ballot. The Secretary of State's results file (all precincts reporting, file dated 24 November 2026, after the State Canvassing Board met on 19 November) shows the four sitting commissioners re-elected: Mike Slavik 16,481 to Nathan Ryan 8,450 (District 1); Joe Atkins and Laurie Halverson unopposed (Districts 2 and 3); Mary Liz Holberg 15,940 to Jacob Borealis 10,972 (District 6). No seat changes hands, so no dates are set; new terms begin on the first Monday in January (4 January 2027, Minn. Stat. 375.025). The board elects its chair and vice chair each January, so Halverson's and Droste's officer titles may change then. Districts 4, 5 and 7 run to 2028. The planning commission is advisory (two residents per district, one-year terms that all end 5 January 2027; one District 3 seat is vacant) and the Zoning Board of Adjustment hears only shoreland and floodplain variances in the townships; the roster page lists four names against a board size of three (one is the alternate, not identified). The planning director's name is not published; the Office of Planning mailbox is given for the commission. What the board can decide for a data center: inside a city (Eagan, Farmington, Rosemount, Apple Valley and the rest) the city council holds the zoning, and in Dakota County's townships the town board zones; the county board controls only shoreland and floodplain areas in the townships, county roads and access, county-level environmental review where it is the responsible unit, and any county tax abatement.",
+   "sources": [
+    "https://dakotacountymn.gov/government/board-of-commissioners",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district1",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district2",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district3",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district4",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district5",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district6",
+    "https://dakotacountymn.gov/government/board-of-commissioners/district7",
+    "https://dakotacountymn.gov/government/manager",
+    "https://dakotacountymn.gov/government/planning",
+    "https://dakotacountymn.gov/government/advisory-committees/planning",
+    "https://dakotacountymn.gov/government/advisory-committees/zoning",
+    "https://services.co.dakota.mn.us/Committeeapplication/boards/8",
+    "https://services.co.dakota.mn.us/Committeeapplication/boards/11",
+    "https://electionresultsfiles.sos.mn.gov/20261103/cntyRaces.txt"
+   ]
+  }
+ },
+ "munis": {
+  "Dakota County|Eagan": {
+   "municipality": "City of Eagan",
+   "type": "city",
+   "website": "https://cityofeagan.com/",
+   "bodies": [
+    {
+     "name": "Eagan City Council",
+     "role": "governing",
+     "url": "https://cityofeagan.com/council",
+     "email": "citycouncil@eaganmn.gov",
+     "phone": "651-675-5000",
+     "address": "3830 Pilot Knob Road, Eagan, MN 55122",
+     "members": [
+      {
+       "name": "Mike Maguire",
+       "title": "Mayor",
+       "email": "mike.maguire@eaganmn.gov",
+       "url": "https://cityofeagan.com/mayor-mike-maguire"
+      },
+      {
+       "name": "Paul Bakken",
+       "title": "Council Member",
+       "email": "paul.bakken@eaganmn.gov",
+       "url": "https://cityofeagan.com/councilmember-paul-bakken"
+      },
+      {
+       "name": "Cyndee Fields",
+       "title": "Council Member",
+       "email": "cyndee.fields@eaganmn.gov",
+       "url": "https://cityofeagan.com/councilmember-cyndee-fields"
+      },
+      {
+       "name": "Gary Hansen",
+       "title": "Council Member",
+       "email": "gary.hansen@eaganmn.gov",
+       "url": "https://cityofeagan.com/councilmember-gary-hansen"
+      },
+      {
+       "name": "Mike Supina",
+       "title": "Council Member",
+       "email": "mike.supina@eaganmn.gov",
+       "url": "https://cityofeagan.com/council-member-mike-supina"
+      }
+     ]
+    },
+    {
+     "name": "Eagan Advisory Planning Commission",
+     "role": "planning",
+     "url": "https://cityofeagan.com/advisory-planning-commission",
+     "email": "APC@eaganmn.gov",
+     "phone": "651-675-5685",
+     "address": "3830 Pilot Knob Road, Eagan, MN 55122",
+     "members": [
+      {
+       "name": "David Cherner",
+       "title": "Member"
+      },
+      {
+       "name": "Christos Jensen",
+       "title": "Member"
+      },
+      {
+       "name": "Steven Schwanke",
+       "title": "Member"
+      },
+      {
+       "name": "Tara Walsh",
+       "title": "Member"
+      },
+      {
+       "name": "Andrew Wegener",
+       "title": "Member"
+      },
+      {
+       "name": "Chris Whitfield",
+       "title": "Member"
+      },
+      {
+       "name": "Brandon Block",
+       "title": "Member"
+      },
+      {
+       "name": "Marcell Donaldson",
+       "title": "Alternate Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Dianne Miller",
+     "title": "City Administrator",
+     "email": "council@eaganmn.gov",
+     "url": "https://cityofeagan.com/administration"
+    }
+   ],
+   "contact": {
+    "email": "citycouncil@eaganmn.gov",
+    "phone": "651-675-5000",
+    "address": "3830 Pilot Knob Road, Eagan, MN 55122",
+    "label": "the Mayor and City Council"
+   },
+   "confidence": "high",
+   "note": "The example site, 3255 Neil Armstrong Blvd, is inside the City of Eagan, so the Eagan City Council decides (rezoning, planned development and conditional use permits, after a recommendation from the Advisory Planning Commission). The mayor and two council seats were on the 3 November 2026 ballot. The Secretary of State's results file (18 of 18 precincts, file dated 24 November 2026) shows Mayor Mike Maguire re-elected, 16,660 to Mike Supina's 14,941, and Paul Bakken (16,206) and Gary Hansen (13,996) re-elected to the two council seats; all three were the sitting holders whose terms the city lists as expiring 4 January 2027, so nothing changes hands. Mike Supina keeps his council seat (term to January 2029). Emails are the addresses each profile page publishes behind its spam-protection script. The city publishes no separate zoning appeals roster: the Advisory Planning Commission page is the only land-use board roster, and the planning commission does not list a chair. The administrator's address is the administration mailbox the page gives; no planning director is named on the planning page (planning@eaganmn.gov, 651-675-5685).",
+   "sources": [
+    "https://cityofeagan.com/council",
+    "https://cityofeagan.com/mayor-mike-maguire",
+    "https://cityofeagan.com/councilmember-paul-bakken",
+    "https://cityofeagan.com/councilmember-cyndee-fields",
+    "https://cityofeagan.com/councilmember-gary-hansen",
+    "https://cityofeagan.com/council-member-mike-supina",
+    "https://cityofeagan.com/advisory-planning-commission",
+    "https://cityofeagan.com/administration",
+    "https://cityofeagan.com/planning",
+    "https://cityofeagan.com/contact-us",
+    "https://cityofeagan.com/elections",
+    "https://electionresultsfiles.sos.mn.gov/20261103/local.txt"
+   ]
+  },
+  "Dakota County|Farmington": {
+   "municipality": "City of Farmington",
+   "type": "city",
+   "website": "https://www.farmingtonmn.gov/",
+   "bodies": [
+    {
+     "name": "Farmington City Council",
+     "role": "governing",
+     "url": "https://www.farmingtonmn.gov/340/Mayor-City-Council",
+     "email": "FACouncilMembers@FarmingtonMN.gov",
+     "phone": "651-280-6800",
+     "address": "430 Third Street, Farmington, MN 55024",
+     "members": [
+      {
+       "name": "David Pritzlaff",
+       "title": "Mayor",
+       "email": "dpritzlaff@farmingtonmn.gov"
+      },
+      {
+       "name": "Holly Bernatz",
+       "title": "Councilmember",
+       "email": "HBernatz@FarmingtonMN.gov",
+       "until": "2027-01-04"
+      },
+      {
+       "name": "Jake Cordes",
+       "title": "Councilmember",
+       "email": "JCordes@FarmingtonMN.gov"
+      },
+      {
+       "name": "Steve Wilson",
+       "title": "Councilmember",
+       "email": "SWilson@FarmingtonMN.gov"
+      },
+      {
+       "name": "Phil Windschitl",
+       "title": "Councilmember",
+       "email": "PWindschitl@farmingtonmn.gov",
+       "until": "2027-01-04"
+      },
+      {
+       "name": "Ben Blomgren",
+       "title": "Councilmember",
+       "from": "2027-01-04",
+       "url": "https://electionresultsfiles.sos.mn.gov/20261103/local.txt"
+      },
+      {
+       "name": "Veronica Marshall",
+       "title": "Councilmember",
+       "from": "2027-01-04",
+       "url": "https://electionresultsfiles.sos.mn.gov/20261103/local.txt"
+      }
+     ]
+    },
+    {
+     "name": "Farmington Planning Commission",
+     "role": "planning",
+     "url": "https://www.farmingtonmn.gov/270/Planning-Commission",
+     "email": "TWippler@FarmingtonMN.gov",
+     "phone": "651-280-6822",
+     "address": "430 Third Street, Farmington, MN 55024",
+     "members": [
+      {
+       "name": "Andy Baerg",
+       "title": "Member"
+      },
+      {
+       "name": "Lisa Ellis",
+       "title": "Member"
+      },
+      {
+       "name": "Nate Lehmeyer",
+       "title": "Member"
+      },
+      {
+       "name": "Dirk Rotty",
+       "title": "Member"
+      },
+      {
+       "name": "Gary Rutherford",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "David Chanski",
+     "title": "Assistant City Administrator",
+     "email": "DChanski@FarmingtonMN.gov",
+     "url": "https://www.farmingtonmn.gov/158/Administration"
+    },
+    {
+     "name": "Tony Wippler",
+     "title": "Planning Manager",
+     "email": "TWippler@FarmingtonMN.gov",
+     "url": "https://www.farmingtonmn.gov/259/Planning-Zoning"
+    }
+   ],
+   "contact": {
+    "email": "FACouncilMembers@FarmingtonMN.gov",
+    "phone": "651-280-6800",
+    "address": "430 Third Street, Farmington, MN 55024",
+    "label": "the Mayor and City Council"
+   },
+   "confidence": "high",
+   "note": "The example site (near 2800 220th St W) is the Farmington Technology Park, the Tract data center campus south of 220th Street West; the city's project page records that the land was annexed into Farmington in 2024, so the Farmington City Council decides (it approved the preliminary plat and planned unit development in November 2024). On 3 November 2026 the city held a special election for mayor (the remaining two years of the term, to 31 December 2028) and elected two councilmembers. The Secretary of State's results file (6 of 6 precincts, file dated 24 November 2026): David Pritzlaff, who already holds the mayor's seat, won the special election with 4,509 votes (Holly Bernatz 3,169, Nicholas Gessell 1,962, R. Floyd Lindquist 448); Minnesota cities have no runoff, the highest vote wins. For the two council seats Ben Blomgren (3,570) and Veronica Marshall (3,033) were elected; Tanya Huffman 2,792, David Sieburg 2,384, incumbent Philip Windschitl 2,355, Christopher Eric Pierce 1,810. The seats of Holly Bernatz (who ran for mayor instead) and Phil Windschitl, both listed by the city as expiring 31 December 2026, therefore change hands. The city gives the new terms as 1 January 2027 to 31 December 2030; under Minn. Stat. 412.02 subd. 2 terms begin on the first Monday in January, 4 January 2027, which is also the council's first regular meeting of the year, and that date is used here. The planning commission page lists five members and no chair; the commission also hears variances, and no separate zoning appeals board is published. The staff directory lists no city administrator at present; the assistant city administrator is given.",
+   "sources": [
+    "https://www.farmingtonmn.gov/340/Mayor-City-Council",
+    "https://www.farmingtonmn.gov/270/Planning-Commission",
+    "https://www.farmingtonmn.gov/336/Elections",
+    "https://www.farmingtonmn.gov/158/Administration",
+    "https://www.farmingtonmn.gov/259/Planning-Zoning",
+    "https://www.farmingtonmn.gov/Directory.aspx",
+    "https://www.farmingtonmn.gov/473/Data-Center-Farmington-Technology-Park",
+    "https://electionresultsfiles.sos.mn.gov/20261103/local.txt",
+    "https://www.revisor.mn.gov/statutes/cite/412.02"
+   ]
+  }
+ }
+}

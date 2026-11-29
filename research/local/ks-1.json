@@ -1,0 +1,493 @@
+{
+ "state": "KS",
+ "checked": "2026-11-28",
+ "counties": {
+  "Johnson County": {
+   "seat": "Olathe",
+   "website": "https://www.jocogov.org/",
+   "leadershipPage": "https://www.jocogov.org/department/board-county-commissioners/commissioners",
+   "governmentType": "Board of County Commissioners (7: chairman elected countywide and 6 district commissioners; home rule charter, nonpartisan)",
+   "leaders": [
+    {
+     "name": "Mike Kelly",
+     "title": "Chairman",
+     "email": "mike.kelly@jocogov.org",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/board-chairman"
+    },
+    {
+     "name": "Becky Fast",
+     "title": "Commissioner, 1st District",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/1st-district-commissioner"
+    },
+    {
+     "name": "Jeff Meyers",
+     "title": "Commissioner, 2nd District",
+     "email": "jeff.meyers@jocogov.org",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/2nd-district-commissioner"
+    },
+    {
+     "name": "Julie Brewer",
+     "title": "Commissioner, 3rd District",
+     "email": "julie.brewer@jocogov.org",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/3rd-district-commissioner"
+    },
+    {
+     "name": "Janeé Hanzlick",
+     "title": "Vice Chair; Commissioner, 4th District",
+     "email": "janee.hanzlick@jocogov.org",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/4th-district-commissioner",
+     "until": "2027-01-11"
+    },
+    {
+     "name": "Teresa Erb",
+     "title": "Commissioner, 4th District",
+     "url": "https://www.jocoelection.org/sites/default/files/2026-11/GN2026%20Official%20Final%20Results.pdf",
+     "from": "2027-01-11",
+     "succeeds": "Janeé Hanzlick"
+    },
+    {
+     "name": "Michael Ashcraft",
+     "title": "Commissioner, 5th District",
+     "email": "michael.ashcraft@jocogov.org",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/5th-district-commissioner"
+    },
+    {
+     "name": "Shirley Allenbrand",
+     "title": "Commissioner, 6th District",
+     "email": "Shirley.Allenbrand@jocogov.org",
+     "url": "https://www.jocogov.org/department/board-county-commissioners/commissioners/6th-district-commissioner"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Johnson County Planning Commission",
+     "role": "planning",
+     "url": "https://boards.jocogov.org/Home/Details/506",
+     "email": "planner@jocogov.org",
+     "phone": "913-715-2200",
+     "address": "111 S. Cherry St., Suite 2000, Olathe, KS 66061",
+     "members": [
+      {
+       "name": "Craig Connell",
+       "title": "Member"
+      },
+      {
+       "name": "D. Kevin Hogan",
+       "title": "Member"
+      },
+      {
+       "name": "Jeff Huff",
+       "title": "Member"
+      },
+      {
+       "name": "Andrew (Andy) Logan",
+       "title": "Member"
+      },
+      {
+       "name": "Steven Meganck",
+       "title": "Member"
+      },
+      {
+       "name": "Timothy Orrick",
+       "title": "Member"
+      },
+      {
+       "name": "Michael David Perdaris",
+       "title": "Member"
+      },
+      {
+       "name": "Frederick (Fred) Starrett",
+       "title": "Member"
+      },
+      {
+       "name": "Gregory Wolf",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Johnson County Consolidated Zoning Board",
+     "role": "planning",
+     "url": "https://boards.jocogov.org/Home/Details/511",
+     "email": "planner@jocogov.org",
+     "phone": "913-715-2200",
+     "address": "111 S. Cherry St., Suite 2000, Olathe, KS 66061",
+     "members": [
+      {
+       "name": "Scott Balentine",
+       "title": "Member"
+      },
+      {
+       "name": "John DeGrande",
+       "title": "Member"
+      },
+      {
+       "name": "Nathan Dreher",
+       "title": "Member"
+      },
+      {
+       "name": "Leslie Hind",
+       "title": "Member"
+      },
+      {
+       "name": "Jeff Huff",
+       "title": "Member (Planning Commission representative)"
+      },
+      {
+       "name": "Kenneth Klingensmith",
+       "title": "Member"
+      },
+      {
+       "name": "Rod Richardson",
+       "title": "Member"
+      },
+      {
+       "name": "Roger Spears",
+       "title": "Member"
+      },
+      {
+       "name": "Fred Wingert",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Johnson County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://boards.jocogov.org/Home/Details/508",
+     "email": "planner@jocogov.org",
+     "phone": "913-715-2200",
+     "address": "111 S. Cherry St., Suite 2000, Olathe, KS 66061",
+     "members": [
+      {
+       "name": "AJ Lang",
+       "title": "Member"
+      },
+      {
+       "name": "Rosemary Male",
+       "title": "Member"
+      },
+      {
+       "name": "Timothy Orrick",
+       "title": "Member"
+      },
+      {
+       "name": "Daniel Ryan",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Penny Postoak Ferguson",
+     "title": "County Manager",
+     "url": "https://www.jocogov.org/department/county-managers-office/county-leadership"
+    },
+    {
+     "name": "Jay C. Leipzig",
+     "title": "Director of Planning",
+     "email": "jay.leipzig@jocogov.org",
+     "url": "https://www.jocogov.org/department/planning"
+    }
+   ],
+   "contact": {
+    "form": "https://www.jocogov.org/department/board-county-commissioners/contact-commissioners",
+    "phone": "913-715-0430",
+    "address": "Board of County Commissioners, Administration Building, 111 S. Cherry St., Suite 3300, Olathe, KS 66061",
+    "label": "the Board of County Commissioners office"
+   },
+   "confidence": "high",
+   "note": "3 November 2026 election: the Chairman and Districts 1, 4 and 5 were on the ballot (nonpartisan). The Johnson County Election Office's 'Official Final Results' (report dated 15 November 2026, after the county canvass) show: Chairman - Mike Kelly 156,007, Karen Crnkovich 117,296 (Kelly re-elected); District 1 - Becky Fast 35,078, Ben W. Hobert 13,860 (re-elected); District 4 - Teresa Erb 37,267, unopposed apart from write-ins (the incumbent, Janeé Hanzlick, was not on the ballot, so the seat changes hands); District 5 - Michael L. Ashcraft 21,389, Greg Mitchell 19,993 (re-elected). The recount the Election Office announced for 20 November 2026 covers only the U.S. Senate race. Start date: the county's 'Board of County Commissioner Elections' page says members are inducted on the second Monday of the following January, which is 11 January 2027 (also K.S.A. 19-202). Hanzlick's page lists her as Vice Chair; the board picks its vice chair when it organises in January. Districts 2, 3 and 6 are next elected in 2028. No email is published for Commissioner Fast; the contact form reaches any commissioner. Planning Commission: 12 positions, 3 shown vacant; the 'Chairman' column on the roster is the appointing commissioner, not an office on the board, so no chair is recorded. Board of Zoning Appeals: 7 positions, 3 vacant. What the board can decide for a data center: outside city limits the Board of County Commissioners votes on rezonings, conditional use permits and plats after a hearing and recommendation by the Consolidated Zoning Board or the Planning Commission; inside a city (De Soto, Edgerton, Spring Hill and the others) the city's governing body decides.",
+   "sources": [
+    "https://www.jocogov.org/department/board-county-commissioners",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/board-chairman",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/1st-district-commissioner",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/2nd-district-commissioner",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/3rd-district-commissioner",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/4th-district-commissioner",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/5th-district-commissioner",
+    "https://www.jocogov.org/department/board-county-commissioners/commissioners/6th-district-commissioner",
+    "https://www.jocogov.org/department/board-county-commissioners/board-county-commissioner-elections",
+    "https://www.jocogov.org/department/board-county-commissioners/contact-commissioners",
+    "https://www.jocoelection.org/events-elections/november-3-2026-general-election",
+    "https://www.jocoelection.org/sites/default/files/2026-11/GN2026%20Official%20Final%20Results.pdf",
+    "https://boards.jocogov.org/Home/Details/506",
+    "https://boards.jocogov.org/Home/Details/508",
+    "https://boards.jocogov.org/Home/Details/511",
+    "https://www.jocogov.org/department/planning",
+    "https://www.jocogov.org/department/planning/zoning-boards",
+    "https://www.jocogov.org/department/county-managers-office/county-leadership"
+   ]
+  }
+ },
+ "munis": {
+  "Johnson County|DeSoto": {
+   "municipality": "City of De Soto",
+   "type": "city",
+   "website": "https://www.desotoks.us/",
+   "bodies": [
+    {
+     "name": "De Soto City Council",
+     "role": "governing",
+     "url": "https://www.desotoks.us/186/Mayor-City-Council",
+     "phone": "913-583-1182",
+     "address": "P.O. Box C, De Soto, KS 66018 (City Hall, 32905 W 84th Street)",
+     "members": [
+      {
+       "name": "Rick Walker",
+       "title": "Mayor",
+       "email": "rwalker@desotoks.us"
+      },
+      {
+       "name": "Danny Lane",
+       "title": "Council President",
+       "email": "dlane@desotoks.us"
+      },
+      {
+       "name": "Zack Bradley",
+       "title": "Council Member",
+       "email": "zbradley@desotoks.us"
+      },
+      {
+       "name": "Lindsay McCracken",
+       "title": "Council Member"
+      },
+      {
+       "name": "Rhonda Patterson",
+       "title": "Council Member",
+       "email": "rpatterson@desotoks.us"
+      },
+      {
+       "name": "Joe Sabo",
+       "title": "Council Member",
+       "email": "jsabo@desotoks.us"
+      }
+     ]
+    },
+    {
+     "name": "De Soto Planning Commission",
+     "role": "planning",
+     "url": "https://www.desotoks.us/182/Planning-Commission",
+     "phone": "913-583-1182",
+     "address": "City Hall, 32905 W 84th Street, De Soto, KS 66018",
+     "members": [
+      {
+       "name": "Roger Templin",
+       "title": "Chair",
+       "email": "rtemplin@paynejones.com"
+      },
+      {
+       "name": "Mark Huggins",
+       "title": "Member",
+       "email": "MHuggins@payne-brockway.com"
+      },
+      {
+       "name": "Charles Meddock",
+       "title": "Member",
+       "email": "charlesmeddock21@hotmail.com"
+      },
+      {
+       "name": "Linda Lane",
+       "title": "Member",
+       "email": "12oakslane@gmail.com"
+      },
+      {
+       "name": "Justin Milburn",
+       "title": "Member",
+       "email": "justin@milburnce.com"
+      },
+      {
+       "name": "John Shultz",
+       "title": "Member",
+       "email": "john58shultz@gmail.com"
+      },
+      {
+       "name": "Chad Martin",
+       "title": "Member",
+       "email": "chad.martin@mbac-accounting.com"
+      }
+     ]
+    },
+    {
+     "name": "De Soto Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.desotoks.us/181/Board-of-Zoning-Appeals",
+     "phone": "913-583-1182",
+     "address": "City Hall, 32905 W 84th Street, De Soto, KS 66018",
+     "members": [
+      {
+       "name": "Steve Winslow",
+       "title": "Chair",
+       "email": "swinslow@industrialsales.us"
+      },
+      {
+       "name": "Linda Lane",
+       "title": "Member",
+       "email": "12oakslane@gmail.com"
+      },
+      {
+       "name": "David Burns",
+       "title": "Member",
+       "email": "spikenrara@yahoo.com"
+      },
+      {
+       "name": "Robert Freeman",
+       "title": "Member",
+       "email": "freemanrobert28@yahoo.com"
+      },
+      {
+       "name": "Lech Milewski",
+       "title": "Member",
+       "email": "millannllc@gmail.com"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mike Brungardt",
+     "title": "City Administrator",
+     "email": "mbrungardt@desotoks.us",
+     "url": "https://www.desotoks.us/directory.aspx?did=5"
+    },
+    {
+     "name": "Brad Weisenburger",
+     "title": "Community Development Director",
+     "email": "bweisenburger@desotoks.us",
+     "url": "https://www.desotoks.us/directory.aspx?did=7"
+    }
+   ],
+   "contact": {
+    "email": "mbrungardt@desotoks.us",
+    "phone": "913-583-1182",
+    "address": "De Soto City Hall, 32905 W 84th Street, De Soto, KS 66018 (mail: P.O. Box C)",
+    "label": "De Soto City Hall (the City Administrator's mailbox)"
+   },
+   "confidence": "high",
+   "note": "The tracker's 'DeSoto' is the City of De Soto. The example site (W 103rd St and Lexington Ave, Digital Realty) is inside the De Soto city limits on the US Census Bureau boundary file, and the city's own 'Data Centers' page lists the Digital Realty project (Astra Enterprise Park) and the Beale Infrastructure campus as city projects. The City Council decides rezonings and development agreements after the Planning Commission's hearing and recommendation. Mayor and five at-large council members, four-year terms; the city was not on the 3 November 2026 ballot (the Johnson County Election Office lists only Prairie Village among city offices), so no seat changes. The council page spells one member 'Zack Bradley'; the staff directory lists him as 'Zach Bradley' with the email given here. No email or directory entry is published for Lindsay McCracken. Planning Commission and Board of Zoning Appeals members' emails are the personal addresses the city publishes on those pages.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.99129&y=38.945038&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.desotoks.us/186/Mayor-City-Council",
+    "https://www.desotoks.us/directory.aspx?did=14",
+    "https://www.desotoks.us/directory.aspx?did=5",
+    "https://www.desotoks.us/directory.aspx?did=7",
+    "https://www.desotoks.us/182/Planning-Commission",
+    "https://www.desotoks.us/181/Board-of-Zoning-Appeals",
+    "https://www.desotoks.us/465/Data-Center-Campus-Project",
+    "https://www.jocoelection.org/events-elections/november-3-2026-general-election"
+   ]
+  },
+  "Johnson County|Edgerton": {
+   "municipality": "City of Edgerton",
+   "type": "city",
+   "website": "https://edgertonks.org/",
+   "bodies": [
+    {
+     "name": "Edgerton City Council",
+     "role": "governing",
+     "url": "https://edgertonks.org/city-council-profiles/",
+     "form": "https://edgertonks.org/contact/",
+     "phone": "913-893-6231",
+     "address": "City Hall, 404 East Nelson, Edgerton, KS 66021",
+     "members": [
+      {
+       "name": "Donald Roberts",
+       "title": "Mayor",
+       "email": "mayor@edgertonks.org"
+      },
+      {
+       "name": "Clay Longanecker",
+       "title": "Council President",
+       "email": "clonganecker@edgertonks.org"
+      },
+      {
+       "name": "Josh Lewis",
+       "title": "Council Member",
+       "email": "jlewis@edgertonks.org"
+      },
+      {
+       "name": "Ron Conus",
+       "title": "Council Member",
+       "email": "rconus@edgertonks.org"
+      },
+      {
+       "name": "Bill Malloy",
+       "title": "Council Member",
+       "email": "bmalloy@edgertonks.org"
+      },
+      {
+       "name": "Deb Lebakken",
+       "title": "Council Member",
+       "email": "dlebakken@edgertonks.org"
+      }
+     ]
+    },
+    {
+     "name": "Edgerton Planning Commission",
+     "role": "planning",
+     "url": "https://edgertonks.org/planning-commission/",
+     "phone": "913-893-6231",
+     "address": "City Hall, 404 East Nelson, Edgerton, KS 66021",
+     "members": [
+      {
+       "name": "Tina Mathos",
+       "title": "Chair"
+      },
+      {
+       "name": "Jeremy Little",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Jordyn Mueller",
+       "title": "Secretary"
+      },
+      {
+       "name": "Adam Draskovich",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Ray Soemer",
+       "title": "Commissioner"
+      }
+     ]
+    },
+    {
+     "name": "Edgerton Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://edgertonks.org/the-board-of-zoning-appeals/",
+     "phone": "913-893-6231",
+     "address": "City Hall, 404 East Nelson, Edgerton, KS 66021"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Zach Moore",
+     "title": "Development Services Director",
+     "email": "zmoore@edgertonks.org",
+     "url": "https://edgertonks.org/departments/communitydevelopment/"
+    }
+   ],
+   "contact": {
+    "form": "https://edgertonks.org/contact/",
+    "phone": "913-893-6231",
+    "address": "City Hall, 404 East Nelson, Edgerton, KS 66021",
+    "label": "Edgerton City Hall"
+   },
+   "confidence": "high",
+   "note": "The example site (32880 W 191st St, DAMAC) is inside the Edgerton city limits on the US Census Bureau boundary file, and the city's own DAMAC Data Center page shows the applications going to the Edgerton Planning Commission and City Council (the council overturned the commission's denial of the final site plan on 16 July 2026 and approved the final plat on 24 September 2026). In Edgerton the Planning Commission gives final approval or denial of site plans and plats, with appeal to the City Council; rezonings and conditional uses go to the council on the commission's recommendation. Mayor and five at-large council members, four-year terms ending December 2027 or December 2029 as the city publishes; the city was not on the 3 November 2026 ballot. The Board of Zoning Appeals is made up of the five Planning Commission members (city page), so no separate roster is given. The Planning Commission page still shows term dates of September 2026 for three members (Mathos, Little, Soemer), so the page may not reflect September 2026 reappointments. Bill Malloy's address is as displayed on the page; the link behind it points to another member's mailbox. No city administrator is named on the Administration page.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.966125&y=38.783928&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://edgertonks.org/city-council-profiles/",
+    "https://edgertonks.org/planning-commission/",
+    "https://edgertonks.org/the-board-of-zoning-appeals/",
+    "https://edgertonks.org/departments/communitydevelopment/",
+    "https://edgertonks.org/departments/administration/",
+    "https://edgertonks.org/damac-data-center/",
+    "https://edgertonks.org/contact/",
+    "https://www.jocoelection.org/events-elections/november-3-2026-general-election"
+   ]
+  }
+ }
+}
