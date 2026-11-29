@@ -1,7 +1,649 @@
 {
  "state": "CA",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "counties": {
+  "San Francisco County": {
+   "seat": "San Francisco",
+   "website": "https://www.sf.gov/",
+   "leadershipPage": "https://sfbos.org/",
+   "governmentType": "Consolidated city and county: Mayor and Board of Supervisors (11)",
+   "leaders": [
+    {
+     "name": "Daniel Lurie",
+     "title": "Mayor",
+     "email": "daniel.lurie@sfgov.org",
+     "url": "https://www.sf.gov/departments--office-mayor"
+    },
+    {
+     "name": "Rafael Mandelman",
+     "title": "President of the Board, Supervisor, District 8",
+     "email": "mandelmanstaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--rafael-mandelman/",
+     "until": "2027-01-08"
+    },
+    {
+     "name": "Connie Chan",
+     "title": "Supervisor, District 1",
+     "email": "chanstaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--connie-chan/"
+    },
+    {
+     "name": "Stephen Sherrill",
+     "title": "Supervisor, District 2",
+     "email": "sherrillstaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--stephen-sherrill/",
+     "until": "2027-01-08"
+    },
+    {
+     "name": "Danny Sauter",
+     "title": "Supervisor, District 3",
+     "email": "SauterStaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--danny-sauter/"
+    },
+    {
+     "name": "Alan Wong",
+     "title": "Supervisor, District 4",
+     "email": "WongStaff@sfgov.org",
+     "url": "https://www.sf.gov/alan-wong/",
+     "until": "2027-01-08"
+    },
+    {
+     "name": "Bilal Mahmood",
+     "title": "Supervisor, District 5",
+     "email": "MahmoodStaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--bilal-mahmood/"
+    },
+    {
+     "name": "Matt Dorsey",
+     "title": "Supervisor, District 6",
+     "email": "dorseystaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--matt-dorsey/",
+     "until": "2027-01-08"
+    },
+    {
+     "name": "Myrna Melgar",
+     "title": "Supervisor, District 7",
+     "email": "melgarstaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--myrna-melgar/"
+    },
+    {
+     "name": "Jackie Fielder",
+     "title": "Supervisor, District 9",
+     "email": "fielderstaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--jackie-fielder/"
+    },
+    {
+     "name": "Shamann Walton",
+     "title": "Supervisor, District 10",
+     "email": "waltonstaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--shamann-walton/",
+     "until": "2027-01-08"
+    },
+    {
+     "name": "Chyanne Chen",
+     "title": "Supervisor, District 11",
+     "email": "ChenStaff@sfgov.org",
+     "url": "https://www.sf.gov/profile--chyanne-chen/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "San Francisco Planning Commission",
+     "role": "planning",
+     "url": "https://sfplanning.org/planning-commission",
+     "email": "commissions.secretary@sfgov.org",
+     "phone": "628.652.7589",
+     "address": "San Francisco Planning, 49 South Van Ness Avenue, San Francisco, CA 94103",
+     "members": [
+      {
+       "name": "Amy Campbell",
+       "title": "President",
+       "email": "amy.campbell@sfgov.org"
+      },
+      {
+       "name": "Joel Koppel",
+       "title": "Vice-President",
+       "email": "joel.koppel@sfgov.org"
+      },
+      {
+       "name": "Malea Chavez",
+       "title": "Commissioner",
+       "email": "malea.chavez@sfgov.org"
+      },
+      {
+       "name": "Mike Chen",
+       "title": "Commissioner",
+       "email": "mike.y.chen@sfgov.org"
+      },
+      {
+       "name": "Elizabeth Macdonald",
+       "title": "Commissioner",
+       "email": "elizabeth.macdonald@sfgov.org"
+      },
+      {
+       "name": "Sean McGarry",
+       "title": "Commissioner",
+       "email": "sean.mcgarry@sfgov.org"
+      },
+      {
+       "name": "Lydia So",
+       "title": "Commissioner",
+       "email": "lydia.so@sfgov.org"
+      }
+     ]
+    },
+    {
+     "name": "San Francisco Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.sf.gov/departments--board-appeals",
+     "email": "boardofappeals@sfgov.org",
+     "phone": "628-652-1150",
+     "address": "Board of Appeals, 49 South Van Ness Avenue, Suite 1475 (14th Floor), San Francisco, CA 94103",
+     "members": [
+      {
+       "name": "John Trasviña",
+       "title": "President"
+      },
+      {
+       "name": "Rebecca Saroyan",
+       "title": "Vice President"
+      },
+      {
+       "name": "Jose Lopez",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Robin Abad Ocubillo",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Lily Wong",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Carmen Chu",
+     "title": "City Administrator",
+     "url": "https://www.sf.gov/departments--city-administrator"
+    },
+    {
+     "name": "Jonas P. Ionin",
+     "title": "Director of Commission Affairs, San Francisco Planning",
+     "email": "jonas.ionin@sfgov.org",
+     "url": "https://sfplanning.org/planning-commission"
+    }
+   ],
+   "contact": {
+    "email": "board.of.supervisors@sfgov.org",
+    "phone": "415-554-5184",
+    "address": "Board of Supervisors, 1 Dr. Carlton B. Goodlett Place, City Hall, Room 244, San Francisco, CA 94102",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "San Francisco is a consolidated city and county: the Mayor and the eleven-member Board of Supervisors are both the city and the county government, so they are recorded here. The email given for each supervisor is the office mailbox on that supervisor's own page. The Planning Director was not read (the department's staff directory is built by script). ELECTION: RESULTS NOT YET CERTIFIED, NO WINNER ADDED. Supervisor Districts 2, 4, 6, 8 and 10 were on the 3 November 2026 ballot (ranked-choice; Department of Elections candidate pages). Districts 8 and 10 change hands: Rafael Mandelman and Shamann Walton are not among the qualified candidates (District 8: Gary McCoy, Michael T. Nguyen, Darshini Patel, Emanuel 'Manny' Yekutiel; District 10 has ten candidates). Stephen Sherrill (District 2), Alan Wong (District 4) and Matt Dorsey (District 6) are candidates for their own seats. The Department of Elections' reports are still 'preliminary' (report 13, 23 November 2026); it expects to certify on 1 December 2026, and its results site (sfelections.org) refused scripted requests, so no count was read. All five holders therefore carry 'until'; remove the date for each incumbent the certified result shows re-elected and add the District 8 and 10 winners with 'from' 2027-01-08. That date is noon on 8 January, when supervisors' terms begin under the San Francisco Charter (s. 2.101); the charter could not be opened this session (codelibrary.amlegal.com refused requests). The Board also elects its President in January. The Mayor was not on the ballot. What the board can decide for a data center: the Planning Commission acts on conditional use authorizations and the Board of Supervisors decides rezonings, appeals of conditional uses and appeals of environmental review; the Board of Appeals hears appeals of permits and variances.",
+   "sources": [
+    "https://sfbos.org/",
+    "https://www.sf.gov/departments--office-mayor",
+    "https://www.sf.gov/profile--daniel-lurie",
+    "https://www.sf.gov/profile--rafael-mandelman/",
+    "https://www.sf.gov/profile--connie-chan/",
+    "https://www.sf.gov/profile--stephen-sherrill/",
+    "https://www.sf.gov/profile--danny-sauter/",
+    "https://www.sf.gov/alan-wong/",
+    "https://www.sf.gov/profile--bilal-mahmood/",
+    "https://www.sf.gov/profile--matt-dorsey/",
+    "https://www.sf.gov/profile--myrna-melgar/",
+    "https://www.sf.gov/profile--jackie-fielder/",
+    "https://www.sf.gov/profile--shamann-walton/",
+    "https://www.sf.gov/profile--chyanne-chen/",
+    "https://sfplanning.org/planning-commission",
+    "https://sfplanning.org/location-and-hours",
+    "https://www.sf.gov/departments--board-appeals",
+    "https://www.sf.gov/departments--city-administrator",
+    "https://www.sf.gov/departments--department-elections",
+    "https://www.sf.gov/candidates/",
+    "https://www.sf.gov/candidates-november-3-2026-general-election",
+    "https://www.sf.gov/news-the-department-of-elections-releases-preliminary-results-report-13-and-update-on-the-number-of-remaining-ballots-to-count-for-the-november-3-2026-consolidated-general-election/"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Riverside County": {
+   "seat": "Riverside",
+   "website": "https://rivco.org/",
+   "leadershipPage": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "Karen Spiegel",
+     "title": "Chair, Supervisor, 2nd District",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS"
+    },
+    {
+     "name": "Yxstian Gutierrez",
+     "title": "Vice-Chair, Supervisor, 5th District",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS"
+    },
+    {
+     "name": "Jose Medina",
+     "title": "Supervisor, 1st District",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS"
+    },
+    {
+     "name": "Chuck Washington",
+     "title": "Supervisor, 3rd District",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS"
+    },
+    {
+     "name": "V. Manuel Perez",
+     "title": "Supervisor, 4th District",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Riverside County Planning Commission",
+     "role": "planning",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1023-Riverside-County-Planning-Commission",
+     "phone": "(951) 955-3200",
+     "address": "4080 Lemon Street, 12th Floor, Riverside, CA 92501",
+     "members": [
+      {
+       "name": "Marissa Gruytch",
+       "title": "Chair"
+      },
+      {
+       "name": "Shellie Clack",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Ariel Savage",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Guillermo Sanchez",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Daryl Terrell",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "John Hildebrand",
+     "title": "Planning Director (Transportation and Land Management Agency)",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board"
+    },
+    {
+     "name": "Kimberly A. Rector",
+     "title": "Clerk of the Board",
+     "url": "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS"
+    }
+   ],
+   "contact": {
+    "email": "cob@rivco.org",
+    "phone": "951-955-1060",
+    "address": "Clerk of the Board, County Administrative Center, 4080 Lemon Street, Suite 127, Riverside, CA 92501",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "The county's own sites (rivco.org, rivcocob.org, planning.rctlma.org) and its Registrar of Voters site (voteinfo.net) refused every scripted request (HTTP 403), so the roster was read on the county's official meeting portal (riversidecountyca.iqm2.com) and on the cover of the Board's 17 November 2026 agenda, which give each district, the Chair and the Vice-Chair. No supervisor email addresses were read; the Clerk of the Board's mailbox is given. The portal lists the five planning commissioners without their districts. The County Executive Officer was not read. ELECTION: NO SEAT CHANGES HANDS. The 2nd, 4th and 5th District seats were decided at the 2 June 2026 primary; the Registrar's 'Final Official Election Results' (26 June 2026, received by the Board on 14 July 2026 with the official canvass) show Karen Spiegel re-elected with 73.23%, V. Manuel 'Manny' Perez with 61.46% and Yxstian Gutierrez with 98.51%, so none carries a date and no supervisor run-off was needed on 3 November. The Board chooses its Chair again in January. What the board can decide for a data center: on unincorporated land the Board of Supervisors decides general plan amendments and zone changes after the Planning Commission, which itself acts on conditional use permits and plot plans. Inside a city (Coachella, Riverside, Moreno Valley) the city council decides.",
+   "sources": [
+    "https://riversidecountyca.iqm2.com/Citizens/Board",
+    "https://riversidecountyca.iqm2.com/Citizens/Board/1000-BOARD-OF-SUPERVISORS",
+    "https://riversidecountyca.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3333",
+    "https://riversidecountyca.iqm2.com/Citizens/Board/1023-Riverside-County-Planning-Commission",
+    "https://riversidecountyca.iqm2.com/Citizens/Board/1007-Clerk-Of-The-Board",
+    "https://riversidecountyca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3368",
+    "https://riversidecountyca.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=88936&MeetingID=3368"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Imperial County": {
+   "seat": "El Centro",
+   "website": "https://imperialcounty.org/",
+   "leadershipPage": "https://board.imperialcounty.org/",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "Peggy Price",
+     "title": "Chairwoman, Supervisor, District 3",
+     "email": "peggyprice@co.imperial.ca.us",
+     "url": "https://board.imperialcounty.org/"
+    },
+    {
+     "name": "Jesus Eduardo Escobar",
+     "title": "Supervisor, District 1",
+     "email": "jesusescobar@co.imperial.ca.us",
+     "url": "https://board.imperialcounty.org/",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Martha Cardenas-Singh",
+     "title": "Supervisor, District 2",
+     "email": "marthasingh@co.imperial.ca.us",
+     "url": "https://board.imperialcounty.org/"
+    },
+    {
+     "name": "Ryan E. Kelley",
+     "title": "Supervisor, District 4",
+     "email": "ryankelley@co.imperial.ca.us",
+     "url": "https://board.imperialcounty.org/"
+    },
+    {
+     "name": "John Hawk",
+     "title": "Supervisor, District 5",
+     "email": "johnhawk@co.imperial.ca.us",
+     "url": "https://board.imperialcounty.org/",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Imperial County Planning Commission",
+     "role": "planning",
+     "url": "https://www.icpds.com/hearings/planning-commission",
+     "phone": "442-265-1736",
+     "address": "Imperial County Planning & Development Services, 801 Main St, El Centro, CA 92243",
+     "members": [
+      {
+       "name": "Rudy Schaffner",
+       "title": "Chairman (appointed by the District 5 Supervisor)"
+      },
+      {
+       "name": "Carson Kalin",
+       "title": "Vice-Chairman (appointed by the District 4 Supervisor)"
+      },
+      {
+       "name": "Richard Gutierrez",
+       "title": "Commissioner (appointed by the District 1 Supervisor)"
+      },
+      {
+       "name": "Sergio Cabanas",
+       "title": "Commissioner (appointed by the District 2 Supervisor)"
+      },
+      {
+       "name": "Jose Hinojosa",
+       "title": "Commissioner (appointed by the District 5 Supervisor)"
+      },
+      {
+       "name": "Scott Wright",
+       "title": "Commissioner (appointed by the District 3 Supervisor)"
+      },
+      {
+       "name": "Ernesto Medina",
+       "title": "Commissioner (appointed by the District 1 Supervisor)"
+      },
+      {
+       "name": "Katheryn Cynthia Dunn",
+       "title": "Commissioner (appointed by the District 4 Supervisor)"
+      },
+      {
+       "name": "Russell Roben",
+       "title": "Commissioner (appointed by the District 3 Supervisor)"
+      },
+      {
+       "name": "Anthony Gallegos",
+       "title": "Commissioner (appointed by the District 2 Supervisor)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jim Minnick",
+     "title": "Planning & Development Services Director",
+     "url": "https://www.icpds.com/about/staff-directory"
+    },
+    {
+     "name": "Cynthia Medina",
+     "title": "Clerk of the Board",
+     "email": "cynthiamedina@co.imperial.ca.us",
+     "url": "https://board.imperialcounty.org/"
+    }
+   ],
+   "contact": {
+    "email": "cynthiamedina@co.imperial.ca.us",
+    "phone": "442-265-1020",
+    "address": "Clerk of the Board of Supervisors, 940 W. Main Street, Suite 209, El Centro, CA 92243",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "Roster, emails and the Chairwoman read on the Board's own page. The County Executive Officer was not read. The Board's page links a 17 November 2026 staff report on a data center moratorium. ELECTION: DISTRICTS 1 AND 5 WERE IN RUN-OFFS, RESULTS STILL UNOFFICIAL, NO WINNER ADDED. Nobody won a majority in either district at the 2 June 2026 primary (Registrar's 'Official Final Results', 29 June 2026), so both went to the 3 November 2026 ballot: District 1, Enrique 'Kiki' Alvarado against Jesus Eduardo Escobar; District 5, Patricia 'Patty' Lizarraga against John Hawk. The Registrar's summary report of 18 November 2026 is headed 'UNOFFICIAL RESULTS' and shows both incumbents behind (District 1: Alvarado 5,010, Escobar 2,985; District 5: Lizarraga 3,958, Hawk 3,327). California counties have until 3 December 2026 to certify; add each winner once the results are official, with 'from' 2027-01-04, and remove the 'until' date for an incumbent who is elected. That date is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on conditional use permits. Inside a city the city council decides.",
+   "sources": [
+    "https://board.imperialcounty.org/",
+    "https://board.imperialcounty.org/district-1/",
+    "https://board.imperialcounty.org/district-3/",
+    "https://www.icpds.com/hearings/planning-commission",
+    "https://www.icpds.com/",
+    "https://www.icpds.com/about/staff-directory",
+    "https://elections.imperialcounty.org/",
+    "https://elections.imperialcounty.org/wp-content/uploads/2026/11/2026.11.18.pdf",
+    "https://elections.imperialcounty.org/wp-content/uploads/2026/06/ElectionSummaryReportRPT-1.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Amador County": {
+   "seat": "Jackson",
+   "website": "https://www.amadorcounty.gov/",
+   "leadershipPage": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "Patrick Crew",
+     "title": "Chairman, Supervisor, District I",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+    },
+    {
+     "name": "Logan Carnell",
+     "title": "Vice Chairman, Supervisor, District IV",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+    },
+    {
+     "name": "Dan Epperson",
+     "title": "Supervisor, District II",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+    },
+    {
+     "name": "Jeff Brown",
+     "title": "Supervisor, District III",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+    },
+    {
+     "name": "Brian Oneto",
+     "title": "Supervisor, District V",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Jamie Lubenko",
+     "title": "Supervisor, District V",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4206597/Resolution_and_Statement_of_Vote.pdf",
+     "from": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Amador County Planning Commission",
+     "role": "planning",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4469732/PC_Meeting_Minutes_09-08-26.final_draft.pdf",
+     "phone": "(209) 223-6470",
+     "address": "County Administration Center, 810 Court Street, Jackson, CA 95642",
+     "members": [
+      {
+       "name": "John Gonsalves",
+       "title": "Chair, District 1"
+      },
+      {
+       "name": "Mark Bennett",
+       "title": "Vice-Chair, District 5"
+      },
+      {
+       "name": "Steve Christman",
+       "title": "Commissioner, District 2"
+      },
+      {
+       "name": "Justin Reese",
+       "title": "Commissioner, District 3"
+      },
+      {
+       "name": "Jerry Poore",
+       "title": "Commissioner, District 4"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Charles T. Iley",
+     "title": "County Administrative Officer",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+    },
+    {
+     "name": "Chuck Beatty",
+     "title": "Planning Director",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4469732/PC_Meeting_Minutes_09-08-26.final_draft.pdf"
+    },
+    {
+     "name": "Heather Peek",
+     "title": "Clerk of the Board",
+     "url": "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+    }
+   ],
+   "contact": {
+    "phone": "(209) 223-6470",
+    "address": "Clerk of the Board of Supervisors, 810 Court Street, Jackson, California 95642",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "The county's website (amadorcounty.gov) refused every scripted request (HTTP 403), so the Board was read on its own minutes of 10 November 2026 (draft) on the county's meeting portal (amador.granicus.com), which give each supervisor's full name and district, and the Planning Commission on its minutes of 8 September 2026. No email addresses were read; the phone shown for the commission is the Clerk of the Board's line. ELECTION: DISTRICT V CHANGES HANDS. Districts III and V were on the 2 June 2026 primary ballot. The Registrar of Voters' certified canvass, accepted by the Board on 14 July 2026 (Resolution No. 26-113), declares Jeff Brown (District III) and Jamie Lubenko (District V) elected with a majority of the votes, so there was no run-off on 3 November. Jeff Brown is re-elected and carries no date. Brian Oneto's District V term ends when Jamie Lubenko is sworn in: noon on Monday 4 January 2027, the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). The Board chooses its Chairman again in January. What the board can decide for a data center: on unincorporated land (which includes the Buena Vista biomass plant site on Coal Mine Road near Ione) the Board of Supervisors decides general plan amendments and zone changes and hears appeals; the Planning Commission acts on use permits.",
+   "sources": [
+    "https://amador.granicus.com/ViewPublisher.php?view_id=1",
+    "https://amador.granicus.com/AgendaViewer.php?view_id=1&event_id=626",
+    "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf",
+    "https://amador.granicus.com/services/legistar/download/pdf/4469732/PC_Meeting_Minutes_09-08-26.final_draft.pdf",
+    "https://amador.granicus.com/AgendaViewer.php?view_id=1&event_id=599",
+    "https://amador.granicus.com/services/legistar/download/pdf/4206597/Resolution_and_Statement_of_Vote.pdf",
+    "https://amador.granicus.com/services/legistar/download/pdf/4206596/Memo_to_BOS_General_Election.pdf",
+    "https://amador.granicus.com/services/legistar/download/pdf/4251622/July_14__2026_DRAFT_Minutes.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Stanislaus County": {
+   "seat": "Modesto",
+   "website": "https://www.stancounty.com/",
+   "leadershipPage": "https://www.stancounty.com/board/",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "Vito Chiesa",
+     "title": "Chairman, Supervisor, District 2",
+     "url": "https://www.stancounty.com/board/"
+    },
+    {
+     "name": "Terry Withrow",
+     "title": "Vice-Chairman, Supervisor, District 3",
+     "url": "https://www.stancounty.com/board/"
+    },
+    {
+     "name": "Buck Condit",
+     "title": "Supervisor, District 1",
+     "url": "https://www.stancounty.com/board/"
+    },
+    {
+     "name": "Mani Grewal",
+     "title": "Supervisor, District 4",
+     "url": "https://www.stancounty.com/board/"
+    },
+    {
+     "name": "Channce Condit",
+     "title": "Supervisor, District 5",
+     "url": "https://www.stancounty.com/board/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Stanislaus County Planning Commission",
+     "role": "planning",
+     "url": "https://www.stancounty.com/planning/agenda/2026/11-05-2026/4_A.pdf",
+     "phone": "(209) 525-6330",
+     "address": "Planning & Community Development, 1010 10th St, Suite 3400, Modesto, CA 95354",
+     "members": [
+      {
+       "name": "Joseph Brichetto",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Neill Callis",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Becky Campo",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Kanwarbir Chima",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Todd Heinrich",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Andrew Huff",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Lars Willerup",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Wayne Zipser",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jody L. Hayes",
+     "title": "Chief Executive Officer",
+     "email": "hayesj@stancounty.com",
+     "url": "https://www.stancounty.com/ceo/"
+    },
+    {
+     "name": "Angela Freitas",
+     "title": "Director, Planning & Community Development",
+     "url": "https://www.stancounty.com/planning/"
+    }
+   ],
+   "contact": {
+    "email": "cobsupport@stancounty.com",
+    "phone": "209-525-4494",
+    "address": "Board of Supervisors, 1010 10th Street, Ste 6500, Modesto, CA 95354",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "Roster, Chairman and Vice-Chairman read on the Board's own page, which publishes a phone number for each supervisor but no supervisor email (District 1 (209) 525-4440, District 2 (209) 525-6440, District 3 (209) 525-6560, District 4 (209) 525-4445, District 5 (209) 525-4470); written comments go to the Clerk's mailbox. The Planning Commission is taken from the roll call of its 15 October 2026 minutes, which name eight commissioners; the minutes say the Chair and Vice Chair were both absent (Neill Callis and Becky Campo) without saying which is which, so all are listed as commissioners. ELECTION: NO SEAT CHANGES HANDS. Districts 3 and 4 were decided at the 2 June 2026 primary (Registrar of Voters, 'Official Results', run 25 June 2026): Terry Withrow was unopposed and Mani Grewal won 74.79%, so neither carries a date and there was no supervisor contest on 3 November. The Board chooses its Chairman again in January. What the board can decide for a data center: on unincorporated land the Board of Supervisors decides general plan amendments and rezonings after the Planning Commission, which itself acts on use permits. Inside a city (Modesto, Turlock, Patterson) the city council decides.",
+   "sources": [
+    "https://www.stancounty.com/board/",
+    "https://www.stancounty.com/board/district3.shtm",
+    "https://www.stancounty.com/board/district4.shtm",
+    "https://www.stancounty.com/ceo/",
+    "https://www.stancounty.com/planning/",
+    "https://www.stancounty.com/planning/agenda/agenda-min-2026.shtm",
+    "https://www.stancounty.com/planning/agenda/2026/11-05-2026/4_A.pdf",
+    "https://www.stanvote.gov/returns.shtm",
+    "https://www.stanvote.gov/past-results/06-02-2026-results.htm",
+    "https://www.stanvote.gov/pdf/elected-officials-list.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
   "Alameda County": {
    "seat": "Oakland",
    "website": "https://www.acgov.org/",
@@ -92,6 +734,167 @@
   }
  },
  "munis": {
+  "San Francisco County|San Francisco": {
+   "municipality": "City and County of San Francisco",
+   "type": "consolidated city-county",
+   "website": "https://www.sf.gov/",
+   "confidence": "high",
+   "note": "San Francisco has no separate city government: the city and the county are one, so the Mayor and Board of Supervisors listed in the 'San Francisco County' record decide, after the Planning Commission. The tracker's example point (NetworkOcean Data Center: San Francisco Bay; 37.733433, -122.325226) is in the waters of San Francisco Bay, inside the San Francisco city and county boundary on the US Census Bureau boundary file. A project in the Bay itself also needs approvals that the city does not give (state and regional agencies regulate fill and discharges in the Bay); those bodies are not recorded here.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.325226&y=37.733433&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://sfbos.org/"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Riverside County|Coachella": {
+   "municipality": "City of Coachella",
+   "type": "city",
+   "website": "https://www.coachella.org/",
+   "bodies": [
+    {
+     "name": "Coachella City Council",
+     "role": "governing",
+     "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/coachelaca-meet-266dbac2b6804c308dd8afc3ded47ac1/ITEM-Attachment-001-3e4b19526ee8443792a6d6351e7d6163.pdf",
+     "email": "cityclerk@coachella.org",
+     "phone": "(760) 398-3502",
+     "address": "Coachella City Hall, 1515 Sixth Street, Coachella, California"
+    }
+   ],
+   "contact": {
+    "email": "cityclerk@coachella.org",
+    "phone": "(760) 398-3502",
+    "address": "Coachella City Hall, 1515 Sixth Street, Coachella, California",
+    "label": "the City Clerk (written comments are forwarded to the City Council)"
+   },
+   "confidence": "low",
+   "note": "NO NAMES RECORDED. The example site (52nd Avenue and Fillmore Street) is inside the Coachella city limits on the US Census Bureau boundary file, so the Coachella City Council decides, after its Planning Commission. The city's website (coachella.org) refused every scripted request (HTTP 403) and its meeting portal is built by script, so no current roster could be read. The newest official document that could be opened is the Council's minutes of 27 May 2026, which predate later changes to the council and the 3 November 2026 election, so the names in them are not used; only the contact details printed on those minutes are kept. ELECTION NOT READ: which Coachella seats were on the 3 November 2026 ballot and who won could not be read, because the Riverside County Registrar's site (voteinfo.net) also refused requests; California counties have until 3 December 2026 to certify. Read the council and planning commission rosters on coachella.org and the certified results before using this record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-116.129&y=33.6714&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://mccmeetingspublic.blob.core.usgovcloudapi.net/coachelaca-meet-266dbac2b6804c308dd8afc3ded47ac1/ITEM-Attachment-001-3e4b19526ee8443792a6d6351e7d6163.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Imperial County|Imperial": {
+   "municipality": "Unincorporated Imperial County (the site is outside the City of Imperial)",
+   "type": "unincorporated community",
+   "website": "https://imperialcounty.org/",
+   "confidence": "high",
+   "note": "The tracker names the City of Imperial, but the example site (N. 8th Street and Clark Road; 32.81923, -115.56083) is outside every city on the US Census Bureau boundary file: it is unincorporated Imperial County land beside the City of Imperial. So the Imperial County Board of Supervisors listed in the county record decides, after the County Planning Commission; the Imperial City Council does not vote on it. Two county supervisor seats (Districts 1 and 5) were in run-offs on 3 November 2026 whose results are not yet official; see the county record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-115.56083&y=32.81923&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://board.imperialcounty.org/"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Amador County|Ione": {
+   "municipality": "Unincorporated Amador County (the site is outside the City of Ione)",
+   "type": "unincorporated community",
+   "website": "https://www.amadorcounty.gov/",
+   "confidence": "high",
+   "note": "Ione is an incorporated city, but the example site (Buena Vista Biomass Power site, 4655 Coal Mine Road; 38.277733, -120.91554) is outside every city on the US Census Bureau boundary file: it is unincorporated Amador County land south of Ione. So the Amador County Board of Supervisors listed in the county record decides, after the County Planning Commission; the Ione City Council does not vote on it. One supervisor seat (District V) changes hands on 4 January 2027; see the county record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-120.91554&y=38.277733&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://amador.granicus.com/services/legistar/download/pdf/4493562/November_10__2026_DRAFT_Special_Meeting_Minutes.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
+  "Stanislaus County|Modesto": {
+   "municipality": "City of Modesto",
+   "type": "city",
+   "website": "https://www.modestogov.com/",
+   "bodies": [
+    {
+     "name": "Modesto City Council",
+     "role": "governing",
+     "url": "https://www.modestogov.com/Directory.aspx?did=50",
+     "email": "council@modestogov.com",
+     "phone": "209-571-5169",
+     "address": "City Council Office, 1010 10th Street, Modesto, CA 95354 (mail: P.O. Box 642, Modesto, CA 95353)",
+     "members": [
+      {
+       "name": "Sue Zwahlen",
+       "title": "Mayor",
+       "email": "mayor@modestogov.com"
+      },
+      {
+       "name": "Jeremiah Williams",
+       "title": "Vice Mayor, Council Member, District 5",
+       "email": "jwilliams@modestogov.com"
+      },
+      {
+       "name": "Rosa Escutia-Braaton",
+       "title": "Council Member, District 1",
+       "email": "rescutiabraaton@modestogov.com"
+      },
+      {
+       "name": "Eric E. Alvarez",
+       "title": "Council Member, District 2",
+       "email": "ealvarez@modestogov.com"
+      },
+      {
+       "name": "Chris Ricci",
+       "title": "Council Member, District 3",
+       "email": "cricci@modestogov.com"
+      },
+      {
+       "name": "Nick Bavaro",
+       "title": "Council Member, District 4",
+       "email": "nbavaro@modestogov.com"
+      },
+      {
+       "name": "David Wright",
+       "title": "Council Member, District 6",
+       "email": "dawright@modestogov.com"
+      }
+     ]
+    },
+    {
+     "name": "Modesto Planning Commission",
+     "role": "planning",
+     "url": "https://www.modestogov.com/Directory.aspx?did=48",
+     "email": "Planning@modestogov.com",
+     "phone": "209-577-5267",
+     "address": "Planning Division, 1010 10th Street, Suite 3100, Modesto, CA 95354"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Joseph Lopez",
+     "title": "City Manager",
+     "email": "joelopez@modestogov.com",
+     "url": "https://www.modestogov.com/Directory.aspx?did=20"
+    },
+    {
+     "name": "Jessica Hill",
+     "title": "Director of Community & Economic Development",
+     "email": "jhill@modestogov.com",
+     "url": "https://www.modestogov.com/Directory.aspx?did=42"
+    }
+   ],
+   "contact": {
+    "email": "council@modestogov.com",
+    "phone": "209-571-5169",
+    "address": "City Council Office, 1010 10th Street, Modesto, CA 95354 (mail: P.O. Box 642, Modesto, CA 95353)",
+    "label": "the City Council Office"
+   },
+   "confidence": "high",
+   "note": "The example site (1200 Graphics Drive) is inside the Modesto city limits on the US Census Bureau boundary file, so the Modesto City Council decides, after its Planning Commission. Council roster and emails read in the city's staff directory; the Vice Mayor is named on the City Council page. The Planning Commission's roster is published only in a boards portal built by script, so the commission is listed with the Planning Division's contact details and no members. ELECTION: NOT YET CERTIFIED, NO DATES SET. Council Districts 2, 4 and 5 were on the 3 November 2026 ballot (City Clerk's election page). All three holders ran: the Registrar's cumulative report run on 25 November 2026 shows Eric E. Alvarez ahead in District 2 (2,685 votes, 50.72%, to Juan Telles 2,202 and Jon Rodriguez 407), Nick Bavaro unopposed in District 4 and Jeremiah Williams ahead in District 5 (65.55% to Jared Sylvia 34.45%), with no ballots left unprocessed. That report is headed 'Official Results', but the Registrar's own results page still says totals will change and that counties must certify by 3 December, so the result is treated here as not yet certified. Because every incumbent is ahead, nobody carries a date; check the certified Statement of Vote and add an 'until' date and the winner if any seat changed. The pages read do not say when new terms begin. The Vice Mayor is chosen by the council.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.01885&y=37.651478&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.modestogov.com/Directory.aspx?did=50",
+    "https://www.modestogov.com/659/City-Council",
+    "https://www.modestogov.com/Directory.aspx?did=20",
+    "https://www.modestogov.com/Directory.aspx?did=42",
+    "https://www.modestogov.com/Directory.aspx?did=48",
+    "https://www.modestogov.com/337/Boards-Commissions",
+    "https://www.modestogov.com/399/City-Election-Information",
+    "https://www.stanvote.gov/pdf/elected-officials-list.pdf",
+    "https://www.stanvote.gov/returns.shtm",
+    "https://www.stanvote.gov/past-results/results.htm",
+    "https://www.stanvote.gov/pdf/Unprocessed-Ballots.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
   "Alameda County|Oakland": {
    "municipality": "City of Oakland",
    "type": "city",

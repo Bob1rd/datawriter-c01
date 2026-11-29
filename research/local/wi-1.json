@@ -1,0 +1,247 @@
+{
+ "state": "WI",
+ "checked": "2026-11-29",
+ "counties": {
+  "Dodge County": {
+   "seat": "Juneau",
+   "website": "https://www.co.dodge.wi.gov/",
+   "leadershipPage": "https://www.co.dodge.wi.gov/government/county-board/members",
+   "governmentType": "Board of Supervisors (33)",
+   "leaders": [
+    {
+     "name": "David Frohling",
+     "title": "Chairperson, Supervisor, District 23",
+     "email": "district23@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Andrew Johnson",
+     "title": "Vice Chair, Supervisor, District 9",
+     "email": "district9@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "David Beal",
+     "title": "2nd Vice Chair, Supervisor, District 24",
+     "email": "district24@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Shannon Verbos",
+     "title": "Supervisor, District 1",
+     "email": "district1@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Mary Bobholz",
+     "title": "Supervisor, District 2",
+     "email": "district2@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Dale Macheel",
+     "title": "Supervisor, District 3",
+     "email": "district3@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "John Kraus",
+     "title": "Supervisor, District 4",
+     "email": "district4@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Nancy Kavazanjian",
+     "title": "Supervisor, District 5",
+     "email": "district5@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Jeff Breselow",
+     "title": "Supervisor, District 6",
+     "email": "district6@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Rodger Frievalt",
+     "title": "Supervisor, District 7",
+     "email": "district7@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Donald Miller",
+     "title": "Supervisor, District 8",
+     "email": "district8@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Daniel Siegmann",
+     "title": "Supervisor, District 10",
+     "email": "district10@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Nicholas Christian",
+     "title": "Supervisor, District 11",
+     "email": "district11@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Jody Steger",
+     "title": "Supervisor, District 12",
+     "email": "district12@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Karen Kuehl",
+     "title": "Supervisor, District 13",
+     "email": "district13@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Christine Churchill",
+     "title": "Supervisor, District 14",
+     "email": "district14@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Todd Ringle",
+     "title": "Supervisor, District 15",
+     "email": "district15@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Peter Scheerer",
+     "title": "Supervisor, District 16",
+     "email": "district16@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Larry Bischoff",
+     "title": "Supervisor, District 17",
+     "email": "district17@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Jeffrey Caine",
+     "title": "Supervisor, District 18",
+     "email": "district18@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Paul Conway",
+     "title": "Supervisor, District 19",
+     "email": "district19@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Steve Kauffeld",
+     "title": "Supervisor, District 20",
+     "email": "district20@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Cathy Houchin",
+     "title": "Supervisor, District 21",
+     "email": "district21@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Jenifer Hedrick",
+     "title": "Supervisor, District 22",
+     "email": "district22@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Evan Meinel",
+     "title": "Supervisor, District 25",
+     "email": "district25@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Randy VandeZande",
+     "title": "Supervisor, District 26",
+     "email": "district26@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Marilyn Klobuchar",
+     "title": "Supervisor, District 27",
+     "email": "district27@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Donna Maly",
+     "title": "Supervisor, District 28",
+     "email": "district28@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Jayme Klockow",
+     "title": "Supervisor, District 29",
+     "email": "district29@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Haley Justmann",
+     "title": "Supervisor, District 30",
+     "email": "district30@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Kevin Burnett",
+     "title": "Supervisor, District 31",
+     "email": "district31@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Robert Ballweg",
+     "title": "Supervisor, District 32",
+     "email": "district32@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    },
+    {
+     "name": "Jeff Bierman",
+     "title": "Supervisor, District 33",
+     "email": "district33@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Cameron Clapper",
+     "title": "County Administrator",
+     "email": "cclapper@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/government/county-administrator"
+    },
+    {
+     "name": "Danielle J. Van Egtern",
+     "title": "County Clerk",
+     "email": "dvanegtern@co.dodge.wi.us",
+     "url": "https://www.co.dodge.wi.gov/government/county-clerk"
+    }
+   ],
+   "contact": {
+    "email": "dvanegtern@co.dodge.wi.us",
+    "phone": "920-386-3600",
+    "address": "Dodge County Administration Building, 127 E. Oak Street, Juneau, WI 53039",
+    "label": "the County Board, care of the County Clerk"
+   },
+   "confidence": "high",
+   "note": "All 33 supervisors were read on the county's member directory (three pages of 12; each person's url is the directory page that lists them). The officers' names are spelled 'Dave Frohling' and 'Dave Beal' in the officer panel and 'David Frohling' and 'David Beal' in the directory; the directory spelling is used. Emails are the district mailboxes the directory publishes behind its anti-spam script. County supervisors are elected at the spring election in April of even-numbered years (last on 7 April 2026; the county's page says the term begins the third Tuesday of April), so no seat was on the 3 November 2026 ballot and no dates are set. The county publishes no roster for its zoning committee (the Land Resources & Parks Committee) or its Board of Adjustment, and the leadership-team page gives names without titles, so no land resources director is listed. What the board can decide for a data center: Dodge County zoning applies only in unincorporated towns that have adopted county zoning; there the Land Resources & Parks Committee and the County Board decide rezonings and conditional use permits, and the county held a public hearing on 10 August 2026 on a temporary moratorium on new data centers in county-zoned unincorporated areas. Inside a city or village (the Meta site is in the City of Beaver Dam) the common council or village board decides, and the county has no zoning say.",
+   "sources": [
+    "https://www.co.dodge.wi.gov/government/county-board/members",
+    "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=1&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1",
+    "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=2&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1",
+    "https://www.co.dodge.wi.gov/fs/elements/9367?const_page=3&is_draft=false&is_load_more=true&page_id=836&parent_id=9367&_=1",
+    "https://www.co.dodge.wi.gov/government/county-board",
+    "https://www.co.dodge.wi.gov/government/county-administrator",
+    "https://www.co.dodge.wi.gov/government/county-administrator/leadership-team",
+    "https://www.co.dodge.wi.gov/government/county-clerk",
+    "https://www.co.dodge.wi.gov/government/land-resources-parks"
+   ],
+   "checked": "2026-11-29"
+  }
+ },
+ "munis": {}
+}

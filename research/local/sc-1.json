@@ -1,0 +1,98 @@
+{
+ "state": "SC",
+ "checked": "2026-11-29",
+ "counties": {
+  "Cherokee County": {
+   "seat": "Gaffney",
+   "website": "https://cherokeecountysc.gov/",
+   "leadershipPage": "https://cherokeecountysc.gov/county-council-administration/",
+   "governmentType": "County Council (7), council-administrator form",
+   "leaders": [
+    {
+     "name": "Timothy F. Spencer",
+     "title": "Chairman, County Council District 4",
+     "email": "timspencer9@yahoo.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    },
+    {
+     "name": "Teresa Corry Bonner",
+     "title": "County Council District 1",
+     "email": "Teresa.Bonner@cherokeecountysc.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    },
+    {
+     "name": "Brad Wilkins",
+     "title": "County Council District 2",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Cherokee/127311/web.385890/#/summary",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Donnie L. Hardin",
+     "title": "County Council District 3",
+     "email": "donnie.hardin@cherokeecountysc.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    },
+    {
+     "name": "Elliott Hughes",
+     "title": "County Council District 5",
+     "email": "ellwood105@yahoo.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    },
+    {
+     "name": "David Smith",
+     "title": "County Council District 6",
+     "email": "David.Smith@cherokeecountysc.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    },
+    {
+     "name": "Peter M. Wilkins",
+     "title": "County Council District 7",
+     "email": "Peter.Wilkins@cherokeecountysc.gov",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Marvin “Merv” Bishop",
+     "title": "County Administrator",
+     "email": "marvin.bishop@cherokeecountysc.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    },
+    {
+     "name": "Doris Pearson",
+     "title": "Master Clerk to Council",
+     "email": "Doris.Pearson@cherokeecountysc.com",
+     "url": "https://cherokeecountysc.gov/county-council-administration/"
+    }
+   ],
+   "contact": {
+    "email": "Doris.Pearson@cherokeecountysc.com",
+    "phone": "864-487-2560",
+    "address": "Cherokee County Administrative Office, 110 Railroad Ave., Gaffney, SC 29340",
+    "label": "the Clerk to Council"
+   },
+   "confidence": "high",
+   "note": "Council Districts 2, 5 and 7 were on the 3 November 2026 ballot. The county results on the State Election Commission's results site are headed Official Results (last updated 6 November 2026; the state certified on 11 November): District 2 - Brad Wilkins (REP) 2,875, write-ins 26; District 5 - Elliott Hughes (REP, incumbent) 2,189, write-ins 20; District 7 - Peter Wilkins (REP, incumbent) 2,165, write-ins 27. The county's council page shows District 2 as VACANT today, so Brad Wilkins is entered from 1 January 2027, the start of terms for council members under the council-administrator form (S.C. Code s. 4-9-610: 'commencing on the first of January next following their election'); if he is sworn in earlier to fill the vacancy the page will show it. Emails are those printed on the county page, including two members' personal addresses. The page does not name a planning director, and no planning commission or zoning appeals roster is published. What the council can decide: the county's zoning page says zoning in unincorporated Cherokee County is only proposed (a draft ordinance dated July 2025, with the county now looking at other land management methods) and would not apply inside Gaffney or Blacksburg, so today the County Council's votes on a data center are about county ordinances, incentives such as fee-in-lieu-of-tax agreements, and any land management rules it adopts. Inside a city or town the municipal council zones.",
+   "sources": [
+    "https://cherokeecountysc.gov/county-council-administration/",
+    "https://cherokeecountysc.gov/capital-and-planning-projects/zoning/",
+    "https://www.enr-scvotes.org/SC/Cherokee/127311/web.385890/#/summary",
+    "https://www.enr-scvotes.org/SC/Cherokee/127311/385890/json/en/summary.json",
+    "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
+  }
+ },
+ "munis": {
+  "Cherokee County|Gaffney": {
+   "municipality": "Unincorporated Cherokee County (Gaffney postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "GAFFNEY IS ONLY THE POSTAL NAME. The example site (Ford Rd, 35.07913, -81.5961) is outside every city and town on the US Census Bureau boundary file, so the Gaffney City Council does not decide it. The Cherokee County Council is the local body; the county's own zoning page says county zoning is still only proposed. See the Cherokee County record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-81.5961&y=35.07913&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://cherokeecountysc.gov/capital-and-planning-projects/zoning/"
+   ]
+  }
+ }
+}

@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (154)
+## No successor on file (166)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -70,6 +70,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | Columbia County | Vice Chair, Commissioner, District 4 | Alison Couch | not on file |
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
+| 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
 | 2027-01-01 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 1, Position A | Cristian Salgado | not on file |
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Isavel Gonzalez | not on file |
@@ -122,9 +123,14 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | CA | Santa Clara County | Supervisor, District 4 | Susan Ellenberg | not on file |
 | 2027-01-04 | CA | San Mateo County | Supervisor, District 5 | David Canepa | not on file |
 | 2027-01-04 | CA | Solano County | Supervisor, District 4 | John M. Vasquez | not on file |
+| 2027-01-04 | CA | Imperial County | Supervisor, District 1 | Jesus Eduardo Escobar | not on file |
+| 2027-01-04 | CA | Imperial County | Supervisor, District 5 | John Hawk | not on file |
+| 2027-01-04 | MN | Wright County / Wright County Planning Commission | County Board Representative | Jeanne Holland | not on file |
 | 2027-01-04 | NV | Storey County | Chairman, Commissioner, District 2 (Virginia City Highlands) | Jay Carmona | not on file |
 | 2027-01-04 | NV | Lyon County | Chair, Commissioner, District 2 | Scott Keller | not on file |
 | 2027-01-04 | NV | Lyon County | Commissioner, District 5 | Dave Hockaday | not on file |
+| 2027-01-04 | OK | Wagoner County | County Commissioner, District 1 | James Hanning | not on file |
+| 2027-01-04 | OK | Wagoner County | County Commissioner, District 3 | Tim Kelley | not on file |
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |
@@ -137,11 +143,17 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | CA | Solano County|Fairfield / Fairfield City Council | Mayor (appointed 16 June 2026) | Rick Vaccaro | not on file |
 | 2027-01-05 | CA | Solano County|Fairfield / Fairfield City Council | Councilmember, District 1 | K. Patrice Williams | not on file |
 | 2027-01-05 | CA | Solano County|Fairfield / Fairfield City Council | Councilmember, District 3 | Doug Carr | not on file |
+| 2027-01-05 | MN | Dakota County|Cannon Falls / Cannon Falls Planning Commission | Council alternate | Chad Johnson | not on file |
 | 2027-01-05 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 2, Position A | Kipperlyn Sinclair | not on file |
 | 2027-01-05 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 3, Position A | Olivia Alcaire | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 1 | Alejandra Chávez | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 6 | Art Fierro | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 8 | Chris Canales | not on file |
+| 2027-01-08 | CA | San Francisco County | President of the Board, Supervisor, District 8 | Rafael Mandelman | not on file |
+| 2027-01-08 | CA | San Francisco County | Supervisor, District 2 | Stephen Sherrill | not on file |
+| 2027-01-08 | CA | San Francisco County | Supervisor, District 4 | Alan Wong | not on file |
+| 2027-01-08 | CA | San Francisco County | Supervisor, District 6 | Matt Dorsey | not on file |
+| 2027-01-08 | CA | San Francisco County | Supervisor, District 10 | Shamann Walton | not on file |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Vice Mayor | Curtis Nielson | not on file |
 | 2027-01-11 | IL | State | Lieutenant Governor | Juliana Stratton | not on file |
 | 2027-01-11 | KS | State | Governor | Laura Kelly | not on file |
@@ -165,7 +177,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (113)
+## Successor on file (140)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -194,6 +206,9 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | Madison County | County Board Member, District 21 | John Janek | John Eric Foster |
 | 2026-12-07 | IL | Grundy County | County Board Member, District 1 | Christina Jenkins | Keith Christensen |
 | 2026-12-07 | IL | Grundy County | County Board Member, District 3 | Ann Gill | Carly Koehn |
+| 2026-12-08 | FL | Orange County | County Mayor | Jerry L. Demings | Tiffany Moore Russell |
+| 2026-12-08 | FL | Orange County | Commissioner, District 2 | Mike Crabb | Kamia Brown |
+| 2026-12-08 | FL | Orange County | Commissioner, District 4 | Maribel Gomez Cordero | Johanna López |
 | 2027-01-01 | AZ | Maricopa County|Goodyear / Goodyear City Council | Councilmember | Wally Campbell | Sheri Lauritano |
 | 2027-01-01 | GA | State | Commissioner, Georgia Public Service Commission | Stan Wise | Shelia Edwards |
 | 2027-01-01 | GA | Fulton County | Chairman (at large) | Robb Pitts | Mo Ivory |
@@ -243,11 +258,21 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Bell County | Commissioner, Precinct 4 | Louie Minor | Ernest Wilkerson |
 | 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
 | 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Jill M. Spall |
+| 2027-01-01 | WA | Grant County | Commissioner, District 3 | Cindy Carter | Kelly Raap |
+| 2027-01-03 | FL | Miami-Dade County | Commissioner, District 1 | Oliver Gilbert | Steve Gallon III |
 | 2027-01-04 | AZ | Maricopa County|Mesa / Mesa City Council | Councilmember, District 4 | Jennifer Duff | Nick Willis |
+| 2027-01-04 | CA | Amador County | Supervisor, District V | Brian Oneto | Jamie Lubenko |
 | 2027-01-04 | MN | State | Governor | Tim Walz | Amy Klobuchar |
 | 2027-01-04 | MN | State | Lieutenant Governor | Peggy Flanagan | Ben Schierer |
+| 2027-01-04 | MN | Wright County | Commissioner, District 1 | Tina Diedrick | Christine A Husom |
+| 2027-01-04 | MN | Wright County | Commissioner, District 3 | Jeanne Holland | Ryan Dunlap |
+| 2027-01-04 | MN | Wright County | Commissioner, District 4 | Nadine Schoen | Drew Scherber |
+| 2027-01-04 | MN | Goodhue County | Commissioner, District 2 | Brad Anderson | Chad Ryan |
+| 2027-01-04 | MN | Goodhue County | Commissioner, District 4 | Jason Majerus | Kevin Dather |
 | 2027-01-04 | MN | Dakota County|Farmington / Farmington City Council | Councilmember | Holly Bernatz | Ben Blomgren |
 | 2027-01-04 | MN | Dakota County|Farmington / Farmington City Council | Councilmember | Phil Windschitl | Veronica Marshall |
+| 2027-01-04 | MN | Wright County|Monticello / Monticello City Council | Councilmember | Tracy Hinz | Derek Armstrong |
+| 2027-01-04 | MN | Goodhue County|Pine Island / Pine Island City Council | Mayor | Brandi Veith Staloch | Mark E. Lang |
 | 2027-01-04 | NV | Clark County | Commissioner, District F | Justin Jones | Minja Yan |
 | 2027-01-04 | NV | Washoe County | Commissioner, District 2 | Michael Clark | Marie Rodriguez |
 | 2027-01-04 | NV | Washoe County | Commissioner, District 5 | Jeanne Herman | Brian Wadsworth |
@@ -267,13 +292,27 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | GA | Clarke County | Commissioner, District 5 | Dexter Fisher | Craig Topple |
 | 2027-01-05 | GA | Clarke County | Commissioner, District 7 | John Culpepper | Ed Tolley |
 | 2027-01-05 | GA | Clarke County | Commissioner, District 9 | Ovita Thornton | Tracy Smith |
+| 2027-01-05 | MN | Dakota County|Cannon Falls / Cannon Falls City Council | Mayor | Matt Montgomery | Jesse J. Lines |
+| 2027-01-05 | MN | Dakota County|Cannon Falls / Cannon Falls City Council | Council Member | Ryan Jeppesen | Steve Carlsen |
+| 2027-01-05 | MN | Dakota County|Cannon Falls / Cannon Falls City Council | Council Member | Chad Johnson | Jim Hoffman |
 | 2027-01-05 | SD | State | Vice Chairperson, South Dakota Public Utilities Commission | Kristie Fiegen | Don Haggar |
 | 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | Hannah M. Pingree |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Tina Conde | Natosha Edmonds |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |
+| 2027-01-11 | ID | Ada County | Commissioner, District 1 | Ryan Davidson | Kelceymarie Warner |
 | 2027-01-11 | KS | Johnson County | Vice Chair; Commissioner, 4th District | Janeé Hanzlick | Teresa Erb |
+| 2027-01-11 | KS | Miami County | Commissioner, District 1 | Jene Vickrey | Jacob Vickrey |
+| 2027-01-11 | KS | Miami County | Chair Pro-Tem; Commissioner, District 4 | Tyler Vaughan | Jaime Raney |
+| 2027-01-11 | KS | Leavenworth County | Commissioner, 1st District | Jeff Culbertson | Janet Klasinski |
+| 2027-01-11 | KS | Leavenworth County | Chairman; Commissioner, 4th District | Mike Smith | Sarah George |
+| 2027-01-11 | KS | Leavenworth County | Commissioner, 5th District | Mike Stieben | Cody Reynolds |
 | 2027-01-12 | CO | State | Governor | Jared Polis | Phil Weiser |
 | 2027-01-12 | CO | State | Lieutenant Governor | Dianne Primavera | Lesley Dahlkemper |
+| 2027-01-12 | CO | Weld County | Commissioner At-Large | Kevin Ross | Steve Reams |
+| 2027-01-12 | CO | El Paso County | Vice Chair, Commissioner, District 5 | Lauren Nelson | Yolanda L. Avila |
+| 2027-01-12 | CO | El Paso County | Commissioner, District 1 | Holly Williams | Ryan Graham |
+| 2027-01-12 | CO | Douglas County | Commissioner, District 1 | Abe Laydon | Jake Bockenfeld |
+| 2027-01-12 | CO | Adams County | Commissioner, District 4 | Steve O'Dorisio | Karen DeAguero |
 | 2027-01-12 | IA | State | Governor of Iowa | Kim Reynolds | Rob Sand |
 | 2027-01-12 | IA | State | Lieutenant Governor of Iowa | Chris Cournoyer | Dave Muhlbauer |
 | 2027-01-13 | SC | State | Governor of South Carolina | Henry Dargan McMaster | Alan Wilson |

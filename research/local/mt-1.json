@@ -1,0 +1,300 @@
+{
+ "state": "MT",
+ "checked": "2026-11-29",
+ "counties": {
+  "Yellowstone County": {
+   "seat": "Billings",
+   "website": "https://www.yellowstonecountymt.gov/",
+   "leadershipPage": "https://www.yellowstonecountymt.gov/commissioners/",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Chris White",
+     "title": "Commissioner, District 1",
+     "email": "cwhite@yellowstonecountymt.gov",
+     "url": "https://www.yellowstonecountymt.gov/commissioners/",
+     "party": "R"
+    },
+    {
+     "name": "Mark Morse",
+     "title": "Chair, Commissioner, District 2",
+     "email": "mmorse@yellowstonecountymt.gov",
+     "url": "https://www.yellowstonecountymt.gov/commissioners/",
+     "party": "R"
+    },
+    {
+     "name": "Mike Waters",
+     "title": "Commissioner, District 3",
+     "email": "mwaters@yellowstonecountymt.gov",
+     "url": "https://www.yellowstonecountymt.gov/commissioners/",
+     "party": "R"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Yellowstone County Planning Board (City-County)",
+     "role": "planning",
+     "url": "https://www.billingsmt.gov/95/Yellowstone-County-Planning-Board",
+     "email": "PlnBoard@billingsmt.gov",
+     "phone": "406-247-8610",
+     "address": "Planning & Community Services Dept., PO Box 1178, Billings, MT 59103",
+     "members": [
+      {
+       "name": "Dennis Cook",
+       "title": "President, County District 2"
+      },
+      {
+       "name": "Jim Ronquillo",
+       "title": "Member, Ward I"
+      },
+      {
+       "name": "Roger Gravgaard",
+       "title": "Member, Ward II"
+      },
+      {
+       "name": "Dennie Stephenson",
+       "title": "Member, Ward III"
+      },
+      {
+       "name": "John Staley",
+       "title": "Member, Ward IV"
+      },
+      {
+       "name": "Troy Boucher",
+       "title": "Member, County District 1"
+      },
+      {
+       "name": "Alexis Bonogofsky",
+       "title": "Member, County District 6"
+      },
+      {
+       "name": "Scott Reiter",
+       "title": "Ex-officio member, School District #2"
+      }
+     ]
+    },
+    {
+     "name": "Consolidated Yellowstone County Zoning Commission",
+     "role": "zoning",
+     "url": "https://www.billingsmt.gov/3047/Consolidated-Yellowstone-County-Zoning-C",
+     "email": "bernsb@billingsmt.gov",
+     "phone": "406-247-8610",
+     "address": "Planning & Community Services Dept., PO Box 1178, Billings, MT 59103",
+     "members": [
+      {
+       "name": "Tyler Bush",
+       "title": "Member"
+      },
+      {
+       "name": "Dennis Cook",
+       "title": "Member"
+      },
+      {
+       "name": "Carlotta Hecker",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Wyeth Friday",
+     "title": "Director, Planning & Community Services Department (City of Billings; serves the county)",
+     "url": "https://www.billingsmt.gov/95/Yellowstone-County-Planning-Board"
+    },
+    {
+     "name": "Anna Vickers",
+     "title": "Planning Division Manager (City/County Planning Division)",
+     "url": "https://www.billingsmt.gov/184/CityCounty-Planning"
+    }
+   ],
+   "contact": {
+    "phone": "406-256-2701",
+    "address": "Board of County Commissioners, P.O. Box 35000, Billings, MT 59107 (office: Ostlund Building, 2825 3rd Ave. North, Room 419, Billings)",
+    "label": "the Board of County Commissioners"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026). Commissioner District 1 was the one seat on the ballot. The county's 'Official Canvass of the November 03, 2026 General Election' (abstract signed by the county board of canvassers; a scanned PDF whose text layer was read, the handwritten date was not legible) gives Chris White 37,200 and Danny Choriki 23,249. Chris White already holds the District 1 seat on the commissioners' page, so no seat changes hands and no dates are needed. The Secretary of State had not posted the state canvass when the state file was checked; the county canvass is the official county result. Party labels are as printed on the commissioners' page. The board publishes no shared mailbox; each commissioner's own address is given. Planning for the county is done by the City of Billings' City/County Planning Division (406-657-8247), which also serves the Town of Broadview. The Planning Board page lists 12 seats with several vacant; only the names shown are recorded. The Zoning Commission page lists three members and two vacancies; a County Board of Adjustment roster was not found. What the board can decide for a data center: the commissioners adopt and amend county zoning after the Zoning Commission's recommendation, but the Zoning Commission page describes the county's zoned area as the 'Unincorporated Jurisdictional Area' within about 4.5 miles of Billings. Whether either tracker site (both well outside Billings) is zoned was not determined; where land is unzoned the commissioners still decide subdivision, road and tax-abatement questions. Inside Billings or Laurel the city council decides.",
+   "sources": [
+    "https://www.yellowstonecountymt.gov/commissioners/",
+    "https://www.yellowstonecountymt.gov/elections/results/Canvas_Abstract.pdf",
+    "https://www.yellowstonecountymt.gov/elections/results/",
+    "https://www.billingsmt.gov/95/Yellowstone-County-Planning-Board",
+    "https://www.billingsmt.gov/3047/Consolidated-Yellowstone-County-Zoning-C",
+    "https://www.billingsmt.gov/184/CityCounty-Planning"
+   ]
+  },
+  "Cascade County": {
+   "seat": "Great Falls",
+   "website": "https://www.cascadecountymt.gov/",
+   "leadershipPage": "https://www.cascadecountymt.gov/470/Commissioners",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Joe Briggs",
+     "title": "Commissioner, District 1",
+     "email": "jbriggs@cascadecountymt.gov",
+     "url": "https://www.cascadecountymt.gov/181/Joe-Briggs"
+    },
+    {
+     "name": "James L. Larson",
+     "title": "Commissioner, District 2",
+     "email": "jlarson@cascadecountymt.gov",
+     "url": "https://www.cascadecountymt.gov/182/James-Larson",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Eric Hinebauch",
+     "title": "Commissioner, District 3",
+     "email": "ehinebauch@cascadecountymt.gov",
+     "url": "https://www.cascadecountymt.gov/470/Commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Cascade County Planning Board",
+     "role": "planning",
+     "url": "https://www.cascadecountymt.gov/467/Planning-Board",
+     "email": "planningcomments@cascadecountymt.gov",
+     "phone": "406-454-6905",
+     "address": "Cascade County Planning & GIS Department, 121 4th Street N, Suite 2H/I, Great Falls, MT 59401",
+     "members": [
+      {
+       "name": "Dexter Busby",
+       "title": "Member"
+      },
+      {
+       "name": "Beth Schoenen",
+       "title": "Member"
+      },
+      {
+       "name": "Bruce Moore",
+       "title": "Member"
+      },
+      {
+       "name": "Elliot Merja",
+       "title": "Member"
+      },
+      {
+       "name": "Richard Liebert",
+       "title": "Member"
+      },
+      {
+       "name": "Rob Skawinski",
+       "title": "Member"
+      },
+      {
+       "name": "Mackenzie Rummel",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Cascade County Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.cascadecountymt.gov/468/Zoning-Board-of-Adjustment",
+     "email": "planningcomments@cascadecountymt.gov",
+     "phone": "406-454-6905",
+     "address": "Cascade County Planning & GIS Department, 121 4th Street N, Suite 2H/I, Great Falls, MT 59401",
+     "members": [
+      {
+       "name": "Kathryn Hanning",
+       "title": "Member"
+      },
+      {
+       "name": "John Harding",
+       "title": "Member"
+      },
+      {
+       "name": "Ken Thornton",
+       "title": "Member"
+      },
+      {
+       "name": "Dexter Busby",
+       "title": "Member"
+      },
+      {
+       "name": "David Deffinbaugh",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "commission@cascadecountymt.gov",
+    "phone": "406-454-6810",
+    "address": "Commission Office, Courthouse Annex, 325 2nd Avenue North, Room 111, Great Falls, MT 59401",
+    "label": "the Cascade County Commission Office"
+   },
+   "confidence": "medium",
+   "note": "ELECTION (3 November 2026): THE DISTRICT 2 RESULT COULD NOT BE READ FROM AN OFFICIAL CANVASS, SO NO WINNER IS ADDED. District 2, held by James L. Larson, was the commissioner seat on the ballot. The county elections page says 'Check out the 2026 Federal General Official Abstract of Results!' but carries no link to the document, and it was not found on the county's election pages. The Secretary of State's results site (last updated 20 November 2026, not marked official; the state file records that results are unofficial until canvassed) lists Tom Lynch (Republican) 16,561 and Barbara Bessette (Democrat) 12,474 for County Commissioner District 2; Larson is not a candidate there, so the seat changes hands whoever is declared elected. Larson is given an end date of 1 January 2027: 'A county commissioner takes office at 12:01 a.m. on January 1 succeeding the date of the election' (MCA 7-4-2105). Add the winner once the county abstract or the state canvass can be read. Districts 1 and 3 were not on the ballot. The commissioners' page still labels Larson 'Chairman (2024)'; the current chair was not confirmed, so all three are recorded as commissioners. Confidence is medium for that reason. Emails are published on the commissioners' page behind an email-protection script and were decoded from the page. The Planning & GIS Department's director is not named on its page (406-454-6905). What the board can decide for a data center: outside Great Falls, Belt, Cascade and Neihart the commissioners adopt and amend the county zoning regulations and decide rezones after the Planning Board's recommendation; the Zoning Board of Adjustment decides special use permits, variances and appeals (MCA 76-2-223). Inside Great Falls the City Commission decides.",
+   "sources": [
+    "https://www.cascadecountymt.gov/470/Commissioners",
+    "https://www.cascadecountymt.gov/182/James-Larson",
+    "https://www.cascadecountymt.gov/181/Joe-Briggs",
+    "https://www.cascadecountymt.gov/467/Planning-Board",
+    "https://www.cascadecountymt.gov/468/Zoning-Board-of-Adjustment",
+    "https://www.cascadecountymt.gov/245/Planning-GIS",
+    "https://www.cascadecountymt.gov/205/Elections",
+    "https://cascadecountymt.gov/692/2026-Federal-General-Election-Informatio",
+    "https://electionresults.mt.gov/ResultsSW.aspx?type=CTYALL&cty=07&map=CTY",
+    "https://mca.legmt.gov/bills/mca/title_0070/chapter_0040/part_0210/section_0050/0070-0040-0210-0050.html"
+   ]
+  }
+ },
+ "munis": {
+  "Yellowstone County|Broadview": {
+   "municipality": "Unincorporated Yellowstone County (Broadview postal area)",
+   "type": "unincorporated community",
+   "website": "https://www.yellowstonecountymt.gov/",
+   "contact": {
+    "phone": "406-256-2701",
+    "address": "Board of County Commissioners, P.O. Box 35000, Billings, MT 59107",
+    "label": "the Yellowstone County Board of County Commissioners"
+   },
+   "confidence": "high",
+   "note": "Broadview is an incorporated town, but the tracker's coordinates for this project (Buffalo Trail Rd, 45.89389, -108.88078) fall outside every incorporated place on the US Census Bureau boundary file, in the Northwest Yellowstone census division, well south of the town. The site is therefore unincorporated land and the Yellowstone County Board of County Commissioners decides (see the county record); the Town of Broadview's council has no vote on it, so no town officials are recorded. The county's zoning commission page describes the zoned area as land within about 4.5 miles of Billings; whether this site is zoned was not determined. The City/County Planning Division in Billings (406-657-8247) handles planning for the county.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-108.88078&y=45.89389&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.yellowstonecountymt.gov/commissioners/",
+    "https://www.billingsmt.gov/3047/Consolidated-Yellowstone-County-Zoning-C",
+    "https://www.billingsmt.gov/184/CityCounty-Planning"
+   ]
+  },
+  "Yellowstone County|Yellowstone County": {
+   "municipality": "Unincorporated Yellowstone County",
+   "type": "unincorporated community",
+   "website": "https://www.yellowstonecountymt.gov/",
+   "contact": {
+    "phone": "406-256-2701",
+    "address": "Board of County Commissioners, P.O. Box 35000, Billings, MT 59107",
+    "label": "the Yellowstone County Board of County Commissioners"
+   },
+   "confidence": "high",
+   "note": "The tracker names only the county. Its coordinates (Buffalo Trail Road and Hwy 3, 46.04485, -108.273) fall outside every incorporated place on the US Census Bureau boundary file, in the Northeast Yellowstone census division, so the Yellowstone County Board of County Commissioners decides (see the county record). The coordinates sit well east of Highway 3 and may be approximate. The county's zoning commission page describes the zoned area as land within about 4.5 miles of Billings; whether this site is zoned was not determined.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-108.273&y=46.04485&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.yellowstonecountymt.gov/commissioners/",
+    "https://www.billingsmt.gov/3047/Consolidated-Yellowstone-County-Zoning-C"
+   ]
+  },
+  "Cascade County|Great Falls": {
+   "municipality": "Unincorporated Cascade County (east of the City of Great Falls)",
+   "type": "unincorporated community",
+   "website": "https://www.cascadecountymt.gov/",
+   "contact": {
+    "email": "commission@cascadecountymt.gov",
+    "phone": "406-454-6810",
+    "address": "Commission Office, Courthouse Annex, 325 2nd Avenue North, Room 111, Great Falls, MT 59401",
+    "label": "the Cascade County Commission Office"
+   },
+   "confidence": "medium",
+   "note": "The tracker's coordinates for this project (north of Perimeter Rd, 47.52962, -111.179) fall outside the City of Great Falls on the US Census Bureau boundary file: no incorporated place, Belt census division, east of the city. On that evidence the land is unincorporated and the Cascade County Board of County Commissioners, its Planning Board and its Zoning Board of Adjustment decide (see the county record; Planning & GIS, 406-454-6905, planningcomments@cascadecountymt.gov). The Great Falls City Commission would decide only if the land is annexed into the city; no city or county page about this project or an annexation request was found, so that was not confirmed and the city's officials are not recorded. Confidence is medium because the coordinates may be approximate. Re-check if an annexation petition is filed.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-111.179&y=47.52962&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.cascadecountymt.gov/470/Commissioners",
+    "https://www.cascadecountymt.gov/245/Planning-GIS"
+   ]
+  }
+ }
+}

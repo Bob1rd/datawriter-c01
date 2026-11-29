@@ -1,0 +1,130 @@
+{
+ "state": "OK",
+ "checked": "2026-11-29",
+ "counties": {
+  "Wagoner County": {
+   "seat": "Wagoner",
+   "website": "https://www.wagonercounty.ok.gov/",
+   "leadershipPage": "https://www.wagonercounty.ok.gov/334/Board-of-County-Commissioners",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "James Hanning",
+     "title": "County Commissioner, District 1",
+     "email": "wagcnty3@windstream.net",
+     "url": "https://www.wagonercounty.ok.gov/289/District-One---Commissioner-James-Hannin",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Randy Stamps",
+     "title": "County Commissioner, District 2",
+     "email": "wagonercod2@outlook.com",
+     "url": "https://www.wagonercounty.ok.gov/291/District-Two---Commissioner-Randy-Stamps"
+    },
+    {
+     "name": "Tim Kelley",
+     "title": "County Commissioner, District 3",
+     "email": "wagco3@windstream.net",
+     "url": "https://www.wagonercounty.ok.gov/302/District-Three---Commissioner-Tim-Kelley",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Wagoner Metropolitan Area Planning Commission",
+     "role": "planning",
+     "url": "https://www.wagonercounty.ok.gov/365/Wagoner-Metropolitan-Area-Planning-Commi",
+     "email": "planning@wagonercounty.ok.gov",
+     "phone": "918-485-8123",
+     "address": "202 N Casaver Avenue, Wagoner, OK 74467",
+     "members": [
+      {
+       "name": "Jesse Reich",
+       "title": "Chairman"
+      },
+      {
+       "name": "Ben Maier",
+       "title": "Vice-Chairman"
+      },
+      {
+       "name": "Ron Skeen",
+       "title": "Secretary"
+      },
+      {
+       "name": "Nana Snow",
+       "title": "Member"
+      },
+      {
+       "name": "Rick Moore",
+       "title": "Member"
+      },
+      {
+       "name": "Luke Henderson",
+       "title": "Member"
+      },
+      {
+       "name": "Jeff Hamilton",
+       "title": "Member"
+      },
+      {
+       "name": "Julie Ballew",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Wagoner County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.wagonercounty.ok.gov/367/Wagoner-County-Board-of-Adjustment",
+     "email": "planning@wagonercounty.ok.gov",
+     "phone": "918-485-8123",
+     "address": "202 N Casaver Avenue, Wagoner, OK 74467",
+     "members": [
+      {
+       "name": "Dan David",
+       "title": "Chairman"
+      },
+      {
+       "name": "Mark Parette",
+       "title": "Vice-Chairman"
+      },
+      {
+       "name": "Joel Fischer",
+       "title": "Member"
+      },
+      {
+       "name": "Monica Medley",
+       "title": "Member"
+      },
+      {
+       "name": "Jason Howard",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "918-485-2216",
+    "address": "Wagoner County Board of County Commissioners, 307 E Cherokee Street, Wagoner, OK 74467",
+    "label": "the county courthouse (main line)"
+   },
+   "confidence": "medium",
+   "note": "ELECTION RESULT NOT READ. Commissioner Districts 1 and 3 were on the 2026 ballot (State Election Board, Terms of Office). The State Election Board's results application (results.okelections.gov) and its candidate filings site refused every request, and the county's Election Board page only points to the state site, so no result was read and no winner is added. The Board's November 2026 list of elections shows no county commissioner contest in Wagoner County on 3 November, which means both seats were settled at filing, at the 16 June primary or at the 25 August runoff. The two sitting commissioners (James Hanning, District 1; Tim Kelley, District 3) are therefore given an end date of 4 January 2027, when the new terms begin (State Election Board, Terms of Office; 19 O.S. 131); either may have been re-elected. TO DO: read the District 1 and District 3 results in a browser and add the winners with from 2027-01-04, or remove the end dates. District 2 (Randy Stamps) is next elected in 2028. The page does not say who chairs the board. Commissioners' emails are the district office addresses the county publishes. The county publishes no planning director; the planning office mailbox is given for the two boards. What the board can decide for a data center: Wagoner County has county zoning (19 O.S. 866), so outside city limits the Board of County Commissioners votes on rezonings after the Wagoner Metropolitan Area Planning Commission's hearing; inside a city (Broken Arrow, Tulsa, Coweta, Wagoner, Catoosa) the city council decides.",
+   "sources": [
+    "https://www.wagonercounty.ok.gov/334/Board-of-County-Commissioners",
+    "https://www.wagonercounty.ok.gov/240/Commissioners",
+    "https://www.wagonercounty.ok.gov/289/District-One---Commissioner-James-Hannin",
+    "https://www.wagonercounty.ok.gov/291/District-Two---Commissioner-Randy-Stamps",
+    "https://www.wagonercounty.ok.gov/302/District-Three---Commissioner-Tim-Kelley",
+    "https://www.wagonercounty.ok.gov/365/Wagoner-Metropolitan-Area-Planning-Commi",
+    "https://www.wagonercounty.ok.gov/367/Wagoner-County-Board-of-Adjustment",
+    "https://www.wagonercounty.ok.gov/229/Planning-Zoning",
+    "https://www.wagonercounty.ok.gov/395/Election-Board",
+    "https://hosting.okelections.gov/electionlist.html",
+    "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf"
+   ],
+   "checked": "2026-11-29"
+  }
+ },
+ "munis": {}
+}

@@ -1,6 +1,6 @@
 {
  "state": "WA",
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "counties": {
   "King County": {
    "seat": "Seattle",
@@ -110,6 +110,109 @@
     "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/clerk-of-the-council",
     "https://kingcounty.gov/en/dept/local-services",
     "https://kingcounty.gov/en/independents/governance-and-leadership/government-oversight/hearing-examiner"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Grant County": {
+   "seat": "Ephrata",
+   "website": "https://www.grantcountywa.gov/",
+   "leadershipPage": "https://www.grantcountywa.gov/317/County-Commissioners",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Kevin R. Burgess",
+     "title": "Chair, Commissioner, District 1",
+     "email": "commissioners@grantcountywa.gov",
+     "url": "https://www.grantcountywa.gov/317/County-Commissioners"
+    },
+    {
+     "name": "Rob Jones",
+     "title": "Commissioner, District 2",
+     "email": "commissioners@grantcountywa.gov",
+     "url": "https://www.grantcountywa.gov/317/County-Commissioners"
+    },
+    {
+     "name": "Cindy Carter",
+     "title": "Commissioner, District 3",
+     "email": "commissioners@grantcountywa.gov",
+     "url": "https://www.grantcountywa.gov/317/County-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Kelly Raap",
+     "title": "Commissioner, District 3",
+     "url": "https://results.votewa.gov/results/public/grant-county-wa/elections/20261103",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Grant County Planning Commission",
+     "role": "planning",
+     "url": "https://www.grantcountywa.gov/501/Planning-Commission",
+     "email": "PlanningDivision@grantcountywa.gov",
+     "phone": "509-754-2011, ext. 2501",
+     "address": "Grant County Development Services, 264 W Division Avenue, Ephrata, WA 98823 (mail: P.O. Box 37, Ephrata, WA 98823)",
+     "members": [
+      {
+       "name": "Elliott Goodrich",
+       "title": "Chair, District 2"
+      },
+      {
+       "name": "Bill Bailey",
+       "title": "Vice-Chair, District 1"
+      },
+      {
+       "name": "Patricia Jackson",
+       "title": "Member, District 1"
+      },
+      {
+       "name": "Stephen Phipps",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Sandra Marcusen",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "Richard Leitz",
+       "title": "Member, District 3"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jim Anderson-Cook",
+     "title": "Development Services Director",
+     "email": "jcook@grantcountywa.gov",
+     "url": "https://www.grantcountywa.gov/176/Development-Services"
+    },
+    {
+     "name": "Caitlin E. Manell",
+     "title": "Clerk of the Board",
+     "email": "cemanell@grantcountywa.gov",
+     "url": "https://www.grantcountywa.gov/317/County-Commissioners"
+    }
+   ],
+   "contact": {
+    "email": "commissioners@grantcountywa.gov",
+    "phone": "(509) 754-2011, x2901",
+    "address": "Grant County Commissioners, Room #206, 35 C Street NW, Ephrata, WA 98823",
+    "label": "the Commissioners' Office"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026). Commissioner District 3 was the seat on the ballot. The Secretary of State's results site for Grant County (linked from the county's Current Election page) is flagged as official results, published 25 November 2026 after the county certified on 24 November: Kelly Raap (Prefers Republican Party) 13,120, Shannon Durfee (Prefers Republican Party) 10,724, write-in 371. Commissioner Cindy Carter was not on the ballot, so the seat changes hands. The results site is built by script; the figures were read from the data file it loads (same address with /api/ and /data). Start date: the term 'commences immediately after December 31st following the election' (RCW 29A.60.280(2), applied to commissioners by RCW 36.32.030), so Carter is dated to 1 January 2027 and Raap from 1 January 2027. No email is published for Raap. Districts 1 and 2 were not on the ballot. The commissioners publish one shared mailbox (behind an email-protection script, decoded from the page); the page names Kevin R. Burgess as the current Chair. What the board can decide for a data center: on unincorporated land the commissioners adopt the Comprehensive Plan and the Unified Development Code and decide rezones after the Planning Commission's recommendation; the county's Hearing Examiner decides many site-specific permits. Inside a city (Moses Lake, Quincy, Ephrata) the city council decides.",
+   "sources": [
+    "https://www.grantcountywa.gov/317/County-Commissioners",
+    "https://www.grantcountywa.gov/1374/Current-Election",
+    "https://results.votewa.gov/results/public/grant-county-wa/elections/20261103",
+    "https://results.votewa.gov/results/public/api/elections/grant-county-wa/20261103/data",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=36.32.030",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=29A.60.280",
+    "https://www.grantcountywa.gov/501/Planning-Commission",
+    "https://www.grantcountywa.gov/176/Development-Services",
+    "https://www.grantcountywa.gov/233/Planning"
    ]
   }
  },
@@ -284,6 +387,118 @@
     "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/final-results.pdf?rev=c7761d90b2a047428443593eba946b73&hash=F453CB3C8EDC6BD123E8DCE710D1169E",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.340096&y=47.61257&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.294&y=47.49397&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-28"
+  },
+  "Grant County|Moses Lake": {
+   "municipality": "City of Moses Lake",
+   "type": "city",
+   "website": "https://www.cityofml.com/",
+   "bodies": [
+    {
+     "name": "Moses Lake City Council",
+     "role": "governing",
+     "url": "https://www.cityofml.com/288/Council-Contact-Info",
+     "phone": "509-764-3713",
+     "address": "401 S. Balsam St., P.O. Box 1579, Moses Lake, WA 98837",
+     "members": [
+      {
+       "name": "Dustin Swartz",
+       "title": "Mayor, Position 2",
+       "email": "dswartz@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      },
+      {
+       "name": "Don Myers",
+       "title": "Deputy Mayor, Position 3",
+       "email": "dmyers@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      },
+      {
+       "name": "Jeremy Davis",
+       "title": "Council Member",
+       "email": "jdavis@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      },
+      {
+       "name": "Joel Graves",
+       "title": "Council Member",
+       "email": "jgraves@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      },
+      {
+       "name": "Mark Fancher",
+       "title": "Council Member",
+       "email": "mfancher@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      },
+      {
+       "name": "David Skaug",
+       "title": "Council Member",
+       "email": "dskaug@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      },
+      {
+       "name": "Victor Lombardi",
+       "title": "Council Member, Position 6",
+       "email": "vlombardi@cityofml.com",
+       "url": "https://www.cityofml.com/288/Council-Contact-Info"
+      }
+     ]
+    },
+    {
+     "name": "Moses Lake Planning Commission",
+     "role": "planning",
+     "url": "https://www.cityofml.com/131/Planning-Commission",
+     "phone": "509-764-3750",
+     "address": "401 S Balsam Street, P.O. Box 1579, Moses Lake, WA 98837",
+     "members": [
+      {
+       "name": "Nathan Nofziger",
+       "title": "Member"
+      },
+      {
+       "name": "Charles Hepburn",
+       "title": "Member"
+      },
+      {
+       "name": "Howard Homesly",
+       "title": "Member"
+      },
+      {
+       "name": "Cody Davis",
+       "title": "Member"
+      },
+      {
+       "name": "Gary Mann",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Rob Karlinsey",
+     "title": "City Manager",
+     "email": "rkarlinsey@cityofml.com",
+     "url": "https://www.cityofml.com/239/City-Manager"
+    }
+   ],
+   "contact": {
+    "email": "rkarlinsey@cityofml.com",
+    "phone": "509-764-3713",
+    "address": "401 S. Balsam St., P.O. Box 1579, Moses Lake, WA 98837",
+    "label": "the City Manager's office"
+   },
+   "confidence": "high",
+   "note": "The tracker site (7906 Randolph Rd NE, near the airport) is inside the City of Moses Lake on the US Census Bureau boundary file, so the Moses Lake City Council decides zoning; the city's Planning Commission recommends on zoning and decides conditional use permits, and the city also has a Hearing Examiner. Moses Lake is a council-manager city: the council chooses the mayor from its members. No council seat was on the 3 November 2026 ballot (the official county results list only a city proposition); the council page gives terms ending 31 December 2027 and 2029. The council publishes no shared mailbox; each member's address is on the city directory. The city's community development director was not read.",
+   "sources": [
+    "https://www.cityofml.com/288/Council-Contact-Info",
+    "https://www.cityofml.com/126/City-Council",
+    "https://www.cityofml.com/131/Planning-Commission",
+    "https://www.cityofml.com/239/City-Manager",
+    "https://results.votewa.gov/results/public/grant-county-wa/elections/20261103",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.293205&y=47.19689&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ]
   }
  }
