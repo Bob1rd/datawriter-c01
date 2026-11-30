@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (167)
+## No successor on file (174)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -56,6 +56,12 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | DeKalb County / Planning and Zoning Committee of the DeKalb County Board | Chair | Tim Bagby | not on file |
 | 2026-12-07 | IL | Grundy County / Land Use Committee of the Grundy County Board | Vice Chair | Ann Gill | not on file |
 | 2026-12-07 | IL | Grundy County / Land Use Committee of the Grundy County Board | Member | Tina Jenkins | not on file |
+| 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 1 | Vanessa Hall-Harper | not on file |
+| 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 2 | Anthony Archie | not on file |
+| 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 3 | Jackie Dutton | not on file |
+| 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 5 | Karen Gilbert | not on file |
+| 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 7 | Lori Decter Wright | not on file |
+| 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 9 | Carol Bush | not on file |
 | 2026-12-17 | CA | San Mateo County|Brisbane / Brisbane City Council | City Councilmember | Terry O'Connell | not on file |
 | 2026-12-26 | LA | Caddo Parish|Shreveport / Shreveport City Council | Mayor | Tom Arceneaux | not on file |
 | 2026-12-26 | LA | Caddo Parish|Shreveport / Shreveport City Council | Council Member, District D | Grayson Boucher | not on file |
@@ -126,12 +132,18 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | CA | Solano County | Supervisor, District 4 | John M. Vasquez | not on file |
 | 2027-01-04 | CA | Imperial County | Supervisor, District 1 | Jesus Eduardo Escobar | not on file |
 | 2027-01-04 | CA | Imperial County | Supervisor, District 5 | John Hawk | not on file |
+| 2027-01-04 | CA | Ventura County | Chair, Supervisor, District 2 | Jeff Gorell | not on file |
+| 2027-01-04 | CA | Ventura County | Supervisor, District 4 | Janice S. Parvin | not on file |
 | 2027-01-04 | MN | Wright County / Wright County Planning Commission | County Board Representative | Jeanne Holland | not on file |
 | 2027-01-04 | NV | Storey County | Chairman, Commissioner, District 2 (Virginia City Highlands) | Jay Carmona | not on file |
 | 2027-01-04 | NV | Lyon County | Chair, Commissioner, District 2 | Scott Keller | not on file |
 | 2027-01-04 | NV | Lyon County | Commissioner, District 5 | Dave Hockaday | not on file |
 | 2027-01-04 | OK | Wagoner County | County Commissioner, District 1 | James Hanning | not on file |
 | 2027-01-04 | OK | Wagoner County | County Commissioner, District 3 | Tim Kelley | not on file |
+| 2027-01-04 | OK | Tulsa County | County Commissioner, District 1 | Stan Sallee | not on file |
+| 2027-01-04 | OK | Oklahoma County | County Commissioner, District 1 | Jason Lowe | not on file |
+| 2027-01-04 | OK | Mayes County | County Commissioner, District 1 | Alva Martin | not on file |
+| 2027-01-04 | OK | Mayes County | County Commissioner, District 3 | Randy Pierce | not on file |
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |
@@ -150,11 +162,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 1 | Alejandra Chávez | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 6 | Art Fierro | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 8 | Chris Canales | not on file |
-| 2027-01-08 | CA | San Francisco County | President of the Board, Supervisor, District 8 | Rafael Mandelman | not on file |
-| 2027-01-08 | CA | San Francisco County | Supervisor, District 2 | Stephen Sherrill | not on file |
-| 2027-01-08 | CA | San Francisco County | Supervisor, District 4 | Alan Wong | not on file |
-| 2027-01-08 | CA | San Francisco County | Supervisor, District 6 | Matt Dorsey | not on file |
-| 2027-01-08 | CA | San Francisco County | Supervisor, District 10 | Shamann Walton | not on file |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Vice Mayor | Curtis Nielson | not on file |
 | 2027-01-11 | IL | State | Lieutenant Governor | Juliana Stratton | not on file |
 | 2027-01-11 | KS | State | Governor | Laura Kelly | not on file |

@@ -649,6 +649,369 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.8214&y=43.51469&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ],
    "checked": "2026-11-29"
+  },
+  "Ozaukee County|Fredonia": {
+   "municipality": "Town of Fredonia",
+   "type": "town",
+   "website": "https://www.fredoniawi.gov/1361/Town-of-Fredonia",
+   "bodies": [
+    {
+     "name": "Fredonia Town Board",
+     "role": "governing",
+     "url": "https://www.fredoniawi.gov/1265/Town-Board",
+     "email": "townoffice@fredoniawi.gov",
+     "phone": "262-692-9673",
+     "address": "242 Fredonia Avenue, P.O. Box 12, Fredonia, WI 53021",
+     "members": [
+      {
+       "name": "Christopher Janik",
+       "title": "Town Chairman",
+       "email": "cjanik@fredoniawi.gov"
+      },
+      {
+       "name": "John Depies",
+       "title": "Supervisor",
+       "email": "jdepies@fredoniawi.gov"
+      },
+      {
+       "name": "Bob Eichner",
+       "title": "Supervisor",
+       "email": "beichner@fredoniawi.gov"
+      },
+      {
+       "name": "Steve Jentges",
+       "title": "Supervisor",
+       "email": "sjentges@fredoniawi.gov"
+      },
+      {
+       "name": "Eric Schmitz",
+       "title": "Supervisor",
+       "email": "eschmitz@fredoniawi.gov"
+      }
+     ]
+    },
+    {
+     "name": "Town of Fredonia Plan Commission",
+     "role": "planning",
+     "url": "https://www.fredoniawi.gov/1266/Plan-Commission",
+     "email": "admin@fredoniawi.gov",
+     "phone": "262-692-9673",
+     "address": "242 Fredonia Avenue, P.O. Box 12, Fredonia, WI 53021",
+     "members": [
+      {
+       "name": "Christopher Janik",
+       "title": "Town Chairman",
+       "email": "cjanik@fredoniawi.gov"
+      },
+      {
+       "name": "Bob Eichner",
+       "title": "Town Board Rep",
+       "email": "beichner@fredoniawi.gov"
+      },
+      {
+       "name": "Matthew Clarke",
+       "title": "Member"
+      },
+      {
+       "name": "H. John Derler",
+       "title": "Member"
+      },
+      {
+       "name": "Tom Mishefske",
+       "title": "Member"
+      },
+      {
+       "name": "Jennifer Strohmeyer",
+       "title": "Member"
+      },
+      {
+       "name": "Doug Winquist",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Christophe Jenkins",
+     "title": "Town Clerk",
+     "email": "townoffice@fredoniawi.gov",
+     "url": "https://www.fredoniawi.gov/1267/Contact-Us"
+    }
+   ],
+   "contact": {
+    "email": "townoffice@fredoniawi.gov",
+    "phone": "262-692-9673",
+    "address": "242 Fredonia Avenue, P.O. Box 12, Fredonia, WI 53021",
+    "label": "the Town of Fredonia office (Town Clerk)"
+   },
+   "confidence": "medium",
+   "note": "WHICH GOVERNMENT: not settled. The tracker gives only 'near 117 Meadowlark Rd, Fredonia, WI 53021' (43.45566, -87.9353). That is rural land south-east of the Village of Fredonia, outside the village, on the line between the Town of Fredonia and the Town of Saukville: the U.S. Census geocoder puts the exact coordinates just inside the Town of Saukville, while points about 200 metres north and 400 metres west fall in the Town of Fredonia; it could not match the street address. The Town of Fredonia is recorded because the address is a Fredonia one, but if the parcel lies south of the town line the Town of Saukville board decides instead (the Ozaukee County Clerk's Official Directory 2026-2027 gives: Town of Saukville, Town Hall, 3762 Lakeland Rd, Saukville, WI 53080, 262-675-9217, clerk@townofsaukville.wi.gov, Chairperson Kevin Kimmes), so check the parcel with the Ozaukee County land records before writing. In Ozaukee County each town has its own zoning, so the town board decides a rezoning or conditional use after its plan commission; the county board does not. Nothing about a data center was found on the town's site or in its November and December 2026 plan commission and town board packets. The roster itself was read in full on 30 November 2026: a chairman and four supervisors, with terms the town lists as expiring 2027 or 2028; town boards are elected at the April spring election (the town has posted a notice of the spring 2027 election), so nothing was on the 3 November 2026 ballot. The plan commission lists no chair other than the town chairman; the Board of Appeals page gives no roster. The town shares the Fredonia Government Center with the Village of Fredonia, a separate government (262-692-9125).",
+   "sources": [
+    "https://www.fredoniawi.gov/1372/Portal-Page",
+    "https://www.fredoniawi.gov/1361/Town-of-Fredonia",
+    "https://www.fredoniawi.gov/1265/Town-Board",
+    "https://www.fredoniawi.gov/1266/Plan-Commission",
+    "https://www.fredoniawi.gov/1269/Board-of-Appeals",
+    "https://www.fredoniawi.gov/1197/Appointed-Officials",
+    "https://www.fredoniawi.gov/1267/Contact-Us",
+    "https://www.fredoniawi.gov/1377/Plan-Commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9353&y=43.45566&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.ozaukeecounty.gov/DocumentCenter/View/57/Official-Directory.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Ozaukee County|Port Washington": {
+   "municipality": "City of Port Washington",
+   "type": "city",
+   "website": "https://www.portwashingtonwi.gov/",
+   "bodies": [
+    {
+     "name": "Port Washington Mayor and Common Council",
+     "role": "governing",
+     "url": "https://www.ozaukeecounty.gov/DocumentCenter/View/57/Official-Directory.pdf",
+     "phone": "262-284-5585",
+     "address": "City Hall, 100 W. Grand Ave, PO Box 307, Port Washington, WI 53074-0307",
+     "members": [
+      {
+       "name": "Theodore Neitzke IV",
+       "title": "Mayor",
+       "email": "tneitzke@portwashingtonwi.gov"
+      },
+      {
+       "name": "Deborah Postl",
+       "title": "Alderperson, District 1",
+       "email": "dpostl@portwashingtonwi.gov"
+      },
+      {
+       "name": "Paul D. Neumyer",
+       "title": "Alderperson, District 2",
+       "email": "pneumyer@portwashingtonwi.gov"
+      },
+      {
+       "name": "Michael Gasper",
+       "title": "Alderperson, District 3",
+       "email": "mgasper@portwashingtonwi.gov"
+      },
+      {
+       "name": "Daniel Benning",
+       "title": "Council President, Alderperson, District 4",
+       "email": "dbenning@portwashingtonwi.gov"
+      },
+      {
+       "name": "Jonathan Pleitner",
+       "title": "Alderperson, District 5",
+       "email": "jpleitner@portwashingtonwi.gov"
+      },
+      {
+       "name": "Michael Beaster",
+       "title": "Alderperson, District 6",
+       "email": "mbeaster@portwashingtonwi.gov"
+      },
+      {
+       "name": "Mary Lou Mueller",
+       "title": "Alderperson, District 7",
+       "email": "mmueller@portwashingtonwi.gov"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Melissa Gossett",
+     "title": "City Administrator",
+     "email": "mgossett@portwashingtonwi.gov",
+     "url": "https://www.ozaukeecounty.gov/DocumentCenter/View/57/Official-Directory.pdf"
+    },
+    {
+     "name": "Bob Harris",
+     "title": "Director of Planning & Development",
+     "email": "rharris@portwashingtonwi.gov",
+     "url": "https://www.ozaukeecounty.gov/DocumentCenter/View/57/Official-Directory.pdf"
+    },
+    {
+     "name": "Susan L. Westerbeke",
+     "title": "Director of Administration / City Clerk",
+     "email": "swesterbeke@portwashingtonwi.gov",
+     "url": "https://www.ozaukeecounty.gov/DocumentCenter/View/57/Official-Directory.pdf"
+    }
+   ],
+   "contact": {
+    "email": "swesterbeke@portwashingtonwi.gov",
+    "phone": "262-284-5585",
+    "address": "City Hall, 100 W. Grand Ave, PO Box 307, Port Washington, WI 53074-0307",
+    "label": "the Common Council, care of the City Clerk"
+   },
+   "confidence": "medium",
+   "note": "The Vantage Data Centers Lighthouse Campus site (between Lake and Dixie Roads) is inside the City of Port Washington: the U.S. Census geocoder places the coordinates in the city. So the Common Council decides, after the city's Plan Commission; Ozaukee County has no zoning say there. SOURCE: the city's own website (www.portwashingtonwi.gov) refused every scripted request on 30 November 2026 (HTTP 403 'Access Denied'), so the names were read instead in the Ozaukee County Clerk's Official Directory 2026-2027, published on the county's site, which lists the mayor, the seven alderpersons with their city email addresses, the council president and the city's staff. That directory is compiled once for the two-year period, so a change since it was printed would not show; hence medium confidence. The Plan Commission and Board of Zoning Appeals rosters are on the city's site only and could not be read, so neither board is listed. Port Washington elects its mayor and alderpersons at the April spring election, so nothing was on the 3 November 2026 ballot and no dates are set.",
+   "sources": [
+    "https://www.ozaukeecounty.gov/DocumentCenter/View/57/Official-Directory.pdf",
+    "https://www.ozaukeecounty.gov/1259/County-Directory",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.8525&y=43.44933&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Racine County|Sturtevant": {
+   "municipality": "Village of Mount Pleasant",
+   "type": "village",
+   "website": "https://www.mtpleasantwi.gov/",
+   "bodies": [
+    {
+     "name": "Mount Pleasant Village Board of Trustees",
+     "role": "governing",
+     "url": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+     "email": "jfirkus@mtpleasantwi.gov",
+     "phone": "262-664-7826",
+     "address": "Village Hall, 8811 Campus Drive, Mount Pleasant, WI 53406",
+     "members": [
+      {
+       "name": "David DeGroot",
+       "title": "Village President",
+       "email": "ddegroot@mtpleasantwi.gov"
+      },
+      {
+       "name": "David Karas",
+       "title": "Trustee, Seat No. 1",
+       "email": "dkaras@mtpleasantwi.gov"
+      },
+      {
+       "name": "Gina Cefalu-Paulick",
+       "title": "Trustee, Seat No. 2",
+       "email": "gcefalu-paulick@mtpleasantwi.gov"
+      },
+      {
+       "name": "Nancy Washburn",
+       "title": "Trustee, Seat No. 3",
+       "email": "nwashburn@mtpleasantwi.gov"
+      },
+      {
+       "name": "Denise Anastasio",
+       "title": "Trustee, Seat No. 4",
+       "email": "danastasio@mtpleasantwi.gov"
+      },
+      {
+       "name": "Ram Bhatia",
+       "title": "Trustee, Seat No. 5",
+       "email": "rbhatia@mtpleasantwi.gov"
+      },
+      {
+       "name": "Jim Venturini",
+       "title": "Trustee, Seat No. 6",
+       "email": "jventurini@mtpleasantwi.gov"
+      }
+     ]
+    },
+    {
+     "name": "Mount Pleasant Plan Commission",
+     "role": "planning",
+     "url": "https://www.mtpleasantwi.gov/2180/Plan-Commission",
+     "email": "pwagner@mtpleasantwi.gov",
+     "phone": "262-664-7876",
+     "address": "Village Hall, 8811 Campus Drive, Mount Pleasant, WI 53406",
+     "members": [
+      {
+       "name": "Larry Basil",
+       "title": "Citizen Member"
+      },
+      {
+       "name": "Tashe Bozinovski",
+       "title": "Citizen Member",
+       "email": "tbozinovski@mtpleasantwi.gov"
+      },
+      {
+       "name": "Michelle Peterson",
+       "title": "Citizen Member"
+      },
+      {
+       "name": "Joe Maier",
+       "title": "Citizen Member",
+       "email": "jmaier@mtpleasantwi.gov"
+      },
+      {
+       "name": "Frank Risler",
+       "title": "Citizen Member",
+       "email": "frisler@mtpleasantwi.gov"
+      },
+      {
+       "name": "Ram Bhatia",
+       "title": "Village Trustee",
+       "email": "rbhatia@mtpleasantwi.gov"
+      },
+      {
+       "name": "Nancy Washburn",
+       "title": "Village Trustee",
+       "email": "nwashburn@mtpleasantwi.gov"
+      }
+     ]
+    },
+    {
+     "name": "Mount Pleasant Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.mtpleasantwi.gov/2183/Zoning-Board-of-Appeals",
+     "email": "pwagner@mtpleasantwi.gov",
+     "phone": "262-664-7876",
+     "address": "Village Hall, 8811 Campus Drive, Mount Pleasant, WI 53406",
+     "members": [
+      {
+       "name": "Don Nutall",
+       "title": "Member"
+      },
+      {
+       "name": "Ron Molnar",
+       "title": "Member"
+      },
+      {
+       "name": "Chuck Christoffersen",
+       "title": "Member"
+      },
+      {
+       "name": "Karen Sorenson",
+       "title": "Member"
+      },
+      {
+       "name": "Tom Young",
+       "title": "Member"
+      },
+      {
+       "name": "Russ Weyers",
+       "title": "Alternate Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Tamara Simons",
+     "title": "Village Administrator",
+     "email": "tsimons@mtpleasantwi.gov",
+     "url": "https://www.mtpleasantwi.gov/125/Administration"
+    },
+    {
+     "name": "Peter Wagner",
+     "title": "Community Development Director",
+     "email": "pwagner@mtpleasantwi.gov",
+     "url": "https://www.mtpleasantwi.gov/directory.aspx"
+    }
+   ],
+   "contact": {
+    "email": "jfirkus@mtpleasantwi.gov",
+    "phone": "262-664-7826",
+    "address": "Village Hall, 8811 Campus Drive, Mount Pleasant, WI 53406",
+    "label": "the Village Board, care of the Village Clerk"
+   },
+   "confidence": "high",
+   "note": "NOT STURTEVANT: 'Sturtevant' is only the postal name. The example site, the Microsoft Fairwater campus at 11508 Braun Rd, is in the Village of Mount Pleasant (the U.S. Census geocoder places the coordinates in Mount Pleasant village, and the village's own news items describe the Microsoft data centers as being in Mount Pleasant under its 2023 development agreement). So the Mount Pleasant Village Board decides, after its Plan Commission; the Village of Sturtevant and the Racine County Board do not. The village president and three trustees are elected in April of odd years and the other three trustees in April of even years, so nothing was on the 3 November 2026 ballot; the page lists terms expiring April 2027 (President DeGroot, Seats 1, 3, 5) and April 2028 (Seats 2, 4, 6). Plan Commission: the roster table (five citizen members and two trustees, used here) differs from the contact panel on the same page, which still shows Davis Driver as Chair, Thomas VanBeckum as a citizen member and Trustee David Karas, and calls Joe Maier Vice-Chair/Secretary; those three are left out and no chair is given, so confirm the chair with the village. The Zoning Board of Appeals has one vacant alternate seat. The same page names Samuel Schultz as Community Development Director while the staff directory gives Peter Wagner; the directory is followed.",
+   "sources": [
+    "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+    "https://www.mtpleasantwi.gov/2229/Contact-a-Trustee",
+    "https://www.mtpleasantwi.gov/2180/Plan-Commission",
+    "https://www.mtpleasantwi.gov/2183/Zoning-Board-of-Appeals",
+    "https://www.mtpleasantwi.gov/125/Administration",
+    "https://www.mtpleasantwi.gov/directory.aspx",
+    "https://www.mtpleasantwi.gov/CivicAlerts.aspx?AID=639",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9269&y=42.68763&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-30"
   }
  }
 }

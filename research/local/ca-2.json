@@ -1,6 +1,6 @@
 {
  "state": "CA",
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "counties": {
   "San Francisco County": {
    "seat": "San Francisco",
@@ -18,8 +18,7 @@
      "name": "Rafael Mandelman",
      "title": "President of the Board, Supervisor, District 8",
      "email": "mandelmanstaff@sfgov.org",
-     "url": "https://www.sf.gov/profile--rafael-mandelman/",
-     "until": "2027-01-08"
+     "url": "https://www.sf.gov/profile--rafael-mandelman/"
     },
     {
      "name": "Connie Chan",
@@ -31,8 +30,7 @@
      "name": "Stephen Sherrill",
      "title": "Supervisor, District 2",
      "email": "sherrillstaff@sfgov.org",
-     "url": "https://www.sf.gov/profile--stephen-sherrill/",
-     "until": "2027-01-08"
+     "url": "https://www.sf.gov/profile--stephen-sherrill/"
     },
     {
      "name": "Danny Sauter",
@@ -44,8 +42,7 @@
      "name": "Alan Wong",
      "title": "Supervisor, District 4",
      "email": "WongStaff@sfgov.org",
-     "url": "https://www.sf.gov/alan-wong/",
-     "until": "2027-01-08"
+     "url": "https://www.sf.gov/alan-wong/"
     },
     {
      "name": "Bilal Mahmood",
@@ -57,8 +54,7 @@
      "name": "Matt Dorsey",
      "title": "Supervisor, District 6",
      "email": "dorseystaff@sfgov.org",
-     "url": "https://www.sf.gov/profile--matt-dorsey/",
-     "until": "2027-01-08"
+     "url": "https://www.sf.gov/profile--matt-dorsey/"
     },
     {
      "name": "Myrna Melgar",
@@ -76,8 +72,7 @@
      "name": "Shamann Walton",
      "title": "Supervisor, District 10",
      "email": "waltonstaff@sfgov.org",
-     "url": "https://www.sf.gov/profile--shamann-walton/",
-     "until": "2027-01-08"
+     "url": "https://www.sf.gov/profile--shamann-walton/"
     },
     {
      "name": "Chyanne Chen",
@@ -182,8 +177,8 @@
     "address": "Board of Supervisors, 1 Dr. Carlton B. Goodlett Place, City Hall, Room 244, San Francisco, CA 94102",
     "label": "the Clerk of the Board of Supervisors"
    },
-   "confidence": "high",
-   "note": "San Francisco is a consolidated city and county: the Mayor and the eleven-member Board of Supervisors are both the city and the county government, so they are recorded here. The email given for each supervisor is the office mailbox on that supervisor's own page. The Planning Director was not read (the department's staff directory is built by script). ELECTION: RESULTS NOT YET CERTIFIED, NO WINNER ADDED. Supervisor Districts 2, 4, 6, 8 and 10 were on the 3 November 2026 ballot (ranked-choice; Department of Elections candidate pages). Districts 8 and 10 change hands: Rafael Mandelman and Shamann Walton are not among the qualified candidates (District 8: Gary McCoy, Michael T. Nguyen, Darshini Patel, Emanuel 'Manny' Yekutiel; District 10 has ten candidates). Stephen Sherrill (District 2), Alan Wong (District 4) and Matt Dorsey (District 6) are candidates for their own seats. The Department of Elections' reports are still 'preliminary' (report 13, 23 November 2026); it expects to certify on 1 December 2026, and its results site (sfelections.org) refused scripted requests, so no count was read. All five holders therefore carry 'until'; remove the date for each incumbent the certified result shows re-elected and add the District 8 and 10 winners with 'from' 2027-01-08. That date is noon on 8 January, when supervisors' terms begin under the San Francisco Charter (s. 2.101); the charter could not be opened this session (codelibrary.amlegal.com refused requests). The Board also elects its President in January. The Mayor was not on the ballot. What the board can decide for a data center: the Planning Commission acts on conditional use authorizations and the Board of Supervisors decides rezonings, appeals of conditional uses and appeals of environmental review; the Board of Appeals hears appeals of permits and variances.",
+   "confidence": "medium",
+   "note": "San Francisco is a consolidated city and county: the Mayor and the eleven-member Board of Supervisors are both the city and the county government, so they are recorded here. The email given for each supervisor is the office mailbox on that supervisor's own page. The Planning Director was not read (the department's staff directory is built by script). ELECTION: RESULTS NOT YET CERTIFIED, NO WINNER ADDED. Supervisor Districts 2, 4, 6, 8 and 10 were on the 3 November 2026 ballot (ranked-choice; Department of Elections candidate pages). Districts 8 and 10 change hands: Rafael Mandelman and Shamann Walton are not among the qualified candidates (District 8: Gary McCoy, Michael T. Nguyen, Darshini Patel, Emanuel 'Manny' Yekutiel; District 10 has ten candidates). Stephen Sherrill (District 2), Alan Wong (District 4) and Matt Dorsey (District 6) are candidates for their own seats. The Department of Elections' reports are still 'preliminary' (report 13, 23 November 2026); it expects to certify on 1 December 2026, and its results site (sfelections.org) refused scripted requests, so no count was read. All five holders therefore carry 'until'; remove the date for each incumbent the certified result shows re-elected and add the District 8 and 10 winners with 'from' 2027-01-08. That date is noon on 8 January, when supervisors' terms begin under the San Francisco Charter (s. 2.101); the charter could not be opened this session (codelibrary.amlegal.com refused requests). The Board also elects its President in January. The Mayor was not on the ballot. What the board can decide for a data center: the Planning Commission acts on conditional use authorizations and the Board of Supervisors decides rezonings, appeals of conditional uses and appeals of environmental review; the Board of Appeals hears appeals of permits and variances. Edited at merge on 30 November 2026: the 8 January 2027 end date was removed from the five even-district supervisors, because it was given from memory and the charter could not be read. They stay listed with no date. Districts 2, 4, 6, 8 and 10 were on the ballot; Districts 8 and 10 are open seats. Read the certified result and the charter's start date, then set the dates.",
    "sources": [
     "https://sfbos.org/",
     "https://www.sf.gov/departments--office-mayor",
@@ -829,6 +824,115 @@
     "https://contra-costa.legistar1.com/contra-costa/attachments/f34331ba-b5c6-4986-afbb-77a431b00fd4.pdf"
    ],
    "checked": "2026-11-29"
+  },
+  "Tulare County": {
+   "seat": "Visalia",
+   "website": "https://tularecounty.ca.gov/",
+   "leadershipPage": "https://tularecounty.ca.gov/board/",
+   "governmentType": "Board of Supervisors (5)",
+   "confidence": "low",
+   "note": "NO NAMES AND NO CONTACT DETAILS RECORDED. The county's website (tularecounty.ca.gov) and its elections site (tularecoelections.org) refused every scripted request (HTTP 403) on 28 and 30 November 2026, and no other official source for the Board of Supervisors, its clerk, the Planning Commission or the election results could be found, so nothing is given. The Board has five supervisors elected by district; which seats were on the 2026 ballot and who won was not read. A supervisor's term in a general-law county begins at noon on the first Monday after 1 January (4 January 2027; Government Code s. 24200, not opened this session), so the roster must be read after that date in any case. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals, after the County Planning Commission. Inside a city (Tulare, Visalia, Porterville) the city council decides.",
+   "sources": [
+    "https://tularecounty.ca.gov/board/",
+    "https://tularecoelections.org/"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Ventura County": {
+   "seat": "Ventura",
+   "website": "https://www.venturacounty.gov/",
+   "leadershipPage": "https://www.ventura.org/board-of-supervisors/",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "Jeff Gorell",
+     "title": "Chair, Supervisor, District 2",
+     "url": "https://www.ventura.org/board-of-supervisors/",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Vianey Lopez",
+     "title": "Vice Chair, Supervisor, District 5",
+     "url": "https://www.ventura.org/board-of-supervisors/"
+    },
+    {
+     "name": "Matt LaVere",
+     "title": "Supervisor, District 1",
+     "url": "https://www.ventura.org/board-of-supervisors/"
+    },
+    {
+     "name": "Kelly Long",
+     "title": "Supervisor, District 3",
+     "url": "https://www.ventura.org/board-of-supervisors/"
+    },
+    {
+     "name": "Janice S. Parvin",
+     "title": "Supervisor, District 4",
+     "url": "https://www.ventura.org/board-of-supervisors/",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Ventura County Planning Commission",
+     "role": "planning",
+     "url": "https://rma.venturacounty.gov/divisions/planning/planning-commissioners/",
+     "email": "luz.juachon@venturacounty.gov",
+     "phone": "(805) 654-2494",
+     "address": "Ventura County Planning Commission, Hall of Administration, Resource Management Agency/Planning Division, Attn: Luz Juachon, 800 S. Victoria Ave., L#1740, Ventura, CA 93009-1740",
+     "members": [
+      {
+       "name": "Charles Sandlin",
+       "title": "Chair, District 2"
+      },
+      {
+       "name": "Gary Cushing",
+       "title": "Vice Chair, District 3"
+      },
+      {
+       "name": "Scott Boydstun",
+       "title": "Commissioner, District 1"
+      },
+      {
+       "name": "Margaret (Maggie) Kestly",
+       "title": "Commissioner, District 4"
+      },
+      {
+       "name": "Lucia Ayala",
+       "title": "Commissioner, District 5"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Robert Mullane",
+     "title": "Director, Resource Management Agency",
+     "email": "Robert.Mullane@venturacounty.gov",
+     "url": "https://rma.venturacounty.gov/divisions/operations/contact-us/"
+    },
+    {
+     "name": "Dave Ward",
+     "title": "Planning Director",
+     "email": "Dave.Ward@venturacounty.gov",
+     "url": "https://rma.venturacounty.gov/divisions/operations/contact-us/"
+    }
+   ],
+   "contact": {
+    "phone": "(805) 654-5000",
+    "address": "County of Ventura, 800 S. Victoria Ave., Ventura, CA 93009",
+    "label": "the County of Ventura switchboard (the Clerk of the Board's own line was not read)"
+   },
+   "confidence": "medium",
+   "note": "The Board's page (ventura.org/board-of-supervisors, which announces the county's move to venturacounty.gov) was read on 28 November 2026 and gave the five supervisors, their districts, the Chair and the Vice Chair; on 30 November both addresses rejected scripted requests, as did the supervisors' own pages and the county elections site (venturavote.org), so no supervisor emails, no Clerk of the Board contact and no election results were read. The contact shown is the county's general address and switchboard from the foot of the Board's page. The Planning Commission and the planning staff were read on the Resource Management Agency's site on 30 November. Confidence is medium because the roster could not be re-read and the election could not be checked. ELECTION RESULT NOT READ, NO WINNER ADDED: the District 2 (Jeff Gorell) and District 4 (Janice S. Parvin) seats are the two on the 2026 cycle (primary 2 June, run-off 3 November only if nobody won a majority); neither the ballot nor the result could be read on an official page this session, so both holders carry 'until' as the rules require, although either may have been re-elected. Check the certified results on venturavote.org and remove the date for a re-elected incumbent. The date, 4 January 2027, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). The Board chooses its Chair again in January. What the board can decide for a data center: on unincorporated land the Board of Supervisors decides general plan amendments and zone changes and hears appeals; the Planning Commission acts on conditional use permits. Inside a city (Ventura, Oxnard, Camarillo) the city council decides.",
+   "sources": [
+    "https://www.ventura.org/board-of-supervisors/",
+    "https://vcrma.org/en/planning-commission",
+    "https://rma.venturacounty.gov/divisions/planning/planning-commissioners/",
+    "https://rma.venturacounty.gov/divisions/operations/contact-us/",
+    "https://rma.venturacounty.gov/divisions/planning/"
+   ],
+   "checked": "2026-11-30"
   }
  },
  "munis": {
@@ -1067,10 +1171,34 @@
    "type": "city",
    "website": "https://www.pittsburgca.gov/",
    "confidence": "low",
-   "note": "NO NAMES AND NO CONTACT DETAILS RECORDED. The example site (AVAIO Perseus Data Center, Golf Club Road) is inside the Pittsburg city limits on the US Census Bureau boundary file, so the Pittsburg City Council decides, after its Planning Commission. The city's website (pittsburgca.gov) refused every scripted request (HTTP 403) on 29 and 30 November 2026, and its meeting archive (pittsburg.granicus.com) lists nothing after 2025 and dropped the connection when an agenda was opened, so no roster, email, phone or address could be read on an official page and none is given. ELECTION NOT READ: council seats were on the 3 November 2026 ballot, but the Contra Costa County elections site (contracostavote.gov) could not be read either, and California counties have until 3 December 2026 to certify. Read the council and planning commission rosters on pittsburgca.gov and the certified results before using this record.",
+   "note": "NO NAMES AND NO CONTACT DETAILS RECORDED. The example site (AVAIO Perseus Data Center, Golf Club Road) is inside the Pittsburg city limits on the US Census Bureau boundary file, so the Pittsburg City Council decides, after its Planning Commission. The city's website (pittsburgca.gov) refused every scripted request (HTTP 403) on 29 November 2026, and its meeting archive (pittsburg.granicus.com) lists nothing after 2025 and dropped the connection when an agenda was opened, so no roster, email, phone or address could be read on an official page and none is given. ELECTION NOT READ: council seats were on the 3 November 2026 ballot, but the Contra Costa County elections site (contracostavote.gov) could not be read either, and California counties have until 3 December 2026 to certify. Read the council and planning commission rosters on pittsburgca.gov and the certified results before using this record.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.90993&y=38.012596&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://pittsburg.granicus.com/ViewPublisher.php?view_id=2"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Tulare County|Tulare": {
+   "municipality": "City of Tulare",
+   "type": "city",
+   "website": "https://www.tulare.ca.gov/",
+   "confidence": "low",
+   "note": "NO NAMES AND NO CONTACT DETAILS RECORDED. The example site (Tulare County Fairgrounds, 620 South K Street) is inside the Tulare city limits on the US Census Bureau boundary file, so the Tulare City Council is the local body for land use there, after its Planning Commission. The fairgrounds are operated by the Tulare County Fair, which has its own Board of Directors (tcfair.org); who owns the land and whether city zoning binds it was not read. The city's website (tulare.ca.gov) refused every scripted request (HTTP 403) on 30 November 2026, so no roster, email, phone or address could be read and none is given. ELECTION NOT READ: which council seats were on the 3 November 2026 ballot and who won could not be read, because the Tulare County elections site also refused requests; California counties have until 3 December 2026 to certify. Read the council and planning commission rosters on tulare.ca.gov and the certified results before using this record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.3434&y=36.201183&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.tcfair.org/about"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Ventura County|Ventura": {
+   "municipality": "City of San Buenaventura (Ventura)",
+   "type": "city",
+   "website": "https://www.cityofventura.ca.gov/",
+   "confidence": "low",
+   "note": "NO NAMES AND NO CONTACT DETAILS RECORDED. The example site (Ventura County Fairgrounds, 10 West Harbor Boulevard) is inside the city limits of San Buenaventura (Ventura) on the US Census Bureau boundary file, so the Ventura City Council is the local body for land use there, after its Planning Commission. The fairgrounds are operated by the 31st District Agricultural Association, which has its own Board of Directors (venturacountyfair.org); whether city zoning binds that land was not read. The city's website (cityofventura.ca.gov) refused every scripted request (HTTP 403) on 30 November 2026 and its meeting portal is built by script, so no roster, email, phone or address could be read and none is given. ELECTION NOT READ: which council seats were on the 3 November 2026 ballot and who won could not be read, because the Ventura County elections site also rejected requests; California counties have until 3 December 2026 to certify. Read the council and planning commission rosters on cityofventura.ca.gov and the certified results before using this record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.2983&y=34.276474&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.venturacountyfair.org/board-of-directors/"
    ],
    "checked": "2026-11-30"
   }
