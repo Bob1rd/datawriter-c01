@@ -425,6 +425,68 @@
     "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf"
    ],
    "checked": "2026-11-30"
+  },
+  "Osage County": {
+   "seat": "Pawhuska",
+   "website": "https://osage.okcounties.org/",
+   "leadershipPage": "https://osage.okcounties.org/offices/commissioner-district-1",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Anthony Hudson",
+     "title": "County Commissioner, District 1",
+     "email": "osagecod1@yahoo.com",
+     "url": "https://osage.okcounties.org/offices/commissioner-district-1",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Steve Talburt",
+     "title": "County Commissioner, District 2",
+     "email": "district2@osagecountyok.com",
+     "url": "https://osage.okcounties.org/offices/commissioner-district-2"
+    },
+    {
+     "name": "Chad Ray",
+     "title": "County Commissioner, District 3",
+     "email": "district3@osagecountyok.com",
+     "url": "https://osage.okcounties.org/offices/commissioner-district-3",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Osage County Planning & Zoning Department (staffs the county's zoning hearings)",
+     "role": "planning",
+     "url": "https://osage.okcounties.org/offices/planning-and-zoning",
+     "phone": "918.287.3980",
+     "address": "212 E 6th St, Pawhuska, OK 74056"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jake Bruno",
+     "title": "Planning & Zoning Department",
+     "url": "https://osage.okcounties.org/offices/planning-and-zoning"
+    }
+   ],
+   "contact": {
+    "email": "osagecod1@yahoo.com",
+    "phone": "918.287.1570",
+    "address": "Board of County Commissioners, 600 Grandview Ave, Pawhuska, OK 74056",
+    "label": "the District 1 commissioner's office at the courthouse"
+   },
+   "confidence": "medium",
+   "note": "ELECTION RESULTS NOT READ. Districts 1 and 3 were on the 2026 ballot. The State Election Board's November list of elections shows a District 1 contest on 3 November between Anthony Lloyd Hudson (Republican; the county page names the sitting commissioner as Anthony Hudson) and Randall Jones (Independent), and no District 3 contest, which means District 3 was settled at filing, at the 16 June primary or at the 25 August runoff. The Board's results application refused every request, so no result was read and no winner is added. Both sitting commissioners (Anthony Hudson, District 1; Chad Ray, District 3) are given an end date of 4 January 2027, when the new terms begin (State Election Board, Terms of Office; 19 O.S. 131); either may have been re-elected. TO DO: read the two results and add the winners with from 2027-01-04, or remove the end dates. District 2 (Steve Talburt) is next elected in 2028. The county pages do not say who chairs the board. Commissioner emails are the district office addresses the county publishes. Planning: the county has a Planning & Zoning Department (Jake Bruno is the person named on its page, without a title) that enforces zoning and runs public hearings on zoning changes and variances; no planning commission or board of adjustment roster is published. What the board can decide for a data center: Osage County has county zoning, so outside city limits the Board of County Commissioners decides rezonings after the county's planning hearing; inside Sand Springs, Tulsa, Skiatook, Pawhuska and the other cities the city council decides.",
+   "sources": [
+    "https://osage.okcounties.org/",
+    "https://osage.okcounties.org/offices/commissioner-district-1",
+    "https://osage.okcounties.org/offices/commissioner-district-2",
+    "https://osage.okcounties.org/offices/commissioner-district-3",
+    "https://osage.okcounties.org/offices/planning-and-zoning",
+    "https://hosting.okelections.gov/electionlist.html",
+    "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf"
+   ],
+   "checked": "2026-11-30"
   }
  },
  "munis": {
@@ -897,6 +959,141 @@
     "https://www.piedmont-ok.gov/174/Board-of-Adjustments",
     "https://www.piedmont-ok.gov/323/Data-Center-Transparency-Portal",
     "https://www.piedmont-ok.gov/directory.aspx",
+    "https://hosting.okelections.gov/electionlist.html"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Osage County|Sand Springs": {
+   "municipality": "City of Sand Springs",
+   "type": "city",
+   "website": "https://www.sandspringsok.gov/",
+   "bodies": [
+    {
+     "name": "Sand Springs City Council",
+     "role": "governing",
+     "url": "https://www.sandspringsok.gov/234/Council-Members",
+     "email": "info@sandspringsok.gov",
+     "phone": "918-246-2500",
+     "address": "City of Sand Springs, PO Box 338, 100 E Broadway St, Sand Springs, OK 74063",
+     "members": [
+      {
+       "name": "Jim Spoon",
+       "title": "Mayor; Council Member, At Large"
+      },
+      {
+       "name": "Cody Worrell",
+       "title": "Council Member, Ward 1"
+      },
+      {
+       "name": "Matt Barnett",
+       "title": "Council Member, Ward 2"
+      },
+      {
+       "name": "Mike Burdge",
+       "title": "Council Member, Ward 3"
+      },
+      {
+       "name": "Erik Stuckey",
+       "title": "Vice Mayor; Council Member, Ward 4"
+      },
+      {
+       "name": "Beau Wilson",
+       "title": "Council Member, Ward 5"
+      },
+      {
+       "name": "Brian Jackson",
+       "title": "Council Member, Ward 6"
+      }
+     ]
+    },
+    {
+     "name": "Sand Springs Planning Commission",
+     "role": "planning",
+     "url": "https://www.sandspringsok.gov/232/Planning-Commission",
+     "phone": "918-246-2500 x 2573",
+     "address": "City of Sand Springs, PO Box 338, 100 E Broadway St, Sand Springs, OK 74063",
+     "members": [
+      {
+       "name": "Thomas Askew",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Dickerson",
+       "title": "Member"
+      },
+      {
+       "name": "Harold Neal",
+       "title": "Member"
+      },
+      {
+       "name": "Paul Shindel",
+       "title": "Member"
+      },
+      {
+       "name": "William Yemma",
+       "title": "Member"
+      },
+      {
+       "name": "Len Gardner",
+       "title": "Member"
+      },
+      {
+       "name": "Cody Worrell",
+       "title": "Member (City Council representative)"
+      }
+     ]
+    },
+    {
+     "name": "Sand Springs Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.sandspringsok.gov/225/Board-of-Adjustment",
+     "phone": "918-246-2500 x 2573",
+     "address": "City of Sand Springs, PO Box 338, 100 E Broadway St, Sand Springs, OK 74063",
+     "members": [
+      {
+       "name": "Michael Phillips",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Zimmerman",
+       "title": "Member"
+      },
+      {
+       "name": "Josh Stuckey",
+       "title": "Member"
+      },
+      {
+       "name": "David Parker",
+       "title": "Member"
+      },
+      {
+       "name": "Scott Emigh",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mike Carter",
+     "title": "City Manager",
+     "url": "https://www.sandspringsok.gov/114/City-Manager"
+    }
+   ],
+   "contact": {
+    "email": "info@sandspringsok.gov",
+    "phone": "918-246-2500",
+    "address": "City of Sand Springs, PO Box 338, 100 E Broadway St, Sand Springs, OK 74063",
+    "label": "Sand Springs City Hall"
+   },
+   "confidence": "high",
+   "note": "The example site (Project Spring, 5615 OK-97) is inside the Sand Springs city limits on the US Census Bureau boundary file, in the part of the city that lies in Osage County, so the Sand Springs City Council decides rezonings after its Planning Commission's hearing; no official project page was read. Council-manager government: seven council members (six wards and one at large), with the mayor and vice mayor chosen from the council. No Sand Springs office appears on the State Election Board's November 2026 list of elections, so none was on the 3 November ballot. No individual emails are published for council members; the city's general mailbox is given. The roster does not say who chairs the Planning Commission or the Board of Adjustment. No planning director was read; the Planning Department line is 918-246-2500 x 2573.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.10993&y=36.24621&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.sandspringsok.gov/234/Council-Members",
+    "https://www.sandspringsok.gov/232/Planning-Commission",
+    "https://www.sandspringsok.gov/225/Board-of-Adjustment",
+    "https://www.sandspringsok.gov/114/City-Manager",
     "https://hosting.okelections.gov/electionlist.html"
    ],
    "checked": "2026-11-30"

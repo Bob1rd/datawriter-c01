@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (186)
+## No successor on file (188)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -152,6 +152,8 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | OK | Rogers County | County Commissioner, District 3 | Ron Burrows | not on file |
 | 2027-01-04 | OK | Canadian County | County Commissioner, District 1 | Tomas Manske | not on file |
 | 2027-01-04 | OK | Canadian County | County Commissioner, District 3 | Tracey Rider | not on file |
+| 2027-01-04 | OK | Osage County | County Commissioner, District 1 | Anthony Hudson | not on file |
+| 2027-01-04 | OK | Osage County | County Commissioner, District 3 | Chad Ray | not on file |
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |

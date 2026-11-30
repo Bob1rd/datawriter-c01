@@ -447,6 +447,37 @@
     "https://www.ozaukeecounty.gov/540/Planning-Parks",
     "https://www.ozaukeecounty.gov/551/Planning-Division"
    ]
+  },
+  "Rock County": {
+   "website": "https://www.co.rock.wi.us/",
+   "governmentType": "Board of Supervisors",
+   "confidence": "low",
+   "note": "ROSTER NOT READ. The county's website (www.co.rock.wi.us, also www.rockcountywi.gov) refused every scripted request on 28 and 30 November 2026 with an Akamai 'Access Denied' page (HTTP 403), so the supervisors, the Planning & Development Committee, the Board of Adjustment, the administrator and the board's phone, email and mailing address could not be read and are left out. The county's old meeting portal (rockcountywi.iqm2.com) does answer and lists a Board of Supervisors, but its meeting archive stops in 2018, so that list is out of date and was not used. County supervisors are elected at the April spring election in even-numbered years (last 7 April 2026), so no county board seat was on the 3 November 2026 ballot. What the board can decide for a data center: inside a city or village (the Janesville site is in the City of Janesville) the city council or village board holds the zoning; in the towns north of Beloit (Town of Beloit, Town of Turtle) the town board zones, and the county's role is limited to shoreland and floodplain zoning, land division review and county highways; ask the county planning office which applies to a given parcel.",
+   "sources": [
+    "https://rockcountywi.iqm2.com/Citizens/Board",
+    "https://rockcountywi.iqm2.com/Citizens/calendar.aspx"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Racine County": {
+   "website": "https://www.racinecounty.gov/",
+   "governmentType": "County Executive and Board of Supervisors",
+   "confidence": "low",
+   "note": "ROSTER NOT READ. The county's website (www.racinecounty.gov) refused every scripted request on 28 and 30 November 2026 with an Akamai 'Access Denied' page (HTTP 403), and no other official page carrying the board was found, so the county executive, the supervisors, the county's zoning committee and board of adjustment, and the board's phone, email and mailing address are left out. County supervisors are elected at the April spring election in even-numbered years (last 7 April 2026), so no county board seat was on the 3 November 2026 ballot. What the county can decide for a data center: inside a village or city the village board or common council holds the zoning, which covers both tracker sites with open decisions (the Microsoft campus is in the Village of Mount Pleasant; see the Sturtevant record); county zoning reaches only unincorporated towns. The county's role at Mount Pleasant is through county highways and the Racine County Economic Development Corporation, which the village's own news item names as the channel for Microsoft's incentive payments.",
+   "sources": [
+    "https://www.mtpleasantwi.gov/CivicAlerts.aspx?AID=639"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Kenosha County": {
+   "website": "https://www.kenoshacountywi.gov/",
+   "governmentType": "County Executive and Board of Supervisors",
+   "confidence": "low",
+   "note": "ROSTER NOT READ. The county's website (www.kenoshacountywi.gov) refused every scripted request on 28 and 30 November 2026 with a Cloudflare 'Attention Required' page (HTTP 403), and no other official page carrying the board was found, so the county executive, the supervisors, the county's planning committee and board of adjustment, and the board's phone, email and mailing address are left out. County supervisors are elected at the April spring election in even-numbered years (last 7 April 2026), so no county board seat was on the 3 November 2026 ballot. What the county can decide for a data center: inside a city or village the common council or village board holds the zoning (the Microsoft site at 12990 Burlington Rd is inside the City of Kenosha; see the Kenosha record); county zoning reaches only the unincorporated towns, and the county otherwise acts through county highways.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9679&y=42.62348&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-30"
   }
  },
  "munis": {
@@ -1101,6 +1132,28 @@
     "https://www.townofturtlewi.gov/",
     "https://www.beloitwi.gov/",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.99512&y=42.57651&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Rock County|Janesville": {
+   "municipality": "City of Janesville",
+   "type": "city",
+   "website": "https://www.janesvillewi.gov/",
+   "confidence": "low",
+   "note": "The example site, 1000 General Motors Dr (the former GM assembly plant), is inside the City of Janesville: the U.S. Census geocoder places the coordinates in Janesville city. So the Janesville City Council decides, after the city's Plan Commission; Rock County has no zoning say inside the city. ROSTER NOT READ: the city's website (www.janesvillewi.gov) refused every scripted request on 28 and 30 November 2026 with an Akamai 'Access Denied' page (HTTP 403), and no other official page carrying the council was found, so the council members, the plan commission, the city manager and the council's phone, email and mailing address are left out. Janesville council members are elected at the April spring election, so nothing was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-89.0211&y=42.65851&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Kenosha County|Kenosha": {
+   "municipality": "City of Kenosha",
+   "type": "city",
+   "website": "https://www.kenosha.org/",
+   "confidence": "low",
+   "note": "The example site, 12990 Burlington Rd (Microsoft), is on the far west side of the City of Kenosha: the U.S. Census geocoder places the coordinates in Kenosha city. So the Kenosha Common Council and Mayor decide, after the City Plan Commission; Kenosha County has no zoning say inside the city. ROSTER NOT READ: the city's website (www.kenosha.org) refused every scripted request on 28 and 30 November 2026 with a Cloudflare 'Attention Required' page (HTTP 403), and no other official page carrying the council was found, so the mayor, the alderpersons, the plan commission, the city administrator and the council's phone, email and mailing address are left out. Kenosha's mayor and alderpersons are elected at the April spring election, so nothing was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9679&y=42.62348&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ],
    "checked": "2026-11-30"
   }
