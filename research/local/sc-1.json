@@ -2,6 +2,48 @@
  "state": "SC",
  "checked": "2026-11-29",
  "counties": {
+  "Kershaw County": {
+   "seat": "Camden",
+   "website": "https://www.kershaw.sc.gov/",
+   "governmentType": "County Council",
+   "leaders": [
+    {
+     "name": "Ben Connell",
+     "title": "County Council Chair",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Kershaw/127328/web.385864/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Jonathan Proctor",
+     "title": "County Council District 4",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Kershaw/127328/web.385864/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Brant Tomlinson",
+     "title": "County Council District 5",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Kershaw/127328/web.385864/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Danny Bruce Catoe",
+     "title": "County Council District 6",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Kershaw/127328/web.385864/#/summary",
+     "from": "2027-01-02"
+    }
+   ],
+   "confidence": "low",
+   "note": "THE COUNTY WEBSITE COULD NOT BE READ: www.kershaw.sc.gov refused every request on 29 November 2026 (HTTP 403), so the sitting council roster, its emails, phone and address, the planning commission, the zoning appeals board and staff are all missing, and confidence is low. The only names given are the winners of the 3 November 2026 contests, read from the county's results on the State Election Commission's results site, which are headed Official Results (last updated 6 November 2026; the state certified on 11 November): County Council Chair - Ben Connell (REP) 17,956, write-ins 306; District 4 - Jonathan Proctor (REP) 3,068, write-ins 37; District 5 - Brant Tomlinson (REP) 3,227, write-ins 47; District 6 - Danny Bruce Catoe (REP) 3,097, write-ins 26. Because the current roster could not be read, it is not known which winners already hold their seats; each is entered from 2 January 2027, when the new terms have certainly begun (S.C. Code s. 4-9-90 as published reads 'commencing on the second of January next following their election'; ss. 4-9-610 and 4-9-810 say the first of January for the council-administrator and council-manager forms). Seats not on the 2026 ballot are left out. What the council can decide: in South Carolina the county council adopts zoning and rezonings for unincorporated land, after its planning commission's recommendation, and votes on fee-in-lieu-of-tax incentives; inside a city or town the municipal council zones.",
+   "sources": [
+    "https://www.enr-scvotes.org/SC/Kershaw/127328/web.385864/#/summary",
+    "https://www.enr-scvotes.org/SC/Kershaw/127328/385864/json/en/summary.json",
+    "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
+  },
   "Cherokee County": {
    "seat": "Gaffney",
    "website": "https://cherokeecountysc.gov/",
@@ -80,6 +122,211 @@
     "https://www.enr-scvotes.org/SC/Cherokee/127311/web.385890/#/summary",
     "https://www.enr-scvotes.org/SC/Cherokee/127311/385890/json/en/summary.json",
     "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
+  },
+  "Aiken County": {
+   "seat": "Aiken",
+   "website": "https://www.aikencountysc.gov/",
+   "governmentType": "County Council",
+   "leaders": [
+    {
+     "name": "Ron Felder",
+     "title": "County Council District 1",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Aiken/127302/web.385836/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Mike Kellems",
+     "title": "County Council District 2",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Aiken/127302/web.385836/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Chris Alverson",
+     "title": "County Council District 5",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Aiken/127302/web.385836/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Phil Napier",
+     "title": "County Council District 6",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Aiken/127302/web.385836/#/summary",
+     "from": "2027-01-02"
+    }
+   ],
+   "confidence": "low",
+   "note": "THE COUNTY WEBSITE COULD NOT BE READ: www.aikencountysc.gov refused every request on 29 November 2026 (HTTP 403), so the sitting council roster, its emails, phone and address, the planning commission, the zoning appeals board and staff are all missing, and confidence is low. The only names given are the winners of the 3 November 2026 contests, read from the county's results on the State Election Commission's results site, which are headed Official Results (last updated 6 November 2026; the state certified on 11 November): District 1 - Ron Felder (REP) 5,743, write-ins 199; District 2 - Mike Kellems (REP) 7,924, write-ins 234; District 5 - Chris Alverson (REP) 5,381, write-ins 207; District 6 - Phil Napier (REP) 5,531, write-ins 325. Because the current roster could not be read, it is not known which winners already hold their seats; each is entered from 2 January 2027, when the new terms have certainly begun (S.C. Code s. 4-9-90 as published reads 'commencing on the second of January next following their election'; ss. 4-9-610 and 4-9-810 say the first of January for the council-administrator and council-manager forms). Seats not on the 2026 ballot are left out. What the council can decide: in South Carolina the county council adopts zoning and rezonings for unincorporated land, after its planning commission's recommendation, and votes on fee-in-lieu-of-tax incentives; inside a city or town the municipal council zones.",
+   "sources": [
+    "https://www.enr-scvotes.org/SC/Aiken/127302/web.385836/#/summary",
+    "https://www.enr-scvotes.org/SC/Aiken/127302/385836/json/en/summary.json",
+    "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
+  },
+  "Berkeley County": {
+   "seat": "Moncks Corner",
+   "website": "https://berkeleycountysc.gov/",
+   "governmentType": "County Supervisor and County Council (council-supervisor form)",
+   "leaders": [
+    {
+     "name": "Johnny Cribb",
+     "title": "County Supervisor",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Tommy Newell",
+     "title": "County Council District 4",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Amy Stern",
+     "title": "County Council District 5",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "John Marshall West",
+     "title": "County Council District 6",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Ralph Prioleau Jr",
+     "title": "County Council District 7",
+     "party": "D",
+     "url": "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Steve Christopher Davis",
+     "title": "County Council District 8",
+     "party": "D",
+     "url": "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+     "from": "2027-01-02"
+    }
+   ],
+   "confidence": "low",
+   "note": "THE COUNTY WEBSITE COULD NOT BE READ: berkeleycountysc.gov refused every request on 29 November 2026 (HTTP 403), so the sitting council roster, its emails, phone and address, the planning commission, the zoning appeals board and staff are all missing, and confidence is low. The only names given are the winners of the 3 November 2026 contests, read from the county's results on the State Election Commission's results site, which are headed Official Results (last updated 6 November 2026; the state certified on 11 November): County Supervisor - Johnny Cribb (REP) 57,786, write-ins 2,084; District 4 - Tommy Newell (REP) 5,231, write-ins 184; District 5 - Amy Stern (REP) 8,041, Courtney Martin (DEM) 7,653; District 6 - John Marshall West (REP) 7,530, Leroy Godfrey Jr (DEM) 3,459; District 7 - Ralph Prioleau Jr (DEM) 7,762, Michael Parker (REP) 5,461; District 8 - Steve Christopher Davis (DEM) 6,600, Darrel Wadford (REP) 4,191. Because the current roster could not be read, it is not known which winners already hold their seats; each is entered from 2 January 2027, when the new terms have certainly begun (S.C. Code s. 4-9-90 as published reads 'commencing on the second of January next following their election'; ss. 4-9-610 and 4-9-810 say the first of January for the council-administrator and council-manager forms). Seats not on the 2026 ballot are left out. What the council can decide: in South Carolina the county council adopts zoning and rezonings for unincorporated land, after its planning commission's recommendation, and votes on fee-in-lieu-of-tax incentives; inside a city or town the municipal council zones.",
+   "sources": [
+    "https://www.enr-scvotes.org/SC/Berkeley/127308/web.386000/#/summary",
+    "https://www.enr-scvotes.org/SC/Berkeley/127308/386000/json/en/summary.json",
+    "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
+  },
+  "Dorchester County": {
+   "seat": "St. George",
+   "website": "https://www.dorchestercountysc.gov/",
+   "governmentType": "County Council",
+   "leaders": [
+    {
+     "name": "Peter Smith Jr",
+     "title": "County Council District 1",
+     "party": "D",
+     "url": "https://www.enr-scvotes.org/SC/Dorchester/127318/web.385958/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Bryan Holman",
+     "title": "County Council District 2",
+     "party": "D",
+     "url": "https://www.enr-scvotes.org/SC/Dorchester/127318/web.385958/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Jessica Bright",
+     "title": "County Council District 3",
+     "party": "D",
+     "url": "https://www.enr-scvotes.org/SC/Dorchester/127318/web.385958/#/summary",
+     "from": "2027-01-02"
+    },
+    {
+     "name": "Jennifer Kunda",
+     "title": "County Council District 7",
+     "party": "R",
+     "url": "https://www.enr-scvotes.org/SC/Dorchester/127318/web.385958/#/summary",
+     "from": "2027-01-02"
+    }
+   ],
+   "confidence": "low",
+   "note": "THE COUNTY WEBSITE COULD NOT BE READ: www.dorchestercountysc.gov refused every request on 29 November 2026 (HTTP 403), so the sitting council roster, its emails, phone and address, the planning commission, the zoning appeals board and staff are all missing, and confidence is low. The only names given are the winners of the 3 November 2026 contests, read from the county's results on the State Election Commission's results site, which are headed Official Results (last updated 6 November 2026; the state certified on 11 November): District 1 - Peter Smith Jr (DEM) 4,529, Larry Hoover (REP) 4,135; District 2 - Bryan Holman (DEM) 3,934, Joe Debney (REP) 3,800; District 3 - Jessica Bright (DEM) 4,593, Rita May (REP) 3,159; District 7 - Jennifer Kunda (REP) 7,630, Preston Smelt (DEM) 5,789. Because the current roster could not be read, it is not known which winners already hold their seats; each is entered from 2 January 2027, when the new terms have certainly begun (S.C. Code s. 4-9-90 as published reads 'commencing on the second of January next following their election'; ss. 4-9-610 and 4-9-810 say the first of January for the council-administrator and council-manager forms). Seats not on the 2026 ballot are left out. What the council can decide: in South Carolina the county council adopts zoning and rezonings for unincorporated land, after its planning commission's recommendation, and votes on fee-in-lieu-of-tax incentives; inside a city or town the municipal council zones.",
+   "sources": [
+    "https://www.enr-scvotes.org/SC/Dorchester/127318/web.385958/#/summary",
+    "https://www.enr-scvotes.org/SC/Dorchester/127318/385958/json/en/summary.json",
+    "https://www.scstatehouse.gov/code/t04c009.php"
+   ]
+  },
+  "Union County": {
+   "seat": "Union",
+   "website": "https://gearupunionsc.com/",
+   "leadershipPage": "https://gearupunionsc.com/officials/union-county-council/",
+   "governmentType": "County Supervisor and County Council (6), council-supervisor form",
+   "leaders": [
+    {
+     "name": "Phillip Russell",
+     "title": "County Supervisor",
+     "email": "prussell@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-supervisor/"
+    },
+    {
+     "name": "Danny Bright",
+     "title": "County Council District 1",
+     "email": "dbright@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-council/"
+    },
+    {
+     "name": "John R. Glenn",
+     "title": "County Council District 2",
+     "email": "jglenn@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-council/"
+    },
+    {
+     "name": "David Sinclair",
+     "title": "Vice Chairman, County Council District 3",
+     "email": "dsinclair@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-council/"
+    },
+    {
+     "name": "Annie Smith",
+     "title": "County Council District 4",
+     "email": "asmith@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-council/"
+    },
+    {
+     "name": "Carolyn Rutherford",
+     "title": "County Council District 5",
+     "email": "crutherford@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-council/"
+    },
+    {
+     "name": "John Flood",
+     "title": "County Council District 6",
+     "email": "jflood@countyofunion.com",
+     "url": "https://gearupunionsc.com/officials/union-county-council/"
+    }
+   ],
+   "contact": {
+    "email": "info@countyofunion.com",
+    "phone": "864-429-1600",
+    "address": "Union County Court House, 210 W. Main Street, Union, SC 29379",
+    "label": "the Union County Supervisor's office"
+   },
+   "confidence": "high",
+   "note": "The county's site (countyofunion.org forwards to gearupunionsc.com) gives each member's term. The Supervisor and Council Districts 1 and 4 (terms ending 31 December 2026) were on the 3 November 2026 ballot; county results on the State Election Commission's site are headed Official Results (last updated 6 November 2026): County Supervisor - Phillip G Russell II (REP, incumbent) 5,122, Arthur Archie Hirschmann (petition) 2,575; District 1 - Danny R Bright (REP, incumbent) 1,270, write-ins 22; District 4 - Annie Smith (REP, incumbent) 1,324, write-ins 19. All three incumbents were re-elected, so no dates are needed. The District 2 email is the address printed on the page (jglenn@countyofunion.com); the link behind it still points to a former member's address and was not used. No planning commission, zoning appeals board, planning director or zoning page was found on the county site, so none is listed. What the council can decide: no county zoning rules were found on the county site, so whether unincorporated Union County is zoned was not confirmed; the County Council votes on county ordinances and on incentives such as fee-in-lieu-of-tax agreements for industrial park projects, and the Supervisor is the county's elected executive. Inside the City of Union the city council zones.",
+   "sources": [
+    "https://gearupunionsc.com/officials/union-county-council/",
+    "https://gearupunionsc.com/officials/union-county-supervisor/",
+    "https://gearupunionsc.com/departments/staff-directory/",
+    "https://www.enr-scvotes.org/SC/Union/127344/web.385914/#/summary",
+    "https://www.enr-scvotes.org/SC/Union/127344/385914/json/en/summary.json"
    ]
   },
   "Colleton County": {
@@ -246,6 +493,15 @@
   }
  },
  "munis": {
+  "Kershaw County|Camden": {
+   "municipality": "Unincorporated Kershaw County (Camden postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "CAMDEN IS ONLY THE POSTAL NAME. The example site (771 State Rd S-28-331, 34.29839, -80.534) is outside every city and town on the US Census Bureau boundary file, so the Camden City Council does not zone it. The Kershaw County Council decides zoning for unincorporated land. See the Kershaw County record (the county's website could not be read, so that record is thin).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.534&y=34.29839&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
   "Cherokee County|Gaffney": {
    "municipality": "Unincorporated Cherokee County (Gaffney postal address)",
    "type": "unincorporated community",
@@ -254,6 +510,42 @@
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-81.5961&y=35.07913&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://cherokeecountysc.gov/capital-and-planning-projects/zoning/"
+   ]
+  },
+  "Aiken County|Graniteville": {
+   "municipality": "Unincorporated Aiken County (Graniteville postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Graniteville is an unincorporated community. The example site (Sage Mill Industrial Park, 33.62525, -81.83863) is outside every city and town on the US Census Bureau boundary file, so the Aiken County Council decides zoning there. See the Aiken County record (the county's website could not be read, so that record is thin).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-81.83863&y=33.62525&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Berkeley County|Ridgeville": {
+   "municipality": "Unincorporated Berkeley County (Ridgeville postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "RIDGEVILLE IS ONLY THE POSTAL NAME, AND THE SITE IS IN BERKELEY COUNTY. The example site (Camp Hall, 114 Three Point Dr, 33.13228, -80.2672) is in Berkeley County and outside every city and town on the US Census Bureau boundary file (the Town of Ridgeville itself is in Dorchester County), so no town council zones it. The Berkeley County Council decides zoning for unincorporated land. See the Berkeley County record (the county's website could not be read, so that record is thin).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.2672&y=33.13228&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Dorchester County|St. George": {
+   "municipality": "Unincorporated Dorchester County (St. George postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "ST. GEORGE IS ONLY THE POSTAL NAME. The example site (Winding Woods Commerce Park on US-78, 33.168, -80.5438) is outside every city and town on the US Census Bureau boundary file, so the St. George Town Council does not zone it. The Dorchester County Council decides zoning for unincorporated land. See the Dorchester County record (the county's website could not be read, so that record is thin).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.5438&y=33.168&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Union County|Union": {
+   "municipality": "Unincorporated Union County (Union postal address)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "UNION HERE IS ONLY THE POSTAL NAME. The example site (Midway Green Industrial Park, 265 Midway Drive, 34.709877, -81.664665) is outside every city and town on the US Census Bureau boundary file, so the Union City Council does not decide it. The Union County Council and County Supervisor are the local government for the site. See the Union County record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-81.664665&y=34.709877&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ]
   },
   "Colleton County|Walterboro": {

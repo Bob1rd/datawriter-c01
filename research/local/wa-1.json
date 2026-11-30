@@ -214,6 +214,133 @@
     "https://www.grantcountywa.gov/176/Development-Services",
     "https://www.grantcountywa.gov/233/Planning"
    ]
+  },
+  "Kittitas County": {
+   "seat": "Ellensburg",
+   "website": "https://www.co.kittitas.wa.us/",
+   "leadershipPage": "https://www.co.kittitas.wa.us/boc/default.aspx",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Jeff Leichleiter",
+     "title": "Commissioner, District 1",
+     "email": "jeff.leichleiter@co.kittitas.wa.us",
+     "url": "https://www.co.kittitas.wa.us/boc/default.aspx"
+    },
+    {
+     "name": "Laura Osiadacz",
+     "title": "Commissioner, District 2",
+     "email": "laura.osiadacz@co.kittitas.wa.us",
+     "url": "https://www.co.kittitas.wa.us/boc/default.aspx"
+    },
+    {
+     "name": "Brett Wachsmith",
+     "title": "Commissioner, District 3",
+     "email": "brett.wachsmith.co@co.kittitas.wa.us",
+     "url": "https://www.co.kittitas.wa.us/boc/default.aspx"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Kittitas County Community Development Services (planning office)",
+     "role": "planning",
+     "url": "https://www.co.kittitas.wa.us/cds/default.aspx",
+     "email": "cds@co.kittitas.wa.us",
+     "phone": "(509) 962-7506",
+     "address": "411 N Ruby ST, Suite 2, Ellensburg, WA 98926"
+    }
+   ],
+   "contact": {
+    "email": "bocc@co.kittitas.wa.us",
+    "phone": "509-962-7508",
+    "address": "Kittitas County Board of Commissioners, 205 W 5th AVE STE 108, Ellensburg, WA 98926-2887",
+    "label": "the Board of Commissioners office"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026). Commissioner District 3 was the seat on the ballot (the county page gives Brett Wachsmith's term as 1/1/2023 - 12/31/2026). The Secretary of State's results site for Kittitas County is flagged as official results, published 25 November 2026 after county certification on 24 November: Brett Wachsmith (Prefers GOP Party) 13,783, write-in 481; he was the only candidate and is re-elected, so no dates are needed. The results site is built by script; the figures were read from the data file it loads. Districts 1 and 2 (terms to 31 December 2028) were not on the ballot. The page does not say which commissioner chairs the board. No roster of the county Planning Commission and no name for the Community Development Services director were found on the pages read, so the planning record gives the office only. What the board can decide for a data center: on unincorporated land the commissioners adopt the comprehensive plan and zoning code and decide rezones; Community Development Services handles permits. Inside a city (Cle Elum, Ellensburg) the city council decides; the Cle Elum project on the tracker is inside the City of Cle Elum.",
+   "sources": [
+    "https://www.co.kittitas.wa.us/boc/default.aspx",
+    "https://results.votewa.gov/results/public/kittitas-county-wa/elections/20261103",
+    "https://results.votewa.gov/results/public/api/elections/kittitas-county-wa/20261103/data",
+    "https://www.co.kittitas.wa.us/cds/default.aspx"
+   ]
+  },
+  "Benton County": {
+   "seat": "Prosser",
+   "website": "https://www.bentoncountywa.gov/",
+   "leadershipPage": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Jerome Delvin",
+     "title": "Commissioner, District 1",
+     "email": "commissioners@co.benton.wa.us",
+     "url": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php"
+    },
+    {
+     "name": "Michael Alvarez",
+     "title": "Chairman, Commissioner, District 2",
+     "email": "commissioners@co.benton.wa.us",
+     "url": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php"
+    },
+    {
+     "name": "Will McKay",
+     "title": "Chairman Pro Tem, Commissioner, District 3",
+     "email": "commissioners@co.benton.wa.us",
+     "url": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Benton County Planning Commission",
+     "role": "planning",
+     "url": "https://www.bentoncountywa.gov/government/boards_and_commissions/planning_commission.php",
+     "email": "Planning.Department@co.benton.wa.us",
+     "phone": "509-786-5612",
+     "address": "Benton County Planning, 102206 E. Wiser Parkway, Kennewick, WA 99338",
+     "members": [
+      {
+       "name": "Robert Mendez",
+       "title": "Member, District One"
+      },
+      {
+       "name": "Brian Skeels",
+       "title": "Member, District Two"
+      },
+      {
+       "name": "Lloyd Coughlin",
+       "title": "Member, District Two"
+      },
+      {
+       "name": "Martin Sheeran",
+       "title": "Member, District Three"
+      },
+      {
+       "name": "Dana Dollarhyde",
+       "title": "Member, District Three"
+      },
+      {
+       "name": "Kelly Hanson",
+       "title": "Member, At Large"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "commissioners@co.benton.wa.us",
+    "phone": "509-786-5600",
+    "address": "Benton County Courthouse, 620 Market Street, Prosser, WA 99350",
+    "label": "the Commissioners' Office"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026). Commissioner District 2 was the seat on the ballot. The Secretary of State's results site for Benton County is flagged as official results, published 25 November 2026 after county certification on 24 November: Michael Alvarez (Prefers Republican Party) 52,701, write-in 1,934; he was the only candidate and is re-elected, so no dates are needed. The results site is built by script; the figures were read from the data file it loads. Districts 1 and 3 were not on the ballot. The commissioners publish one shared mailbox. The Planning Commission page lists six members and one vacancy, and several of the terms it prints (to 1 July 2026) have already passed, so check the roster before writing; it names Damien Hooper as the commission's secretary. The county also has a Hearings Examiner and a Board of Adjustment whose rosters were not read. What the board can decide for a data center: on unincorporated land the commissioners decide zone changes and plan amendments after the Planning Commission's recommendation. Inside a city (Richland, Kennewick, Prosser) the city council decides.",
+   "sources": [
+    "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php",
+    "https://www.bentoncountywa.gov/government/elected_officials/commissioners/index.php",
+    "https://www.bentoncountywa.gov/government/boards_and_commissions/planning_commission.php",
+    "https://results.votewa.gov/results/public/benton-county-wa/elections/20261103",
+    "https://results.votewa.gov/results/public/api/elections/benton-county-wa/20261103/data"
+   ]
   }
  },
  "munis": {
@@ -499,6 +626,153 @@
     "https://www.cityofml.com/239/City-Manager",
     "https://results.votewa.gov/results/public/grant-county-wa/elections/20261103",
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.293205&y=47.19689&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Kittitas County|Cle Elum": {
+   "municipality": "City of Cle Elum",
+   "type": "city",
+   "website": "https://cleelum.gov/",
+   "bodies": [
+    {
+     "name": "Mayor and Cle Elum City Council",
+     "role": "governing",
+     "url": "https://cleelum.gov/city-council/",
+     "phone": "(509) 674-2262",
+     "address": "City Hall, 119 West First Street, Cle Elum, WA 98922",
+     "members": [
+      {
+       "name": "Matthew Lundh",
+       "title": "Mayor",
+       "email": "mlundh@cleelum.gov",
+       "url": "https://cleelum.gov/mayors-office/message-from-mayor-jay-mcgowan/"
+      },
+      {
+       "name": "Cassidy Buechle-Curtis",
+       "title": "Council Member, Position 1",
+       "email": "cbuechle-curtis@cleelum.gov",
+       "url": "https://cleelum.gov/city-council/"
+      },
+      {
+       "name": "J. Michelle Swope",
+       "title": "Council Member, Position 2",
+       "email": "JSwope@cleelum.gov",
+       "url": "https://cleelum.gov/city-council/"
+      },
+      {
+       "name": "Beth Williams",
+       "title": "Council Member, Position 3",
+       "email": "bwilliams@cleelum.gov",
+       "url": "https://cleelum.gov/city-council/"
+      },
+      {
+       "name": "Bryce Wallace",
+       "title": "Council Member, Position 4",
+       "email": "bwallace@cleelum.gov",
+       "url": "https://cleelum.gov/city-council/"
+      },
+      {
+       "name": "Steven Harper",
+       "title": "Council Member, Position 5",
+       "email": "steveharper@cleelum.gov",
+       "url": "https://cleelum.gov/city-council/"
+      },
+      {
+       "name": "Jessica Dickason",
+       "title": "Council Member, Position 6",
+       "email": "JDickason@cleelum.gov",
+       "url": "https://cleelum.gov/city-council/"
+      }
+     ]
+    },
+    {
+     "name": "Cle Elum Planning Commission",
+     "role": "planning",
+     "url": "https://cleelum.gov/boards-commissioners/planning-commission/",
+     "email": "planning@cleelum.gov",
+     "phone": "(509) 674-2262",
+     "address": "City Hall, 119 West First Street, Cle Elum, WA 98922",
+     "members": [
+      {
+       "name": "Paul Kantwill",
+       "title": "Commissioner #6 (Chair 2025)"
+      },
+      {
+       "name": "Colin Brissey",
+       "title": "Commissioner #5 (Vice Chair 2025)"
+      },
+      {
+       "name": "Gary Berndt",
+       "title": "Commissioner #1"
+      },
+      {
+       "name": "Amanda Hahnemann",
+       "title": "Commissioner #2"
+      },
+      {
+       "name": "Marc Kirkpatrick",
+       "title": "Commissioner #4"
+      },
+      {
+       "name": "Ian Steele",
+       "title": "Commissioner #7"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Shannon Johnson",
+     "title": "Staff Liaison to the Planning Commission",
+     "email": "SJohnson@cleelum.gov",
+     "url": "https://cleelum.gov/boards-commissioners/planning-commission/"
+    }
+   ],
+   "contact": {
+    "email": "planning@cleelum.gov",
+    "phone": "(509) 674-2262",
+    "address": "City Hall, 119 West First Street, Cle Elum, WA 98922",
+    "label": "Cle Elum City Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker site (off Saddleback Dr, 47.200222, -120.970375) is inside the City of Cle Elum on the US Census Bureau boundary file, so the Cle Elum City Council decides zoning and development agreements after the city's Planning Commission makes its recommendation. Cle Elum has a mayor-council government: the mayor presides and votes only to break a tie. The mayor's name, Matthew Lundh, was read on the city's 'Message from the Mayor' page and the Mayor's Office contact block; that page's web address still carries a former mayor's name. Council Position 7 is vacant and Planning Commission seat #3 is vacant. No city seat was on the 3 November 2026 ballot (none appears in the official county results); the council page gives terms ending in 2027 and 2029, with Position 4 (Bryce Wallace) shown to 11/23/2027. Emails are published behind an email-protection script and were decoded from the pages. The Planning Commission page still labels its chair and vice chair '2025'.",
+   "sources": [
+    "https://cleelum.gov/city-council/",
+    "https://cleelum.gov/mayors-office/",
+    "https://cleelum.gov/mayors-office/message-from-mayor-jay-mcgowan/",
+    "https://cleelum.gov/boards-commissioners/planning-commission/",
+    "https://cleelum.gov/city-services/planning/",
+    "https://results.votewa.gov/results/public/kittitas-county-wa/elections/20261103",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-120.970375&y=47.200222&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Benton County|Richland": {
+   "municipality": "City of Richland",
+   "type": "city",
+   "website": "https://www.richlandwa.gov/",
+   "staff": [
+    {
+     "name": "Mike Rizzitiello",
+     "title": "Development Services Director",
+     "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/391466/2026.06.16_City_Council_Agenda__1_.pdf"
+    },
+    {
+     "name": "Jennifer Rogers",
+     "title": "City Clerk",
+     "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/391466/2026.06.16_City_Council_Agenda__1_.pdf"
+    }
+   ],
+   "contact": {
+    "phone": "509-942-7389",
+    "address": "Richland City Hall, 625 Swift Boulevard, Richland, WA",
+    "label": "the City Clerk's Office"
+   },
+   "confidence": "low",
+   "note": "NO COUNCIL ROSTER COULD BE READ. The city's website (www.richlandwa.gov) refused every request on 29 November 2026 ('Access Denied'), and its legislative portal returned no content, so the mayor, the six other council members and the Planning Commission are NOT recorded; confidence is low. The only city document read was the council's agenda for 16 June 2026 (hosted by the city's meeting-video provider), which gives the City Hall address, the City Clerk's Office phone and the two staff names recorded here as of that date; it names council members by surname only, which is not enough to address a letter. Richland has a council-manager government with seven council members elected at large who choose the mayor among themselves; no city seat appears in the official 3 November 2026 county results. WHICH GOVERNMENT. The tracker's point (2100 Horn Rapids Rd, 46.355118, -119.3108) falls just outside the city on the US Census Bureau boundary file, while land a few hundred metres north of it is inside the City of Richland on the same file, so the point sits on the city limit along Horn Rapids Road. The 16 June 2026 council agenda includes a resolution on a power interconnection agreement with 'Atlas Agro Data Center, LLC', so the city is treated as the deciding government; if the parcel proves to be outside the city, the Benton County commissioners decide (see the county record). Re-read the city's council page before using this record.",
+   "sources": [
+    "https://swagit-attachments.granicus.com/uploads/video/agenda_file/391466/2026.06.16_City_Council_Agenda__1_.pdf",
+    "https://results.votewa.gov/results/public/benton-county-wa/elections/20261103",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.3108&y=46.355118&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.3108&y=46.3575&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ]
   }
  }
