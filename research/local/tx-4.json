@@ -1,0 +1,1024 @@
+{
+ "state": "TX",
+ "checked": "2026-11-30",
+ "counties": {
+  "Brazoria County": {
+   "seat": "Angleton",
+   "website": "https://www.brazoriacountytx.gov/",
+   "leadershipPage": "https://www.brazoriacountytx.gov/government/commissioners_court/index.php",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "L.M. \"Matt\" Sebesta, Jr.",
+     "title": "County Judge",
+     "url": "https://www.brazoriacountytx.gov/government/commissioners_court/county_judge/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jay Burridge",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_1/index.php"
+    },
+    {
+     "name": "Ryan Cade",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_2/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Stacy Adams",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_3/index.php"
+    },
+    {
+     "name": "David Linder",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_4/index.php",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "phone": "(979) 864-1200",
+    "address": "237 East Locust Street, Angleton, TX 77515",
+    "label": "the County Judge's office"
+   },
+   "confidence": "medium",
+   "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. Brazoria County's results are kept by the County Clerk's elections office (brazoriacountyclerktx.gov), and that site refused every scripted request on 30 November 2026 (HTTP 403), so neither the results nor the list of candidates could be read; who won, and whether any incumbent ran, is not known here. Following the research rules, the holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county's own pages that day: the County Judge page and each commissioner's precinct page. No email is published for the judge or commissioners (the site prints only the county's public information mailbox). Precinct office phones: Pct 1 (979) 265-3953, Pct 2 (979) 864-1548, Pct 3 (281) 331-3197, Pct 4 979-345-1130. The County Judge's pages also cover tax abatement and the county's Chapter 381 economic development program. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.brazoriacountytx.gov/",
+    "https://www.brazoriacountytx.gov/government/commissioners_court/index.php",
+    "https://www.brazoriacountytx.gov/government/commissioners_court/county_judge/index.php",
+    "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_1/index.php",
+    "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_2/index.php",
+    "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_3/index.php",
+    "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_4/index.php"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Washington County": {
+   "seat": "Brenham",
+   "website": "https://www.co.washington.tx.us/",
+   "leadershipPage": "https://www.co.washington.tx.us/page/washington.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "John Durrenberger",
+     "title": "County Judge",
+     "email": "countyjudge@washingtoncountytx.gov",
+     "url": "https://www.co.washington.tx.us/page/washington.County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Kirk Hanath",
+     "title": "County Judge",
+     "url": "https://www.co.washington.tx.us/upload/page/10698/2026/2026%2011%2003/Election%20Summary%20Official.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Misti Corn",
+     "title": "Commissioner, Precinct 1",
+     "email": "misti.corn@washingtoncountytx.gov",
+     "url": "https://www.co.washington.tx.us/page/washington.Commissioners.Court"
+    },
+    {
+     "name": "Candice Bullock",
+     "title": "Commissioner, Precinct 2",
+     "email": "cbullock@washingtoncountytx.gov",
+     "url": "https://www.co.washington.tx.us/page/washington.Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jim Chisolm",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.washington.tx.us/upload/page/10698/2026/2026%2011%2003/Election%20Summary%20Official.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Chad Dismukes",
+     "title": "Commissioner, Precinct 3",
+     "email": "chad.dismukes@washingtoncountytx.gov",
+     "url": "https://www.co.washington.tx.us/page/washington.Commissioners.Court"
+    },
+    {
+     "name": "Dustin Majewski",
+     "title": "Commissioner, Precinct 4",
+     "email": "dmajewski@washingtoncountytx.gov",
+     "url": "https://www.co.washington.tx.us/page/washington.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "countyjudge@washingtoncountytx.gov",
+    "phone": "979-277-6220",
+    "address": "100 E Main Street, Suite 104, Brenham, TX 77833",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE AND COMMISSIONER PRECINCT 2 CHANGE ON 1 JANUARY 2027. The county's Elections Information page links, under 'OFFICIAL RESULTS', the summary report headed 'OFFICIAL RESULTS GENERAL ELECTION' (run 10 November 2026, 19 of 19 precincts), with an official reconciliation beside it. It shows: County Judge - Kirk Hanath (REP) 11,649, unopposed (Judge John Durrenberger was not on the ballot); Commissioner Precinct 2 - Jim Chisolm (REP) 3,326, unopposed (Candice Bullock was not on the ballot); Commissioner Precinct 3 - Chad Dismukes (REP, incumbent) 3,742, unopposed; Commissioner Precinct 4 - Dustin Majewski (REP, incumbent) 2,867, unopposed. The county's separate 'Elected Officials' page still lists Kirk Hanath as Commissioner, Precinct 3; the Commissioners Court page, read on 30 November 2026, lists Chad Dismukes in that seat and is the roster used here. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The judge's email is the address printed on the County Judge page (the link behind it still points to an older mailbox). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.washington.tx.us/",
+    "https://www.co.washington.tx.us/page/washington.Commissioners.Court",
+    "https://www.co.washington.tx.us/page/washington.County.Judge",
+    "https://www.co.washington.tx.us/page/washington.elections.officials",
+    "https://www.co.washington.tx.us/page/washington.elections.information",
+    "https://www.co.washington.tx.us/upload/page/10698/2026/2026%2011%2003/Election%20Summary%20Official.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Armstrong County": {
+   "seat": "Claude",
+   "website": "https://www.co.armstrong.tx.us/",
+   "leadershipPage": "https://www.co.armstrong.tx.us/page/armstrong.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Adam Ensey",
+     "title": "County Judge",
+     "email": "adam.ensey@co.armstrong.tx.us",
+     "url": "https://www.co.armstrong.tx.us/page/armstrong.County.Judge"
+    },
+    {
+     "name": "Tim Bagwell",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.armstrong.tx.us/page/armstrong.Commissioners.Court"
+    },
+    {
+     "name": "Clint Cornell",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.armstrong.tx.us/page/armstrong.Commissioners.Court"
+    },
+    {
+     "name": "Ned Dorsey",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.armstrong.tx.us/page/armstrong.Commissioners.Court"
+    },
+    {
+     "name": "Joe Neely",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.armstrong.tx.us/page/armstrong.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "adam.ensey@co.armstrong.tx.us",
+    "phone": "(806) 553-2860",
+    "address": "Armstrong County Courthouse, 101 Trice St, Claude, TX 79019",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "NO SEAT CHANGES. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot and all three incumbents were re-elected. The county's Elections page posts the 'Canvass County Votes Report' (Texas Secretary of State form, one office per page, each signed by the elections administrator on 9 November 2026 certifying 'the results as shown on the official canvass'; a scanned document read from the page images): County Judge - Adam Shane Ensey (REP) 769, unopposed; Commissioner Precinct 2 - Clint Douglas Cornell (REP) 137, Dustin Shane Sanders (DEM) 34; Commissioner Precinct 4 - Joe Ab Neely (REP) 237, unopposed. The same totals are in the text 'Unofficial Results Report'. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The Commissioners Court page prints the term ends (judge and Precincts 2 and 4: 12/31/2026; Precincts 1 and 3: 12/31/2028). Only the judge has a published email; commissioners' phones: Pct 1 (806) 922-1644, Pct 2 (806) 886-1050, Pct 3 (806) 683-4680, Pct 4 (806) 336-1040. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.armstrong.tx.us/",
+    "https://www.co.armstrong.tx.us/page/armstrong.County.Judge",
+    "https://www.co.armstrong.tx.us/page/armstrong.Commissioners.Court",
+    "https://www.co.armstrong.tx.us/page/armstrong.Elections",
+    "https://www.co.armstrong.tx.us/upload/page/5375/docs/2026%20General%20Election/Armstrong%20County%20TX%20Canvass%20County%20Report%20General%20Election%2011%203%202026.pdf",
+    "https://www.co.armstrong.tx.us/upload/page/5375/docs/2026%20General%20Election/ELECTION-UNOFFICIAL-RESULT-REPORT_11%203%202026.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Navarro County": {
+   "seat": "Corsicana",
+   "website": "https://www.co.navarro.tx.us/",
+   "leadershipPage": "https://www.co.navarro.tx.us/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Colby W. Karhan",
+     "title": "County Judge",
+     "email": "ckarhan@navarrocounty.org",
+     "url": "https://www.co.navarro.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Jason Grant",
+     "title": "Commissioner, Precinct 1",
+     "email": "jgrant@navarrocounty.org",
+     "url": "https://www.co.navarro.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Eddie Perry",
+     "title": "Commissioner, Precinct 2",
+     "email": "eperry@navarrocounty.org",
+     "url": "https://www.co.navarro.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Eddie Moore",
+     "title": "Commissioner, Precinct 3",
+     "email": "emoore@navarrocounty.org",
+     "url": "https://www.co.navarro.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "David Brewer",
+     "title": "Commissioner, Precinct 4",
+     "email": "dbrewer@navarrocounty.org",
+     "url": "https://www.co.navarro.tx.us/page/Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "ksouthard@navarrocounty.org",
+    "phone": "903-654-3030",
+    "address": "Commissioners Office, 300 W. 3rd Ave. Suite 2, Corsicana, Texas 75110",
+    "label": "the Commissioners Office"
+   },
+   "confidence": "high",
+   "note": "NO SEAT CHANGES. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot and all three incumbents were re-elected unopposed. The county's 'November 3rd, 2026 General Election' page links 'OFFICIAL Election Results', a summary report headed 'OFFICIAL RESULTS' (30 of 30 precincts): County Judge - Colby Karhan (REP) 13,628; Commissioner Pct 2 - Eddie Perry (REP) 3,307; Commissioner Pct 4 - David Brewer (REP) 4,031. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the Commissioners Office administrative coordinator's (Kim Southard), as printed on the court page. Office phones: judge 903-654-3025, Pct 1 903-654-3031, Pct 2 903-654-3032, Pct 3 903-654-3033, Pct 4 903-654-3034. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.navarro.tx.us/",
+    "https://www.co.navarro.tx.us/page/Commissioners.Court",
+    "https://www.co.navarro.tx.us/page/County.Judge",
+    "https://www.co.navarro.tx.us/page/Elections.2026",
+    "https://www.co.navarro.tx.us/upload/page/0134/docs/Elections/2026/Nov3/Results/11-3-2026%20Official%20Results.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Coryell County": {
+   "seat": "Gatesville",
+   "website": "https://coryellcountytx.gov/",
+   "leadershipPage": "https://coryellcountytx.gov/commissioners-court/",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Rob Erwin",
+     "title": "County Judge",
+     "url": "https://coryellcountytx.gov/commissioners-court/",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Kyle Matthews",
+     "title": "Commissioner, Precinct 1",
+     "email": "kyle.matthews@coryellcountytx.gov",
+     "url": "https://coryellcountytx.gov/commissioners-court/"
+    },
+    {
+     "name": "Scott Weddle",
+     "title": "Commissioner, Precinct 2",
+     "email": "scott.weddle@coryellcountytx.gov",
+     "url": "https://coryellcountytx.gov/commissioners-court/",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Ryan Basham",
+     "title": "Commissioner, Precinct 3",
+     "email": "ryan.basham@coryellcountytx.gov",
+     "url": "https://coryellcountytx.gov/commissioners-court/"
+    },
+    {
+     "name": "Keith Taylor",
+     "title": "Commissioner, Precinct 4",
+     "email": "keith.taylor@coryellcountytx.gov",
+     "url": "https://coryellcountytx.gov/commissioners-court/",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "cojudge.asst@coryellcountytx.gov",
+    "phone": "254-865-5911 ext. 301",
+    "address": "Coryell County Main Street Annex, 800 East Main Street Suite A, Gatesville, Texas 76528",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED; COMMISSIONER PRECINCTS 2 AND 4 ARE EXPECTED TO CHANGE ON 1 JANUARY 2027. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's elections page (kept by the tax assessor-collector) posts only '11-03-2026 Final Unofficial Results' (a cumulative report headed 'Unofficial Results'), unofficial precinct results and an unofficial reconciliation; no canvassed results were posted when read on 30 November 2026. Unofficial returns, each with one candidate: County Judge - Rob Erwin (REP, incumbent) 13,875; Commissioner Precinct 2 - Tully Meyer (REP) 2,904 (Scott Weddle is not a candidate); Commissioner Precinct 4 - Ray Ashby (REP) 3,459 (Keith Taylor is not a candidate). The terms of Weddle and Taylor end whoever wins. Following the research rules, the holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge; the contact email is the commissioners court executive assistant's mailbox in the judge's office. Commissioners' phones: Pct 1 254-206-0663, Pct 2 254-410-3389, Pct 3 254-865-4917, Pct 4 254-248-4184. The county lists a Development & Permitting Department; its staff were not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://coryellcountytx.gov/",
+    "https://coryellcountytx.gov/commissioners-court/",
+    "https://coryellcountytx.gov/county-judge/",
+    "https://coryellcountytax.com/elections/",
+    "https://coryellcountytax.com/wp-content/uploads/2026/11/final-unofficial-11-03-2026.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Freestone County": {
+   "seat": "Fairfield",
+   "website": "https://www.co.freestone.tx.us/",
+   "leadershipPage": "https://www.co.freestone.tx.us/page/freestone.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Lloyd L. Lane",
+     "title": "County Judge",
+     "url": "https://www.co.freestone.tx.us/page/freestone.County.Judge"
+    },
+    {
+     "name": "Andy Bonner",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.freestone.tx.us/page/freestone.Commissioners.Court"
+    },
+    {
+     "name": "Will McSwane",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.freestone.tx.us/page/freestone.Commissioners.Court"
+    },
+    {
+     "name": "Richard McGowan",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.freestone.tx.us/page/freestone.Commissioners.Court"
+    },
+    {
+     "name": "Clyde Ridge Jr.",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.freestone.tx.us/page/freestone.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "court.assistant@co.freestone.tx.us",
+    "phone": "903-389-3335",
+    "address": "118 East Commerce Street, Rm. 205, Fairfield, Texas 75840",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "NO SEAT CHANGES. County Judge and Commissioner Precincts 2, 3 and 4 were on the 3 November 2026 ballot and all four incumbents were re-elected. The county's Elections page posts the 'OFFICIAL CANVASS' (Texas Secretary of State 'Canvass County Votes Report', one office per page, each signed by the elections administrator on 17 November 2026 certifying 'the results as shown on the official canvass'; a scanned document read from the page images): County Judge - Lloyd Lynn Lane (REP), unopposed; Commissioner Precinct 2 - William Burton McSwane (REP) 1,468, unopposed; Commissioner Precinct 3 - Richard Lee McGowan (REP) 1,411, Opal C Oliver (DEM) 517; Commissioner Precinct 4 - Clyde Ellis Ridge, Jr (REP) 1,725, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge or commissioners; the contact email is the county judge's court/administrative assistant's mailbox, printed on the County Judge page. Commissioners' phones: Pct 1 903-389-3709, Pct 2 254-739-3444, Pct 3 903-879-6138, Pct 4 254-765-3888. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.freestone.tx.us/",
+    "https://www.co.freestone.tx.us/page/freestone.County.Judge",
+    "https://www.co.freestone.tx.us/page/freestone.Commissioners.Court",
+    "https://www.co.freestone.tx.us/page/Freestone.Elections",
+    "https://www.co.freestone.tx.us/upload/page/1902/OFFICIAL%20CANVASS%20SOS.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Floyd County": {
+   "seat": "Floydada",
+   "website": "https://www.co.floyd.tx.us/",
+   "leadershipPage": "https://www.co.floyd.tx.us/page/floyd.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Marty Lucke",
+     "title": "County Judge",
+     "url": "https://www.co.floyd.tx.us/page/floyd.County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Tanner R. Smith",
+     "title": "Commissioner, Precinct 1",
+     "email": "Precinct1@co.floyd.tx.us",
+     "url": "https://www.co.floyd.tx.us/page/floyd.Commissioners.Court"
+    },
+    {
+     "name": "Clint Bigham",
+     "title": "Commissioner, Precinct 2",
+     "email": "precinct2@co.floyd.tx.us",
+     "url": "https://www.co.floyd.tx.us/page/floyd.Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Tanner R. Young",
+     "title": "Commissioner, Precinct 3",
+     "email": "precinct3@co.floyd.tx.us",
+     "url": "https://www.co.floyd.tx.us/page/floyd.Commissioners.Court"
+    },
+    {
+     "name": "David Martinez",
+     "title": "Commissioner, Precinct 4",
+     "email": "precinct4@co.floyd.tx.us",
+     "url": "https://www.co.floyd.tx.us/page/floyd.Commissioners.Court",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "phone": "806-983-4905",
+    "address": "105 South Main Street, Room 105, Floydada, TX 79235",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'ELECTION NIGHT UNOFFICIAL RESULTS' (a cumulative report headed 'Unofficial Results', run at 9:44 PM on election night) and a scanned 'Unofficial Election Night Results'; no canvassed results were posted when read on 30 November 2026. In the unofficial returns all three incumbents are unopposed: County Judge - Marty Lucke (REP) 1,402; Commissioner Precinct 2 - Clint Bigham (REP) 441; Commissioner Precinct 4 - David Martinez (REP) 264, so no seat is expected to change. Following the research rules, the holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge; the commissioners' addresses are the precinct mailboxes linked from the court page. Commissioners' phones: Pct 1 806-777-1078, Pct 2 806-292-2576, Pct 3 (806) 983-9322, Pct 4 806-559-1115. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.floyd.tx.us/",
+    "https://www.co.floyd.tx.us/page/floyd.County.Judge",
+    "https://www.co.floyd.tx.us/page/floyd.Commissioners.Court",
+    "https://www.co.floyd.tx.us/page/floyd.Elections",
+    "https://www.co.floyd.tx.us/upload/page/1798/Cumulative%20Results-11-3-2026%2009-45-46%20PM.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Glasscock County": {
+   "seat": "Garden City",
+   "website": "https://www.co.glasscock.tx.us/",
+   "leadershipPage": "https://www.co.glasscock.tx.us/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Billy Ray Reynolds",
+     "title": "County Judge",
+     "url": "https://www.co.glasscock.tx.us/page/County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Charles Gully",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.glasscock.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Mark Halfmann",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.glasscock.tx.us/page/Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Carylon Frerich",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.glasscock.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "John Seidenberger",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.glasscock.tx.us/page/Commissioners.Court",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "phone": "432-354-2639",
+    "address": "PO Box 67, Garden City, TX 79739 (117 E. Currie)",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED; THE COUNTY JUDGE AND PRECINCT 4 SEATS ARE EXPECTED TO CHANGE ON 1 JANUARY 2027. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's 'Elections 2026' page posts only '11/3/2026 GENERAL ELECTION TALLY TOTALS', a tally sheet that is not marked official or canvassed; no canvass was posted when read on 30 November 2026. The tally lists one candidate for each seat: County Judge - Denice Batla 528 (Judge Billy Ray Reynolds is not a candidate); Commissioner Precinct 2 - Mark Halfmann (incumbent) 98; Commissioner Precinct 4 - Colton Fritz 134 (John Seidenberger is not a candidate). The terms of Reynolds and Seidenberger end whoever wins. Following the research rules, the holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge or commissioners. Commissioners' phones: Pct 1 432-354-2251, Pct 2 432-354-2498, Pct 3 432-268-6398, Pct 4 817-822-1771. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.glasscock.tx.us/",
+    "https://www.co.glasscock.tx.us/page/County.Judge",
+    "https://www.co.glasscock.tx.us/page/Commissioners.Court",
+    "https://www.co.glasscock.tx.us/page/Elections-2026",
+    "https://www.co.glasscock.tx.us/upload/page/0113/2026/11-3-26%20GENERAL%20ELECTION%20TALLY%20TOTALS.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Young County": {
+   "seat": "Graham",
+   "website": "https://www.co.young.tx.us/",
+   "leadershipPage": "https://www.co.young.tx.us/page/young.CommCourt",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Edwin (Win) S. Graham IV",
+     "title": "County Judge",
+     "email": "w.graham@youngcounty.org",
+     "url": "https://www.co.young.tx.us/page/young.County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Stacy Creswell",
+     "title": "Commissioner, Precinct 1",
+     "email": "s.creswell@youngcounty.org",
+     "url": "https://www.co.young.tx.us/page/young.CommCourt"
+    },
+    {
+     "name": "Scott Shook",
+     "title": "Commissioner, Precinct 2",
+     "email": "s.shook@youngcounty.org",
+     "url": "https://www.co.young.tx.us/page/young.CommCourt",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Alan Craig",
+     "title": "Commissioner, Precinct 3",
+     "email": "a.craig@youngcounty.org",
+     "url": "https://www.co.young.tx.us/page/young.CommCourt"
+    },
+    {
+     "name": "Jimmy Wiley",
+     "title": "Commissioner, Precinct 4",
+     "email": "commissionerpct4@youngcounty.org",
+     "url": "https://www.co.young.tx.us/page/young.CommCourt",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "w.graham@youngcounty.org",
+    "phone": "940-549-2030",
+    "address": "Young County Courthouse, 516 Fourth Street, Graham, Texas 76450",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED; ALL THREE SEATS ON THE BALLOT ARE EXPECTED TO CHANGE ON 1 JANUARY 2027. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot and none of the three incumbents was a candidate. The county's Elections page posts only 'November 3rd Unofficial Results' (a cumulative report headed 'Unofficial Results', run at 9:36 PM on election night); no canvassed results were posted when read on 30 November 2026. Unofficial returns: County Judge - John C. Bullock (REP) 4,103, Taylor Qualls (write-in) 2,021; Commissioner Precinct 2 - Travis Kunkel (REP) 1,726, unopposed; Commissioner Precinct 4 - Bobby Swetnam (REP) 1,222, unopposed. Judge Graham and Commissioners Shook and Wiley carry until 2027-01-01, the day the new terms begin, which holds whoever wins; each winner must be added with from 2027-01-01 once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email must move to the new judge's office on 1 January 2027. Commissioners' phones: Pct 1 940-549-0337, Pct 2 940-362-4301, Pct 3 940-564-0198, Pct 4 940-873-3333. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.young.tx.us/",
+    "https://www.co.young.tx.us/page/young.County.Judge",
+    "https://www.co.young.tx.us/page/young.CommCourt",
+    "https://www.co.young.tx.us/page/young.Elections",
+    "https://www.co.young.tx.us/upload/page/2681/2026/November%203rd%20Unofficial.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Kent County": {
+   "seat": "Jayton",
+   "website": "https://www.co.kent.tx.us/",
+   "leadershipPage": "https://www.co.kent.tx.us/page/kent.CountyJudge",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Layne Coulter",
+     "title": "County Judge",
+     "url": "https://www.co.kent.tx.us/page/kent.CountyJudge"
+    },
+    {
+     "name": "Turney Coulter",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.kent.tx.us/page/kent.Precinct-1"
+    },
+    {
+     "name": "Ray Hall",
+     "title": "Commissioner, Precinct 2",
+     "email": "roberthallmotors00@gmail.com",
+     "url": "https://www.co.kent.tx.us/page/kent.Precinct-2"
+    },
+    {
+     "name": "Debbie Myers",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.kent.tx.us/page/kent.Precinct-3"
+    },
+    {
+     "name": "Robert Graham",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.kent.tx.us/page/kent.Precinct-4"
+    }
+   ],
+   "contact": {
+    "form": "https://www.co.kent.tx.us/page/kent.CountyJudge",
+    "phone": "806-237-3373",
+    "address": "P. O. Box 6, 101 Main Street, Jayton, Texas 79528",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "NO SEAT CHANGES. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot and all three incumbents were re-elected unopposed. The county's Elections page links 'November 3rd, 2026 General Election OFFICIAL Results': County Judge - Layne Coulter 290; County Commissioner Precinct 2 - Ray Hall 86; County Commissioner Precinct 4 - Robert Graham 54. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county has no court roster page; each member has a page of their own. No email is published for the judge (the County Judge page has a contact form) or for Precincts 1, 3 and 4; the Precinct 2 address is a personal mailbox, as printed on the county page. Commissioners' phones: Pct 1 (806) 269-7233, Pct 2 (806) 237-2182, Pct 3 (325) 236-0644, Pct 4 (806) 237-2938. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.kent.tx.us/",
+    "https://www.co.kent.tx.us/page/kent.CountyJudge",
+    "https://www.co.kent.tx.us/page/kent.Precinct-1",
+    "https://www.co.kent.tx.us/page/kent.Precinct-2",
+    "https://www.co.kent.tx.us/page/kent.Precinct-3",
+    "https://www.co.kent.tx.us/page/kent.Precinct-4",
+    "https://www.co.kent.tx.us/page/kent.Elections",
+    "https://www.co.kent.tx.us/upload/page/11626/GENERAL%20ELECTION%20OFFICIAL%20RESULTS%2011.3.26.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Liberty County": {
+   "seat": "Liberty",
+   "website": "https://www.libertycountytx.gov/",
+   "leadershipPage": "https://www.libertycountytx.gov/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Jay H. Knight",
+     "title": "County Judge",
+     "url": "https://www.libertycountytx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Bruce Karbowski",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.libertycountytx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Greg Arthur",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.libertycountytx.gov/page/Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Wade Brown",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.libertycountytx.gov/upload/page/0204/Cumulative%20Results-11-5-2026%2003-31-56%20PM.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "David S. Whitmire",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.libertycountytx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Gerald Kolarik",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.libertycountytx.gov/page/Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "form": "https://www.libertycountytx.gov/page/County.Judge",
+    "phone": "(936) 336-4665",
+    "address": "1923 Sam Houston, Room 201, Liberty, TX 77575",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COMMISSIONER PRECINCT 2 CHANGES ON 1 JANUARY 2027. The county's 'Nov. 3, 2026 General Election' page lists, under 'Official Election Results', the canvass results, a cumulative report headed 'Official Results' (its file is dated 5 November 2026) and a signed reconciliation of official totals. The cumulative report shows, each with one candidate: County Judge - Jay Knight (REP, incumbent) 18,245; Commissioner Precinct 2 - Wade Brown (REP) 5,952 (Greg Arthur was not on the ballot); Commissioner Precinct 4 - Gerald Kolarik (REP, incumbent) 4,599. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No email is published for the judge or commissioners; the County Judge page has a contact form. Commissioners' phones: Pct 1 (936) 257-8255, Pct 2 (936) 298-2790, Pct 3 (281) 592-3571, Pct 4 (936) 258-5202. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.libertycountytx.gov/",
+    "https://www.libertycountytx.gov/page/Commissioners.Court",
+    "https://www.libertycountytx.gov/page/County.Judge",
+    "https://www.libertycountytx.gov/page/Comm1",
+    "https://www.libertycountytx.gov/page/Comm2",
+    "https://www.libertycountytx.gov/page/Comm3",
+    "https://www.libertycountytx.gov/page/Comm4",
+    "https://www.libertycountytx.gov/page/elections.2026-11-03",
+    "https://www.libertycountytx.gov/upload/page/0204/Cumulative%20Results-11-5-2026%2003-31-56%20PM.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Leon County": {
+   "seat": "Centerville",
+   "website": "https://www.co.leon.tx.us/",
+   "leadershipPage": "https://www.co.leon.tx.us/page/leon.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Byron Ryder",
+     "title": "County Judge",
+     "email": "byron.ryder@co.leon.tx.us",
+     "url": "https://www.co.leon.tx.us/page/leon.Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Andres de la Garza",
+     "title": "County Judge",
+     "url": "https://www.co.leon.tx.us/upload/page/4964/11032026/100326%20GENERAL%20ELECTION%20OFFICIAL%20TOTALS.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Joey Sullivan",
+     "title": "Commissioner, Precinct 1",
+     "email": "joey.sullivan@co.leon.tx.us",
+     "url": "https://www.co.leon.tx.us/page/leon.Commissioners.Court"
+    },
+    {
+     "name": "Newman Paul Bing",
+     "title": "Commissioner, Precinct 2",
+     "email": "paul.bing@co.leon.tx.us",
+     "url": "https://www.co.leon.tx.us/page/leon.Commissioners.Court"
+    },
+    {
+     "name": "Tommy Cunningham",
+     "title": "Commissioner, Precinct 3",
+     "email": "tommy.cunningham@co.leon.tx.us",
+     "url": "https://www.co.leon.tx.us/page/leon.Commissioners.Court"
+    },
+    {
+     "name": "Thomas J. Foley",
+     "title": "Commissioner, Precinct 4",
+     "email": "thomas.foley@co.leon.tx.us",
+     "url": "https://www.co.leon.tx.us/page/leon.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "byron.ryder@co.leon.tx.us",
+    "phone": "903-536-2331",
+    "address": "130 E. St. Mary, P. O. Box 429, Centerville, TX 75833",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The county's Elections page posts, under the 3 November 2026 general election, the 'Election Total' summary report headed 'OFFICIAL RESULTS' (run 16 November 2026; a scanned document read from the page images), beside the notice of canvass and the canvass itself. It shows: County Judge - Andres de la Garza (REP) 6,278, unopposed (Judge Byron Ryder was not on the ballot); County Commissioner Pct 2 - Newman Paul Bing (REP, incumbent) 1,353, unopposed; County Commissioner Pct 4 - Thomas J. Foley (REP, incumbent) 1,814, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The judge's email is the link on the County Judge page; the contact email must move to the new judge's office on 1 January 2027. Commissioners' phones: Pct 1 903-536-3299, Pct 2 903-545-2471, Pct 3 903-626-4656, Pct 4 936-396-3427. The County Judge page posts the Leon County Subdivision Requirements. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.leon.tx.us/",
+    "https://www.co.leon.tx.us/page/leon.Commissioners.Court",
+    "https://www.co.leon.tx.us/page/leon.County.Judge",
+    "https://www.co.leon.tx.us/page/leon.Elections",
+    "https://www.co.leon.tx.us/upload/page/4964/11032026/100326%20GENERAL%20ELECTION%20OFFICIAL%20TOTALS.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Matagorda County": {
+   "seat": "Bay City",
+   "website": "https://www.matagordatx.gov/",
+   "leadershipPage": "https://www.matagordatx.gov/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Bobby Seiferman",
+     "title": "County Judge",
+     "email": "bseiferman@matagordatx.gov",
+     "url": "https://www.matagordatx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Edward \"Bubba\" Cook",
+     "title": "Commissioner, Precinct 1",
+     "email": "spawlosky@matagordatx.gov",
+     "url": "https://www.matagordatx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Mike Estlinbaum",
+     "title": "Commissioner, Precinct 2",
+     "email": "mestlinbaum@matagordatx.gov",
+     "url": "https://www.matagordatx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Troy Shimek",
+     "title": "Commissioner, Precinct 3",
+     "email": "tshimek@matagordatx.gov",
+     "url": "https://www.matagordatx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Charles \"Bubba\" Frick",
+     "title": "Commissioner, Precinct 4",
+     "email": "pct4@matagordatx.gov",
+     "url": "https://www.matagordatx.gov/page/Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "aespinolda@matagordatx.gov",
+    "phone": "(979) 244-7605",
+    "address": "1700 7th Street, Room 301, Bay City, Texas 77414",
+    "label": "the Commissioners Court Secretary"
+   },
+   "confidence": "high",
+   "note": "NO SEAT CHANGES. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot and all three incumbents were re-elected. The county's Elections page links 'Cumulative Results - Official', a report headed 'Official Results' (run 12 November 2026, 15 of 15 polling places): County Judge - Bobby Seiferman (REP) 7,031 (78.68%), Patrick Brown (write-in) 1,905; Commissioner Precinct 2 - Mike Estlinbaum (REP) 1,906 (66.34%), Rob Noster (write-in) 967; Commissioner Precinct 4 - Charles 'Bubba' Frick (REP) 1,694, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are as linked on the Commissioners Court page: the Precinct 1 and Precinct 4 links go to precinct office mailboxes, not personal ones, and the judge's address is printed there (the County Judge page still shows his older co.matagorda.tx.us address). The contact email is the Commissioners Court Secretary's. Commissioners' phones: Pct 1 (979) 245-3914, Pct 2 (979) 863-7861, Pct 3 (361) 972-2719, Pct 4 (361) 588-6866. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.matagordatx.gov/",
+    "https://www.matagordatx.gov/page/Commissioners.Court",
+    "https://www.matagordatx.gov/page/County.Judge",
+    "https://www.matagordatx.gov/page/Elections",
+    "https://www.matagordatx.gov/upload/page/0087/Cumulative%20Results-11-12-2026%2003-01-45%20PM.pdf"
+   ],
+   "checked": "2026-11-30"
+  }
+ },
+ "munis": {
+  "Brazoria County|Brazoria County": {
+   "municipality": "Unincorporated Brazoria County, west of Angleton",
+   "type": "unincorporated community",
+   "note": "The tracker's place is the county itself and the address of the CleanSpark Data Center is listed as unknown; only a point is given (29.182318, -95.47511). That point is about 5 km west of central Angleton and falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer. The nearest city limits, those of Angleton and the Village of Bailey's Prairie, are between 1 and 2 km away. If the project is where the point is, no city zoning applies; the Brazoria County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone. If the real site turns out to be inside Angleton or another city, that city's council zones it; no city officials were collected.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.47511&y=29.182318&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Washington County|Brenham": {
+   "municipality": "City of Brenham",
+   "type": "city",
+   "website": "https://www.cityofbrenham.org/",
+   "bodies": [
+    {
+     "name": "Brenham City Council",
+     "role": "governing",
+     "url": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+     "form": "https://cityofbrenham.online/email-elected-officials",
+     "phone": "979-337-7200",
+     "address": "City Hall, 200 W. Vulcan St., Brenham, TX 77833",
+     "members": [
+      {
+       "name": "Atwood C. Kenjura",
+       "title": "Mayor"
+      },
+      {
+       "name": "Steve Soman",
+       "title": "Councilmember, Ward 1"
+      },
+      {
+       "name": "Albert Wright",
+       "title": "Councilmember, Ward 2"
+      },
+      {
+       "name": "Paul F. LaRoche, III",
+       "title": "Councilmember, Ward 3"
+      },
+      {
+       "name": "Adonna Saunders",
+       "title": "Councilmember, Ward 4"
+      },
+      {
+       "name": "Clint Kolby",
+       "title": "Mayor Pro Tem, Position 5 At Large"
+      },
+      {
+       "name": "Leah Cook",
+       "title": "Councilmember, Position 6 At Large"
+      }
+     ]
+    },
+    {
+     "name": "Brenham Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.cityofbrenham.org/city_government/boards___committees/planning_zoning_commission_(p_z).php",
+     "email": "khodde@cityofbrenham.org",
+     "phone": "979-337-7220",
+     "address": "City Hall, 200 W. Vulcan St., Brenham, TX 77833",
+     "members": [
+      {
+       "name": "M. Keith Behrens",
+       "title": "Commissioner, Position 1"
+      },
+      {
+       "name": "Darren Heine",
+       "title": "Commissioner, Position 2"
+      },
+      {
+       "name": "Cayte Neil",
+       "title": "Commissioner, Position 3"
+      },
+      {
+       "name": "Cyndee Smith",
+       "title": "Commissioner, Position 4"
+      },
+      {
+       "name": "Dr. Deanna Alfred",
+       "title": "Commissioner, Position 5"
+      },
+      {
+       "name": "Calvin Kossie",
+       "title": "Commissioner, Position 6"
+      },
+      {
+       "name": "Christopher Cangelosi",
+       "title": "Commissioner, Position 7"
+      }
+     ]
+    },
+    {
+     "name": "Brenham Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.cityofbrenham.org/city_government/boards___committees/board_of_adjustments_(boa).php",
+     "email": "khodde@cityofbrenham.org",
+     "phone": "979-337-7220",
+     "address": "City Hall, 200 W. Vulcan St., Brenham, TX 77833",
+     "members": [
+      {
+       "name": "Darren Huckert",
+       "title": "Member, Position 1"
+      },
+      {
+       "name": "Arlen Thielemann",
+       "title": "Member, Position 2"
+      },
+      {
+       "name": "Jon Hodde",
+       "title": "Member, Position 3"
+      },
+      {
+       "name": "Dax Flisowski",
+       "title": "Member, Position 4"
+      },
+      {
+       "name": "Mary Lou Winkelmann",
+       "title": "Member, Position 5"
+      },
+      {
+       "name": "Walt Edmunds",
+       "title": "Alternate Member"
+      },
+      {
+       "name": "Justin Wade Dreyer",
+       "title": "Alternate Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Megan Mainer",
+     "title": "City Manager",
+     "email": "mmainer@cityofbrenham.org",
+     "url": "https://www.cityofbrenham.org/city_government/administration/index.php"
+    },
+    {
+     "name": "Stephanie Doland",
+     "title": "Development Services Director",
+     "email": "sdoland@cityofbrenham.org",
+     "url": "https://www.cityofbrenham.org/departments/development_services/index.php"
+    },
+    {
+     "name": "Shauna Laauwe, AICP",
+     "title": "City Planner",
+     "email": "slaauwe@cityofbrenham.org",
+     "url": "https://www.cityofbrenham.org/departments/development_services/index.php"
+    }
+   ],
+   "contact": {
+    "form": "https://cityofbrenham.online/email-elected-officials",
+    "phone": "979-337-7200",
+    "address": "City Hall, 200 W. Vulcan St., Brenham, TX 77833",
+    "label": "Brenham City Hall"
+   },
+   "confidence": "high",
+   "note": "The Viridien Data Center site (2602 Longwood Drive; 30.140465, -96.40983) is inside the Brenham city limits on both the US Census Bureau boundary file and the Texas Department of Transportation city boundary layer, so the City of Brenham zones it: the Planning & Zoning Commission holds the hearing and recommends, the City Council decides rezonings, and the Board of Adjustment hears variances and appeals. No Brenham seat was on the 3 November 2026 ballot: the council page's term notes show four-year terms ending in 2027 (Mayor, Wards 2 and 4) and 2029 (Wards 1 and 3, Positions 5 and 6). The city publishes no individual council emails; each member's 'Send a message' link goes to the city's email-elected-officials form. The P&Z and Board of Adjustment email is the staff liaison's (Kim Hodde, Development Services), as printed on the board pages; the boards' pages list positions by number and name no chair. The P&Z terms in Positions 3, 4 and 7 and the Board of Adjustment terms in Positions 1, 2 and 4 expire on 31 December 2026; reappointments were not yet posted on 30 November 2026.",
+   "sources": [
+    "https://www.cityofbrenham.org/",
+    "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+    "https://www.cityofbrenham.org/city_government/boards___committees/planning_zoning_commission_(p_z).php",
+    "https://www.cityofbrenham.org/city_government/boards___committees/board_of_adjustments_(boa).php",
+    "https://www.cityofbrenham.org/city_government/administration/index.php",
+    "https://www.cityofbrenham.org/departments/development_services/index.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.40983&y=30.140465&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Armstrong County|Claude": {
+   "municipality": "Unincorporated Armstrong County, south of Claude",
+   "type": "unincorporated community",
+   "note": "The Goodnight Campus / Project Llano site (10001 Lima Rd; 35.018444, -101.311516) is not in the City of Claude. The point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km; Claude is the postal name. No city zoning applies; the Armstrong County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.311516&y=35.018444&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Navarro County|Corsicana": {
+   "municipality": "Unincorporated Navarro County, south-west of Corsicana",
+   "type": "unincorporated community",
+   "note": "The Riot Platforms site (6980 Farm to Market Rd 709; 31.963621, -96.521034) is not in the City of Corsicana. The point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer. The nearest city limit is the Town of Oak Valley's, between 500 m and 1 km away; no other city limit is within 3 km. Corsicana is the postal name. No city zoning applies; the Navarro County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.521034&y=31.963621&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Coryell County|Coryell": {
+   "municipality": "Fort Hood military reservation (unincorporated Coryell County)",
+   "type": "unincorporated community",
+   "note": "The tracker's 'Coryell' is not a city. The Fort Hood Data Center point (31.155802, -97.80226) is inside the Army post, which the US Census Bureau boundary files still label Fort Cavazos (its Military Installations layer and the 'Fort Cavazos' county subdivision), in Coryell County between Copperas Cove and Killeen. It falls outside every city on the Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km. No city zoning applies. On federal military land the US Army decides the use of the site, not a local board; the Coryell County Commissioners Court cannot zone and its tax abatement, subdivision and road powers reach only what lies outside the post or is privately owned.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.80226&y=31.155802&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Special_Land_Use_Areas/MapServer/3/query?geometry=-97.80226%2c31.155802&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=NAME%2cBASENAME&returnGeometry=false&f=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Freestone County|Fairfield": {
+   "municipality": "Unincorporated Freestone County, north of Fairfield",
+   "type": "unincorporated community",
+   "note": "The CyrusOne Fairfield site (next to the Freestone Energy Center, 1366 FM 488; 31.893915, -96.11786) is not in the City of Fairfield. The point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km; Fairfield is the postal name. No city zoning applies; the Freestone County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.11786&y=31.893915&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Floyd County|Floydada": {
+   "municipality": "Unincorporated Floyd County, south of Floydada",
+   "type": "unincorporated community",
+   "note": "The Amazon / Floydada Data Center site (1120 County Road 312, the Floydada Country Club golf course; 33.883636, -101.37104) is not in the City of Floydada. The point is about 11 km south of the city and falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km; Floydada is the postal name. No city zoning applies; the Floyd County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.37104&y=33.883636&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Glasscock County|Glasscock County": {
+   "municipality": "Unincorporated Glasscock County",
+   "type": "unincorporated community",
+   "note": "The tracker gives no address for the Lone Star Project, only a point (31.788517, -101.581985). That point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km (the county seat, Garden City, is itself unincorporated on both files). No city zoning applies; the Glasscock County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.581985&y=31.788517&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Young County|Graham": {
+   "municipality": "Unincorporated Young County, west of Graham",
+   "type": "unincorporated community",
+   "note": "The Project Saltworks site (between FM 61 and FM 209, south of Lake Graham; 33.116802, -98.64048) is not in the City of Graham. The tracker gives a description, not a street address; its point is about 6 km west of the city centre and falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km. No city zoning applies; the Young County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-98.64048&y=33.116802&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Kent County|Jayton": {
+   "municipality": "Unincorporated Kent County, west of Jayton",
+   "type": "unincorporated community",
+   "note": "The Project Hyper - Spur Building 1 site (County Rd 233 and P2390; 33.323254, -100.94391) is not in the City of Jayton. The point is about 35 km west of Jayton and falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km. No city zoning applies; the Kent County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.94391&y=33.323254&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Liberty County|Liberty": {
+   "municipality": "Unincorporated Liberty County, outside Liberty",
+   "type": "unincorporated community",
+   "note": "THE SITE POINT IS OUTSIDE THE LIBERTY CITY LIMITS on the boundary files, but close to them. The tracker gives a description, not a street address (BaRupOn Data Center, near Hwy 90 / Liberty American Multi-Sourced Power and Innovation Hub; 30.04849, -94.67973). That point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer; the nearest City of Liberty limit is between 1 and 2 km away. Unless the land has been annexed since those files, or the campus reaches into the city, the Liberty City Council does not vote on zoning there; City of Liberty officials were not collected. No city zoning applies; the Liberty County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.67973&y=30.04849&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Leon County|Marquez": {
+   "municipality": "Unincorporated Leon County, north of Marquez",
+   "type": "unincorporated community",
+   "note": "The Kahla Project site (near Long Hollow Rd; 31.319128, -96.26737) is not in the City of Marquez. The point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km; Marquez is the postal name. No city zoning applies; the Leon County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.26737&y=31.319128&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Matagorda County|Matagora County": {
+   "municipality": "Unincorporated Matagorda County",
+   "type": "unincorporated community",
+   "note": "The tracker's place is the county itself (spelled 'Matagora County') and it gives no address for the 'Matagorda County Data Centers', only a point (28.74159, -95.9322). That point is about 28 km south of Bay City and falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 3 km. If the project is where the point is, no city zoning applies; the Matagorda County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone. If the real site turns out to be inside Bay City or Palacios, that city's council zones it.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.9322&y=28.74159&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  }
+ }
+}

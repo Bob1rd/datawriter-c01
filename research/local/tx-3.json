@@ -2,6 +2,213 @@
  "state": "TX",
  "checked": "2026-11-30",
  "counties": {
+  "Hood County": {
+   "seat": "Granbury",
+   "website": "https://www.hoodcounty.texas.gov/",
+   "leadershipPage": "https://www.hoodcounty.texas.gov/government/county_commissioners/commissioner_and_precinct_information.php",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Ron Massingill",
+     "title": "County Judge",
+     "url": "https://www.hoodcounty.texas.gov/courts/county_judge/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Mark Lowery",
+     "title": "County Judge",
+     "url": "https://results.enr.clarityelections.com/TX/Hood/127400/387237/json/en/summary.json",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Kevin Andrews",
+     "title": "Commissioner, Precinct 1",
+     "email": "kandrews@hoodcounty.texas.gov",
+     "url": "https://www.hoodcounty.texas.gov/government/county_commissioners/com_one.php"
+    },
+    {
+     "name": "Nannette Samuelson",
+     "title": "Commissioner, Precinct 2",
+     "email": "nsamuelson@hoodcounty.texas.gov",
+     "url": "https://www.hoodcounty.texas.gov/government/county_commissioners/com_two.php"
+    },
+    {
+     "name": "Jack Wilson",
+     "title": "Commissioner, Precinct 3",
+     "email": "jwilson@hoodcounty.texas.gov",
+     "url": "https://www.hoodcounty.texas.gov/government/county_commissioners/com_three.php"
+    },
+    {
+     "name": "Dave Eagle",
+     "title": "Commissioner, Precinct 4",
+     "email": "deagle@hoodcounty.texas.gov",
+     "url": "https://www.hoodcounty.texas.gov/government/county_commissioners/com_four.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Hood County Development Commission",
+     "role": "planning",
+     "url": "https://www.hoodcounty.texas.gov/government/boards,_commissions_and_districts/hood_county_development_commission.php",
+     "email": "development@hoodcounty.texas.gov",
+     "phone": "817-408-2515",
+     "address": "Hood County Development Department, 5417 Acton Hwy, Granbury, TX 76049",
+     "members": [
+      {
+       "name": "Christine Leftwich",
+       "title": "Ex-officio Chairperson",
+       "email": "countyclerk@hoodcounty.texas.gov"
+      },
+      {
+       "name": "Gary Davis",
+       "title": "Member, Precinct 1"
+      },
+      {
+       "name": "Matt Long",
+       "title": "Member, Precinct 2",
+       "email": "matt.long@hoodcounty.texas.gov"
+      },
+      {
+       "name": "Todd Garner",
+       "title": "Member, Precinct 3"
+      },
+      {
+       "name": "Robert Carter",
+       "title": "Member, Precinct 4"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "817-579-3300",
+    "address": "Hood County Commissioners Court, 100 E Pearl St, Granbury, TX 76048",
+    "label": "the Commissioners Court"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The county Elections Administration page links its results site, whose page header reads 'Official Results' (last updated 18 November 2026). It shows: County Judge - Mark Lowery (REP) 24,831, unopposed (Judge Ron Massingill was not on the ballot); County Commissioner Precinct 2 - Nannette Samuelson (REP, incumbent) 7,141, unopposed; County Commissioner Precinct 4 - Dave Eagle (REP, incumbent) 5,037, unopposed. The results site is built by script, so the figures were read from its data file. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county publishes no email address for the county judge (office phone 817-579-3200), so the court's phone and courthouse address are given as the contact. HOOD COUNTY HAS AN EXTRA REVIEW STEP: under Local Government Code Chapter 231, Subchapter K the Commissioners Court has adopted Development Permit Regulations, and a five-member Development Commission (re-established and appointed on 9 December 2025; it meets on the third Thursday of the month) reviews proposed development and recommends to the Commissioners Court whether it conforms with the regulations; the court decides. The Development Department's director is not named on its page. The court meets on the second and fourth Tuesday at 9:00 AM at the Ralph H. Walton Jr. Justice Center, 1200 W. Pearl St., Granbury. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.hoodcounty.texas.gov/",
+    "https://www.hoodcounty.texas.gov/government/county_commissioners/index.php",
+    "https://www.hoodcounty.texas.gov/government/county_commissioners/commissioner_and_precinct_information.php",
+    "https://www.hoodcounty.texas.gov/government/county_commissioners/com_one.php",
+    "https://www.hoodcounty.texas.gov/government/county_commissioners/com_two.php",
+    "https://www.hoodcounty.texas.gov/government/county_commissioners/com_three.php",
+    "https://www.hoodcounty.texas.gov/government/county_commissioners/com_four.php",
+    "https://www.hoodcounty.texas.gov/courts/county_judge/index.php",
+    "https://www.hoodcounty.texas.gov/government/boards,_commissions_and_districts/hood_county_development_commission.php",
+    "https://www.hoodcounty.texas.gov/departments/development/index.php",
+    "https://www.hoodcounty.texas.gov/departments/elections_administration/index.php",
+    "https://results.enr.clarityelections.com/TX/Hood/127400/",
+    "https://results.enr.clarityelections.com/TX/Hood/127400/387237/json/en/summary.json",
+    "https://results.enr.clarityelections.com/TX/Hood/127400/387237/json/en/electionsettings.json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Bowie County": {
+   "seat": "New Boston",
+   "website": "https://www.bowiecounty.org/",
+   "leadershipPage": "https://www.bowiecounty.org/1194/Commissioners",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Bobby Howell",
+     "title": "County Judge",
+     "url": "https://www.bowiecounty.org/1215/County-Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Josh Davis",
+     "title": "County Judge",
+     "url": "https://www.bowiecounty.org/DocumentCenter/View/2182/11032026-Official-Results-Summary",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Sammy Stone",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.bowiecounty.org/1194/Commissioners"
+    },
+    {
+     "name": "Tom Whitten",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.bowiecounty.org/1194/Commissioners"
+    },
+    {
+     "name": "James Strain",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.bowiecounty.org/1194/Commissioners"
+    },
+    {
+     "name": "Mike Carter",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.bowiecounty.org/1194/Commissioners"
+    }
+   ],
+   "contact": {
+    "phone": "903-628-6718",
+    "address": "Bowie County Courthouse, 710 James Bowie Drive, New Boston, TX 75570",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The county's Elections page posts the '11.03.2026 Official Results Summary' (headed 'OFFICIAL RESULTS') and the Commissioners Court's signed order canvassing the general election, adopted on 13 November 2026 (a scanned page, read from the image). The results show: County Judge - Josh Davis (REP) 20,509, unopposed (Judge Bobby Howell was not on the ballot); County Commissioner Pct 2 - Tom Whitten (REP, incumbent) 6,804, unopposed; County Commissioner Pct 4 - Mike Carter (REP, incumbent) 6,062, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county publishes no email address for the judge or the commissioners, so none is given; write to the courthouse or phone. Precinct offices: Pct 1 903-838-8691, Pct 2 903-838-6171, Pct 3 903-667-5116, Pct 4 903-628-2278. The court meets on the 2nd floor of the courthouse in New Boston and takes public comments; the County Judge's page links the county's tax abatement guidelines and criteria. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.bowiecounty.org/",
+    "https://www.bowiecounty.org/1194/Commissioners",
+    "https://www.bowiecounty.org/1215/County-Judge",
+    "https://www.bowiecounty.org/1195/Commissioners-Court-Page",
+    "https://www.bowiecounty.org/1239/Elections",
+    "https://www.bowiecounty.org/DocumentCenter/View/2182/11032026-Official-Results-Summary",
+    "https://www.bowiecounty.org/DocumentCenter/View/2192/November-3rd-Signed-Canvass-Order-11132026"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Wilbarger County": {
+   "seat": "Vernon",
+   "website": "https://www.co.wilbarger.tx.us/",
+   "leadershipPage": "https://www.co.wilbarger.tx.us/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Greg Tyra",
+     "title": "County Judge",
+     "url": "https://www.co.wilbarger.tx.us/page/County.Judge"
+    },
+    {
+     "name": "Billy Taylor",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.wilbarger.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Phillip Graf",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.wilbarger.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Caul Craighead",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.wilbarger.tx.us/page/Commissioners.Court"
+    },
+    {
+     "name": "Josh Patterson",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.wilbarger.tx.us/page/Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "phone": "(940) 553-2300",
+    "address": "Wilbarger County Courthouse, 1700 Wilbarger Street, Room 12, Vernon, TX 76384",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "No seat changes hands. The county's Elections 2026 page posts 'Official Results for General Election November 3, 2026', a scanned 'Canvass Results Report' headed 'Official Results' (4 of 4 precincts, run 9 November 2026; read from the page images), next to the 'Election Reconciliation - Official Totals'. It shows: County Judge - Greg Tyra (DEM, incumbent) 1,716, Britt Ferguson (REP) 1,199, Dan Buesing (write-in) 465; County Commissioner Precinct 2 - Phillip Graf (REP, incumbent) 992, unopposed; County Commissioner Precinct 4 - Josh Patterson (REP, incumbent) 365, unopposed. The page does not post the canvass order itself. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county publishes no email address for the judge or the commissioners, so none is given; write to the courthouse or phone. Commissioners' phones: Pct 1 940-886-8890, Pct 2 (940) 552-7742, Pct 3 (940) 887-9251, Pct 4 (940) 839-5204. The court meets on the 2nd and 4th Monday of the month at 9:00 AM. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.wilbarger.tx.us/",
+    "https://www.co.wilbarger.tx.us/page/Commissioners.Court",
+    "https://www.co.wilbarger.tx.us/page/County.Judge",
+    "https://www.co.wilbarger.tx.us/page/Elections.2026",
+    "https://www.co.wilbarger.tx.us/upload/page/0113/2026/2026%20Runoff/2026%20General/Official%20Results%20for%20General%20Election%20November%203%202026.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
   "Briscoe County": {
    "seat": "Silverton",
    "website": "https://www.co.briscoe.tx.us/",
@@ -60,6 +267,58 @@
     "https://www.co.briscoe.tx.us/page/briscoe.County.Judge",
     "https://www.co.briscoe.tx.us/page/briscoe.Elections",
     "https://www.co.briscoe.tx.us/upload/page/5196/11.03.2026%20General%20Election%20Official%20Results.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Shackelford County": {
+   "seat": "Albany",
+   "website": "https://www.shackelfordcounty.org/",
+   "leadershipPage": "https://www.shackelfordcounty.org/page/shackelford.Commissioner",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "John Viertel",
+     "title": "County Judge",
+     "email": "john.viertel@shackelfordcounty.org",
+     "url": "https://www.shackelfordcounty.org/page/shackelford.County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Steve Riley",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.shackelfordcounty.org/page/shackelford.Commissioner"
+    },
+    {
+     "name": "Ace Reames",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.shackelfordcounty.org/page/shackelford.Commissioner",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Lanham Martin",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.shackelfordcounty.org/page/shackelford.Commissioner"
+    },
+    {
+     "name": "David White",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.shackelfordcounty.org/page/shackelford.Commissioner",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "john.viertel@shackelfordcounty.org",
+    "phone": "325-762-9405",
+    "address": "Shackelford County Courthouse, 2nd Floor, 225 South Main Street (P.O. Box 2797), Albany, TX 76430",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial General Election Results' for that election; no canvassed or official results were posted when read on 30 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster itself was read on the county's own pages. The county publishes no email address for the commissioners; the contact email is the county judge's own published address. Commissioners' mailing address: P.O. Box 3067, Albany, TX 76430. The court meets on the second and fourth Mondays. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.shackelfordcounty.org/",
+    "https://www.shackelfordcounty.org/page/shackelford.Commissioner",
+    "https://www.shackelfordcounty.org/page/shackelford.County.Judge",
+    "https://www.shackelfordcounty.org/page/shackelford.Elections"
    ],
    "checked": "2026-11-30"
   },
@@ -180,6 +439,137 @@
    ],
    "checked": "2026-11-30"
   },
+  "Grimes County": {
+   "seat": "Anderson",
+   "website": "https://grimescountytexas.gov/",
+   "leadershipPage": "https://grimescountytexas.gov/judge-precincts",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Joe Fauth III",
+     "title": "County Judge",
+     "email": "joe.fauth@grimescountytexas.gov",
+     "url": "https://grimescountytexas.gov/judge-precincts"
+    },
+    {
+     "name": "Chad Mallett",
+     "title": "Commissioner, Precinct 1",
+     "email": "chad.mallett@grimescountytexas.gov",
+     "url": "https://grimescountytexas.gov/judge-precincts"
+    },
+    {
+     "name": "David Tullos",
+     "title": "Commissioner, Precinct 2",
+     "email": "david.tullos@grimescountytexas.gov",
+     "url": "https://grimescountytexas.gov/judge-precincts",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Carter D. Benton",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://grimescountytexas.gov/uploads/dm/91916/11.03.2026_OFFICIAL_SIGNED_Canvass%20Results%20Report.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Michael Raska",
+     "title": "Commissioner, Precinct 3",
+     "email": "michael.raska@grimescountytexas.gov",
+     "url": "https://grimescountytexas.gov/judge-precincts"
+    },
+    {
+     "name": "Phillip Cox",
+     "title": "Commissioner, Precinct 4",
+     "email": "phillip.cox@grimescountytexas.gov",
+     "url": "https://grimescountytexas.gov/judge-precincts",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Greg A. Mock",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://grimescountytexas.gov/uploads/dm/91916/11.03.2026_OFFICIAL_SIGNED_Canvass%20Results%20Report.pdf",
+     "from": "2027-01-01"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Cherie Wagner",
+     "title": "Commissioners Court Coordinator & Executive Assistant to County Judge",
+     "email": "cherie.wagner@grimescountytexas.gov",
+     "url": "https://grimescountytexas.gov/judge-precincts"
+    }
+   ],
+   "contact": {
+    "email": "joe.fauth@grimescountytexas.gov",
+    "phone": "936-873-4475",
+    "address": "Grimes County Judge, 270 FM 149 W, Anderson, TX 77830",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "TWO COMMISSIONER SEATS CHANGE ON 1 JANUARY 2027. The county Elections Department's results page for the 3 November 2026 election (still titled 'Unofficial Results') holds the '11.03.2026 OFFICIAL SIGNED Canvass Results Report', posted 11 November 2026: a scanned 'Canvass Results Report' run on 10 November 2026 and signed on each page (read from the page images), with the 'OFFICIAL Election Reconciliation Totals'. It shows: County Judge - Joe Fauth III (REP, incumbent) 8,170, Joseph Reznicek (write-in) 1,878; County Commissioner Precinct No. 2 - Carter D. Benton (REP) 3,126, unopposed (Commissioner David Tullos was not on the ballot); County Commissioner Precinct No. 4 - Greg A. Mock (REP) 1,698, Taylor Jean Perry (DEM) 694 (Commissioner Phillip Cox was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address; the Commissioners Court coordinator's line is 936-873-4476. Commissioners' phones: Pct 1 936-870-5179, Pct 2 (936) 306-3604, Pct 3 936-873-3916, Pct 4 936-873-3925. The county's Development Services office was not read. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://grimescountytexas.gov/",
+    "https://grimescountytexas.gov/judge-precincts",
+    "https://grimescountytexas.gov/voters",
+    "https://grimescountytexas.gov/index.asp?SEC={9C5A9278-6517-495F-A6A0-6E7B8EAED779}",
+    "https://grimescountytexas.gov/index.asp?SEC={A87C6BE9-08A0-4BB9-A46F-8205A57D6DA3}",
+    "https://grimescountytexas.gov/uploads/dm/91916/11.03.2026_OFFICIAL_SIGNED_Canvass%20Results%20Report.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Austin County": {
+   "seat": "Bellville",
+   "website": "https://www.austincounty.com/",
+   "leadershipPage": "https://www.austincounty.com/page/austin.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Tim Lapham",
+     "title": "County Judge",
+     "email": "TLapham@AustinCounty.com",
+     "url": "https://www.austincounty.com/page/austin.County.Judge"
+    },
+    {
+     "name": "Greg Mikel",
+     "title": "Commissioner, Precinct 1",
+     "email": "gregm@austincounty.com",
+     "url": "https://www.austincounty.com/page/austin.Commissioners.Court"
+    },
+    {
+     "name": "Robert \"Bobby\" Rinn",
+     "title": "Commissioner, Precinct 2",
+     "email": "BRinn@AustinCounty.com",
+     "url": "https://www.austincounty.com/page/austin.Commissioners.Court"
+    },
+    {
+     "name": "Leroy Cerny",
+     "title": "Commissioner, Precinct 3",
+     "email": "pct3@AustinCounty.com",
+     "url": "https://www.austincounty.com/page/austin.Commissioners.Court"
+    },
+    {
+     "name": "Chip Reed",
+     "title": "Commissioner, Precinct 4",
+     "email": "ChipR@AustinCounty.com",
+     "url": "https://www.austincounty.com/page/austin.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "TLapham@AustinCounty.com",
+    "phone": "979-865-5911",
+    "address": "Austin County Courthouse, One East Main, Bellville, TX 77418",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "No seat changes hands. The county's Elections page posts the 'Voting Results Summary' for the 3 November 2026 election, a scanned summary report headed 'OFFICIAL RESULTS' (run 9 November 2026 and initialled; read from the page images), with the official reconciliation. It shows the three incumbents on the ballot re-elected unopposed: County Judge - Tim Lapham (REP) 10,737; County Commissioner Pct 2 - Robert Wayne \"Bobby\" Rinn (REP) 3,199; County Commissioner Pct 4 - Chip Reed (REP) 2,497. The page does not post the canvass order itself. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address. Precinct offices: Pct 1 (979) 270-6825, Pct 2 979-357-4785, Pct 3 979-865-5441, Pct 4 979-885-3829. The court meets at the Austin County Courthouse, One East Main, Bellville. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.austincounty.com/",
+    "https://www.austincounty.com/page/austin.Commissioners.Court",
+    "https://www.austincounty.com/page/austin.County.Judge",
+    "https://www.austincounty.com/page/austin.Elections",
+    "https://www.austincounty.com/upload/page/0096/November%203%202026/Official%20Results%20Summary.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
   "Wharton County": {
    "seat": "Wharton",
    "website": "https://www.co.wharton.tx.us/",
@@ -247,6 +637,40 @@
   }
  },
  "munis": {
+  "Hood County|Tolar": {
+   "municipality": "Unincorporated Hood County, south-east of Tolar near Comanche Peak",
+   "type": "unincorporated community",
+   "note": "The Comanche Circle Data Centers site near the Comanche Peak nuclear plant is not in the City of Tolar: the point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. Tolar is the postal name. The tracker gives no street address, only a point. In Hood County the county's Development Commission reviews proposed development under the county's Development Permit Regulations and recommends to the Commissioners Court. No city zoning applies; the Hood County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.827065&y=32.312485&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0",
+    "https://www.hoodcounty.texas.gov/government/boards,_commissions_and_districts/hood_county_development_commission.php"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Bowie County|New Boston": {
+   "municipality": "Unincorporated Bowie County, TexAmericas Center (between New Boston and Hooks)",
+   "type": "unincorporated community",
+   "note": "The Project Big Pine site (107 Chapel Lane, TexAmericas Center) is not in the City of New Boston: it falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer. The nearest city limit, Hooks, is between 1 and 3 km away, and New Boston's is farther. New Boston is the postal name. No city zoning applies; the Bowie County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.3338&y=33.462067&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Wilbarger County|Oklaunion": {
+   "municipality": "Oklaunion (unincorporated Wilbarger County)",
+   "type": "unincorporated community",
+   "note": "Oklaunion is an unincorporated community east of Vernon with no city government. The Project Rise site on FM 2897 falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. No city zoning applies; the Wilbarger County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-99.1521&y=34.118053&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
   "Briscoe County|Silverton": {
    "municipality": "Unincorporated Briscoe County, south-east of Silverton",
    "type": "unincorporated community",
@@ -254,6 +678,17 @@
    "confidence": "high",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.315926&y=34.39186&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Shackelford County|Abilene": {
+   "municipality": "Unincorporated Shackelford County, north-east of Abilene",
+   "type": "unincorporated community",
+   "note": "The Frontier Vantage Data Center site, at the intersection of State Highway 351 and FM 604, is in Shackelford County and not in the City of Abilene, which lies in Taylor and Jones counties: the point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer; the nearest city limit, an outlying part of Abilene, is more than 3 km away. Abilene is only the tracker's postal name. No city zoning applies; the Shackelford County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-99.5651&y=32.55212&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
    ],
    "checked": "2026-11-30"
@@ -276,6 +711,28 @@
    "confidence": "high",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.554&y=35.28762&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Grimes County|Anderson": {
+   "municipality": "Unincorporated Grimes County, by Gibbons Creek Reservoir",
+   "type": "unincorporated community",
+   "note": "The tracked site near Gibbons Creek Road and Gibbons Creek Reservoir (which the tracker itself labels a chip manufacturing facility, not a data center) is not in the City of Anderson: the point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. Anderson, the county seat, is only the postal name. The tracker gives no street address, only a point. No city zoning applies; the Grimes County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.03896&y=30.61365&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Austin County|Austin County": {
+   "municipality": "Unincorporated Austin County, outside Sealy",
+   "type": "unincorporated community",
+   "note": "The tracker places the CleanSpark Sealy Data Center only as '3 miles outside of Sealy', with no street address. Its point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer; no city limit is within 3 km (the nearest on the files is Bellville's, and Sealy's is more than 8 km away). If the site turns out to be inside Sealy, that city's council decides the zoning instead; its officials were not collected. No city zoning applies; the Austin County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.219376&y=29.884085&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
    ],
    "checked": "2026-11-30"

@@ -1,0 +1,1021 @@
+{
+ "state": "GA",
+ "checked": "2026-11-30",
+ "counties": {
+  "Early County": {
+   "seat": "Blakely",
+   "website": "https://www.earlycountyga.org/",
+   "leadershipPage": "https://www.earlycountyga.org/board-of-commisioners",
+   "governmentType": "Board of Commissioners (5: chairman elected countywide and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Hank Jester",
+     "title": "Chairman",
+     "url": "https://www.earlycountyga.org/board-of-commisioners"
+    },
+    {
+     "name": "Rex LaDon Durham",
+     "title": "Commissioner, District 1",
+     "url": "https://www.earlycountyga.org/board-of-commisioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Stephen Eric Jarrett, Jr.",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/early-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Jeffery Haynes",
+     "title": "Commissioner, District 2",
+     "url": "https://www.earlycountyga.org/board-of-commisioners"
+    },
+    {
+     "name": "Charlie Sol",
+     "title": "Commissioner, District 3",
+     "party": "D",
+     "url": "https://www.earlycountyga.org/board-of-commisioners"
+    },
+    {
+     "name": "Taylor Bridges",
+     "title": "Commissioner, District 4",
+     "url": "https://www.earlycountyga.org/board-of-commisioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Early County Planning Commission",
+     "role": "planning",
+     "url": "https://www.earlycountyga.org/early-county-planning-commision",
+     "email": "ecce@earlycounty.org",
+     "phone": "229-723-5163",
+     "address": "Early County Code Enforcement, 204 Court Square, Blakely, GA 39823",
+     "members": [
+      {
+       "name": "Mandy Chapman",
+       "title": "Chairman"
+      },
+      {
+       "name": "John W. Hunter Jr.",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Jim Wasdin",
+       "title": "Member"
+      },
+      {
+       "name": "Pamela Harris",
+       "title": "Member"
+      },
+      {
+       "name": "Katherine Speight",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Stephanie Chandler",
+     "title": "County Administrator",
+     "url": "https://www.earlycountyga.org/board-of-commisioners"
+    }
+   ],
+   "contact": {
+    "phone": "229-723-4304",
+    "address": "Early County Board of Commissioners, 204 Court Square, Blakely, GA 39823",
+    "label": "the Early County Administration office"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides land-use questions on unincorporated land. Early County's Planning Commission (five members, one appointed by each commissioner) proposes ordinances and grants hardship variances in the unincorporated area only; the county's Code Enforcement page links a county \"Data Center Ordinance\" (not read here). Seats on the 3 November 2026 ballot: Districts 1 and 3. Official results: District 1 - Stephen Eric Jarrett, Jr. (Rep) 637, Pranell Freeman, Sr. (Dem) 323; District 3 - Charlie J. Sol (Dem, incumbent) 530, Artigas Gregory (Rep) 141, re-elected. Sitting District 1 Commissioner Rex LaDon Durham was not on the general-election ballot, so District 1 changes hands. Start date: the county's Board of Commissioners page gives the District 1 and 3 terms as \"SERVING ... - 12/31/2026\", so the new term starts 1 January 2027; the Chairman and Districts 2 and 4 run to 12/31/2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county site prints no email for the commissioners, the administrator or the clerk; the only address read is the Code Enforcement office's (ecce@earlycounty.org), which works with the Planning Commission. The Planning Commission page's term-end dates (two of them 12/31/2025) are laid out in columns that could not be matched to names with certainty, and the page may be out of date; no district is given per member for that reason. No board of zoning appeals is listed. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.earlycountyga.org/",
+    "https://www.earlycountyga.org/board-of-commisioners",
+    "https://www.earlycountyga.org/early-county-planning-commision",
+    "https://www.earlycountyga.org/code-enforcement",
+    "https://www.earlycountyga.org/boards-and-authorities",
+    "https://results.sos.ga.gov/results/public/early-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/b5769c1d-9383-485f-b275-372a16204588/Total%20Votes%20Results_121a97ea-1943-44c5-9e93-f49eec71dc97.xlsx"
+   ]
+  },
+  "Crisp County": {
+   "seat": "Cordele",
+   "website": "https://crispcounty.com/",
+   "leadershipPage": "https://crispcounty.com/board-of-commissioners",
+   "governmentType": "Board of Commissioners (5, elected at large from two multi-post districts to six-year terms; the board picks its chairman and vice chairman each year)",
+   "leaders": [
+    {
+     "name": "James R. Dowdy",
+     "title": "Chairman",
+     "url": "https://crispcounty.com/board-of-commissioners"
+    },
+    {
+     "name": "Larry D. Felton",
+     "title": "Vice Chairman, Commissioner, District 1, Post 1",
+     "url": "https://crispcounty.com/board-of-commissioners"
+    },
+    {
+     "name": "Authur James Nance",
+     "title": "Commissioner, District 1, Post 2",
+     "url": "https://crispcounty.com/board-of-commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Frankie Harmon",
+     "title": "Commissioner, District 1, Post 2",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/crisp-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Mark Crenshaw",
+     "title": "Commissioner, District 2, Post 1",
+     "party": "R",
+     "url": "https://crispcounty.com/board-of-commissioners"
+    },
+    {
+     "name": "Sam N. Farrow",
+     "title": "Commissioner, District 2, Post 2",
+     "url": "https://crispcounty.com/board-of-commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Crisp County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://crispcounty.com/boards-authorities",
+     "phone": "229-276-2640",
+     "address": "Crisp County Planning and Zoning, Crisp County Government Center, 210 South 7th Street, Suite 205, Cordele, GA 31015",
+     "members": [
+      {
+       "name": "Dale Mitchel",
+       "title": "Chairman"
+      },
+      {
+       "name": "Wayne (Lucky) Taylor",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Ken Partain",
+       "title": "Member"
+      },
+      {
+       "name": "J. C. Clark",
+       "title": "Member"
+      },
+      {
+       "name": "Wendy Peavy",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mickey Dunnavant",
+     "title": "County Administrator",
+     "url": "https://crispcounty.com/meet-your-county-administrator"
+    },
+    {
+     "name": "Jason Gourley",
+     "title": "Planning and Zoning Director",
+     "url": "https://crispcounty.com/planning-zoning-codes"
+    }
+   ],
+   "contact": {
+    "phone": "229-276-2672",
+    "address": "Crisp County Board of Commissioners Office, 210 S 7th Street, Room 301, Cordele, GA 31015",
+    "label": "the Board of Commissioners office (County Administration)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special uses on unincorporated land; Crisp County's board page says the board itself holds the public hearings on zoning, rezoning and special use requests, and the Zoning Board of Appeals decides variances. Requests are filed with the Planning and Zoning office. Seats on the 3 November 2026 ballot: District 1 Post 2 and District 2 Post 1. Official results: District 1, Post 2 - Frankie Harmon (Dem) unopposed, 1,393; District 2, Post 1 - Mark Crenshaw (Rep, incumbent) unopposed, 4,055, re-elected. Sitting Commissioner Authur James Nance lost the 19 May 2026 Democratic primary for District 1, Post 2 to Frankie Harmon (388 to 307, official), so that seat changes hands. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county's Boards & Authorities page lists every commissioner's term as expiring on a 31 December, but the years printed there do not line up with the 2026 ballot and the county's local act was not read, so confirm before relying on the exact day. The county site does not say which post each commissioner holds: the posts for Nance and Crenshaw come from the 2026 primary and general results (which mark incumbents) and those for Larry Felton (District 1, Post 1) and Sam Farrow (District 2, Post 2) from the official November 2024 results; the seat held by Chairman James R. Dowdy could not be read on an official page and is left out. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the 2026 results. No planning commission is listed among the county's boards (only a Planning Committee of two commissioners and the administrator). The county site publishes no email for commissioners or staff; the board asks residents to call the Administration Office. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://crispcounty.com/board-of-commissioners",
+    "https://crispcounty.com/boards-authorities",
+    "https://crispcounty.com/meet-your-county-administrator",
+    "https://crispcounty.com/county-administration",
+    "https://crispcounty.com/planning-zoning-codes",
+    "https://results.sos.ga.gov/results/public/crisp-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/9423831e-6b7b-4b21-8117-62f14f2d9b30/Total%20Votes%20Results_da81f74a-ed74-4959-95e7-9b239e30fbae.xlsx",
+    "https://results.sos.ga.gov/results/public/crisp-county-ga/elections/GeneralPrimary51926",
+    "https://results.sos.ga.gov/cdn/results/9423831e-6b7b-4b21-8117-62f14f2d9b30/Total%20Votes%20Results_493751aa-de1c-4bcb-aefc-f8dd810da702.xlsx",
+    "https://results.sos.ga.gov/results/public/crisp-county-ga/elections/2024NovGen"
+   ]
+  },
+  "Twiggs County": {
+   "seat": "Jeffersonville",
+   "website": "https://www.twiggscounty.us/",
+   "leadershipPage": "https://www.twiggscounty.us/county-commissioners/",
+   "governmentType": "Board of Commissioners (5: chairman elected at large and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Ken Fowler",
+     "title": "Chairman, Member-at-Large",
+     "url": "https://www.twiggscounty.us/county-commissioners/"
+    },
+    {
+     "name": "Lonnie Ford",
+     "title": "Commissioner, District 1",
+     "url": "https://www.twiggscounty.us/county-commissioners/"
+    },
+    {
+     "name": "Clay Floyd",
+     "title": "Commissioner, District 2",
+     "url": "https://www.twiggscounty.us/county-commissioners/"
+    },
+    {
+     "name": "Keith Washington",
+     "title": "Commissioner, District 3",
+     "url": "https://www.twiggscounty.us/county-commissioners/"
+    },
+    {
+     "name": "Steve Birdsong",
+     "title": "Vice Chairman, Commissioner, District 4",
+     "url": "https://www.twiggscounty.us/county-commissioners/"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Wilmarie Liz",
+     "title": "Interim County Administrator / County Clerk",
+     "url": "https://www.twiggscounty.us/administration/"
+    },
+    {
+     "name": "Monte Bloodworth",
+     "title": "Planning and Zoning",
+     "url": "https://www.twiggscounty.us/planning-and-zoning/"
+    }
+   ],
+   "contact": {
+    "email": "mjackson@twiggscounty.us",
+    "phone": "478-945-3629",
+    "address": "Twiggs County Commissioners, 425 Railroad Street, P.O. Box 202, Jeffersonville, GA 31044",
+    "label": "the Twiggs County Commissioners' office (the county's \"Email Us\" address)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and conditional uses on unincorporated land; in Twiggs County the board itself holds the public hearings on conditional use and variance requests, and the county's Planning and Zoning page posts a Data Center Application, a hearing procedure and Ordinance 013 (September 2025), which amended the zoning map and granted a conditional use for a data center. No county commission seat was on the 3 November 2026 ballot in Twiggs County: the official results on the Georgia Secretary of State results site (marked official as of 20 November 2026) list only Board of Education seats, a soil and water supervisor and a Danville council seat, so the roster on the county page is unchanged and carries no dates. The county page names no planning commission or zoning appeals board and publishes no roster for either. Monte Bloodworth is the only person named on the Planning and Zoning page, which gives no title. No email is printed for the commissioners; the address given is the one behind \"Email Us\" on the county Contact page. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.twiggscounty.us/county-commissioners/",
+    "https://www.twiggscounty.us/administration/",
+    "https://www.twiggscounty.us/planning-and-zoning/",
+    "https://www.twiggscounty.us/contact-us/",
+    "https://results.sos.ga.gov/results/public/twiggs-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/c6086c9d-801b-4575-9f72-64a67d29f238/Total%20Votes%20Results_2f886d60-3de3-48a4-a6ac-332301d3aaf3.xlsx"
+   ]
+  },
+  "Putnam County": {
+   "seat": "Eatonton",
+   "website": "https://www.putnamcountyga.us/",
+   "leadershipPage": "https://www.putnamcountyga.us/201/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: chairman elected countywide and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Bill Sharp",
+     "title": "Chairman",
+     "url": "https://www.putnamcountyga.us/201/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Steve Hersey",
+     "title": "Chairman",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/putnam-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Tom McElhenney",
+     "title": "Vice Chairman, Commissioner, District 1",
+     "url": "https://www.putnamcountyga.us/201/Board-of-Commissioners"
+    },
+    {
+     "name": "Richard Garrett",
+     "title": "Commissioner, District 2",
+     "url": "https://www.putnamcountyga.us/201/Board-of-Commissioners"
+    },
+    {
+     "name": "Stephen Hersey",
+     "title": "Commissioner, District 3",
+     "url": "https://www.putnamcountyga.us/201/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Erin Olson",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/putnam-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Jeff Wooten",
+     "title": "Commissioner, District 4",
+     "url": "https://www.putnamcountyga.us/201/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jennifer Ray",
+     "title": "Commissioner, District 4",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/putnam-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Putnam County Planning & Zoning Board",
+     "role": "planning",
+     "url": "https://www.putnamcountyga.us/205/Planning-Zoning-Board",
+     "phone": "706-485-1890",
+     "address": "Putnam County Planning & Development, 117 Putnam Drive, Eatonton, GA 31024",
+     "members": [
+      {
+       "name": "Charles Gray",
+       "title": "Chairman"
+      },
+      {
+       "name": "William Cooper Rainey, Jr.",
+       "title": "Member"
+      },
+      {
+       "name": "David Erickson",
+       "title": "Member"
+      },
+      {
+       "name": "Harold Jones",
+       "title": "Member"
+      },
+      {
+       "name": "Shad Atkinson",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Byron Lombard",
+     "title": "Interim County Manager",
+     "url": "https://www.putnamcountyga.us/408/County-Manager"
+    },
+    {
+     "name": "Lisa Jackson",
+     "title": "Director of Planning & Development",
+     "url": "https://www.putnamcountyga.us/233/Planning-and-Development"
+    }
+   ],
+   "contact": {
+    "email": "lbutterworth@putnamcountyga.us",
+    "form": "https://www.putnamcountyga.us/FormCenter/General-Forms-4/Public-Comments-about-Data-Centers-Batte-49",
+    "phone": "706-485-5826",
+    "address": "Putnam County Board of Commissioners, 117 Putnam Drive, Suite A, Eatonton, GA 31024",
+    "label": "the Board of Commissioners (the County Clerk's mailbox, Lynn Butterworth); the form is the county's public comment form about data centers, battery storage and solar farms"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and conditional uses on unincorporated land; in Putnam County the Planning & Zoning Board (one member per district and an at-large chair) hears zoning map amendments and conditional use permits and recommends to the board, and itself decides setback variances. The county home page says the board has enacted a moratorium restricting the development of data centers, battery storage facilities and solar farms, and links a public comment form on those uses. Seats on the 3 November 2026 ballot: Chairman and Districts 3 and 4. Official results: Chairman - Steve Hersey (Rep) 5,336, Lenwood Pickens (Ind) 4,751; District 3 - Erin Olson (Rep) 2,833, Charles Gray (no party shown) 245; District 4 - Jennifer Ray (Rep) 1,805, Michael B. Griffin (Ind) 973. All three seats change hands: Chairman Bill Sharp and District 4 Commissioner Jeff Wooten were not on the general-election ballot, and District 3 Commissioner Stephen Hersey (printed as Steve Hersey in the results, taken to be the same person) becomes chairman, so he appears twice. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state the date and the county's local act (House Bill 248 of 2003, cited on the board page) was not read, so confirm before relying on the exact day. Districts 1 and 2 were not on the ballot. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. Each commissioner's \"Email\" link on the board page opens a county web form, not an address, so no personal emails are given; the board's published mailbox is the County Clerk's. No separate board of zoning appeals is listed. The county Planning & Development department also staffs the City of Eatonton's Planning & Zoning Commission. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.putnamcountyga.us/",
+    "https://www.putnamcountyga.us/201/Board-of-Commissioners",
+    "https://www.putnamcountyga.us/205/Planning-Zoning-Board",
+    "https://www.putnamcountyga.us/233/Planning-and-Development",
+    "https://www.putnamcountyga.us/408/County-Manager",
+    "https://results.sos.ga.gov/results/public/putnam-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/3948aabe-0aa2-4517-b92e-0f8016ae137e/Total%20Votes%20Results_d6551332-73df-426b-91b6-709b00ca8dc9.xlsx"
+   ]
+  },
+  "Hall County": {
+   "seat": "Gainesville",
+   "website": "https://www.hallcounty.org/",
+   "leadershipPage": "https://www.hallcounty.org/409/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: chairman and four district commissioners)",
+   "leaders": [
+    {
+     "name": "David Gibbs",
+     "title": "Commission Chairman",
+     "email": "dgibbs@hallcounty.org",
+     "url": "https://www.hallcounty.org/Directory.aspx?EID=864"
+    },
+    {
+     "name": "Kathy Cooper",
+     "title": "Commissioner, District 1",
+     "email": "kcooper@hallcounty.org",
+     "url": "https://www.hallcounty.org/Directory.aspx?EID=125",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Mark Turner",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/hall-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Billy Powell",
+     "title": "Commissioner, District 2",
+     "email": "bpowell@hallcounty.org",
+     "url": "https://www.hallcounty.org/Directory.aspx?EID=126"
+    },
+    {
+     "name": "Gregg Poole",
+     "title": "Commissioner, District 3",
+     "email": "gpoole@hallcounty.org",
+     "url": "https://www.hallcounty.org/Directory.aspx?EID=127",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Tyler Crawford",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/hall-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Jeff Stowe",
+     "title": "Commissioner, District 4",
+     "email": "jstowe@hallcounty.org",
+     "url": "https://www.hallcounty.org/Directory.aspx?EID=128"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Hall County Planning Commission",
+     "role": "planning",
+     "url": "https://www.hallcounty.org/158/Planning-Commission",
+     "email": "planning@hallcounty.org",
+     "phone": "770-531-6809",
+     "address": "Hall County Planning and Zoning, Hall County Government Center, 2875 Browns Bridge Road, Gainesville, GA 30504",
+     "members": [
+      {
+       "name": "Bradley Dunckel",
+       "title": "Chairman (District 2 Commissioner appointment)"
+      },
+      {
+       "name": "Susan King",
+       "title": "Vice-Chairwoman (District 1 Commissioner appointment)"
+      },
+      {
+       "name": "Brandon Dean",
+       "title": "Member (District 3 Commissioner appointment)"
+      },
+      {
+       "name": "André Castleberry",
+       "title": "Member (District 4 Commissioner appointment)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "John Gentry",
+     "title": "Interim County Administrator",
+     "email": "jgentry@hallcounty.org",
+     "url": "https://www.hallcounty.org/m/directory/department?did=87"
+    },
+    {
+     "name": "Katie Ahmed",
+     "title": "Planning and Zoning Director",
+     "email": "kahmed@hallcounty.org",
+     "url": "https://www.hallcounty.org/m/directory/department?did=4"
+    }
+   ],
+   "contact": {
+    "email": "jrivera@hallcounty.org",
+    "phone": "770-535-8288",
+    "address": "Hall County Board of Commissioners, P.O. Drawer 1435, Gainesville, GA 30503 (Government Center: 2875 Browns Bridge Road, Gainesville, GA 30504)",
+    "label": "the Commission Clerk (Jennifer Rivera)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special or conditional uses on unincorporated land; in Hall County the Planning Commission hears those requests first and the board takes public comment on zoning items only at its voting meetings (2nd and 4th Thursdays, 6 p.m.). Seats on the 3 November 2026 ballot: Districts 1 and 3. Official results: District 1 - Mark Turner (Rep) unopposed, 20,076; District 3 - Tyler Crawford (Rep) unopposed, 15,387. Sitting Commissioners Kathy Cooper (District 1) and Gregg Poole (District 3) were not on the general-election ballot, so both seats change hands. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state the date and the county's local act was not read, so confirm before relying on the exact day. The Chairman and Districts 2 and 4 were not on the ballot. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The Planning Commission page lists four members and an unfilled Chairman's appointment. A county news item of 23 November 2026 says the board named Interim County Administrator John Gentry sole finalist for County Administrator, with a final vote scheduled for its 10 December 2026 meeting. No separate board of zoning appeals roster was found; the county also lists an Administrative Hearing Officer. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.hallcounty.org/409/Board-of-Commissioners",
+    "https://www.hallcounty.org/Directory.aspx?EID=864",
+    "https://www.hallcounty.org/Directory.aspx?EID=125",
+    "https://www.hallcounty.org/Directory.aspx?EID=126",
+    "https://www.hallcounty.org/Directory.aspx?EID=127",
+    "https://www.hallcounty.org/Directory.aspx?EID=128",
+    "https://www.hallcounty.org/158/Planning-Commission",
+    "https://www.hallcounty.org/150/Planning-Development",
+    "https://www.hallcounty.org/m/directory/department?did=4",
+    "https://www.hallcounty.org/m/directory/department?did=87",
+    "https://www.hallcounty.org/CivicAlerts.aspx?AID=1556",
+    "https://results.sos.ga.gov/results/public/hall-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/e48a22a9-dad8-46bf-a2d7-8627b20800aa/Total%20Votes%20Results_5e70cf35-66b5-4af7-bdfe-2adce70cca40.xlsx"
+   ]
+  },
+  "Butts County": {
+   "seat": "Jackson",
+   "website": "https://buttscountyga.com/",
+   "leadershipPage": "https://buttscountyga.com/about/commissioners/",
+   "governmentType": "Board of Commissioners (5 district commissioners; the board elects its chairman from among its members for each annual session)",
+   "leaders": [
+    {
+     "name": "Mike Wilson",
+     "title": "Commissioner, District 1",
+     "email": "mwilson@buttscounty.org",
+     "url": "https://buttscountyga.com/about/commissioners/district-1-commissioner/"
+    },
+    {
+     "name": "Jeremiah Hosford",
+     "title": "Commissioner, District 2",
+     "party": "R",
+     "email": "jhosford@buttscounty.org",
+     "url": "https://buttscountyga.com/about/commissioners/district-2-commissioner/"
+    },
+    {
+     "name": "Joe Brown Jr.",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "email": "jbrown@buttscounty.org",
+     "url": "https://buttscountyga.com/about/commissioners/district-3-commissioner/"
+    },
+    {
+     "name": "J. Keith Douglas",
+     "title": "Commissioner, District 4",
+     "party": "D",
+     "email": "kdouglas@buttscounty.org",
+     "url": "https://buttscountyga.com/about/commissioners/district-4-commissioner/"
+    },
+    {
+     "name": "Russ Crumbley",
+     "title": "Commissioner, District 5",
+     "email": "rcrumbley@buttscounty.org",
+     "url": "https://buttscountyga.com/about/commissioners/district5commissioner/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Butts County Planning Commission",
+     "role": "planning",
+     "url": "https://buttscountyga.com/planning-and-development/",
+     "phone": "770-775-8210",
+     "address": "Butts County Planning & Development, 625 West 3rd Street, Suite 3, Jackson, GA 30233",
+     "members": [
+      {
+       "name": "Allen Byars",
+       "title": "Chairman"
+      },
+      {
+       "name": "Harry Clark",
+       "title": "Member"
+      },
+      {
+       "name": "Walter Mayfield",
+       "title": "Member"
+      },
+      {
+       "name": "Dwayne Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Amy Washington",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Butts County Board of Appeals",
+     "role": "zoning",
+     "url": "https://buttscountyga.com/planning-and-development/",
+     "phone": "770-775-8210",
+     "address": "Butts County Planning & Development, 625 West 3rd Street, Suite 3, Jackson, GA 30233",
+     "members": [
+      {
+       "name": "Daisy Askin",
+       "title": "Chairperson"
+      },
+      {
+       "name": "Kim Freshwater",
+       "title": "Member"
+      },
+      {
+       "name": "Amie Maddox",
+       "title": "Member"
+      },
+      {
+       "name": "Carter Head",
+       "title": "Member"
+      },
+      {
+       "name": "Don Norsworthy",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Brad Johnson",
+     "title": "County Manager",
+     "email": "bjohnson@buttscounty.org",
+     "url": "https://buttscountyga.com/about/commissioners/county-manager/"
+    },
+    {
+     "name": "Brad Vaughan",
+     "title": "Director of Planning & Development",
+     "url": "https://buttscountyga.com/contact-us-02/county-directory/"
+    }
+   ],
+   "contact": {
+    "form": "http://buttscountyga.com/19471-2/",
+    "phone": "770-775-8200",
+    "address": "Butts County Board of Commissioners, 625 West 3rd Street, Suite 4, Jackson, GA 30233",
+    "label": "Butts County Administration (the county's \"Email Us\" page)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special uses on unincorporated land; in Butts County requests go through the Planning & Development department and the Planning Commission, and the Board of Appeals hears appeals and variances. Seats on the 3 November 2026 ballot: Districts 3 and 4. Official results: District 3 - Joe H. Brown, Jr. (Rep, incumbent) unopposed, 1,830, re-elected; District 4 - J. Keith Douglas (Dem, incumbent) unopposed, 1,346, re-elected. No seat changes hands, so no dates are given. Districts 1, 2 and 5 were elected in 2024. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results, plus the (R) the county prints on Commissioner Hosford's page. The board chooses a chairman each calendar-year session; the county pages read do not say who chairs the current session, so every member is listed as a commissioner. The Planning and Development page prints the director's name with the mail link of another employee, so no email is given for him; his name is as printed in the County Directory. The contact form address is the one behind \"Email Us\" in the site header. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://buttscountyga.com/about/commissioners/",
+    "https://buttscountyga.com/about/commissioners/district-1-commissioner/",
+    "https://buttscountyga.com/about/commissioners/district-2-commissioner/",
+    "https://buttscountyga.com/about/commissioners/district-3-commissioner/",
+    "https://buttscountyga.com/about/commissioners/district-4-commissioner/",
+    "https://buttscountyga.com/about/commissioners/district5commissioner/",
+    "https://buttscountyga.com/about/commissioners/county-manager/",
+    "https://buttscountyga.com/planning-and-development/",
+    "https://buttscountyga.com/contact-us-02/county-directory/",
+    "https://results.sos.ga.gov/results/public/butts-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/1af74ccf-9caf-4897-9f4d-6328b343df70/Total%20Votes%20Results_4e2bd7fe-27b7-48f5-83b8-d2ce61219949.xlsx"
+   ]
+  },
+  "Jackson County": {
+   "seat": "Jefferson",
+   "website": "https://www.jacksoncountygov.com/",
+   "leadershipPage": "https://www.jacksoncountygov.com/398/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (6: chairman elected countywide and five district commissioners; commission-manager form)",
+   "leaders": [
+    {
+     "name": "Marty Clark",
+     "title": "Chairman of the Board",
+     "email": "mclark@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/374/Chairman-of-the-Board"
+    },
+    {
+     "name": "Jim Hix",
+     "title": "Commissioner, District 1",
+     "email": "jhix@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/375/Commissioner-District-1"
+    },
+    {
+     "name": "Chas Hardy",
+     "title": "Commissioner, District 2",
+     "email": "chardy@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/376/Commissioner-District-2"
+    },
+    {
+     "name": "Ty Clack",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "email": "tclack@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/377/Commissioner-District-3"
+    },
+    {
+     "name": "Marty Seagraves",
+     "title": "Commissioner, District 4",
+     "party": "R",
+     "email": "mseagraves@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/378/Commissioner-District-4"
+    },
+    {
+     "name": "Cole Elrod",
+     "title": "Commissioner, District 5",
+     "party": "R",
+     "email": "celrod@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/713/Commissioner-District-5"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Jackson County Planning Commission",
+     "role": "planning",
+     "url": "https://www.jacksoncountygov.com/298/Planning-Zoning",
+     "phone": "706-367-5908",
+     "address": "Jackson County Planning & Zoning, 4965 Jackson Pkwy, Jefferson, GA 30549"
+    },
+    {
+     "name": "Jackson County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.jacksoncountygov.com/298/Planning-Zoning",
+     "phone": "706-367-5908",
+     "address": "Jackson County Planning & Zoning, 4965 Jackson Pkwy, Jefferson, GA 30549"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Gina Roy",
+     "title": "County Manager",
+     "email": "groy@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/191/County-Manager"
+    },
+    {
+     "name": "Hannah Slater",
+     "title": "Public Development Director",
+     "email": "hslater@jacksoncountygov.com",
+     "url": "https://www.jacksoncountygov.com/330/Public-Development"
+    }
+   ],
+   "contact": {
+    "phone": "706-367-6312",
+    "address": "Jackson County Board of Commissioners, Attention: County Clerk, 4965 Jackson Pkwy, Jefferson, GA 30549",
+    "label": "the Board of Commissioners office (County Clerk)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings, map amendments and special uses on unincorporated land; in Jackson County the Planning Commission hears them first and the Board of Adjustment hears variances and appeals, all through the Planning & Zoning division of the Public Development department. Seats on the 3 November 2026 ballot: Districts 3, 4 and 5. Official results: District 3 - Ty Clack (Rep, incumbent) 7,086, Michelle Rosemond (Dem) 3,369; District 4 - Marty Seagraves (Rep, incumbent) unopposed, 5,408; District 5 - Cole Elrod (Rep, incumbent) 5,450, Courtney Stevens (Dem) 1,712. All three incumbents were re-elected, so no seat changes hands and no dates are given. The county's commissioner pages print each term as running from January 1 to December 31 (District 5's page already shows the new term, January 1, 2027 to December 31, 2030); the Chairman and Districts 1 and 2 run to December 31, 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. No roster for the Planning Commission or the Board of Adjustment was found on the county site; both are reached through Planning & Zoning (706-367-5908). No board or clerk email is published; each commissioner's own address is on his page. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.jacksoncountygov.com/398/Board-of-Commissioners",
+    "https://www.jacksoncountygov.com/374/Chairman-of-the-Board",
+    "https://www.jacksoncountygov.com/375/Commissioner-District-1",
+    "https://www.jacksoncountygov.com/376/Commissioner-District-2",
+    "https://www.jacksoncountygov.com/377/Commissioner-District-3",
+    "https://www.jacksoncountygov.com/378/Commissioner-District-4",
+    "https://www.jacksoncountygov.com/713/Commissioner-District-5",
+    "https://www.jacksoncountygov.com/191/County-Manager",
+    "https://www.jacksoncountygov.com/298/Planning-Zoning",
+    "https://www.jacksoncountygov.com/330/Public-Development",
+    "https://results.sos.ga.gov/results/public/jackson-county-ga/elections/11032026GeneralAndSpecialElection",
+    "https://results.sos.ga.gov/cdn/results/16fec923-370c-45ad-abc6-b966ba5ed366/Total%20Votes%20Results_afa60ea1-dcbd-4897-b7ae-8d259e7cca4c.xlsx"
+   ]
+  }
+ },
+ "munis": {
+  "Early County|Blakely": {
+   "municipality": "City of Blakely",
+   "type": "city",
+   "website": "https://cityofblakely.net/",
+   "bodies": [
+    {
+     "name": "Blakely Mayor and City Council",
+     "role": "governing",
+     "url": "https://cityofblakely.net/city-council/",
+     "email": "melinda.crook@cityofblakely.org",
+     "phone": "229-723-3677",
+     "address": "City of Blakely, 82 Court Square, P.O. Box 350, Blakely, GA 39823",
+     "members": [
+      {
+       "name": "Travis Wimbush",
+       "title": "Mayor",
+       "email": "travis.wimbush@cityofblakely.org",
+       "url": "https://cityofblakely.net/meet-our-mayor-3/"
+      },
+      {
+       "name": "O'mar Williams",
+       "title": "Councilmember, District 1 Post 1"
+      },
+      {
+       "name": "Margaret Davis",
+       "title": "Councilmember, District 1 Post 2",
+       "email": "margaret.davis@cityofblakely.org"
+      },
+      {
+       "name": "Darrell Ceasar",
+       "title": "Councilmember, District 2 Post 1"
+      },
+      {
+       "name": "Matt Lee",
+       "title": "Councilmember, District 2 Post 2",
+       "email": "matt.lee@cityofblakely.org"
+      }
+     ]
+    },
+    {
+     "name": "Blakely Planning Commission",
+     "role": "planning",
+     "url": "https://cityofblakely.net/departments/licensing-permits/",
+     "email": "mark.hawkins@cityofblakely.org",
+     "phone": "229-723-3414",
+     "address": "Building Official, City of Blakely, 82 Court Square, P.O. Box 350, Blakely, GA 39823"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Melinda Crook",
+     "title": "City Manager",
+     "email": "melinda.crook@cityofblakely.org",
+     "url": "https://cityofblakely.net/city-council/"
+    },
+    {
+     "name": "Mark Hawkins",
+     "title": "Building Official",
+     "email": "mark.hawkins@cityofblakely.org",
+     "url": "https://cityofblakely.net/departments/licensing-permits/"
+    }
+   ],
+   "contact": {
+    "email": "information@cityofblakely.org",
+    "phone": "229-723-3677",
+    "address": "City of Blakely, 82 Court Square, P.O. Box 350, Blakely, GA 39823",
+    "label": "Blakely City Hall"
+   },
+   "confidence": "medium",
+   "note": "Blakely is an incorporated city with its own zoning. The tracker's example site (Project Blue Hole: Martha Berry Hwy; 31.406675, -84.912994) was checked with the U.S. Census Bureau geocoder: it is inside the Blakely city limits, so the Blakely Mayor and City Council decide a rezoning there, not the Early County board; the city's Building Official and the Blakely Planning Commission handle zone change requests first. Only the example coordinates were geocoded. The roster is the one on the city's City Council page (O'mar Williams, Margaret Davis, Darrell Ceasar, Matt Lee) with the mayor from his own page. The city's Staff Directory page is older: it still lists Al Hutchins and Brad Clenney in the two Post 1 seats and Melinda Crook as City Clerk. The Council page was preferred because the official 4 November 2025 municipal results on the Georgia Secretary of State site show D'Andre O'Mar Williams elected to District 1 Post 1 (501 to 128) and Darrell Doc Ceasar defeating Brad Clenney for District 2 Post 1 (315 to 289). Emails for the mayor, Margaret Davis and Matt Lee are from the Staff Directory; none is published for the two members elected in 2025, and the Council page asks residents to email the City Manager with the councilman's name in the subject line. Confidence is medium because the city site is poorly maintained (newest posted agenda is May 2024) and the two pages disagree. No Planning Commission roster or board of zoning appeals is published. City offices are elected in odd-numbered years; none was on the 3 November 2026 ballot. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://cityofblakely.net/city-council/",
+    "https://cityofblakely.net/meet-our-mayor-3/",
+    "https://cityofblakely.net/staff-directory/",
+    "https://cityofblakely.net/departments/licensing-permits/",
+    "https://cityofblakely.net/contact-us/",
+    "https://results.sos.ga.gov/results/public/early-county-ga/elections/MunicipalGeneralSpecialElectionPSC11042025",
+    "https://results.sos.ga.gov/cdn/results/b5769c1d-9383-485f-b275-372a16204588/Total%20Votes%20Results_cd7e779a-a549-4c6a-88e9-7ad8f1d86720.xlsx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.912994&y=31.406675&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Crisp County|Cordele": {
+   "municipality": "Cordele postal area (unincorporated Crisp County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Cordele is an incorporated city, but the tracker's example site (Project Splice: Old Nesbitt Rd; 31.97113, -83.7316) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Crisp County, inside no city. The Crisp County Board of Commissioners holds the public hearing and decides rezonings and special uses there; write to the county board (see the county record). Only the example coordinates were geocoded; a Cordele project inside the city limits would instead go to the Cordele City Commission, whose officials were not researched here. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.7316&y=31.97113&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://crispcounty.com/board-of-commissioners"
+   ]
+  },
+  "Twiggs County|Dry Branch": {
+   "municipality": "Dry Branch (unincorporated Twiggs County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Dry Branch is a postal and community name, not a municipality. The tracker's example address (Project Eagle: 7015 Adams Park Rd; 32.63236, -83.5072) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Twiggs County, inside no city. The Twiggs County Board of Commissioners holds the public hearing and decides rezonings and conditional uses there; write to the county board (see the county record). Only the example coordinates were geocoded. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.5072&y=32.63236&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.twiggscounty.us/county-commissioners/"
+   ]
+  },
+  "Putnam County|Eatonton": {
+   "municipality": "City of Eatonton",
+   "type": "city",
+   "website": "https://www.eatontonga.us/",
+   "bodies": [
+    {
+     "name": "Eatonton Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.eatontonga.us/elected-officials-2/",
+     "email": "info@eatontonga.us",
+     "phone": "706-485-3311",
+     "address": "City of Eatonton, 201 N. Jefferson Avenue, P.O. Box 3820, Eatonton, GA 31024",
+     "members": [
+      {
+       "name": "John Reid",
+       "title": "Mayor"
+      },
+      {
+       "name": "Chip Walker",
+       "title": "Mayor Pro Tem, Councilmember At Large"
+      },
+      {
+       "name": "Marie Rainey",
+       "title": "Councilmember, Wards 1 & 4"
+      },
+      {
+       "name": "Michael Smith",
+       "title": "Councilmember, Wards 2 & 3"
+      },
+      {
+       "name": "Mylle Mangum",
+       "title": "Councilmember, Ward 1"
+      },
+      {
+       "name": "James A. Gorley",
+       "title": "Councilmember, Ward 2"
+      },
+      {
+       "name": "Fredrick L. Lowe, Jr.",
+       "title": "Councilmember, Ward 3"
+      },
+      {
+       "name": "Teresa Doster",
+       "title": "Councilmember, Ward 4"
+      }
+     ]
+    },
+    {
+     "name": "City of Eatonton Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.putnamcountyga.us/233/Planning-and-Development",
+     "phone": "706-485-1890",
+     "address": "Putnam County Planning & Development, 117 Putnam Drive, Eatonton, GA 31024"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Gary Sanders",
+     "title": "City Administrator",
+     "email": "gsanders@eatontonga.us",
+     "url": "https://www.eatontonga.us/administration/"
+    },
+    {
+     "name": "Maria S. Jimenez",
+     "title": "City Clerk",
+     "email": "msjimenez@eatontonga.us",
+     "url": "https://www.eatontonga.us/administration/"
+    },
+    {
+     "name": "Lisa Jackson",
+     "title": "Director of Planning & Development, Putnam County (staffs the city's planning commission)",
+     "url": "https://www.putnamcountyga.us/233/Planning-and-Development"
+    }
+   ],
+   "contact": {
+    "email": "info@eatontonga.us",
+    "phone": "706-485-3311",
+    "address": "City of Eatonton, 201 N. Jefferson Avenue, P.O. Box 3820, Eatonton, GA 31024",
+    "label": "Eatonton City Hall"
+   },
+   "confidence": "high",
+   "note": "Eatonton is an incorporated city with its own zoning. The tracker's example site (Eatonton 379 Data Center: Glenwood Springs Rd; 33.301857, -83.40683) was checked with the U.S. Census Bureau geocoder: it is inside the Eatonton city limits, so the Eatonton Mayor and City Council decide the rezoning and conditional use there, not the Putnam County board. The county's Planning and Development page confirms it: the City of Eatonton Planning & Zoning Commission is to hold a public hearing on Monday, 14 December 2026 at 6:00 PM (Putnam County Administration Building, 117 Putnam Drive, Room 203) on rezoning and conditional use requests for a \"technology processing facility\" on Main Drive and Glenwood Springs Road. Putnam County's Planning & Development department handles permitting and staff reports for the city under a service agreement, so the city commission is reached through that office; no roster for the city's commission was found on either site. The city's Elected Officials page prints no emails for the mayor or council; the city mailbox is given instead. The Mayor's Office phone on the City Directory is 706-485-9240. City offices are elected in odd-numbered years; none was on the 3 November 2026 ballot. No board of zoning appeals is listed. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.eatontonga.us/",
+    "https://www.eatontonga.us/elected-officials-2/",
+    "https://www.eatontonga.us/administration/",
+    "https://www.eatontonga.us/city-directory/",
+    "https://www.putnamcountyga.us/233/Planning-and-Development",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.40683&y=33.301857&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Hall County|Gainesville": {
+   "municipality": "Gainesville postal area (unincorporated Hall County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Gainesville is an incorporated city, but the tracker's example site (Project Turbo: 24000 O'Kelly Rd; 34.226425, -83.78167) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Hall County, inside no city. The Hall County Board of Commissioners decides rezonings and special uses there, after a hearing by the Hall County Planning Commission; write to the county board (see the county record). Only the example coordinates were geocoded; a Gainesville project inside the city limits would instead go to the Gainesville City Council, whose officials were not researched here. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.78167&y=34.226425&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.hallcounty.org/409/Board-of-Commissioners"
+   ]
+  },
+  "Butts County|Jackson": {
+   "municipality": "Jackson postal area (unincorporated Butts County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Jackson is an incorporated city, but the tracker's example site (River Park: Logistics Pkwy; 33.276512, -84.09031) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Butts County, inside no city. The Butts County Board of Commissioners decides rezonings and special uses there, after review by the county Planning Commission; write to the county board (see the county record). Only the example coordinates were geocoded; a project inside the Jackson city limits would instead go to the Jackson Mayor and City Council, whose officials were not researched here. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.09031&y=33.276512&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://buttscountyga.com/about/commissioners/"
+   ]
+  },
+  "Jackson County|Maysville": {
+   "municipality": "Town of Maysville",
+   "type": "town",
+   "website": "https://www.cityofmaysvillega.org/",
+   "bodies": [
+    {
+     "name": "Maysville Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.cityofmaysvillega.org/198/City-Council",
+     "email": "council@cityofmaysvillega.org",
+     "phone": "706-652-2274",
+     "address": "City of Maysville, 4 Homer Street, Maysville, GA 30558",
+     "members": [
+      {
+       "name": "Richard Presley",
+       "title": "Mayor",
+       "email": "richard.presley@cityofmaysvillega.org",
+       "url": "https://www.cityofmaysvillega.org/197/Mayor"
+      },
+      {
+       "name": "Amanda Farley",
+       "title": "Council Member, Ward 2",
+       "email": "amanda.farley@cityofmaysvillega.org"
+      },
+      {
+       "name": "Richard Parr",
+       "title": "Council Member, Ward 3",
+       "email": "richard.parr@cityofmaysvillega.org"
+      },
+      {
+       "name": "Brodriche D. Jackson",
+       "title": "Council Member, Ward 4",
+       "email": "brodriche.jackson@cityofmaysvillega.org"
+      }
+     ]
+    },
+    {
+     "name": "Maysville Planning, Zoning, and Development Commission",
+     "role": "planning",
+     "url": "https://www.cityofmaysvillega.org/209/Planning-Zoning-and-Development",
+     "phone": "706-652-2274",
+     "address": "City of Maysville, 4 Homer Street, Maysville, GA 30558"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Kim Jackson",
+     "title": "City Clerk",
+     "email": "kim.jackson@cityofmaysvillega.org",
+     "url": "https://www.cityofmaysvillega.org/directory.aspx"
+    }
+   ],
+   "contact": {
+    "email": "council@cityofmaysvillega.org",
+    "phone": "706-652-2274",
+    "address": "City of Maysville, 4 Homer Street, Maysville, GA 30558",
+    "label": "the Mayor and Council mailbox (Maysville City Hall)"
+   },
+   "confidence": "high",
+   "note": "Maysville is an incorporated municipality (the Census Bureau lists it as a town; its own site calls it the City of Maysville) that lies partly in Jackson County and partly in Banks County, with its own zoning under the Maysville Land Use Management Code. The tracker's example address (Northern Data: 121 Industrial Dr; 34.24332, -83.54896) was checked with the U.S. Census Bureau geocoder: it is inside the Maysville limits, on the Jackson County side, so the Maysville Mayor and City Council decide a rezoning there, not the Jackson County board; the city's Planning, Zoning, and Development Commission meets monthly (its remaining 2026 date is 10 December). Only the example coordinates were geocoded. The City Council page lists the Ward 1 seat as \"Position Open\", so three councilmembers are given. No roster is published for the planning commission and no zoning appeals board is listed. City offices are elected in odd-numbered years; none was on the 3 November 2026 ballot. Pages for this record were read on 30 November 2026.",
+   "sources": [
+    "https://www.cityofmaysvillega.org/193/Mayor-Council",
+    "https://www.cityofmaysvillega.org/197/Mayor",
+    "https://www.cityofmaysvillega.org/198/City-Council",
+    "https://www.cityofmaysvillega.org/209/Planning-Zoning-and-Development",
+    "https://www.cityofmaysvillega.org/directory.aspx",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.54896&y=34.24332&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  }
+ }
+}

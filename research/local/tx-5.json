@@ -107,6 +107,441 @@
     "https://www.co.gray.tx.us/upload/page/2023/Gray%20County%20Elected%20Officials%20List%20.pdf"
    ],
    "checked": "2026-11-30"
+  },
+  "Midland County": {
+   "seat": "Midland",
+   "website": "https://www.co.midland.tx.us/",
+   "leadershipPage": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Jay Marquez",
+     "title": "Acting County Judge",
+     "url": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jay Marquez",
+     "title": "County Judge",
+     "url": "https://votemidlandtx.gov/wp-content/uploads/2026/11/Midlland-County-Official-Results.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Charles Hall",
+     "title": "Commissioner, Precinct 1",
+     "email": "shall@mcounty.com",
+     "url": "https://www.co.midland.tx.us/directory.aspx?did=91"
+    },
+    {
+     "name": "Jeff Somers",
+     "title": "Commissioner, Precinct 2",
+     "email": "jsomers@mcounty.com",
+     "url": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Brian Carney",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://votemidlandtx.gov/wp-content/uploads/2026/11/Midlland-County-Official-Results.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Steven Villela",
+     "title": "Commissioner, Precinct 3",
+     "email": "svillela@mcounty.com",
+     "url": "https://www.co.midland.tx.us/directory.aspx?did=91"
+    },
+    {
+     "name": "Dianne Anderson",
+     "title": "Commissioner, Precinct 4",
+     "email": "danderson@mcounty.com",
+     "url": "https://www.co.midland.tx.us/948/Members-of-the-Court"
+    }
+   ],
+   "contact": {
+    "phone": "432-688-4310",
+    "address": "Commissioners' Court, 500 N Loraine Street, Suite 1100, Midland, TX 79701",
+    "label": "the Commissioners' Court office"
+   },
+   "confidence": "high",
+   "note": "PRECINCT 2 COMMISSIONER CHANGES ON 1 JANUARY 2027, AND THE ACTING COUNTY JUDGE BECOMES THE ELECTED JUDGE. The county's Members of the Court page lists Jay Marquez as 'Acting County Judge'; the county's staff directory page for the court still shows a former judge and was not used for that seat. The Midland County Elections Office posts 'Midland County Official Results' for the 3 November 2026 joint general election (headed 'MIDLAND COUNTY OFFICIAL RESULTS', 47 of 47 precincts) beside the official reconciliation totals: County Judge - Jay Marquez (REP) 35,263, unopposed; Commissioner Precinct 2 - Brian Carney 9,265, unopposed (incumbent Jeff Somers was not on the ballot); Commissioner Precinct 4 - Dianne Anderson (REP, incumbent) 12,194, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails for the Precinct 1 and 3 commissioners are as printed on the county's staff directory page; those for Precincts 2 and 4 are on the Members of the Court page. No email is published for the acting judge. Precinct phones: Pct 1 432-688-4801, Pct 2 432-688-4802, Pct 3 432-688-4803, Pct 4 432-688-4804. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.midland.tx.us/500/Commissioners-Court",
+    "https://www.co.midland.tx.us/948/Members-of-the-Court",
+    "https://www.co.midland.tx.us/directory.aspx?did=91",
+    "https://votemidlandtx.gov/election-information/current-upcoming-elections/",
+    "https://votemidlandtx.gov/wp-content/uploads/2026/11/Midlland-County-Official-Results.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Ector County": {
+   "seat": "Odessa",
+   "website": "https://www.ectorcountytx.gov/",
+   "leadershipPage": "https://www.ectorcountytx.gov/directory.aspx?did=16",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Dustin Fawcett",
+     "title": "County Judge",
+     "email": "dustin.fawcett@ectorcountytx.gov",
+     "url": "https://www.ectorcountytx.gov/directory.aspx?did=16"
+    },
+    {
+     "name": "Mike Gardner",
+     "title": "Commissioner, Precinct 1",
+     "email": "mike.gardner@ectorcountytx.gov",
+     "url": "https://www.ectorcountytx.gov/directory.aspx?did=16"
+    },
+    {
+     "name": "Greg Simmons",
+     "title": "Commissioner, Precinct 2",
+     "email": "greg.simmons@ectorcountytx.gov",
+     "url": "https://www.ectorcountytx.gov/directory.aspx?did=16",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Grayson Hankins",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.ectorcountytx.gov/DocumentCenter/View/3697",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Samantha Russell",
+     "title": "Commissioner, Precinct 3",
+     "email": "samantha.russell@ectorcountytx.gov",
+     "url": "https://www.ectorcountytx.gov/directory.aspx?did=16"
+    },
+    {
+     "name": "Billy Hall",
+     "title": "Commissioner, Precinct 4",
+     "email": "billy.hall@ectorcountytx.gov",
+     "url": "https://www.ectorcountytx.gov/directory.aspx?did=16",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jesse M. Porras, III",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.ectorcountytx.gov/DocumentCenter/View/3697",
+     "from": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "dustin.fawcett@ectorcountytx.gov",
+    "phone": "432-498-4000",
+    "address": "Commissioners' Court, 1010 East 8th Street, Suite 118, Odessa, TX 79761",
+    "label": "the Commissioners' Court office"
+   },
+   "confidence": "high",
+   "note": "TWO COMMISSIONER SEATS CHANGE ON 1 JANUARY 2027. The county Elections page posts 'OFFICIAL RESULTS' for the 3 November 2026 general and City of Odessa election (cumulative report headed 'Official Results', run 12 November 2026, 27 of 27 polling places; a scanned document, the names checked against the page images), with a notice of canvass and the official reconciliation totals: County Judge - Dustin Fawcett (REP, incumbent) 21,666, unopposed; Commissioner Precinct 2 - Grayson Hankins (REP) 8,881, unopposed (incumbent Greg Simmons was not on the ballot); Commissioner Precinct 4 - Jesse M. Porras, III (DEM) 2,552 (54.47%), Billy Hall (REP, incumbent) 2,133. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are as published on the county's Commissioners' Court directory page; the contact email is the county judge's own. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.ectorcountytx.gov/166",
+    "https://www.ectorcountytx.gov/directory.aspx?did=16",
+    "https://www.ectorcountytx.gov/271/Elections",
+    "https://www.ectorcountytx.gov/DocumentCenter/View/3697"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Lamar County": {
+   "seat": "Paris",
+   "website": "https://www.lamarcountytx.gov/",
+   "leadershipPage": "https://www.lamarcountytx.gov/page/Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Brandon Bell",
+     "title": "County Judge",
+     "email": "judgebell@co.lamar.tx.us",
+     "url": "https://www.lamarcountytx.gov/page/Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Alan Skidmore",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.lamarcountytx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Lonnie Layton",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.lamarcountytx.gov/page/Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Ronnie Bass",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.lamarcountytx.gov/page/Commissioners.Court"
+    },
+    {
+     "name": "Kevin Anderson",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.lamarcountytx.gov/page/Commissioners.Court",
+     "until": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "judgebell@co.lamar.tx.us",
+    "phone": "(903) 737-2411",
+    "address": "Lamar County Courthouse, 119 North Main Street, Paris, TX 75460",
+    "label": "the County Judge's office"
+   },
+   "confidence": "medium",
+   "note": "NO OFFICIAL RESULT COULD BE READ, SO NO WINNERS ARE ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county Elections page links only to its election-night reporting site, which is still headed 'UNOFFICIAL RESULTS' (last updated 3 November 2026, 8:44 pm) and is not marked as canvassed; no canvassed report is posted. The three holders therefore carry until 2027-01-01, the day the new terms begin: for anyone re-elected that date should be removed, otherwise the winner is added with from 2027-01-01. For the record only, the unofficial count showed the county judge unopposed, a contested Precinct 2 race and a different, unopposed candidate in Precinct 4. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster itself was read on the county's Commissioners Court page on 30 November 2026. The commissioners publish no individual email; the contact email is the county judge's own published address. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.lamarcountytx.gov/",
+    "https://www.lamarcountytx.gov/page/Commissioners.Court",
+    "https://www.lamarcountytx.gov/page/County.Judge",
+    "https://www.lamarcountytx.gov/page/Elections",
+    "https://results.enr.clarityelections.com/TX/Lamar/127484/web.384389/#/summary"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Tom Green County": {
+   "seat": "San Angelo",
+   "website": "https://www.tomgreencountytx.gov/",
+   "leadershipPage": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Lane Carter",
+     "title": "County Judge",
+     "party": "R",
+     "email": "lane.carter@co.tom-green.tx.us",
+     "url": "https://www.tomgreencountytx.gov/page/co.judge"
+    },
+    {
+     "name": "Ralph Hoelscher",
+     "title": "Commissioner, Precinct 1",
+     "party": "R",
+     "email": "ralph.hoelscher@co.tom-green.tx.us",
+     "url": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome"
+    },
+    {
+     "name": "Chad Decker",
+     "title": "Commissioner, Precinct 2",
+     "party": "R",
+     "email": "Chad.Decker@co.tom-green.tx.us",
+     "url": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome"
+    },
+    {
+     "name": "Rick Bacon",
+     "title": "Commissioner, Precinct 3",
+     "party": "R",
+     "email": "rick.bacon@co.tom-green.tx.us",
+     "url": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome"
+    },
+    {
+     "name": "Shawn Nanny",
+     "title": "Commissioner, Precinct 4",
+     "party": "R",
+     "email": "shawn.nanny@co.tom-green.tx.us",
+     "url": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome"
+    }
+   ],
+   "contact": {
+    "email": "lane.carter@co.tom-green.tx.us",
+    "phone": "325-659-6502",
+    "address": "Commissioners Court, 111 West Beauregard, San Angelo, TX 76903",
+    "label": "the Commissioners Court office"
+   },
+   "confidence": "high",
+   "note": "No seat changes hands. The county Election Results page posts the 'Official Cumulative Results' for 3 November 2026 (report headed 'Official Results') with the official reconciliation totals: County Judge - Lane Carter (REP, incumbent) 28,622, unopposed; Commissioner Precinct 2 - Chad Decker (REP, incumbent) 9,164, unopposed; Commissioner Precinct 4 - Shawn Nanny (REP, incumbent) 7,777, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Party labels are as printed on the county pages. The phone is the commissioners' secretary; the judge's office is 325-653-3318 (113 W. Beauregard Street, 2nd Floor). The contact email is the county judge's own. The county publishes its tax abatement guidelines and application on the judge's page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.tomgreencountytx.gov/",
+    "https://www.tomgreencountytx.gov/page/cc.CommissionersHome",
+    "https://www.tomgreencountytx.gov/page/co.judge",
+    "https://www.tomgreencountytx.gov/page/ele.ElectionsResults",
+    "https://www.tomgreencountytx.gov/upload/page/0091/docs/2026/November2026/110326FinalOfficialCumulativeResults.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Hopkins County": {
+   "seat": "Sulphur Springs",
+   "website": "https://www.hopkinscountytx.org/",
+   "leadershipPage": "https://www.hopkinscountytx.org/page/hopkins.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Robert Newsom",
+     "title": "County Judge",
+     "url": "https://www.hopkinscountytx.org/page/hopkins.County.Judge"
+    },
+    {
+     "name": "Wesley Miller",
+     "title": "Commissioner, Precinct 1",
+     "email": "comprec1@hopkinscountytx.org",
+     "url": "https://www.hopkinscountytx.org/page/hopkins.Comm1"
+    },
+    {
+     "name": "Greg Anglin",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.hopkinscountytx.org/page/hopkins.Comm2"
+    },
+    {
+     "name": "Travis Thompson",
+     "title": "Commissioner, Precinct 3",
+     "email": "comprec3@hopkinscountytx.org",
+     "url": "https://www.hopkinscountytx.org/page/hopkins.Comm3"
+    },
+    {
+     "name": "Joe Price",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.hopkinscountytx.org/page/hopkins.Comm4"
+    }
+   ],
+   "contact": {
+    "email": "commadmin@hopkinscountytx.org",
+    "phone": "(903) 438-4006",
+    "address": "Hopkins County Courthouse, 118 Church St., Sulphur Springs, TX 75482 (mail: P.O. Box 288, Sulphur Springs, TX 75483)",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "No seat changes hands. The county Elections page posts 'Official Election Results - November 3, 2026 General Election' (cumulative report headed 'Official Results', run 16 November 2026; a scanned document) and the Elections Administrator's signed 'Canvass of General Election' certifying that the Commissioners Court canvassed the election on 16 November 2026: County Judge - Robert Newsom (REP, incumbent), unopposed; Commissioner Precinct 2 - Greg Anglin (REP, incumbent) 2,533, unopposed; Commissioner Precinct 4 - Joe Price (REP, incumbent) 3,035, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Each commissioner has his own page on the county site; only Precincts 1 and 3 publish an email. The contact email is the mailbox of the assistant to the commissioners (phone 903-438-4096); the phone given is the county judge's office. Precinct phones: Pct 1 (903) 438-4031, Pct 2 (903) 438-4032, Pct 3 (903) 438-4033, Pct 4 (903) 438-4034. The county has a Tax Abatements page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.hopkinscountytx.org/",
+    "https://www.hopkinscountytx.org/page/hopkins.Commissioners.Court",
+    "https://www.hopkinscountytx.org/page/hopkins.County.Judge",
+    "https://www.hopkinscountytx.org/page/hopkins.Comm1",
+    "https://www.hopkinscountytx.org/page/hopkins.Comm2",
+    "https://www.hopkinscountytx.org/page/hopkins.Comm3",
+    "https://www.hopkinscountytx.org/page/hopkins.Comm4",
+    "https://www.hopkinscountytx.org/page/hopkins.Elections",
+    "https://www.hopkinscountytx.org/upload/page/3034/Rachel/November%203%202026/Image_065.pdf",
+    "https://www.hopkinscountytx.org/upload/page/3034/Rachel/November%203%202026/Image_064.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Fisher County": {
+   "seat": "Roby",
+   "website": "https://www.fishercounty.org/",
+   "leadershipPage": "https://www.fishercounty.org/page/fisher.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Ken Holt",
+     "title": "County Judge",
+     "url": "https://www.fishercounty.org/page/fisher.County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Ricky Spencer",
+     "title": "County Judge",
+     "url": "https://www.fishercounty.org/upload/page/7798/docs/CountyClerk/Elections/2026/November%202026/Official%20County%20Results.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Gordon Pippin",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.fishercounty.org/page/fisher.Commissioners.Court"
+    },
+    {
+     "name": "Dexter Elrod",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.fishercounty.org/page/fisher.Commissioners.Court"
+    },
+    {
+     "name": "Stuart Posey",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.fishercounty.org/page/fisher.Commissioners.Court"
+    },
+    {
+     "name": "Micah Evans",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.fishercounty.org/page/fisher.Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Brad Boyd",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.fishercounty.org/upload/page/7798/docs/CountyClerk/Elections/2026/November%202026/Official%20County%20Results.pdf",
+     "from": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "info@fishercounty.org",
+    "phone": "325-776-2151",
+    "address": "Fisher County Courthouse, 112 N. Concho, PO Box 306, Roby, TX 79543",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE AND PRECINCT 4 COMMISSIONER CHANGE ON 1 JANUARY 2027. The county Election Page posts 'Official Results' and an 'Official Reconciliation' for 3 November 2026; the report (a scanned document, read from the page images) is marked 'Official Results' on each page, though its title line still carries the word 'Unofficial', and the Commissioners Court minutes of 9 November 2026 record the vote approving the canvass of the general election. It shows: County Judge - Ricky Spencer (REP) 1,243, unopposed (Judge Ken Holt was not on the ballot); Commissioner Precinct 2 - Dexter Elrod (REP, incumbent) 298, unopposed; Commissioner Precinct 4 - Brad Boyd (REP) 327, unopposed (incumbent Micah Evans was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county publishes one phone and mailing address for the judge and all commissioners and no individual emails; the contact email is the county's general mailbox. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.fishercounty.org/",
+    "https://www.fishercounty.org/page/fisher.County.Judge",
+    "https://www.fishercounty.org/page/fisher.Commissioners.Court",
+    "https://www.fishercounty.org/page/fisher.ElectionPage",
+    "https://www.fishercounty.org/upload/page/7798/docs/CountyClerk/Elections/2026/November%202026/Official%20County%20Results.pdf",
+    "https://www.fishercounty.org/upload/page/7780/docs/CountyClerk/CCM/2026/CCM%2011-9-26.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Kaufman County": {
+   "seat": "Kaufman",
+   "website": "https://www.kaufmancounty.net/",
+   "leadershipPage": "https://www.kaufmancounty.net/159/Commissioners-Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Jakie Allen",
+     "title": "County Judge",
+     "url": "https://www.kaufmancounty.net/531/County-Judge-Jakie-Allen"
+    },
+    {
+     "name": "Terry Crow",
+     "title": "Commissioner, Precinct 1",
+     "email": "terry.crow@kaufmancounty.net",
+     "url": "https://www.kaufmancounty.net/527/Precinct-1-Commissioner-Terry-Crow"
+    },
+    {
+     "name": "Skeet Phillips",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.kaufmancounty.net/528/Precinct-2-Commissioner-Skeet-Phillips",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Shree Henderson",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://results.enr.clarityelections.com/TX/Kaufman/127485/web.387125/#/summary",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Kelly Lane",
+     "title": "Commissioner, Precinct 3",
+     "email": "kelly.lane@kaufmancounty.net",
+     "url": "https://www.kaufmancounty.net/529/Precinct-3-Commissioner-Kelly-Lane"
+    },
+    {
+     "name": "Tommy Moore",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.kaufmancounty.net/530/Precinct-4-Commissioner-Tommy-Moore"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ashley Kirby",
+     "title": "Court Coordinator, County Judge's office",
+     "email": "ashley.kirby@kaufmancounty.net",
+     "url": "https://www.kaufmancounty.net/531/County-Judge-Jakie-Allen"
+    }
+   ],
+   "contact": {
+    "email": "ashley.kirby@kaufmancounty.net",
+    "phone": "469-376-4139",
+    "address": "Kaufman County Commissioners' Court, 100 W. Mulberry Street, Kaufman, TX 75142",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "PRECINCT 2 COMMISSIONER CHANGES ON 1 JANUARY 2027. The Kaufman County Elections results site for the 3 November 2026 general election is headed 'Official Results' (last updated 17 November 2026), and the county posts the final reconciliation report beside it; the figures were read from the site's data file because the page itself is built by script. It shows: County Judge - Jakie Allen (REP, incumbent) 39,699, unopposed; Commissioner Precinct 2 - Shree Henderson (DEM) 9,714, Skeet Phillips (REP, incumbent) 8,104; Commissioner Precinct 4 - Tommy Moore (REP, incumbent) 10,716, unopposed. The canvass document itself was not found on the county site. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county judge and the Precinct 2 and 4 commissioners publish no personal email; the contact email is the judge's court coordinator (Precinct 2 office: 469-376-4612). The mailing address is the court's new meeting address from 1 December 2026, as announced on the court page; the main courthouse is the Kaufman County Justice Center, 1902 E. US Highway 175, Kaufman, TX 75142, phone 469-376-4100. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.kaufmancounty.net/159/Commissioners-Court",
+    "https://www.kaufmancounty.net/531/County-Judge-Jakie-Allen",
+    "https://www.kaufmancounty.net/527/Precinct-1-Commissioner-Terry-Crow",
+    "https://www.kaufmancounty.net/528/Precinct-2-Commissioner-Skeet-Phillips",
+    "https://www.kaufmancounty.net/529/Precinct-3-Commissioner-Kelly-Lane",
+    "https://www.kaufmancounty.net/530/Precinct-4-Commissioner-Tommy-Moore",
+    "https://www.kaufmancounty.net/436/ELECTION-RESULTS",
+    "https://results.enr.clarityelections.com/TX/Kaufman/127485/web.387125/#/summary",
+    "https://results.enr.clarityelections.com/TX/Kaufman/127485/387125/json/en/summary.json"
+   ],
+   "checked": "2026-11-30"
   }
  },
  "munis": {
@@ -128,6 +563,390 @@
    "confidence": "medium",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.004&y=35.54431&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Midland County|Midland County": {
+   "municipality": "Unincorporated Midland County, south-east of Midland",
+   "type": "unincorporated community",
+   "note": "The tracker gives no street address ('30 minutes SE of Midland'); its point, in the south-east of the county, falls outside every city on the US Census Bureau boundary file and far from the Midland city limits. No city zoning applies; the Midland County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.898&y=31.76912&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Ector County|Odessa": {
+   "municipality": "City of Odessa",
+   "type": "city",
+   "website": "https://www.odessa-tx.gov/",
+   "bodies": [
+    {
+     "name": "Odessa City Council",
+     "role": "governing",
+     "url": "https://www.odessa-tx.gov/670/City-Council",
+     "email": "citycouncil@odessa-tx.gov",
+     "phone": "432-335-3276",
+     "address": "City Hall, 411 W. 8th Street, Odessa, TX 79761 (mail: P.O. Box 4398, Odessa, TX 79760)",
+     "members": [
+      {
+       "name": "Cal Hendrick",
+       "title": "Mayor"
+      },
+      {
+       "name": "Craig Stoker",
+       "title": "Council Member, At-Large"
+      },
+      {
+       "name": "Eddie Mitchell",
+       "title": "Council Member, District 1"
+      },
+      {
+       "name": "Steven P. Thompson",
+       "title": "Council Member, District 2"
+      },
+      {
+       "name": "Richard Pierce",
+       "title": "Council Member, District 3"
+      },
+      {
+       "name": "Dallas Kennedy",
+       "title": "Council Member, District 4"
+      },
+      {
+       "name": "Chris Hanie",
+       "title": "Council Member, District 5"
+      }
+     ]
+    },
+    {
+     "name": "Odessa Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.odessa-tx.gov/365/Boards-Commissions",
+     "email": "cs@odessa-tx.gov",
+     "phone": "432-335-3276",
+     "address": "City Hall, 411 W. 8th Street, Odessa, TX 79761 (mail: P.O. Box 4398, Odessa, TX 79760)",
+     "members": [
+      {
+       "name": "Bill Cleaver",
+       "title": "Member"
+      },
+      {
+       "name": "Gary Sims",
+       "title": "Member"
+      },
+      {
+       "name": "Gerardo Arzate",
+       "title": "Member"
+      },
+      {
+       "name": "Melissa Prieto",
+       "title": "Member"
+      },
+      {
+       "name": "Steve Tercero",
+       "title": "Member"
+      },
+      {
+       "name": "Denver Pradon",
+       "title": "Member"
+      },
+      {
+       "name": "Connie Coots",
+       "title": "Member"
+      },
+      {
+       "name": "Angie King",
+       "title": "Alternate"
+      },
+      {
+       "name": "Henry Enriquez",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Odessa Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.odessa-tx.gov/365/Boards-Commissions",
+     "email": "cs@odessa-tx.gov",
+     "phone": "432-335-3276",
+     "address": "City Hall, 411 W. 8th Street, Odessa, TX 79761 (mail: P.O. Box 4398, Odessa, TX 79760)",
+     "members": [
+      {
+       "name": "Kyle Newton",
+       "title": "Member"
+      },
+      {
+       "name": "Priscilla Contreras",
+       "title": "Member"
+      },
+      {
+       "name": "Gerardo Arzate",
+       "title": "Member"
+      },
+      {
+       "name": "Kirk Strahan",
+       "title": "Member"
+      },
+      {
+       "name": "Ramiro Salinas",
+       "title": "Member"
+      },
+      {
+       "name": "Henry Enriquez",
+       "title": "Member"
+      },
+      {
+       "name": "John Herriage",
+       "title": "Member"
+      },
+      {
+       "name": "Norberto Brito",
+       "title": "Alternate"
+      },
+      {
+       "name": "Nancy Wells",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "citycouncil@odessa-tx.gov",
+    "phone": "432-335-3276",
+    "address": "City Hall, 411 W. 8th Street, Odessa, TX 79761 (mail: P.O. Box 4398, Odessa, TX 79760)",
+    "label": "the City Council office"
+   },
+   "confidence": "high",
+   "note": "The site (next to the Vistra generating plant, 2200 I-20 East) falls inside the City of Odessa on the US Census Bureau boundary file, so the city zones it: the Planning and Zoning Commission recommends and the City Council decides. Council Districts 3, 4 and 5 were on the 3 November 2026 ballot; Ector County's official results show Richard Pierce (District 3, 1,682 to 1,089 over Jerry Castro Jr), Dallas Kennedy (District 4, unopposed) and Chris M. Hanie (District 5, unopposed) elected, and the city's council page already lists all three with terms to November 2030, so no dates are needed. The mayor, the at-large seat and Districts 1 and 2 run to November 2028. The council shares one published mailbox; the boards are reached through the City Secretary's office (cs@odessa-tx.gov). The board rosters on the city page carry no date. The Planning Division's phone is 432-335-4176. Staff not collected.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-102.33004&y=31.839325&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.odessa-tx.gov/670/City-Council",
+    "https://www.odessa-tx.gov/365/Boards-Commissions",
+    "https://www.odessa-tx.gov/980/Planning",
+    "https://www.ectorcountytx.gov/DocumentCenter/View/3697"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Lamar County|Paris": {
+   "municipality": "City of Paris",
+   "type": "city",
+   "website": "https://www.paristexas.gov/",
+   "bodies": [
+    {
+     "name": "Paris City Council",
+     "role": "governing",
+     "url": "https://www.paristexas.gov/92/Council-Members",
+     "phone": "903-785-7511",
+     "address": "City of Paris, 135 SE 1st Street, Paris, TX 75460",
+     "members": [
+      {
+       "name": "Mihir \"Mark\" Pankaj",
+       "title": "Mayor, District 4",
+       "email": "mpankaj@paristexas.gov"
+      },
+      {
+       "name": "Gary Savage",
+       "title": "Mayor Pro-Tem, District 3",
+       "email": "gsavage@paristexas.gov"
+      },
+      {
+       "name": "Stacy Ladell",
+       "title": "Council Member, District 1",
+       "email": "district1@paristexas.gov"
+      },
+      {
+       "name": "Tim DeWitt",
+       "title": "Council Member, District 2",
+       "email": "district2@paristexas.gov"
+      },
+      {
+       "name": "Rebecca Norment",
+       "title": "Council Member, District 5",
+       "email": "rnorment@paristexas.gov"
+      },
+      {
+       "name": "Tracy Attebury",
+       "title": "Council Member, District 7",
+       "email": "tattebury@paristexas.gov"
+      }
+     ]
+    },
+    {
+     "name": "Paris Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.paristexas.gov/521/Planning-and-Zoning-Commission",
+     "phone": "903-785-7511",
+     "address": "City of Paris, 135 SE 1st Street, Paris, TX 75460",
+     "members": [
+      {
+       "name": "Chad Lindsey",
+       "title": "Member"
+      },
+      {
+       "name": "Chance Floyd",
+       "title": "Member"
+      },
+      {
+       "name": "Fran Neeley",
+       "title": "Member"
+      },
+      {
+       "name": "Larry Walker",
+       "title": "Member"
+      },
+      {
+       "name": "Adam Bolton",
+       "title": "Member"
+      },
+      {
+       "name": "Eric Guillot",
+       "title": "Member"
+      },
+      {
+       "name": "Rochelle Jones",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Paris Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.paristexas.gov/523/Zoning-Board-of-Adjustment",
+     "phone": "903-785-7511",
+     "address": "City of Paris, 135 SE 1st Street, Paris, TX 75460",
+     "members": [
+      {
+       "name": "Harley Draven",
+       "title": "Member"
+      },
+      {
+       "name": "Richard Thompson",
+       "title": "Member"
+      },
+      {
+       "name": "Ben Vaughan",
+       "title": "Member"
+      },
+      {
+       "name": "David Hamilton",
+       "title": "Member"
+      },
+      {
+       "name": "William Sanders",
+       "title": "Member"
+      },
+      {
+       "name": "Matthew Armstrong",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "mpankaj@paristexas.gov",
+    "phone": "903-785-7511",
+    "address": "City of Paris, 135 SE 1st Street, Paris, TX 75460",
+    "label": "the Mayor's office"
+   },
+   "confidence": "high",
+   "note": "The tracker's point (near 4210 Old Bonham Rd, on the west side of Paris) falls inside the City of Paris on the US Census Bureau boundary file, so the city zones it: the Planning and Zoning Commission recommends and the City Council decides. The address is given only as 'near', so the exact parcel was not confirmed. The council has seven district members and chooses the mayor from among them; the District 6 seat is vacant (the council accepted Alix Putnam's resignation on 26 October 2026 and is taking applications until 8 January 2027). Paris council seats are filled at May elections (terms end May 2027 or May 2028), so none was on the 3 November 2026 ballot. The contact email is the mayor's own published address; there is no shared council mailbox on the page. Staff not collected.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.6048&y=33.65263&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.paristexas.gov/92/Council-Members",
+    "https://www.paristexas.gov/521/Planning-and-Zoning-Commission",
+    "https://www.paristexas.gov/523/Zoning-Board-of-Adjustment",
+    "https://www.paristexas.gov/CivicAlerts.aspx?AID=622"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Tom Green County|San Angelo": {
+   "municipality": "Unincorporated Tom Green County, east of San Angelo",
+   "type": "unincorporated community",
+   "note": "The tracker gives no street address (south of US-67, west of City Farm Road); its point, east of San Angelo, falls outside every city on the US Census Bureau boundary file. San Angelo is the nearest city and the postal name. Unless the City of San Angelo has annexed the land, its council does not vote on zoning there; City of San Angelo officials were not collected. No city zoning applies; the Tom Green County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.33235&y=31.52764&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Hopkins County|Sulphur Springs": {
+   "municipality": "City of Sulphur Springs",
+   "type": "city",
+   "website": "https://www.sulphurspringstx.org/",
+   "bodies": [
+    {
+     "name": "Sulphur Springs City Council",
+     "role": "governing",
+     "url": "https://www.sulphurspringstx.org/city_council_members/index.php",
+     "phone": "903-885-7541",
+     "address": "City of Sulphur Springs, 125 S. Davis St., Sulphur Springs, TX 75482",
+     "members": [
+      {
+       "name": "Gary Spraggins",
+       "title": "Mayor, Place 5"
+      },
+      {
+       "name": "Oscar Aguilar",
+       "title": "Mayor Pro Tem, Place 3"
+      },
+      {
+       "name": "Jay W. Julian",
+       "title": "Council Member, Place 1"
+      },
+      {
+       "name": "Craig Johnson",
+       "title": "Council Member, Place 2"
+      },
+      {
+       "name": "Tommy Harrison",
+       "title": "Council Member, Place 4"
+      },
+      {
+       "name": "James Schumacher",
+       "title": "Council Member, Place 6"
+      },
+      {
+       "name": "Tiffany Gebel",
+       "title": "Council Member, Place 7"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "903-885-7541",
+    "address": "City of Sulphur Springs, 125 S. Davis St., Sulphur Springs, TX 75482",
+    "label": "City Hall"
+   },
+   "confidence": "medium",
+   "note": "The tracker gives no street address for this project; its point falls inside the City of Sulphur Springs on the US Census Bureau boundary file, so the record assumes the city zones the site: the Planning and Zoning Commission recommends and the City Council decides. If the real site is outside the city limits, no city zoning applies and the Hopkins County Commissioners Court is the local body. The council roster was read on the city's City Council Members page; the mayor is one of the seven council members. The city's Planning and Zoning and Zoning Board of Adjustment pages describe the boards but publish no member roster, so no members are listed. The city publishes no email address for the council. No Sulphur Springs race appears in Hopkins County's official 3 November 2026 results. Staff not collected.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.546&y=33.08515&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.sulphurspringstx.org/city_council_members/index.php",
+    "https://www.sulphurspringstx.org/business_resources/planning___zoning/index.php",
+    "https://www.sulphurspringstx.org/business_resources/zoning_board_of_adjustment_and_appeals/index.php",
+    "https://www.hopkinscountytx.org/upload/page/3034/Rachel/November%203%202026/Image_065.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Fisher County|Sweetwater": {
+   "municipality": "Unincorporated Fisher County, north of Sweetwater",
+   "type": "unincorporated community",
+   "note": "The site is not in the City of Sweetwater, which lies in Nolan County to the south. The tracker's point for the IREN Sweetwater hub is in southern Fisher County and falls outside every city on the US Census Bureau boundary file; Sweetwater is only the nearest town and the project's name. The tracker gives no street address. No city zoning applies; the Fisher County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.40961&y=32.533386&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Kaufman County|Talty": {
+   "municipality": "Unincorporated Kaufman County, near Talty",
+   "type": "unincorporated community",
+   "note": "The tracker gives no street address ('outskirts of town'); its point, about 3 km north-east of the centre of Talty, falls outside every city on the US Census Bureau boundary file, so it is treated as outside the Town of Talty's limits. If the real parcel is inside Talty (or has been annexed by Talty or Forney), that city's council would zone it; Town of Talty officials were not collected. No city zoning applies; the Kaufman County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.38066&y=32.713158&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
    ],
    "checked": "2026-11-30"
   }

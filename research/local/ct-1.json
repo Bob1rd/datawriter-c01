@@ -1,0 +1,551 @@
+{
+ "state": "CT",
+ "checked": "2026-11-30",
+ "munis": {
+  "Hartford County|Bloomfield": {
+   "municipality": "Town of Bloomfield",
+   "type": "town",
+   "website": "https://www.bloomfieldct.gov/",
+   "bodies": [
+    {
+     "name": "Bloomfield Town Council",
+     "role": "governing",
+     "url": "https://www.bloomfieldct.gov/208/Town-Council",
+     "form": "https://www.bloomfieldct.gov/FormCenter/Town-Council-5/Contact-All-Councilors-46",
+     "phone": "860-769-3500",
+     "address": "Bloomfield Town Hall, 800 Bloomfield Avenue, Bloomfield, CT 06002",
+     "members": [
+      {
+       "name": "Anthony C. Harrington",
+       "title": "Mayor",
+       "party": "D",
+       "email": "aharrington@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Cindi A. Lloyd",
+       "title": "Deputy Mayor",
+       "party": "D",
+       "email": "clloyd@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Elizabeth Waterhouse",
+       "title": "Town Councilor",
+       "party": "R",
+       "email": "ewaterhouse@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Michael J. Oliver",
+       "title": "Town Councilor",
+       "party": "D",
+       "email": "moliver@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Todd E. Cooper",
+       "title": "Town Councilor",
+       "party": "D",
+       "email": "tcooper@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Shamar A. Mahon",
+       "title": "Town Councilor",
+       "party": "R",
+       "email": "smahon@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Darrell L. Goodwin",
+       "title": "Town Councilor",
+       "party": "D",
+       "email": "dgoodwin@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Suzette DeBeatham-Brown",
+       "title": "Town Councilor",
+       "party": "D",
+       "email": "sbrown@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      },
+      {
+       "name": "Joseph P. Merritt",
+       "title": "Town Councilor",
+       "party": "R",
+       "email": "jmerritt@bloomfieldct.gov",
+       "url": "https://www.bloomfieldct.gov/208/Town-Council"
+      }
+     ]
+    },
+    {
+     "name": "Bloomfield Town Plan and Zoning Commission",
+     "role": "planning",
+     "url": "https://onboard.bloomfieldct.gov/board/7755",
+     "email": "jcolman@bloomfieldct.gov",
+     "phone": "860-769-3515",
+     "address": "Department of Building and Land Use, Bloomfield Town Hall, 800 Bloomfield Avenue, Bloomfield, CT 06002",
+     "members": [
+      {
+       "name": "Byron R. Lester",
+       "title": "Chair",
+       "party": "D"
+      },
+      {
+       "name": "Renae A. James",
+       "title": "Secretary",
+       "party": "D"
+      },
+      {
+       "name": "Dwight H. Bolton, Sr.",
+       "title": "Member",
+       "party": "R"
+      },
+      {
+       "name": "Leon Durantjae Peters",
+       "title": "Member",
+       "party": "D"
+      },
+      {
+       "name": "Jennifer Marshall-Nealy",
+       "title": "Member",
+       "party": "D"
+      },
+      {
+       "name": "Stephen Joseph Millette",
+       "title": "Member",
+       "party": "R"
+      },
+      {
+       "name": "George Kevin Gough",
+       "title": "Member",
+       "party": "D"
+      },
+      {
+       "name": "Desarae Cotton",
+       "title": "Alternate",
+       "party": "D"
+      },
+      {
+       "name": "Eunice Medwinter",
+       "title": "Alternate",
+       "party": "R"
+      },
+      {
+       "name": "Roger O'Brien",
+       "title": "Alternate",
+       "party": "D"
+      }
+     ]
+    },
+    {
+     "name": "Bloomfield Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.bloomfieldct.gov/576/Zoning-Board-of-Appeals",
+     "email": "asamalot@bloomfieldct.gov",
+     "phone": "860-769-3515",
+     "address": "Bloomfield Town Hall, 800 Bloomfield Avenue, Bloomfield, CT 06002",
+     "members": [
+      {
+       "name": "Jacqueline Issacson",
+       "title": "Chair",
+       "party": "D"
+      },
+      {
+       "name": "Pansy Archer",
+       "title": "Member",
+       "party": "D"
+      },
+      {
+       "name": "Alan Budkofsky",
+       "title": "Member",
+       "party": "R"
+      },
+      {
+       "name": "Seth Pitts",
+       "title": "Member",
+       "party": "R"
+      },
+      {
+       "name": "Shelby Maybin",
+       "title": "Member",
+       "party": "D"
+      },
+      {
+       "name": "Stephanie Calhoun",
+       "title": "Alternate",
+       "party": "D"
+      },
+      {
+       "name": "Ricky Rowe",
+       "title": "Alternate",
+       "party": "R"
+      },
+      {
+       "name": "Su'Nia Bailey",
+       "title": "Alternate",
+       "party": "D"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jonathan Colman",
+     "title": "Director of Building and Land Use",
+     "email": "jcolman@bloomfieldct.gov",
+     "url": "https://www.bloomfieldct.gov/572/Town-Plan-Zoning-Commission"
+    },
+    {
+     "name": "Lynda Laureano",
+     "title": "Assistant Director of Building and Land Use",
+     "email": "llaureano@bloomfieldct.gov",
+     "url": "https://www.bloomfieldct.gov/572/Town-Plan-Zoning-Commission"
+    },
+    {
+     "name": "Alex Samalot",
+     "title": "Zoning Enforcement Officer",
+     "email": "asamalot@bloomfieldct.gov",
+     "url": "https://www.bloomfieldct.gov/576/Zoning-Board-of-Appeals"
+    }
+   ],
+   "contact": {
+    "form": "https://www.bloomfieldct.gov/FormCenter/Town-Council-5/Contact-All-Councilors-46",
+    "phone": "860-769-3500",
+    "address": "Bloomfield Town Hall, 800 Bloomfield Avenue, Bloomfield, CT 06002",
+    "label": "the Town Council"
+   },
+   "confidence": "high",
+   "note": "The example site (132 Griffin Rd N; 41.88474, -72.7435) was checked with the U.S. Census Bureau geocoder: it is in the Town of Bloomfield. Connecticut has no county government. Bloomfield has a council-manager form; the mayor is a member of the nine-member Town Council. The Town Plan and Zoning Commission (seven elected members and three alternates) is the body that decides zone changes, special permits and site plans in Bloomfield; the Town Council does not vote on them. The Zoning Board of Appeals hears variances and appeals of zoning enforcement. Party labels are as the town's pages give them. Town offices were elected on 4 November 2025 (TPZ seats run to November 2027 or November 2029 on the town's roster; ZBA terms to 8 November 2027); nothing in Bloomfield was on the 3 November 2026 ballot. The town manager's page could not be found, so the manager is not listed. The TPZ has no mailbox of its own: the address given is the Director of Building and Land Use, its staff contact.",
+   "sources": [
+    "https://www.bloomfieldct.gov/208/Town-Council",
+    "https://onboard.bloomfieldct.gov/board/7755",
+    "https://www.bloomfieldct.gov/572/Town-Plan-Zoning-Commission",
+    "https://www.bloomfieldct.gov/576/Zoning-Board-of-Appeals",
+    "https://www.bloomfieldct.gov/734/Contact-The-Town"
+   ]
+  },
+  "Hartford County|Bristol": {
+   "municipality": "City of Bristol",
+   "type": "city",
+   "website": "https://www.bristolct.gov/",
+   "bodies": [
+    {
+     "name": "Bristol City Council",
+     "role": "governing",
+     "url": "https://www.bristolct.gov/1030/City-Council-Members",
+     "email": "mayorsoffice@bristolct.gov",
+     "phone": "860-584-6250",
+     "address": "City Hall, 111 North Main Street, Bristol, CT 06010",
+     "members": [
+      {
+       "name": "Ellen Zoppo-Sassu",
+       "title": "Mayor",
+       "email": "mayorsoffice@bristolct.gov",
+       "url": "https://www.bristolct.gov/172/Mayors-Office"
+      },
+      {
+       "name": "Greg Hahn",
+       "title": "Council Member, District 1",
+       "party": "D",
+       "email": "greghahn@bristolct.gov"
+      },
+      {
+       "name": "Erick Rosengren",
+       "title": "Council Member, District 1",
+       "party": "R",
+       "email": "erickrosengren@bristolct.gov"
+      },
+      {
+       "name": "Peter Kelley",
+       "title": "Council Member, District 2",
+       "party": "D",
+       "email": "peterkelley@bristolct.gov"
+      },
+      {
+       "name": "Susan Tyler",
+       "title": "Council Member, District 2",
+       "party": "R",
+       "email": "susantyler@bristolct.gov"
+      },
+      {
+       "name": "Mark Dickau",
+       "title": "Council Member, District 3",
+       "party": "D",
+       "email": "markdickau@bristolct.gov"
+      },
+      {
+       "name": "Steve Seymour",
+       "title": "Council Member, District 3",
+       "party": "D",
+       "email": "steveseymour@bristolct.gov"
+      }
+     ]
+    },
+    {
+     "name": "Bristol Zoning Commission",
+     "role": "planning",
+     "url": "https://www.bristolct.gov/109/Zoning-Commission",
+     "phone": "860-584-6225",
+     "address": "Land Use Office, City Hall, 111 North Main Street, Bristol, CT 06010",
+     "members": [
+      {
+       "name": "David White",
+       "title": "Chair"
+      },
+      {
+       "name": "Richard Goodwin",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "John LaFreniere",
+       "title": "Secretary"
+      },
+      {
+       "name": "Sara Mangiafico",
+       "title": "Member"
+      },
+      {
+       "name": "Richard Harlow",
+       "title": "Member"
+      },
+      {
+       "name": "Peter Caruso",
+       "title": "Alternate"
+      },
+      {
+       "name": "Ryan Martin",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Bristol Planning Commission",
+     "role": "planning",
+     "url": "https://www.bristolct.gov/106/Planning-Commission",
+     "phone": "860-584-6225",
+     "address": "Land Use Office, City Hall, 111 North Main Street, Bristol, CT 06010",
+     "members": [
+      {
+       "name": "William Veits",
+       "title": "Chairman"
+      },
+      {
+       "name": "Christopher Nardi",
+       "title": "Secretary"
+      },
+      {
+       "name": "Tracey Bacchus",
+       "title": "Member"
+      },
+      {
+       "name": "Jon Pose",
+       "title": "Member"
+      },
+      {
+       "name": "Kiana Small",
+       "title": "Member"
+      },
+      {
+       "name": "Keith Odume",
+       "title": "Alternate"
+      },
+      {
+       "name": "Greg Klimek",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Bristol Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.bristolct.gov/108/Zoning-Board-of-Appeals",
+     "phone": "860-584-6225",
+     "address": "Land Use Office, City Hall, 111 North Main Street, Bristol, CT 06010",
+     "members": [
+      {
+       "name": "Jerald Rafaniello",
+       "title": "Chair"
+      },
+      {
+       "name": "David Pecevich",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Rory Ghio",
+       "title": "Secretary"
+      },
+      {
+       "name": "Alfred Radke, III",
+       "title": "Member"
+      },
+      {
+       "name": "Liza Salgado-Sirko",
+       "title": "Member"
+      },
+      {
+       "name": "Jonathan Lukasiewicz",
+       "title": "Alternate"
+      },
+      {
+       "name": "Joseph Kelaita",
+       "title": "Alternate"
+      },
+      {
+       "name": "Mathew Biadun",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "mayorsoffice@bristolct.gov",
+    "phone": "860-584-6250",
+    "address": "Mayor's Office, 3rd Floor, 111 North Main Street, Bristol, CT 06010",
+    "label": "the Mayor's Office"
+   },
+   "confidence": "high",
+   "note": "The example site (234 Riverside Ave; 41.669926, -72.93476) was checked with the U.S. Census Bureau geocoder: it is in the City of Bristol. Connecticut has no county government. Bristol has a mayor and a six-member City Council (two per district). The Zoning Commission is the body that decides zone changes, special permits and site plans (Connecticut General Statutes chapter 124, as its page says); the Planning Commission handles subdivisions and the plan of conservation and development; the Zoning Board of Appeals hears variances. Each land-use page lists one vacant alternate seat. Party labels are as the council page gives them. The mayor and council were elected in November 2025 (the mayor's page says she returned to office in 2025); nothing in Bristol was on the 3 November 2026 ballot. The land-use boards publish no mailbox; the Land Use Office phone is given.",
+   "sources": [
+    "https://www.bristolct.gov/1030/City-Council-Members",
+    "https://www.bristolct.gov/172/Mayors-Office",
+    "https://www.bristolct.gov/109/Zoning-Commission",
+    "https://www.bristolct.gov/106/Planning-Commission",
+    "https://www.bristolct.gov/108/Zoning-Board-of-Appeals"
+   ]
+  },
+  "New London County|Bozrah": {
+   "municipality": "Town of Bozrah",
+   "type": "town",
+   "website": "https://www.townofbozrah.org/",
+   "bodies": [
+    {
+     "name": "Bozrah Board of Selectmen",
+     "role": "governing",
+     "url": "https://www.townofbozrah.org/221/Board-of-Selectman",
+     "phone": "860-889-2689",
+     "address": "Bozrah Town Hall, 1 River Road, Bozrah, CT 06334",
+     "members": [
+      {
+       "name": "Glenn Pianka",
+       "title": "First Selectman"
+      },
+      {
+       "name": "William Ballinger III",
+       "title": "Selectman"
+      },
+      {
+       "name": "Jeremy Tarasevich",
+       "title": "Selectman"
+      }
+     ]
+    },
+    {
+     "name": "Bozrah Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.townofbozrah.org/231/Planning-Zoning-Commission",
+     "phone": "860-889-2689",
+     "address": "Bozrah Town Hall, 1 River Road, Bozrah, CT 06334",
+     "members": [
+      {
+       "name": "Scott Barber",
+       "title": "Chair"
+      },
+      {
+       "name": "Dan Tracy",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Stephen Coit",
+       "title": "Member"
+      },
+      {
+       "name": "Manuel Misarski",
+       "title": "Member"
+      },
+      {
+       "name": "Nancy Taylor",
+       "title": "Member"
+      },
+      {
+       "name": "Seymour Adelman",
+       "title": "Alternate"
+      },
+      {
+       "name": "Steve Seder",
+       "title": "Alternate"
+      },
+      {
+       "name": "Shawn Stula",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Bozrah Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.townofbozrah.org/236/Zoning-Board-of-Appeals",
+     "phone": "860-889-2689",
+     "address": "Bozrah Town Hall, 1 River Road, Bozrah, CT 06334",
+     "members": [
+      {
+       "name": "Maria Ceil",
+       "title": "Chair"
+      },
+      {
+       "name": "Michele Arsenault",
+       "title": "Member"
+      },
+      {
+       "name": "Gregory Moore",
+       "title": "Member"
+      },
+      {
+       "name": "John Onsager",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Lee Palmer",
+       "title": "Member"
+      },
+      {
+       "name": "Stan Bush",
+       "title": "Alternate"
+      },
+      {
+       "name": "M. Earl Lathrop",
+       "title": "Alternate"
+      },
+      {
+       "name": "Sarah Schmidt",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jennifer Lindo",
+     "title": "Zoning Enforcement Officer",
+     "email": "jlindo@secogct.gov",
+     "url": "https://www.townofbozrah.org/263/Planning-Zoning-Department"
+    }
+   ],
+   "contact": {
+    "phone": "860-889-2689",
+    "address": "Town of Bozrah, 1 River Road, Bozrah, CT 06334",
+    "label": "the First Selectman's office"
+   },
+   "confidence": "high",
+   "note": "The example site (Bozrah St; 41.5586, -72.1706) was checked with the U.S. Census Bureau geocoder: it is in the Town of Bozrah. Connecticut has no county government. Bozrah is run by a three-member Board of Selectmen with a town meeting; the selectmen's page gives all three a term of 18 November 2025 to 16 November 2027, so nothing in Bozrah was on the 3 November 2026 ballot. The Planning and Zoning Commission is the body that decides zone changes, zoning text amendments, special permits and site plans; the Zoning Board of Appeals hears variances. On the ZBA page Brian Lee Palmer's term begins 16 November 2026 (the seat was shown as a vacancy before that date); Sarah Schmidt is listed with the alternates. No email is published for the selectmen or the boards on the pages read (the First Selectman's own page did not load); the zoning enforcement officer is contracted through the Southeastern Connecticut Council of Governments and her published address is given.",
+   "sources": [
+    "https://www.townofbozrah.org/221/Board-of-Selectman",
+    "https://www.townofbozrah.org/231/Planning-Zoning-Commission",
+    "https://www.townofbozrah.org/236/Zoning-Board-of-Appeals",
+    "https://www.townofbozrah.org/263/Planning-Zoning-Department"
+   ]
+  }
+ }
+}

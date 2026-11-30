@@ -198,6 +198,640 @@
     "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_08.htm",
     "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_08.htm"
    ]
+  },
+  "Rapides Parish": {
+   "seat": "Alexandria",
+   "website": "https://www.rppj.com/",
+   "leadershipPage": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41",
+   "governmentType": "Police Jury (9 districts, A to I)",
+   "leaders": [
+    {
+     "name": "Davron \"Bubba\" Moreau",
+     "title": "Police Juror, District A",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Randy Wiggins",
+     "title": "Police Juror, District B",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Craig Smith",
+     "title": "Police Juror, District C",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Randy Harris",
+     "title": "Police Juror, District D",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Danny Bordelon",
+     "title": "Police Juror, District E",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Oliver \"Ollie\" Overton, Jr.",
+     "title": "Police Juror, District F",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Sean McGlothlin",
+     "title": "Police Juror, District G",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Parrish W. Giles",
+     "title": "Police Juror, District H",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    },
+    {
+     "name": "Jay Scott",
+     "title": "Police Juror, District I",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Rapides Area Planning Commission",
+     "role": "planning",
+     "url": "https://rapc.info/about-us/",
+     "phone": "318-487-5401",
+     "address": "Rapides Area Planning Commission, 803 Johnston Street, Alexandria, LA 71301"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Matt Johns",
+     "title": "Executive Director, Rapides Area Planning Commission",
+     "url": "https://rapc.info/about-us/"
+    },
+    {
+     "name": "Blake Powell",
+     "title": "Development Specialist, Rapides Area Planning Commission",
+     "url": "https://rapc.info/about-us/"
+    }
+   ],
+   "contact": {
+    "phone": "318-487-5401",
+    "address": "Rapides Parish Police Jury, 701 Murray Street, Suite 201, Alexandria, LA 71301",
+    "label": "the Police Jury (the phone is the Rapides Area Planning Commission's)"
+   },
+   "confidence": "medium",
+   "note": "ROSTER FROM THE SECRETARY OF STATE, NOT THE PARISH. The police jury's own website (rppj.com) could not be reached on 30 November 2026 (the name did not resolve), so the nine jurors are as listed in the Louisiana Secretary of State's elected officials database, each with a term expiring 9 January 2028; that list does not say who is president or vice president, so no officer titles are given, and no juror emails or police jury phone number were read. The mailing address is the one the Secretary of State lists for the jurors; the phone number is the Rapides Area Planning Commission's. District E is the district the tracker site falls in on the Census Bureau file. ELECTION: no police jury seat was on the 3 November 2026 ballot or is on the 12 December 2026 ballot on the Secretary of State's race lists for Rapides Parish; the next regular police jury election is in the fall of 2027. What the police jury can decide for a data center: it is the governing authority for the unincorporated parish and adopts any parish land-use and subdivision rules. The Rapides Area Planning Commission (RAPC), a regional body whose commissioners are appointed by member governments, reviews subdivisions and issues development and floodplain permits for the unincorporated parish, and its planning commission makes recommendations to the police jury; the RAPC pages read describe development permits and subdivision review, not zoning districts, and no commissioner roster is published on them. Louisiana parishes are not required to zone, so ask RAPC or the police jury whether the site is zoned at all.",
+   "sources": [
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=41",
+    "https://rapc.info/about-us/",
+    "https://rapc.info/development/",
+    "https://www.louisiana.gov/local-louisiana/rapides-parish/",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_40.htm",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_40.htm"
+   ]
+  },
+  "Livingston Parish": {
+   "seat": "Livingston",
+   "website": "https://www.livingstonparishla.gov/",
+   "leadershipPage": "https://www.livingstonparishla.gov/councilMembers",
+   "governmentType": "Home Rule Charter: Parish President and Parish Council (9 districts)",
+   "leaders": [
+    {
+     "name": "Randy Delatte",
+     "title": "Parish President",
+     "url": "https://www.livingstonparishla.gov/administration"
+    },
+    {
+     "name": "Lonnie Watts",
+     "title": "Councilman, District 1",
+     "email": "lwatts@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "Ryan Chavers",
+     "title": "Councilman, District 2",
+     "email": "rchavers@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "Billy Taylor",
+     "title": "Councilman, District 3",
+     "email": "btaylor@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "John Wascom",
+     "title": "Councilman, District 4",
+     "email": "jwascom@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "Erin Sandefur",
+     "title": "Councilwoman, District 5",
+     "email": "esandefur@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "John Mangus",
+     "title": "Councilman, District 6",
+     "email": "jmangus@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "Ricky Goff",
+     "title": "Councilman, District 7",
+     "email": "rgoff@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "Dean Coates",
+     "title": "Councilman, District 8",
+     "email": "dcoates@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    },
+    {
+     "name": "Joseph \"Joe\" Erdey",
+     "title": "Councilman, District 9",
+     "email": "jerdey@lpcgov.com",
+     "url": "https://www.livingstonparishla.gov/councilMembers"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Livingston Parish Planning Commission",
+     "role": "planning",
+     "url": "https://www.livingstonparishla.gov/planningAndDevelopment",
+     "phone": "225-686-3062",
+     "address": "Livingston Parish Planning Commission, P.O. Box 998, Livingston, LA 70754"
+    }
+   ],
+   "staff": [
+    {
+     "name": "DeeDee Delatte",
+     "title": "Development Director",
+     "url": "https://www.livingstonparishla.gov/planningAndDevelopmentContactInformation"
+    },
+    {
+     "name": "Natalie Allen",
+     "title": "Assistant Planning Director",
+     "url": "https://www.livingstonparishla.gov/planningAndDevelopmentContactInformation"
+    }
+   ],
+   "contact": {
+    "phone": "225-686-2266",
+    "address": "Livingston Parish Government, P.O. Box 427 (20399 Government Blvd., 2nd Floor), Livingston, LA 70754",
+    "label": "the Parish President's office"
+   },
+   "confidence": "high",
+   "note": "Livingston Parish has a home rule charter with an elected Parish President (the executive) and a nine-member Parish Council (the legislative body). The council roster and emails are from the parish's council members page and match the Secretary of State's elected officials list, where the District 9 member appears as Joseph \"Joe\" Erdey; the page does not say who chairs the council, so no chair is named. Council emails are at lpcgov.com, the council's own domain, as printed. ELECTION: no parish president or council seat was on the 3 November 2026 ballot or is on the 12 December 2026 ballot on the Secretary of State's race lists for Livingston Parish; the Secretary of State shows these terms expiring in January 2028 and the next regular election is in the fall of 2027. What the council can decide for a data center: it adopts and amends the parish's Unified Development Code and zoning for the unincorporated parish, and votes on rezonings and development ordinances; the Planning Commission (first Thursday of each month, 6 p.m., council chambers) reviews subdivisions and developments and the Planning and Development Department handles applications. The parish page for the Planning Commission lists no members, and the zoning page's text could not be read (the site is built by script), so no commission roster is given. Inside Denham Springs, Walker and the other municipalities the city or town council decides instead.",
+   "sources": [
+    "https://www.livingstonparishla.gov/councilMembers",
+    "https://www.livingstonparishla.gov/administration",
+    "https://www.livingstonparishla.gov/contactUs",
+    "https://www.livingstonparishla.gov/planningAndDevelopment",
+    "https://www.livingstonparishla.gov/planningAndDevelopmentContactInformation",
+    "https://www.livingstonparishla.gov/zoning",
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=33",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_32.htm",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_32.htm"
+   ]
+  },
+  "Calcasieu Parish": {
+   "seat": "Lake Charles",
+   "website": "https://www.calcasieu.gov/",
+   "leadershipPage": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11",
+   "governmentType": "Police Jury (15 districts), with an appointed parish administrator",
+   "leaders": [
+    {
+     "name": "Darby Quinn",
+     "title": "Police Juror, District 1",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Michael \"Mike\" Smith",
+     "title": "Police Juror, District 2",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Eddie Earl Lewis, Jr.",
+     "title": "Police Juror, District 3",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Tony Guillory",
+     "title": "Police Juror, District 4",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Brian Abshire",
+     "title": "Police Juror, District 5",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Ron Hayes",
+     "title": "Police Juror, District 6",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Robert \"Rob\" Stanford",
+     "title": "Police Juror, District 7",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Mary Kaye Eason",
+     "title": "Police Juror, District 8",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Anthony L. Bartie",
+     "title": "Police Juror, District 9",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Tony Stelly",
+     "title": "Police Juror, District 10",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Roger Marcantel",
+     "title": "Police Juror, District 11",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Judd Bares",
+     "title": "Police Juror, District 12",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Joe Andrepont",
+     "title": "Police Juror, District 13",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Randy Burleigh",
+     "title": "Police Juror, District 14",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    },
+    {
+     "name": "Mitchell Keith Bowers",
+     "title": "Police Juror, District 15",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+    }
+   ],
+   "contact": {
+    "address": "Calcasieu Parish Police Jury, P.O. Drawer 3287 (1015 Pithon Street), Lake Charles, LA 70602",
+    "label": "the Police Jury office"
+   },
+   "confidence": "medium",
+   "note": "ROSTER FROM THE SECRETARY OF STATE, NOT THE PARISH. The police jury's own website (www.calcasieu.gov, to which cppj.net redirects) refused every request on 30 November 2026 (HTTP 403), so the fifteen jurors are as listed in the Louisiana Secretary of State's elected officials database, each with a term expiring 9 January 2028. That list does not say who is president or vice president, so no officer titles are given; no emails, no phone number, no administrator, no planning director and no Planning and Zoning Board roster could be read. The mailing address is the one the Secretary of State lists for the jurors. On the Census Bureau file the tracker site lies in the county subdivision named District 11; confirm the juror with the parish. ELECTION: no police jury seat was on the 3 November 2026 ballot or is on the 12 December 2026 ballot on the Secretary of State's race lists for Calcasieu Parish; the next regular police jury election is in the fall of 2027. What the police jury can decide for a data center: as the parish governing authority it adopts the zoning ordinance for the unincorporated parish and casts the final vote on rezonings (La. R.S. 33:4780.40 and following), normally after a hearing by the parish's planning and zoning board; read the parish's planning pages by hand for the procedure. Inside Lake Charles, Sulphur, Westlake and the other municipalities the city council decides.",
+   "sources": [
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_10.htm",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_10.htm",
+    "https://www.legis.la.gov/legis/Law.aspx?d=91183"
+   ]
+  },
+  "Ascension Parish": {
+   "seat": "Donaldsonville",
+   "website": "https://www.ascensionparish.net/",
+   "leadershipPage": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+   "governmentType": "Home Rule Charter: Parish President and Parish Council (11 districts)",
+   "leaders": [
+    {
+     "name": "Clint Cointment",
+     "title": "Parish President",
+     "url": "https://www.ascensionparish.net/departments/administration"
+    },
+    {
+     "name": "Chase Melancon",
+     "title": "Council Chairman, District 6",
+     "email": "chase.melancon@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Oliver Joseph",
+     "title": "Councilman, District 1",
+     "email": "oliver.joseph@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Joel Robert",
+     "title": "Councilman, District 2",
+     "email": "joel.robert@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Travis Turner",
+     "title": "Councilman, District 3",
+     "email": "travis.turner@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Brett Arceneaux",
+     "title": "Councilman, District 4",
+     "email": "brett.arceneaux@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Todd Varnado",
+     "title": "Councilman, District 5",
+     "email": "todd.varnado@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Brian Hillensbeck",
+     "title": "Councilman, District 7",
+     "email": "brian.hillensbeck@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Blaine Petite",
+     "title": "Councilman, District 8",
+     "email": "blaine.petite@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Pam Alonso",
+     "title": "Councilwoman, District 9",
+     "email": "pam.alonso@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Dennis Cullen",
+     "title": "Councilman, District 10",
+     "email": "dennis.cullen@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    },
+    {
+     "name": "Jenn DeFrances",
+     "title": "Councilwoman, District 11",
+     "email": "Jenn.DeFrances@apgov.us",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Ascension Parish Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://cdn.prod.website-files.com/67410b35076b8a28570e5271/6aeb68e2f9057ecf8c5eba62_2026%20P%20%26%20Z%20Comm%20Members.website.pdf",
+     "phone": "225-450-1002",
+     "address": "Ascension Parish Planning and Development, 615 E Worthey St, Gonzales, LA 70737",
+     "members": [
+      {
+       "name": "Nicholas Miller",
+       "title": "Commissioner",
+       "email": "commissionermiller@yahoo.com"
+      },
+      {
+       "name": "Wade Schexnaydre",
+       "title": "Commissioner",
+       "email": "wade@schexrest.com"
+      },
+      {
+       "name": "Mark Villa",
+       "title": "Commissioner",
+       "email": "mvillazoning@gmail.com"
+      },
+      {
+       "name": "Erik Jones",
+       "title": "Commissioner",
+       "email": "erikmjones83@icloud.com"
+      },
+      {
+       "name": "Cross Marchand",
+       "title": "Commissioner",
+       "email": "cross.marchand@gmail.com"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ricky Compton",
+     "title": "Chief Administrative Officer",
+     "url": "https://www.ascensionparish.net/departments/administration"
+    },
+    {
+     "name": "Eric M. Poché",
+     "title": "Planning and Zoning Director",
+     "url": "https://www.ascensionparish.net/departments/planning-zoning"
+    },
+    {
+     "name": "Cinnamon McKey",
+     "title": "Council Secretary",
+     "url": "https://www.ascensionparish.net/citizen-resources/governing-bodies"
+    }
+   ],
+   "contact": {
+    "email": "311@apgov.us",
+    "phone": "225-450-1200",
+    "address": "Ascension Parish Government, 615 E Worthey St, Gonzales, LA 70737",
+    "label": "the Citizen Service Center"
+   },
+   "confidence": "high",
+   "note": "Ascension Parish has a home rule charter with an elected Parish President (the executive) and an eleven-member Parish Council; the parish page names Chase Melancon (District 6) chairman. The roster matches the Secretary of State's elected officials list, which shows these terms expiring 3 January 2028 (it prints District 5 as Michael \"Todd\" Varnado and District 11 as Jennifer DeFrances). The parish seat is Donaldsonville; the government's main offices and mailing address are in Gonzales. ELECTION: no parish president or council seat was on the 3 November 2026 ballot or is on the 12 December 2026 ballot on the Secretary of State's race lists for Ascension Parish; the next regular election is in the fall of 2027. What the council can decide for a data center: it adopts and amends the Unified Land Development Code and the zoning map for the unincorporated parish and decides rezonings; the Planning and Zoning Commission (second Wednesday of each month, 6 p.m., Courthouse East council chambers, Gonzales) hears subdivisions, site plans and zoning cases first. The commission's 2026 roster lists seven seats, two of them 'to be appointed by Council' at the time of the PDF, and names no chair; the commissioners' emails are the personal addresses printed on that roster. Inside Gonzales, Donaldsonville and Sorrento the city or town council decides instead.",
+   "sources": [
+    "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+    "https://www.ascensionparish.net/departments/administration",
+    "https://www.ascensionparish.net/departments/planning-zoning",
+    "https://www.ascensionparish.net/boards-commissions-committees-elected-officials",
+    "https://www.ascensionparish.net/contact",
+    "https://cdn.prod.website-files.com/67410b35076b8a28570e5271/6aeb68e2f9057ecf8c5eba62_2026%20P%20%26%20Z%20Comm%20Members.website.pdf",
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=4",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_03.htm",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_03.htm"
+   ]
+  },
+  "East Feliciana Parish": {
+   "seat": "Clinton",
+   "website": "https://efparish.org/",
+   "leadershipPage": "https://efparish.org/parish-council/",
+   "governmentType": "Police Jury (9 members from districts 1-A, 1-B, 2, 3, 4-A, 4-B, 5, 6 and 7)",
+   "leaders": [
+    {
+     "name": "Louis Kent",
+     "title": "Police Jury President, Police Juror, District 7",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Chrissie O’Quin",
+     "title": "Police Jury Vice President, Police Juror, District 1-A",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Kristin Chasteen",
+     "title": "Police Juror, District 1-B",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Dexter Armstead",
+     "title": "Police Juror, District 2",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Jason McCray",
+     "title": "Police Juror, District 3",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Keith Mills",
+     "title": "Police Juror, District 4-A",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Richard Oliveaux",
+     "title": "Police Juror, District 4-B",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Michael Cheatham",
+     "title": "Police Juror, District 5",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Kyle Fleniken",
+     "title": "Police Juror, District 6",
+     "url": "https://efparish.org/parish-council/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "East Feliciana Parish Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://efparish.org/boards-and-commissions/",
+     "email": "parishmanager@efparish.org",
+     "phone": "225-683-8577",
+     "address": "East Feliciana Parish Police Jury, P.O. Box 427 (12064 Marston Street), Clinton, LA 70722",
+     "members": [
+      {
+       "name": "John “Andy” Bishop",
+       "title": "Member"
+      },
+      {
+       "name": "Ashley Ferguson",
+       "title": "Member"
+      },
+      {
+       "name": "Pete Firmin",
+       "title": "Member"
+      },
+      {
+       "name": "James Halbrook",
+       "title": "Member"
+      },
+      {
+       "name": "Ryan McCutcheon",
+       "title": "Member"
+      },
+      {
+       "name": "Debbie Odom",
+       "title": "Member"
+      },
+      {
+       "name": "Josh O’Quin",
+       "title": "Member"
+      },
+      {
+       "name": "Adam Peters",
+       "title": "Member"
+      },
+      {
+       "name": "Matthew Peterson",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Yamesha L. Harris",
+     "title": "Parish Secretary-Treasurer",
+     "email": "parishmanager@efparish.org",
+     "url": "https://efparish.org/parish-council/"
+    },
+    {
+     "name": "Jeff Williams",
+     "title": "Building Official",
+     "url": "https://efparish.org/contact/"
+    }
+   ],
+   "contact": {
+    "email": "parishmanager@efparish.org",
+    "phone": "225-683-8577",
+    "address": "East Feliciana Parish Police Jury, P.O. Box 427 (12064 Marston Street), Clinton, LA 70722",
+    "label": "the Police Jury office"
+   },
+   "confidence": "high",
+   "note": "The governing authority is the East Feliciana Parish Police Jury: nine jurors; the parish page names Louis Kent (District 7) president and Dr. Chrissie O’Quin (District 1-A) vice president. The roster matches the Secretary of State's elected officials list, where terms expire 9 January 2028. No juror emails are published; the only address on the police jury page is the Parish Secretary-Treasurer's (shown as yamesha@efparish.org, linked to parishmanager@efparish.org, the address given here). ELECTION: no police jury seat was on the 3 November 2026 ballot or is on the 12 December 2026 ballot on the Secretary of State's race lists for East Feliciana Parish; the next regular police jury election is in the fall of 2027. What the police jury can decide for a data center: the parish has a Planning & Zoning Commission, which hears rezonings and subdivision matters and recommends to the police jury, and the police jury casts the deciding vote for unincorporated land. The commission's members are as listed on the parish's boards and commissions page, which names no officers and no planning director. Inside Clinton, Jackson, Slaughter, Wilson and Norwood the town or village board decides.",
+   "sources": [
+    "https://efparish.org/parish-council/",
+    "https://efparish.org/our-president/",
+    "https://efparish.org/boards-and-commissions/",
+    "https://efparish.org/planning-and-zoning/",
+    "https://efparish.org/contact/",
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=20",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_19.htm",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_19.htm"
+   ]
+  },
+  "Richland Parish": {
+   "seat": "Rayville",
+   "leadershipPage": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43",
+   "governmentType": "Police Jury (9 districts)",
+   "leaders": [
+    {
+     "name": "Steven \"Doug\" Craig, II",
+     "title": "Police Juror, District 1",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Billy Joe Powell",
+     "title": "Police Juror, District 2",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "John Gee",
+     "title": "Police Juror, District 3",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Steve Adcock",
+     "title": "Police Juror, District 4",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Jesse Lively, Jr.",
+     "title": "Police Juror, District 5",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Johnny \"Renael\" Jones",
+     "title": "Police Juror, District 6",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Cecil Reddick",
+     "title": "Police Juror, District 7",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Elliot Colvin",
+     "title": "Police Juror, District 8",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    },
+    {
+     "name": "Roy Wiggins, Jr.",
+     "title": "Police Juror, District 9",
+     "url": "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
+    }
+   ],
+   "confidence": "low",
+   "note": "ROSTER FROM THE SECRETARY OF STATE; NO PARISH WEBSITE WAS FOUND. No official Richland Parish Police Jury website could be found on 30 November 2026: the State of Louisiana's local directory links only to a statewide association for this parish, and the address richlandparish.org is a parked domain, not a government site. The nine jurors are therefore as listed in the Louisiana Secretary of State's elected officials database, each with a term expiring 9 January 2028. That list does not say who is president or vice president, so no officer titles are given, and it lists the jurors' home addresses, which are not repeated here. NO CONTACT DETAILS WERE READ on an official page: no office phone, mailing address, emails, secretary-treasurer or planning staff are given; the police jury meets in Rayville, the parish seat, and its office should be found through the parish courthouse. On the Census Bureau file the tracker site lies in the subdivision named District 3; confirm the juror with the police jury. ELECTION: no police jury seat was on the 3 November 2026 ballot or is on the 12 December 2026 ballot on the Secretary of State's race lists for Richland Parish (the Delhi and Mangham municipal races do not affect the parish board); the next regular police jury election is in the fall of 2027. What the police jury can decide for a data center: it is the governing authority for unincorporated land, so road, drainage, permit, tax-agreement and any land-use ordinances for a site outside the towns come before it. State law lets a parish zone but does not require it (La. R.S. 33:4780.40), and no parish zoning ordinance or planning commission could be read, so ask the police jury whether the site is zoned at all.",
+   "sources": [
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43",
+    "https://www.louisiana.gov/local-louisiana/richland-parish/",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates/ByParish_42.htm",
+    "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates/ByParish_42.htm",
+    "https://www.legis.la.gov/legis/Law.aspx?d=91183"
+   ]
   }
  },
  "munis": {
@@ -210,6 +844,66 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-93.72789&y=32.725018&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/mission-statement",
     "https://www.bossierparishla.gov/police-jury/police-jurors"
+   ]
+  },
+  "Rapides Parish|Boyce": {
+   "municipality": "Unincorporated Rapides Parish (near Boyce)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "BOYCE IS ONLY THE POSTAL NAME. The example site (Applied Digital Delta Forge 1, James Rd and LA-121; 31.391571, -92.69422) falls outside every city or town on the US Census Bureau boundary file, in unincorporated Rapides Parish (police jury District E), so the Town of Boyce's mayor and aldermen do not decide it. The Rapides Parish Police Jury is the governing authority, and the Rapides Area Planning Commission handles development permits and subdivision review; see the parish record. Ask whether the site is zoned at all.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-92.69422&y=31.391571&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://rapc.info/development/"
+   ]
+  },
+  "Livingston Parish|Denham Springs": {
+   "municipality": "Unincorporated Livingston Parish (near Denham Springs)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "DENHAM SPRINGS IS ONLY THE POSTAL NAME. The example site (Juban Holdings W Colyell Creek Data Center, 26860 Kelli Dr; 30.45735, -90.87746) falls outside every city or town on the US Census Bureau boundary file, in unincorporated Livingston Parish east of Denham Springs, so the Denham Springs mayor and council do not decide it (the city's mayoral runoff on 12 December 2026 does not affect this site). The Livingston Parish Council decides zoning and development ordinances for unincorporated land, with the Parish Planning Commission reviewing first; see the parish record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-90.87746&y=30.45735&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.livingstonparishla.gov/planningAndDevelopment"
+   ]
+  },
+  "Calcasieu Parish|Lake Charles": {
+   "municipality": "Unincorporated Calcasieu Parish (Moss Bluff)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "LAKE CHARLES IS ONLY THE POSTAL NAME. The example site (Azimuth Moss Bluff, 2483-2561 Coffey Rd; 30.354427, -93.24771) falls outside every city or town on the US Census Bureau boundary file, in unincorporated Calcasieu Parish north of Lake Charles in the Moss Bluff area, so the Lake Charles mayor and city council do not decide it. The Calcasieu Parish Police Jury is the governing authority and decides zoning there; see the parish record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-93.24771&y=30.354427&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=11"
+   ]
+  },
+  "Ascension Parish|McCall": {
+   "municipality": "Unincorporated Ascension Parish (McCall, near RiverPlex MegaPark)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "McCall is an unincorporated community on the west bank of the Mississippi, not a municipality. The example site (Project Cayman Data Center, near RiverPlex MegaPark; 30.128439, -91.0484) falls outside every city or town on the US Census Bureau boundary file, so no city council is involved: the Ascension Parish Council decides zoning, after the parish Planning and Zoning Commission hears the case. See the parish record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-91.0484&y=30.128439&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.ascensionparish.net/departments/planning-zoning"
+   ]
+  },
+  "East Feliciana Parish|St. Francisville": {
+   "municipality": "Unincorporated East Feliciana Parish (off Highway 964, west of Jackson)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "ST. FRANCISVILLE IS ONLY THE POSTAL NAME, AND IT IS IN ANOTHER PARISH. St. Francisville is the seat of West Feliciana Parish; the example site (River Bend Campus, off Louisiana Highway 964; 30.751701, -91.27455) is in East Feliciana Parish on the US Census Bureau file, outside every town or village, in the police jury district the Census Bureau labels District 4B. So neither the Town of St. Francisville nor the West Feliciana Parish Council decides it: the East Feliciana Parish Police Jury does, after the parish Planning & Zoning Commission makes its recommendation. See the parish record. The River Bend campus also extends into West Feliciana Parish, where that parish's council decides.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-91.27455&y=30.751701&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://efparish.org/boards-and-commissions/"
+   ]
+  },
+  "Richland Parish|Rayville": {
+   "municipality": "Unincorporated Richland Parish (Burn Rd, near Rayville)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "RAYVILLE IS ONLY THE POSTAL NAME. The example site (Meta RPL-10X Hyperion / Project Sucre, Burn Rd; 32.50788, -91.6349) falls outside every town on the US Census Bureau boundary file, in unincorporated Richland Parish north-east of Rayville, so the Town of Rayville's mayor and aldermen do not decide it. The Richland Parish Police Jury is the governing authority; see the parish record, and ask whether the site is zoned at all.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-91.6349&y=32.50788&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://voterportal.sos.la.gov/ElectedOfficials/Parish/Offices?parishId=43"
    ]
   }
  }

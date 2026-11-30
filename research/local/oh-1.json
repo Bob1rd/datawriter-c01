@@ -1,0 +1,743 @@
+{
+ "state": "OH",
+ "checked": "2026-11-30",
+ "counties": {
+  "Hamilton County": {
+   "seat": "Cincinnati",
+   "website": "https://www.hamiltoncountyohio.gov/",
+   "leadershipPage": "https://www.hamiltoncountyohio.gov/government/county_commissioners/index.php",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Stephanie Summerow Dumas",
+     "title": "President, Board of County Commissioners",
+     "email": "Stephanie.SummerowDumas@hamiltoncountyohio.gov",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/contact_us.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Alicia Reece",
+     "title": "Vice President, Board of County Commissioners",
+     "email": "Alicia.Reece@hamiltoncountyohio.gov",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/contact_us.php"
+    },
+    {
+     "name": "Denise Driehaus",
+     "title": "Commissioner",
+     "email": "Denise.Driehaus@hamiltoncountyohio.gov",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/contact_us.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Hamilton County Regional Planning Commission",
+     "role": "planning",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/boards_and_commissions/index.php",
+     "phone": "(513) 946-4455",
+     "address": "138 East Court Street, Cincinnati, OH 45202"
+    },
+    {
+     "name": "Hamilton County Rural Zoning Commission",
+     "role": "planning",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/boards_and_commissions/index.php",
+     "phone": "(513) 946-4464",
+     "address": "138 East Court Street, Cincinnati, OH 45202"
+    },
+    {
+     "name": "Hamilton County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/boards_and_commissions/index.php",
+     "phone": "(513) 946-4464",
+     "address": "138 East Court Street, Cincinnati, OH 45202"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jeff Aluotto",
+     "title": "County Administrator",
+     "url": "https://www.hamiltoncountyohio.gov/government/departments/administrator/index.php"
+    },
+    {
+     "name": "James Noyes",
+     "title": "Director, Planning + Development",
+     "email": "james.noyes@hamiltoncountyohio.gov",
+     "url": "https://www.hamiltoncountyohio.gov/government/departments/planning_and_development/contacts.php"
+    },
+    {
+     "name": "Kristie Rechel",
+     "title": "County Clerk (clerk of the board)",
+     "email": "Kristie.Rechel@hamiltoncountyohio.gov",
+     "url": "https://www.hamiltoncountyohio.gov/government/county_commissioners/contact_us.php"
+    }
+   ],
+   "contact": {
+    "phone": "(513) 946-4400",
+    "address": "Todd B. Portune Center for County Government, 138 East Court Street, Room 603, Cincinnati, OH 45202",
+    "form": "https://www.hamiltoncountyohio.gov/government/county_commissioners/comments.php",
+    "label": "the Board of County Commissioners office"
+   },
+   "confidence": "medium",
+   "note": "ELECTION, ONE SEAT CHANGES HANDS, WINNER NOT ON FILE. The Board of Elections' 2026 Schedule of Elected Offices lists one commissioner seat on the 3 November 2026 ballot (term 1/1/2027 to 12/31/2030, incumbent Stephanie Summerow Dumas). The only general election report that could be read is the Board of Elections' election-night cumulative report, headed 'Unofficial Results' (run 3 November 2026, 11:27 PM); Stephanie Summerow Dumas is not among the candidates for the seat on it, so she leaves on 1 January 2027 whoever wins, and no winner is added because no official canvass could be read (the Board of Elections' web pages sit behind a browser check and the Ohio Secretary of State's results site refuses scripted access). Add the winner with \"from\": \"2027-01-01\" once the official canvass is read. Start date: Ohio Revised Code 305.01 (https://codes.ohio.gov/ohio-revised-code/section-305.01): the one commissioner elected in November 1974 and every four years after (so 2026) takes office on the first day of January following; the two elected in presidential years take office on 2 and 3 January. The seats of Alicia Reece and Denise Driehaus were not on the ballot. Names, titles and emails were read on the commissioners' contact page. The county's boards page gives a phone number but no roster for the Regional Planning Commission, the Rural Zoning Commission and the Board of Zoning Appeals; the form given is the board's electronic public comment page. What the board can decide for a data center: Ohio county commissioners decide county incentives (enterprise zone and community reinvestment area tax abatements, with the affected township or city) and county-level approvals such as sewer and roads; they zone only townships that have adopted county rural zoning. Inside a city or village the council zones, and in a township with its own zoning resolution the township trustees do. The tracker's Hamilton County site is inside the City of Cincinnati, where the city decides zoning.",
+   "sources": [
+    "https://www.hamiltoncountyohio.gov/government/county_commissioners/index.php",
+    "https://www.hamiltoncountyohio.gov/government/county_commissioners/contact_us.php",
+    "https://www.hamiltoncountyohio.gov/government/county_commissioners/commissioner_summerow_dumas/index.php",
+    "https://www.hamiltoncountyohio.gov/government/county_commissioners/boards_and_commissions/index.php",
+    "https://www.hamiltoncountyohio.gov/government/departments/administrator/index.php",
+    "https://www.hamiltoncountyohio.gov/government/departments/planning_and_development/contacts.php",
+    "https://www.hamiltoncountyohio.gov/government/departments/planning_and_development/boards_and_commissions.php",
+    "https://votehamiltoncountyohio.gov/wp-content/uploads/2026/02/2026-Schedule-of-Elected-Offices.pdf",
+    "https://votehamiltoncountyohio.gov/wp-content/uploads/2026/11/Cumulative-FINAL.pdf",
+    "https://codes.ohio.gov/ohio-revised-code/section-305.01"
+   ]
+  },
+  "Coshocton County": {
+   "seat": "Coshocton",
+   "website": "https://www.coshoctoncounty.net/",
+   "leadershipPage": "https://www.coshoctoncounty.net/boc/about-us/",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Dane Shryock",
+     "title": "County Commissioner",
+     "url": "https://www.coshoctoncounty.net/boc/about-us/"
+    },
+    {
+     "name": "Gary L. Fischer",
+     "title": "County Commissioner",
+     "url": "https://www.coshoctoncounty.net/boc/about-us/",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Robert W. Bigrigg",
+     "title": "County Commissioner",
+     "url": "https://www.coshoctoncounty.net/boc/about-us/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Coshocton County Regional Planning Commission",
+     "role": "planning",
+     "url": "https://www.coshoctoncounty.net/rpc/membership/",
+     "phone": "(740) 622-1753",
+     "address": "349 Main Street, 2nd Floor, Coshocton, OH 43812",
+     "members": [
+      {
+       "name": "Don Wells",
+       "title": "President (Tuscarawas Township)"
+      },
+      {
+       "name": "Alan Donaker",
+       "title": "Vice President (Perry Township)"
+      },
+      {
+       "name": "Charles Hathaway",
+       "title": "Executive Committee (City of Coshocton)"
+      },
+      {
+       "name": "Max Crown",
+       "title": "Executive Committee (City of Coshocton)"
+      },
+      {
+       "name": "Joshua Kempf",
+       "title": "Executive Committee (County Engineer)"
+      },
+      {
+       "name": "Dennis Balo",
+       "title": "Executive Committee (Franklin Township)"
+      },
+      {
+       "name": "Zach Fanning",
+       "title": "Executive Committee (Health Department)"
+      },
+      {
+       "name": "Steve Hall",
+       "title": "Executive Committee (Oxford Township)"
+      },
+      {
+       "name": "Jennifer McFarland",
+       "title": "Member (Village of Conesville)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mary Beck",
+     "title": "Administrator/Project Manager, Board of Commissioners",
+     "url": "https://www.coshoctoncounty.net/boc/staff/"
+    },
+    {
+     "name": "Brooke Alverson",
+     "title": "Clerk, Board of Commissioners",
+     "url": "https://www.coshoctoncounty.net/boc/staff/"
+    }
+   ],
+   "contact": {
+    "email": "coscocommiss@coshoctoncounty.net",
+    "phone": "(740) 622-1753",
+    "address": "Coshocton County Commissioners, 401 1/2 Main St, Coshocton, OH 43812",
+    "label": "the County Commissioners office"
+   },
+   "confidence": "medium",
+   "note": "ELECTION, RESULT NOT READ. One commissioner seat was on the 3 November 2026 ballot: the one whose term starts on 1 January. Ohio Revised Code 305.01 (https://codes.ohio.gov/ohio-revised-code/section-305.01): the one commissioner elected in November 1974 and every four years after (so 2026) takes office on the first day of January following; the two elected in presidential years take office on 2 and 3 January. The commissioners' page says Gary L. Fischer began his term on 1 January 2007, Dane Shryock on 3 January 2005 and Robert W. Bigrigg on 2 January 2025, so the seat on the ballot is Gary L. Fischer's. The Coshocton County Board of Elections site (coshocton.boe.ohio.gov, hosted by the Secretary of State) refused scripted access, so neither the candidates nor the official result could be read; he carries \"until\": \"2027-01-01\" because the term on file ends that day whoever won. If he was re-elected, remove the date. The commissioners' pages name no president and publish one shared mailbox. The Regional Planning Commission roster is its '2026 Membership' page; only its officers, executive committee and the Conesville member are listed here (the two commissioners on the executive committee are listed above). The planning commission's phone is the commissioners' office number, because its own page gives an address only. What the board can decide for a data center: Ohio county commissioners decide county incentives (enterprise zone and community reinvestment area tax abatements, with the affected township or city) and county-level approvals such as sewer and roads; they zone only townships that have adopted county rural zoning. Inside a city or village the council zones, and in a township with its own zoning resolution the township trustees do. Coshocton County's pages show a regional planning commission that approves land divisions; no county zoning office was found on them.",
+   "sources": [
+    "https://www.coshoctoncounty.net/",
+    "https://www.coshoctoncounty.net/boc/",
+    "https://www.coshoctoncounty.net/boc/about-us/",
+    "https://www.coshoctoncounty.net/boc/staff/",
+    "https://www.coshoctoncounty.net/rpc/",
+    "https://www.coshoctoncounty.net/rpc/membership/",
+    "https://codes.ohio.gov/ohio-revised-code/section-305.01"
+   ]
+  },
+  "Guernsey County": {
+   "seat": "Cambridge",
+   "website": "https://guernseycounty.gov/",
+   "leadershipPage": "https://guernseycounty.gov/guernsey-county-commissioners/",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Jack Marlin",
+     "title": "President, Board of County Commissioners",
+     "email": "jmarlin@guernseycounty.org",
+     "url": "https://guernseycounty.gov/guernsey-county-commissioners/"
+    },
+    {
+     "name": "Dave Wilson",
+     "title": "Vice President, Board of County Commissioners",
+     "party": "R",
+     "email": "dwilson@guernseycounty.org",
+     "url": "https://guernseycounty.gov/guernsey-county-commissioners/"
+    },
+    {
+     "name": "Bill Cowgill",
+     "title": "Commissioner",
+     "email": "bcowgill@guernseycounty.org",
+     "url": "https://guernseycounty.gov/guernsey-county-commissioners/"
+    }
+   ],
+   "contact": {
+    "phone": "740-432-9200",
+    "address": "Guernsey County Commissioners, 627 Wheeling Ave # 300, Cambridge, OH 43725",
+    "label": "the County Commissioners office"
+   },
+   "confidence": "high",
+   "note": "ELECTION, NO CHANGE. One commissioner seat (full term commencing 1-1-2027) was on the 3 November 2026 ballot. The Guernsey County Board of Elections' Election Summary Report, headed 'Official Canvass' (printed 12 November 2026): Dave Wilson (REP) 8,302, Tom Hannon (DEM) 4,469. Dave Wilson, the sitting Vice President, was re-elected, so no dates are needed; his party label is from the results report. Term start: Ohio Revised Code 305.01 (https://codes.ohio.gov/ohio-revised-code/section-305.01): the one commissioner elected in November 1974 and every four years after (so 2026) takes office on the first day of January following; the two elected in presidential years take office on 2 and 3 January. The seats of Jack Marlin and Bill Cowgill were not on the ballot. No county planning commission or zoning board roster was found on the county's site, and no administrator is named on the commissioners' page. What the board can decide for a data center: Ohio county commissioners decide county incentives (enterprise zone and community reinvestment area tax abatements, with the affected township or city) and county-level approvals such as sewer and roads; they zone only townships that have adopted county rural zoning. Inside a city or village the council zones, and in a township with its own zoning resolution the township trustees do.",
+   "sources": [
+    "https://www.guernseycounty.org/",
+    "https://guernseycounty.gov/guernsey-county-commissioners/",
+    "https://guernseycounty.gov/township-officials/",
+    "https://boe.guernseycounty.gov/",
+    "https://boe.guernseycounty.gov/wp-content/uploads/2026/11/Guernsey-County-Official-November-3-2026-General-Election-Summary-Report.pdf",
+    "https://codes.ohio.gov/ohio-revised-code/section-305.01"
+   ]
+  },
+  "Portage County": {
+   "seat": "Ravenna",
+   "website": "https://www.portagecounty-oh.gov/",
+   "leadershipPage": "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/updated_list_of_officials_for_online_upload_11_4.26.pdf",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Mike Tinlin",
+     "title": "County Commissioner",
+     "party": "R",
+     "email": "mtinlin@portageco.com",
+     "url": "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/updated_list_of_officials_for_online_upload_11_4.26.pdf",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Sabrina Christian-Bennett",
+     "title": "County Commissioner",
+     "party": "R",
+     "email": "schristianbennett@portageco.com",
+     "url": "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/updated_list_of_officials_for_online_upload_11_4.26.pdf"
+    },
+    {
+     "name": "Jill L. Crawford",
+     "title": "County Commissioner",
+     "party": "R",
+     "url": "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/updated_list_of_officials_for_online_upload_11_4.26.pdf"
+    }
+   ],
+   "contact": {
+    "phone": "(330) 297-3600",
+    "address": "Portage County Board of Commissioners, 449 South Meridian Street, Ravenna, OH 44266",
+    "label": "the County Commissioners office"
+   },
+   "confidence": "medium",
+   "note": "ELECTION, RESULT NOT OFFICIAL. The county's web pages (www.portagecounty-oh.gov) sit behind a browser check and could not be read by script; only documents the county posts on that site could be read. The three commissioners, their party labels, term end dates and emails are from the county's '2026 List of Officials' PDF (last update 25 March 2026): Mike Tinlin, term expires 12/31/2026; Sabrina Christian-Bennett, 1/2/2029; Jill L. Crawford, 1/1/2029 (no email printed for her). That list does not say who is board president, so plain titles are used. Mike Tinlin's seat was on the 3 November 2026 ballot. The only results report that could be read is the Board of Elections' 'Unofficial Canvass Results, Final Report' of election night (3 November 2026, 10:47 PM), which shows a close contest between Jenny D. Adams (DEM) and Mike Tinlin (REP); no official canvass could be found, so no winner is added and Mike Tinlin carries \"until\": \"2027-01-01\", the day his term on file ends. If the official canvass shows he was re-elected, remove the date; otherwise add the winner with \"from\": \"2027-01-01\". Term start: Ohio Revised Code 305.01 (https://codes.ohio.gov/ohio-revised-code/section-305.01): the one commissioner elected in November 1974 and every four years after (so 2026) takes office on the first day of January following; the two elected in presidential years take office on 2 and 3 January. The office address and phone are from a 2026 agenda for a meeting in the Commissioners' Board Room. No planning commission roster, administrator or planning director could be read. What the board can decide for a data center: Ohio county commissioners decide county incentives (enterprise zone and community reinvestment area tax abatements, with the affected township or city) and county-level approvals such as sewer and roads; they zone only townships that have adopted county rural zoning. Inside a city or village the council zones, and in a township with its own zoning resolution the township trustees do. The tracker's site is in Shalersville Township, which has its own zoning.",
+   "sources": [
+    "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/updated_list_of_officials_for_online_upload_11_4.26.pdf",
+    "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/unofficial_canvass_-_final_report_0.pdf",
+    "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/agendas/agenda_prep_feb_26_0.docx",
+    "https://codes.ohio.gov/ohio-revised-code/section-305.01"
+   ]
+  },
+  "Erie County": {
+   "seat": "Sandusky",
+   "website": "https://www.eriecounty.oh.gov/",
+   "leadershipPage": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Patrick J. Shenigo",
+     "title": "County Commissioner",
+     "email": "PShenigo@eriecounty.oh.gov",
+     "url": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx"
+    },
+    {
+     "name": "Mathew R. Old",
+     "title": "Vice-President, Board of County Commissioners",
+     "url": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx"
+    },
+    {
+     "name": "Stephen L. Shoffner",
+     "title": "County Commissioner",
+     "email": "shoffner@eriecounty.oh.gov",
+     "url": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx",
+     "until": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Erie Regional Planning Commission",
+     "role": "planning",
+     "url": "https://www.eriecounty.oh.gov/ErieRegionalPlanningCommission.aspx",
+     "phone": "419-627-7792",
+     "address": "2900 Columbus Avenue, Sandusky, OH 44870"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Hank S. Solowiej",
+     "title": "County Administrator",
+     "url": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx"
+    },
+    {
+     "name": "Erin M. Paolano",
+     "title": "Clerk of the Board",
+     "email": "epaolano@eriecounty.oh.gov",
+     "url": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx"
+    }
+   ],
+   "contact": {
+    "email": "epaolano@eriecounty.oh.gov",
+    "phone": "(419) 627-7672",
+    "address": "Erie County Board of Commissioners, 2900 Columbus Avenue, Sandusky, OH 44870",
+    "label": "the Clerk of the Board"
+   },
+   "confidence": "medium",
+   "note": "ELECTION, RESULT NOT READ. One commissioner seat was on the 3 November 2026 ballot: the one whose term starts on 1 January. Ohio Revised Code 305.01 (https://codes.ohio.gov/ohio-revised-code/section-305.01): the one commissioner elected in November 1974 and every four years after (so 2026) takes office on the first day of January following; the two elected in presidential years take office on 2 and 3 January. The commissioners' page says Patrick Shenigo was elected in November 2008 and took office in 2009, Matt Old is in his third term after serving as a township trustee until 2017, and Stephen Shoffner has been on the commission since November 2018; the first two hold the seats filled in presidential years, so the seat on the 2026 ballot is Stephen L. Shoffner's. The Erie County Board of Elections site (www.boe.ohio.gov/erie, hosted by the Secretary of State) refused scripted access, so neither the candidates nor the official result could be read; he carries \"until\": \"2027-01-01\" because the term on file ends that day whoever won. If he was re-elected, remove the date. The page names Matt Old as Vice-President and does not say who is President. Emails are printed on the page behind the site's email protection and were decoded from it; the address shown for Mathew R. Old looked cut short and is left out, as is the administrator's. No Regional Planning Commission roster is on the page read. What the board can decide for a data center: Ohio county commissioners decide county incentives (enterprise zone and community reinvestment area tax abatements, with the affected township or city) and county-level approvals such as sewer and roads; they zone only townships that have adopted county rural zoning. Inside a city or village the council zones, and in a township with its own zoning resolution the township trustees do. The tracker's site is in Perkins Township, which has its own zoning.",
+   "sources": [
+    "https://www.eriecounty.oh.gov/",
+    "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx",
+    "https://www.eriecounty.oh.gov/ErieRegionalPlanningCommission.aspx",
+    "https://codes.ohio.gov/ohio-revised-code/section-305.01"
+   ]
+  }
+ },
+ "munis": {
+  "Hamilton County|Cincinnati": {
+   "municipality": "City of Cincinnati",
+   "type": "city",
+   "website": "https://www.cincinnati-oh.gov/",
+   "bodies": [
+    {
+     "name": "Cincinnati Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.cincinnati-oh.gov/council/contact-us/council-list/",
+     "email": "clerkofcouncil@cincinnati-oh.gov",
+     "phone": "(513) 352-3246",
+     "address": "City Hall, 801 Plum Street, Room 308, Cincinnati, OH 45202",
+     "members": [
+      {
+       "name": "Aftab Pureval",
+       "title": "Mayor",
+       "email": "mayor.pureval@cincinnati-oh.gov"
+      },
+      {
+       "name": "Jan Michele Kearney",
+       "title": "Vice Mayor",
+       "email": "jan-michele.kearney@cincinnati-oh.gov"
+      },
+      {
+       "name": "Scotty Johnson",
+       "title": "President Pro Tem",
+       "email": "scotty.johnson@cincinnati-oh.gov"
+      },
+      {
+       "name": "Anna Albi",
+       "title": "Council Member",
+       "email": "anna.albi@cincinnati-oh.gov"
+      },
+      {
+       "name": "Jeff Cramerding",
+       "title": "Council Member",
+       "email": "jeff.cramerding@cincinnati-oh.gov"
+      },
+      {
+       "name": "Mark Jeffreys",
+       "title": "Council Member",
+       "email": "mark.jeffreys@cincinnati-oh.gov"
+      },
+      {
+       "name": "Ryan James",
+       "title": "Council Member",
+       "email": "ryan.james@cincinnati-oh.gov"
+      },
+      {
+       "name": "Evan Nolan",
+       "title": "Council Member",
+       "email": "evan.nolan@cincinnati-oh.gov"
+      },
+      {
+       "name": "Meeka Owens",
+       "title": "Council Member",
+       "email": "meeka.owens@cincinnati-oh.gov"
+      },
+      {
+       "name": "Seth Walsh",
+       "title": "Council Member",
+       "email": "seth.walsh@cincinnati-oh.gov"
+      }
+     ]
+    },
+    {
+     "name": "Cincinnati City Planning Commission",
+     "role": "planning",
+     "url": "https://www.cincinnati-oh.gov/planning/cpc/",
+     "email": "planning@cincinnati-oh.gov",
+     "phone": "(513) 352-4845",
+     "address": "Two Centennial Plaza, 805 Central Avenue, Suite 720, Cincinnati, OH 45202",
+     "members": [
+      {
+       "name": "Jacob Samad",
+       "title": "Chair"
+      },
+      {
+       "name": "Daniella Beltran",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Reginald Harris",
+       "title": "Member"
+      },
+      {
+       "name": "John Eby",
+       "title": "Member"
+      },
+      {
+       "name": "Darrick Dansby",
+       "title": "Member"
+      },
+      {
+       "name": "William Weber",
+       "title": "Member (designee of the City Manager)"
+      },
+      {
+       "name": "Anna Albi",
+       "title": "Member (Council Member)"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "clerkofcouncil@cincinnati-oh.gov",
+    "phone": "(513) 352-3246",
+    "address": "Clerk of Council, City Hall, 801 Plum Street, Room 308, Cincinnati, OH 45202",
+    "label": "the Clerk of Council"
+   },
+   "confidence": "high",
+   "note": "The example site (302 W. Third St., 39.09831, -84.5179) is in downtown Cincinnati, inside the City of Cincinnati (Census geocoder), so the City Council decides zoning after the City Planning Commission recommends. The mayor, the nine council members and their emails were read on the Clerk of Council's Council List (a PDF dated 1/5/2026); the council's own page lists the same nine members by surname with the titles Vice Mayor and President Pro Tem. No city office was on the 3 November 2026 ballot (mayor and council were elected in November 2025). Council Member Meeka Owens was a candidate for Hamilton County Commissioner on 3 November 2026; the county's unofficial election-night report shows her leading, but no official canvass could be read, so no end date is set for her council seat: re-check it in January 2027. The Zoning Board of Appeals roster was not collected (for the largest cities the council and the planning commission are enough).",
+   "sources": [
+    "https://www.cincinnati-oh.gov/council/council-members/",
+    "https://www.cincinnati-oh.gov/council/contact-us/council-list/",
+    "https://www.cincinnati-oh.gov/council/contact-us/",
+    "https://www.cincinnati-oh.gov/planning/cpc/",
+    "https://www.cincinnati-oh.gov/planning/about-us/contact/",
+    "https://votehamiltoncountyohio.gov/wp-content/uploads/2026/11/Cumulative-FINAL.pdf"
+   ]
+  },
+  "Coshocton County|Conesville": {
+   "municipality": "Franklin Township (outside the Village of Conesville)",
+   "type": "unincorporated community",
+   "confidence": "low",
+   "note": "The example site (Conesville Industrial Park, 47201 County Road 273, 40.18911, -81.8728) is in Franklin Township, outside the Village of Conesville (Census geocoder: Franklin township, no incorporated place). In Ohio the Franklin Township Board of Trustees decides zoning there if the township has a zoning resolution; the Coshocton County Commissioners decide county incentives and county approvals. Franklin Township has no website of its own that could be found, and the Board of Elections site was unreadable, so no trustee roster is recorded; the Regional Planning Commission's 2026 membership page lists Dennis Balo as the Franklin Township member. Write to the Coshocton County Commissioners (401 1/2 Main St, Coshocton, OH 43812, (740) 622-1753).",
+   "sources": [
+    "https://www.coshoctoncounty.net/rpc/membership/",
+    "https://www.coshoctoncounty.net/boc/"
+   ]
+  },
+  "Guernsey County|Lore City": {
+   "municipality": "Madison Township (unincorporated Guernsey County)",
+   "type": "unincorporated community",
+   "confidence": "low",
+   "note": "The tracker gives only an approximate site ('near Cadiz Rd, likely', 40.11321, -81.391945). Those coordinates are in Madison Township in the north-east of the county, on unincorporated land and well outside the Village of Lore City (Census geocoder: Madison township, no incorporated place), so the place name and the coordinates do not agree; re-check when the tracker has an address. On unincorporated land in Ohio the township trustees decide zoning if the township has a zoning resolution, and the Guernsey County Commissioners decide county incentives and approvals. The county's township page gives only Madison Township's meeting time (second Tuesday, 7:00 p.m., at the fiscal officer's home) and links the trustee roster to a Secretary of State lookup that refused scripted access, so no trustees are recorded. Write to the Guernsey County Commissioners (627 Wheeling Ave # 300, Cambridge, OH 43725, 740-432-9200).",
+   "sources": [
+    "https://guernseycounty.gov/township-officials/",
+    "https://guernseycounty.gov/guernsey-county-commissioners/"
+   ]
+  },
+  "Portage County|Mantua": {
+   "municipality": "Shalersville Township",
+   "type": "township",
+   "website": "https://www.shalersvilletwp.com/",
+   "bodies": [
+    {
+     "name": "Shalersville Township Board of Trustees",
+     "role": "governing",
+     "url": "https://www.shalersvilletwp.com/township-officials",
+     "email": "Shalersvilletownship@yahoo.com",
+     "phone": "330-274-3655",
+     "address": "Shalersville Township, 9090 State Route 44, Ravenna, OH 44266",
+     "members": [
+      {
+       "name": "Frank R. Ruehr, Jr.",
+       "title": "Chairman",
+       "email": "ruehrf@yahoo.com"
+      },
+      {
+       "name": "Ron Kotkowski",
+       "title": "Vice-Chairman",
+       "email": "benronski@yahoo.com"
+      },
+      {
+       "name": "Jack Bias",
+       "title": "Trustee",
+       "email": "jack.bias@shalersvilletwp.com"
+      }
+     ]
+    },
+    {
+     "name": "Shalersville Township Zoning Commission",
+     "role": "planning",
+     "url": "https://www.shalersvilletwp.com/zoning",
+     "email": "szi@shalersvilletwp.com",
+     "phone": "(330) 472-2863",
+     "address": "Shalersville Township, 9090 State Route 44, Ravenna, OH 44266",
+     "members": [
+      {
+       "name": "Ben Kotkowski",
+       "title": "Chairman"
+      },
+      {
+       "name": "Nathan Goodall",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Dan Denzinger",
+       "title": "Member"
+      },
+      {
+       "name": "Todd Brugmann",
+       "title": "Member"
+      },
+      {
+       "name": "Brian Crock",
+       "title": "Member"
+      },
+      {
+       "name": "Todd Lamb",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Shalersville Township Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.shalersvilletwp.com/zoning",
+     "email": "szi@shalersvilletwp.com",
+     "phone": "(330) 472-2863",
+     "address": "Shalersville Township, 9090 State Route 44, Ravenna, OH 44266",
+     "members": [
+      {
+       "name": "Gregory DeVos",
+       "title": "Chairman"
+      },
+      {
+       "name": "Andrew Youngblood",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Howard Mishler",
+       "title": "Member"
+      },
+      {
+       "name": "Adam Wenrich",
+       "title": "Member"
+      },
+      {
+       "name": "Karen Schultz",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Gregory Benner",
+     "title": "Zoning Inspector",
+     "email": "szi@shalersvilletwp.com",
+     "url": "https://www.shalersvilletwp.com/zoning"
+    },
+    {
+     "name": "Kristine VanAuken",
+     "title": "Fiscal Officer",
+     "url": "https://www.shalersvilletwp.com/township-officials"
+    }
+   ],
+   "contact": {
+    "email": "Shalersvilletownship@yahoo.com",
+    "phone": "330-274-3655",
+    "address": "Shalersville Township, 9090 State Route 44, Ravenna, OH 44266",
+    "label": "the township office"
+   },
+   "confidence": "high",
+   "note": "The example site (3960-4350 Township Hwy 213, 41.250813, -81.24765) has a Mantua postal name but is in Shalersville Township, outside the Village of Mantua (Census geocoder: Shalersville township, no incorporated place). Shalersville Township has its own zoning resolution (the township posts a 'Zoning Resolution 2026'), so the three township trustees decide rezonings after the Township Zoning Commission recommends, and the Board of Zoning Appeals decides conditional uses and variances. Township trustees are elected in odd-numbered years and were not on the 3 November 2026 ballot; Portage County's 2026 List of Officials gives the trustees' terms as ending 12/31/2029 (Ruehr, Kotkowski) and 12/31/2027 (Bias) and names the township's website. Emails for Frank R. Ruehr, Jr. and Ron Kotkowski are the personal addresses printed in the county's list and linked on the township page (the township page shows a different address in the link text for the chairman). The county list names the fiscal officer as Kristine R. Hunkus and the township page as Kristine VanAuken. The Portage County Commissioners decide county incentives.",
+   "sources": [
+    "https://www.shalersvilletwp.com/",
+    "https://www.shalersvilletwp.com/township-officials",
+    "https://www.shalersvilletwp.com/zoning",
+    "https://www.portagecounty-oh.gov/sites/g/files/vyhlif3706/f/uploads/updated_list_of_officials_for_online_upload_11_4.26.pdf"
+   ]
+  },
+  "Erie County|Sandusky": {
+   "municipality": "Perkins Township",
+   "type": "township",
+   "website": "https://perkinstownship.com/",
+   "bodies": [
+    {
+     "name": "Perkins Township Board of Trustees",
+     "role": "governing",
+     "url": "https://perkinstownship.com/elected-officials/",
+     "form": "https://perkinstownship.com/contact-us/",
+     "phone": "419-609-1400",
+     "address": "Perkins Township, 2610 Columbus Ave., Sandusky, OH 44870",
+     "members": [
+      {
+       "name": "Timothy Coleman",
+       "title": "Chairman",
+       "email": "tcoleman@perkinstownship.com"
+      },
+      {
+       "name": "Jim Ommert",
+       "title": "Vice-Chairman"
+      },
+      {
+       "name": "Jim Lang",
+       "title": "Trustee",
+       "email": "jlang@perkinstownship.com"
+      }
+     ]
+    },
+    {
+     "name": "Perkins Township Zoning Commission",
+     "role": "planning",
+     "url": "https://perkinstownship.com/zoning/board-of-zoning-appeals-2/",
+     "email": "csparks@perkinstownship.com",
+     "phone": "419-609-1438",
+     "address": "Perkins Township, 2610 Columbus Ave., Sandusky, OH 44870",
+     "members": [
+      {
+       "name": "Mike Pfleiger",
+       "title": "Member"
+      },
+      {
+       "name": "Billy Criscione",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Kula Hoty Lynch",
+       "title": "Member"
+      },
+      {
+       "name": "Greg Schmid",
+       "title": "Member"
+      },
+      {
+       "name": "John Lippus",
+       "title": "Member"
+      },
+      {
+       "name": "Les Wilson",
+       "title": "Alternate"
+      },
+      {
+       "name": "Mitch Luman",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Perkins Township Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://perkinstownship.com/zoning/board-of-zoning-appeals-2-2/",
+     "email": "csparks@perkinstownship.com",
+     "phone": "419-609-1438",
+     "address": "Perkins Township, 2610 Columbus Ave., Sandusky, OH 44870",
+     "members": [
+      {
+       "name": "Theodore Kastor",
+       "title": "Chair"
+      },
+      {
+       "name": "Larry Pitts",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Gary Gast",
+       "title": "Member"
+      },
+      {
+       "name": "Michael Bixler",
+       "title": "Member"
+      },
+      {
+       "name": "Donald Kreidler",
+       "title": "Member"
+      },
+      {
+       "name": "William Spence",
+       "title": "Alternate"
+      },
+      {
+       "name": "Mike Speer",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Gary Boyle",
+     "title": "Township Administrator",
+     "url": "https://perkinstownship.com/about-administration/"
+    },
+    {
+     "name": "Casey Sparks",
+     "title": "Zoning Inspector",
+     "email": "csparks@perkinstownship.com",
+     "url": "https://perkinstownship.com/zoning/board-of-zoning-appeals-2/"
+    }
+   ],
+   "contact": {
+    "form": "https://perkinstownship.com/contact-us/",
+    "phone": "419-609-1400",
+    "address": "Perkins Township, 2610 Columbus Ave., Sandusky, OH 44870",
+    "label": "the township office"
+   },
+   "confidence": "high",
+   "note": "The example site (2509 Hayes Avenue, 41.43093, -82.7172) has a Sandusky postal address but is in Perkins Township, outside the City of Sandusky (Census geocoder: Perkins township, no incorporated place). Perkins Township has its own zoning resolution: the three township trustees decide rezonings after the Township Zoning Commission recommends, and the Board of Zoning Appeals decides conditional use permits and variances. Township trustees are elected in odd-numbered years and were not on the 3 November 2026 ballot (the township page gives terms ending 31 December 2029 for Coleman and Lang and 31 December 2027 for Ommert). No email is given for Jim Ommert because the page's link and its text disagree. The Zoning Commission page names a vice-chair but no chair. Zoning Commission member Mike Pfleiger's and BZA member Gary Gast's terms end 31 December 2026. The Erie County Commissioners decide county incentives.",
+   "sources": [
+    "https://perkinstownship.com/",
+    "https://perkinstownship.com/elected-officials/",
+    "https://perkinstownship.com/zoning/board-of-zoning-appeals-2/",
+    "https://perkinstownship.com/zoning/board-of-zoning-appeals-2-2/",
+    "https://perkinstownship.com/contact-us/",
+    "https://perkinstownship.com/about-administration/"
+   ]
+  }
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "state": "MA",
+ "checked": "2026-11-30",
+ "munis": {
+  "Middlesex County|Everett": {
+   "municipality": "City of Everett",
+   "type": "city",
+   "website": "https://cityofeverett.com/",
+   "bodies": [
+    {
+     "name": "Everett Mayor and City Council",
+     "role": "governing",
+     "url": "https://cityofeverett.com/city-hall/administration/city-council/",
+     "email": "Councilors@ci.everett.ma.us",
+     "phone": "617-394-2237",
+     "address": "Everett City Hall, 484 Broadway, Room 38, Everett, MA 02149",
+     "members": [
+      {
+       "name": "Robert J. Van Campen",
+       "title": "Mayor",
+       "email": "mayor@ci.everett.ma.us",
+       "url": "https://cityofeverett.com/city-hall/departments/mayors-office/"
+      },
+      {
+       "name": "Stephanie Smith",
+       "title": "City Council President, Councilor At Large",
+       "email": "Stephanie.Smith@ci.everett.ma.us"
+      },
+      {
+       "name": "Michele Capone",
+       "title": "Councilor, Ward 1",
+       "email": "michele.capone@ci.everett.ma.us"
+      },
+      {
+       "name": "Stephanie Martins",
+       "title": "Councilor, Ward 2",
+       "email": "stephanie.martins@ci.everett.ma.us"
+      },
+      {
+       "name": "Anthony DiPierro",
+       "title": "Councilor, Ward 3",
+       "email": "anthony.dipierro@ci.everett.ma.us"
+      },
+      {
+       "name": "Holly Garcia",
+       "title": "Councilor, Ward 4",
+       "email": "holly.garcia@ci.everett.ma.us"
+      },
+      {
+       "name": "Vivian Nguyen",
+       "title": "Councilor, Ward 5",
+       "email": "vivian.nguyen@ci.everett.ma.us"
+      },
+      {
+       "name": "Peter Pietrantonio",
+       "title": "Councilor, Ward 6",
+       "email": "Peter.pietrantonio@ci.everett.ma.us"
+      },
+      {
+       "name": "Guerline Alcy Jabouin",
+       "title": "Councilor At Large",
+       "email": "Guerline.alcyjabouin@ci.everett.ma.us"
+      },
+      {
+       "name": "John F. Hanlon",
+       "title": "Councilor At Large",
+       "email": "Johnfhanlon@comcast.net"
+      },
+      {
+       "name": "Michael Marchese",
+       "title": "Councilor At Large",
+       "email": "Michael_marchese10@comcast.net"
+      },
+      {
+       "name": "Katy Rogers",
+       "title": "Councilor At Large",
+       "email": "Katy.Rogers@ci.everett.ma.us"
+      }
+     ]
+    },
+    {
+     "name": "Everett Planning Board",
+     "role": "planning",
+     "url": "https://cityofeverett.com/planning-board/",
+     "email": "Matt.Lattanzi@ci.everett.ma.us",
+     "phone": "617-394-2334",
+     "address": "Planning and Development Department, 484 Broadway, Room 25, Everett, MA 02149",
+     "members": [
+      {
+       "name": "Frederick E. Cafasso",
+       "title": "Member",
+       "email": "fecafasso@aol.com"
+      },
+      {
+       "name": "Leo Pizzano",
+       "title": "Member",
+       "email": "leopizzano@yahoo.com"
+      },
+      {
+       "name": "Shayane Rangel",
+       "title": "Member",
+       "email": "info@rangelplanningdesign.com"
+      },
+      {
+       "name": "James Tarr",
+       "title": "Member",
+       "email": "jimmytarr34107@gmail.com"
+      },
+      {
+       "name": "Michael Hart",
+       "title": "Member",
+       "email": "Mhart400@gmail.com"
+      },
+      {
+       "name": "Stephanie McColaugh",
+       "title": "Member",
+       "email": "Smoccolaugh@gmail.com"
+      },
+      {
+       "name": "Thwanna Pessoa",
+       "title": "Member",
+       "email": "info@thawannapessoa.com"
+      }
+     ]
+    },
+    {
+     "name": "Everett Board of Appeals",
+     "role": "zoning",
+     "url": "https://cityofeverett.com/city-hall/board-commissions/board-of-appeals/",
+     "email": "roberta.suppa@ci.everett.ma.us",
+     "phone": "617-381-7445",
+     "address": "Department of Inspectional Services, 484 Broadway, Room 26, Everett, MA 02149",
+     "members": [
+      {
+       "name": "Rebecca \"Dee Dee\" Edmondson-Korom",
+       "title": "Member",
+       "email": "edmondsonlaw@outlook.com"
+      },
+      {
+       "name": "Ashmael Brune",
+       "title": "Member",
+       "email": "Ashmaelb@gmail.com"
+      },
+      {
+       "name": "Jean Thermitus",
+       "title": "Member",
+       "email": "Jayt6363@gmail.com"
+      },
+      {
+       "name": "John Spaulding",
+       "title": "Member"
+      },
+      {
+       "name": "Derek Shooster",
+       "title": "Member",
+       "email": "Shoosterd@gmail.com"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Matt Lattanzi",
+     "title": "Director of the Planning and Development Department",
+     "email": "Matt.Lattanzi@ci.everett.ma.us",
+     "url": "https://cityofeverett.com/planning-board/"
+    },
+    {
+     "name": "Tom Philbin",
+     "title": "Environmental Planner and Sustainability Coordinator",
+     "email": "Tom.Philbin@ci.everett.ma.us",
+     "url": "https://cityofeverett.com/planning-board/"
+    }
+   ],
+   "contact": {
+    "email": "Councilors@ci.everett.ma.us",
+    "phone": "617-394-2237",
+    "address": "Everett City Council, 484 Broadway, Room 38, Everett, MA 02149",
+    "label": "the City Council office"
+   },
+   "confidence": "high",
+   "note": "The example site (Everett Docklands Innovation District; 42.39638, -71.05932) was checked with the U.S. Census Bureau geocoder: it is in the City of Everett. Massachusetts counties have no zoning role. Everett has a mayor and an 11-member City Council (six ward councilors and five at large); the council page says councilors are elected every two years in odd-numbered years, so no city seat was on the 3 November 2026 ballot. The City Council adopts and amends the zoning ordinance and map; the Planning Board (its page: 'a five member body', though seven names are listed, with no chair marked) reviews zoning changes and approves site plans and certain special permits; the Board of Appeals decides variances and other special permits under M.G.L. c. 40A. Board members' addresses are the personal mailboxes the city publishes for them on its board pages; the planning board page spells one member 'Thwanna Pessoa'.",
+   "sources": [
+    "https://cityofeverett.com/city-hall/administration/city-council/",
+    "https://cityofeverett.com/city-hall/departments/mayors-office/",
+    "https://cityofeverett.com/planning-board/",
+    "https://cityofeverett.com/city-hall/board-commissions/board-of-appeals/"
+   ]
+  },
+  "Hampden County|Westfield": {
+   "municipality": "City of Westfield",
+   "type": "city",
+   "website": "https://www.cityofwestfield.org/",
+   "bodies": [
+    {
+     "name": "Westfield Mayor and City Council",
+     "role": "governing",
+     "url": "https://www.cityofwestfield.org/122/City-Council",
+     "phone": "413-572-6200",
+     "address": "City Hall, 59 Court Street, Westfield, MA 01085",
+     "members": [
+      {
+       "name": "Michael A. McCabe",
+       "title": "Mayor",
+       "email": "mayor@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/182/Mayor"
+      },
+      {
+       "name": "John J. Beltrandi III",
+       "title": "Council President, Ward 5 Councilor",
+       "email": "john.beltrandi@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/618/John-J-Beltrandi-III"
+      },
+      {
+       "name": "Karen Fanion",
+       "title": "Ward 1 Councilor",
+       "email": "karen.fanion@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/909/Karen-Fanion"
+      },
+      {
+       "name": "Ralph James Figy",
+       "title": "Ward 2 Councilor",
+       "email": "r.figy@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/363/Ralph-J-Figy"
+      },
+      {
+       "name": "Bridget Matthews-Kane",
+       "title": "Ward 3 Councilor",
+       "email": "bridget.matthews-kane@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/780/Bridget-Matthews-Kane"
+      },
+      {
+       "name": "Michael Burns",
+       "title": "Ward 4 Councilor",
+       "email": "michael.burns@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/717/Michael-J-Burns"
+      },
+      {
+       "name": "William Onyski",
+       "title": "Ward 6 Councilor",
+       "email": "william.onyski@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/495/William-Onyski"
+      },
+      {
+       "name": "James R. Adams",
+       "title": "Councilor At Large",
+       "email": "james.adams@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/359/James-R-Adams"
+      },
+      {
+       "name": "Dan Allie",
+       "title": "Councilor At Large",
+       "email": "d.allie@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/353/Dan-Allie"
+      },
+      {
+       "name": "Brent B. Bean II",
+       "title": "Councilor At Large",
+       "email": "b.bean@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/360/Brent-B-Bean-II"
+      },
+      {
+       "name": "Cindy C. Harris",
+       "title": "Councilor At Large",
+       "email": "c.harris@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/361/Cindy-C-Harris"
+      },
+      {
+       "name": "Kristen L. Mello",
+       "title": "Councilor At Large",
+       "email": "kristen.mello@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/779/Kristen-L-Mello"
+      },
+      {
+       "name": "Daniel M. Knapik",
+       "title": "Councilor At Large",
+       "email": "daniel.knapik@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/491/Daniel-Knapik"
+      },
+      {
+       "name": "Nicholas J. Morganelli, Jr.",
+       "title": "Councilor At Large",
+       "email": "nicholas.morganelli@cityofwestfield.org",
+       "url": "https://www.cityofwestfield.org/716/Nicholas-J-Morganelli-Jr"
+      }
+     ]
+    },
+    {
+     "name": "Westfield Planning Board",
+     "role": "planning",
+     "url": "https://www.cityofwestfield.org/111/Planning-Board",
+     "phone": "413-572-6200",
+     "address": "City Hall, 59 Court Street, Westfield, MA 01085",
+     "members": [
+      {
+       "name": "William Carellas",
+       "title": "Chair",
+       "email": "william.carellas@cityofwestfield.org"
+      },
+      {
+       "name": "Cheryl Crowe",
+       "title": "Vice Chair/Clerk",
+       "email": "cheryl.crowe@cityofwestfield.org"
+      },
+      {
+       "name": "John Bowen",
+       "title": "Member",
+       "email": "john.bowen@cityofwestfield.org"
+      },
+      {
+       "name": "Jane Magarian",
+       "title": "Member",
+       "email": "jane.magarian@cityofwestfield.org"
+      },
+      {
+       "name": "Philip McEwan",
+       "title": "Member",
+       "email": "philip.mcewan@cityofwestfield.org"
+      },
+      {
+       "name": "Raymond St. Hilaire",
+       "title": "Member",
+       "email": "raymond.sthilaire@cityofwestfield.org"
+      },
+      {
+       "name": "Bernard Puza",
+       "title": "Member",
+       "email": "bernard.puza@cityofwestfield.org"
+      },
+      {
+       "name": "Dylan Sweeney",
+       "title": "Associate Member",
+       "email": "dylan.sweeney@cityofwestfield.org"
+      },
+      {
+       "name": "Richard Salois",
+       "title": "Associate Member",
+       "email": "richard.salois@cityofwestfield.org"
+      }
+     ]
+    },
+    {
+     "name": "Westfield Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.cityofwestfield.org/120/Zoning-Board-of-Appeals",
+     "phone": "413-572-6200",
+     "address": "City Hall, 59 Court Street, Westfield, MA 01085",
+     "members": [
+      {
+       "name": "Sofia Bitzas",
+       "title": "Chair",
+       "email": "sofia.bitzas@cityofwestfield.org"
+      },
+      {
+       "name": "Christine E. Webster",
+       "title": "Member",
+       "email": "christine.webster@cityofwestfield.org"
+      },
+      {
+       "name": "Jennifer Gilbert",
+       "title": "Member",
+       "email": "jennifer.gilbert@cityofwestfield.org"
+      },
+      {
+       "name": "John Moran",
+       "title": "1st Alternate",
+       "email": "john.moran@cityofwestfield.org"
+      },
+      {
+       "name": "Dorinne Rodriguez",
+       "title": "2nd Alternate"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "mayor@cityofwestfield.org",
+    "phone": "413-572-6201",
+    "address": "City Hall, Room 202, 59 Court Street, Westfield, MA 01085",
+    "label": "the Mayor's Office"
+   },
+   "confidence": "high",
+   "note": "The example site (199 Servistar Industrial Way; 42.15831, -72.74108) was checked with the U.S. Census Bureau geocoder: it is in the City of Westfield. Massachusetts counties have no zoning role. Westfield has a mayor and a 13-member City Council (six ward councilors, seven at large); the council page says the Council 'is responsible for changes to all ordinances and zoning ordinances' and can grant certain special permits. The Planning Board (seven members and two associates) and the Zoning Board of Appeals (three members and two alternates) grant other special permits, site plan approvals and variances. City elections are in odd-numbered years (last in November 2025), so no city seat was on the 3 November 2026 ballot. Several board terms on the city's roster pages are shown as already expired (Sweeney 02/2026, Bitzas 02/2026, Webster 02/2024); members are listed as the pages list them, and Massachusetts board members normally hold over until replaced. Councilor emails were read on each councilor's own page.",
+   "sources": [
+    "https://www.cityofwestfield.org/122/City-Council",
+    "https://www.cityofwestfield.org/182/Mayor",
+    "https://www.cityofwestfield.org/111/Planning-Board",
+    "https://www.cityofwestfield.org/120/Zoning-Board-of-Appeals",
+    "https://www.cityofwestfield.org/618/John-J-Beltrandi-III",
+    "https://www.cityofwestfield.org/909/Karen-Fanion",
+    "https://www.cityofwestfield.org/363/Ralph-J-Figy",
+    "https://www.cityofwestfield.org/780/Bridget-Matthews-Kane",
+    "https://www.cityofwestfield.org/717/Michael-J-Burns",
+    "https://www.cityofwestfield.org/495/William-Onyski",
+    "https://www.cityofwestfield.org/359/James-R-Adams",
+    "https://www.cityofwestfield.org/353/Dan-Allie",
+    "https://www.cityofwestfield.org/360/Brent-B-Bean-II",
+    "https://www.cityofwestfield.org/361/Cindy-C-Harris",
+    "https://www.cityofwestfield.org/779/Kristen-L-Mello",
+    "https://www.cityofwestfield.org/491/Daniel-Knapik",
+    "https://www.cityofwestfield.org/716/Nicholas-J-Morganelli-Jr"
+   ]
+  }
+ }
+}

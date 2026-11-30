@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (188)
+## No successor on file (214)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -78,6 +78,10 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
 | 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
+| 2027-01-01 | OH | Hamilton County | President, Board of County Commissioners | Stephanie Summerow Dumas | not on file |
+| 2027-01-01 | OH | Coshocton County | County Commissioner | Gary L. Fischer | not on file |
+| 2027-01-01 | OH | Portage County | County Commissioner | Mike Tinlin | not on file |
+| 2027-01-01 | OH | Erie County | County Commissioner | Stephen L. Shoffner | not on file |
 | 2027-01-01 | OR | Washington County|Hillsboro / Hillsboro City Council | Councilor, Ward 1, Position A | Cristian Salgado | not on file |
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Isavel Gonzalez | not on file |
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Richard Rockwell | not on file |
@@ -99,6 +103,28 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Denton County | Commissioner, Precinct 4 | Dianne Edmondson | not on file |
 | 2027-01-01 | TX | Reeves County | County Judge | Leo Hung | not on file |
 | 2027-01-01 | TX | Childress County | County Judge | Kimberly R. Jones | not on file |
+| 2027-01-01 | TX | Shackelford County | County Judge | John Viertel | not on file |
+| 2027-01-01 | TX | Shackelford County | Commissioner, Precinct 2 | Ace Reames | not on file |
+| 2027-01-01 | TX | Shackelford County | Commissioner, Precinct 4 | David White | not on file |
+| 2027-01-01 | TX | Brazoria County | County Judge | L.M. "Matt" Sebesta, Jr. | not on file |
+| 2027-01-01 | TX | Brazoria County | Commissioner, Precinct 2 | Ryan Cade | not on file |
+| 2027-01-01 | TX | Brazoria County | Commissioner, Precinct 4 | David Linder | not on file |
+| 2027-01-01 | TX | Coryell County | County Judge | Rob Erwin | not on file |
+| 2027-01-01 | TX | Coryell County | Commissioner, Precinct 2 | Scott Weddle | not on file |
+| 2027-01-01 | TX | Coryell County | Commissioner, Precinct 4 | Keith Taylor | not on file |
+| 2027-01-01 | TX | Floyd County | County Judge | Marty Lucke | not on file |
+| 2027-01-01 | TX | Floyd County | Commissioner, Precinct 2 | Clint Bigham | not on file |
+| 2027-01-01 | TX | Floyd County | Commissioner, Precinct 4 | David Martinez | not on file |
+| 2027-01-01 | TX | Glasscock County | County Judge | Billy Ray Reynolds | not on file |
+| 2027-01-01 | TX | Glasscock County | Commissioner, Precinct 2 | Mark Halfmann | not on file |
+| 2027-01-01 | TX | Glasscock County | Commissioner, Precinct 4 | John Seidenberger | not on file |
+| 2027-01-01 | TX | Young County | County Judge | Edwin (Win) S. Graham IV | not on file |
+| 2027-01-01 | TX | Young County | Commissioner, Precinct 2 | Scott Shook | not on file |
+| 2027-01-01 | TX | Young County | Commissioner, Precinct 4 | Jimmy Wiley | not on file |
+| 2027-01-01 | TX | Midland County | Acting County Judge | Jay Marquez | not on file |
+| 2027-01-01 | TX | Lamar County | County Judge | Brandon Bell | not on file |
+| 2027-01-01 | TX | Lamar County | Commissioner, Precinct 2 | Lonnie Layton | not on file |
+| 2027-01-01 | TX | Lamar County | Commissioner, Precinct 4 | Kevin Anderson | not on file |
 | 2027-01-01 | VA | City of Petersburg | Mayor, Council Member (Ward 3) | Samuel Parham | not on file |
 | 2027-01-01 | VA | City of Petersburg | Council Member (Ward 1) | Marlow Jones | not on file |
 | 2027-01-01 | VA | City of Petersburg | Council Member (Ward 5) | W. Howard Myers | not on file |
@@ -199,7 +225,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (147)
+## Successor on file (168)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -257,6 +283,13 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | Muscogee County | Councilor, District 7 | JoAnne Cogle | Rebecca "Becca" Zajac |
 | 2027-01-01 | GA | Bulloch County | Commissioner, District 2 Seat B | Toby Conner | Ted Redman |
 | 2027-01-01 | GA | Bulloch County | Commissioner, District 2 Seat D | Timmy Rushing | Paul Roesel |
+| 2027-01-01 | GA | Early County | Commissioner, District 1 | Rex LaDon Durham | Stephen Eric Jarrett, Jr. |
+| 2027-01-01 | GA | Crisp County | Commissioner, District 1, Post 2 | Authur James Nance | Frankie Harmon |
+| 2027-01-01 | GA | Putnam County | Chairman | Bill Sharp | Steve Hersey |
+| 2027-01-01 | GA | Putnam County | Commissioner, District 3 | Stephen Hersey | Erin Olson |
+| 2027-01-01 | GA | Putnam County | Commissioner, District 4 | Jeff Wooten | Jennifer Ray |
+| 2027-01-01 | GA | Hall County | Commissioner, District 1 | Kathy Cooper | Mark Turner |
+| 2027-01-01 | GA | Hall County | Commissioner, District 3 | Gregg Poole | Tyler Crawford |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
 | 2027-01-01 | NM | State | Governor | Michelle Lujan Grisham | Deb Haaland |
@@ -284,6 +317,20 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Carson County | Commissioner, Precinct 2 | James Martin | Jimmy Vance |
 | 2027-01-01 | TX | Wharton County | Commissioner, Precinct 4 | Doug Mathews | A J Kresta |
 | 2027-01-01 | TX | Roberts County | Commissioner, Precinct 4 | James F. Duvall | Ben Watson |
+| 2027-01-01 | TX | Hood County | County Judge | Ron Massingill | Mark Lowery |
+| 2027-01-01 | TX | Bowie County | County Judge | Bobby Howell | Josh Davis |
+| 2027-01-01 | TX | Grimes County | Commissioner, Precinct 2 | David Tullos | Carter D. Benton |
+| 2027-01-01 | TX | Grimes County | Commissioner, Precinct 4 | Phillip Cox | Greg A. Mock |
+| 2027-01-01 | TX | Washington County | County Judge | John Durrenberger | Kirk Hanath |
+| 2027-01-01 | TX | Washington County | Commissioner, Precinct 2 | Candice Bullock | Jim Chisolm |
+| 2027-01-01 | TX | Liberty County | Commissioner, Precinct 2 | Greg Arthur | Wade Brown |
+| 2027-01-01 | TX | Leon County | County Judge | Byron Ryder | Andres de la Garza |
+| 2027-01-01 | TX | Midland County | Commissioner, Precinct 2 | Jeff Somers | Brian Carney |
+| 2027-01-01 | TX | Ector County | Commissioner, Precinct 2 | Greg Simmons | Grayson Hankins |
+| 2027-01-01 | TX | Ector County | Commissioner, Precinct 4 | Billy Hall | Jesse M. Porras, III |
+| 2027-01-01 | TX | Fisher County | County Judge | Ken Holt | Ricky Spencer |
+| 2027-01-01 | TX | Fisher County | Commissioner, Precinct 4 | Micah Evans | Brad Boyd |
+| 2027-01-01 | TX | Kaufman County | Commissioner, Precinct 2 | Skeet Phillips | Shree Henderson |
 | 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
 | 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Jill M. Spall |
 | 2027-01-01 | WA | Grant County | Commissioner, District 3 | Cindy Carter | Kelly Raap |
