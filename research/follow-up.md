@@ -199,7 +199,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (143)
+## Successor on file (147)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -280,6 +280,10 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Guadalupe County | Commissioner, Precinct 2 | Drew Engelke | Ronnie Clark |
 | 2027-01-01 | TX | Bell County | Commissioner, Precinct 2 | Bobby Whitson | Stacey L. Wilson |
 | 2027-01-01 | TX | Bell County | Commissioner, Precinct 4 | Louie Minor | Ernest Wilkerson |
+| 2027-01-01 | TX | Briscoe County | County Judge | Rank Cogdell | Shad Schlueter |
+| 2027-01-01 | TX | Carson County | Commissioner, Precinct 2 | James Martin | Jimmy Vance |
+| 2027-01-01 | TX | Wharton County | Commissioner, Precinct 4 | Doug Mathews | A J Kresta |
+| 2027-01-01 | TX | Roberts County | Commissioner, Precinct 4 | James F. Duvall | Ben Watson |
 | 2027-01-01 | VA | City of Manassas | Council Member | Theresa Coates Ellis | Dianne Lane |
 | 2027-01-01 | VA | City of Manassas | Council Member | Sonia V. Luna | Jill M. Spall |
 | 2027-01-01 | WA | Grant County | Commissioner, District 3 | Cindy Carter | Kelly Raap |

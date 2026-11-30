@@ -1,0 +1,135 @@
+{
+ "state": "TX",
+ "checked": "2026-11-30",
+ "counties": {
+  "Roberts County": {
+   "seat": "Miami",
+   "website": "https://www.co.roberts.tx.us/",
+   "leadershipPage": "https://www.co.roberts.tx.us/page/roberts.Commissioners",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Mitchell D. Locke",
+     "title": "County Judge",
+     "email": "judge@co.roberts.tx.us",
+     "url": "https://www.co.roberts.tx.us/page/roberts.County.Judge"
+    },
+    {
+     "name": "Cleve Wheeler",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.roberts.tx.us/page/roberts.Commissioners"
+    },
+    {
+     "name": "William Gill",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.roberts.tx.us/page/roberts.Commissioners"
+    },
+    {
+     "name": "Jake Booze",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.roberts.tx.us/page/roberts.Commissioners"
+    },
+    {
+     "name": "James F. Duvall",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.roberts.tx.us/page/roberts.Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Ben Watson",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.roberts.tx.us/upload/page/9388/OFFICIAL%202026%20ELECTION%20RESULTS.pdf",
+     "from": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "judge@co.roberts.tx.us",
+    "phone": "(806) 868-3721",
+    "address": "Roberts County Courthouse, 300 East Commercial St., Suite 101, Miami, TX 79059",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "PRECINCT 4 COMMISSIONER CHANGES ON 1 JANUARY 2027. The county Elections page posts 'OFFICIAL 2026 ELECTION RESULTS': the cumulative report headed 'Official Results' (run 9 November 2026, 11 of 11 precincts), a scanned document read from the page images. It shows: County Judge - Mitchell D. Locke (REP, incumbent) 403, unopposed; Commissioner Precinct 2 - William Gill (REP, incumbent) 94, unopposed; Commissioner Precinct 4 - Ben Watson (REP) 142 (95.30%), Ray Condo (DEM) 7 (incumbent James F. Duvall was not on the ballot). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address; the commissioners publish phone numbers only (Pct 1 (806) 323-2137, Pct 2 (806) 662-9352, Pct 3 (806) 217-0850, Pct 4 (806) 662-4361). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.roberts.tx.us/",
+    "https://www.co.roberts.tx.us/page/roberts.County.Judge",
+    "https://www.co.roberts.tx.us/page/roberts.Commissioners",
+    "https://www.co.roberts.tx.us/page/roberts.elections",
+    "https://www.co.roberts.tx.us/upload/page/9388/OFFICIAL%202026%20ELECTION%20RESULTS.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Gray County": {
+   "seat": "Pampa",
+   "website": "https://www.co.gray.tx.us/",
+   "leadershipPage": "https://www.co.gray.tx.us/page/gray.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Chris Porter",
+     "title": "County Judge",
+     "url": "https://www.co.gray.tx.us/page/gray.Commissioners.Court"
+    },
+    {
+     "name": "Logan Hudson",
+     "title": "Commissioner, Precinct 1",
+     "url": "https://www.co.gray.tx.us/page/gray.Commissioners.Court"
+    },
+    {
+     "name": "Lake Arrington",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.gray.tx.us/page/gray.Commissioners.Court"
+    },
+    {
+     "name": "John Mark Baggerman",
+     "title": "Commissioner, Precinct 3",
+     "url": "https://www.co.gray.tx.us/page/gray.Commissioners.Court"
+    },
+    {
+     "name": "Jeff Haley",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.gray.tx.us/page/gray.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "phone": "(806) 669-8008",
+    "address": "Gray County Courthouse, 205 N. Russell, Pampa, TX 79065",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "No seat changes hands. The county Elections page posts the cumulative report headed 'Official Results' (run 16 November 2026, 10 of 10 precincts): County Judge - Chris Porter (REP, incumbent) 4,644, unopposed; Commissioner Precinct 2 - Lake Arrington (REP, incumbent) 931, unopposed; Commissioner Precinct 4 - Jeff Haley (REP, incumbent) 1,597, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county publishes no email address for the judge or the commissioners, only phone numbers (Pct 1 806-662-6957, Pct 2 806-773-4224, Pct 3 806-662-6222, Pct 4 806-662-7331). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.gray.tx.us/",
+    "https://www.co.gray.tx.us/page/gray.County.Judge",
+    "https://www.co.gray.tx.us/page/gray.Commissioners.Court",
+    "https://www.co.gray.tx.us/page/gray.Elections",
+    "https://www.co.gray.tx.us/upload/page/2023/Official%20Cumulative%20Results-11-16-2026%2003-12-16%20PM.pdf",
+    "https://www.co.gray.tx.us/upload/page/2023/Gray%20County%20Elected%20Officials%20List%20.pdf"
+   ],
+   "checked": "2026-11-30"
+  }
+ },
+ "munis": {
+  "Roberts County|Miami": {
+   "municipality": "Unincorporated Roberts County (Miami postal address)",
+   "type": "unincorporated community",
+   "note": "TREATED AS OUTSIDE THE CITY OF MIAMI, BUT THE SITE COULD NOT BE PINNED DOWN. The tracker's address, 8830 County Road 21, is a rural county-road address, and the Census geocoder could not match it. The tracker's coordinates are not the site: they are the centre of the town of Miami (they fall inside 'Miami city' on the US Census Bureau boundary file only because they mark the town itself). A county-road address with a four-digit number lies out in the county, not in the small City of Miami, so Miami is taken as the postal name. If the land is in fact inside the Miami city limits, the Miami city council would be the body to write to (the county's official 3 November 2026 results show Chad Breeding elected mayor unopposed); City of Miami officials were otherwise not collected. No city zoning applies; the Roberts County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.6382&y=35.691273&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.co.roberts.tx.us/upload/page/9388/OFFICIAL%202026%20ELECTION%20RESULTS.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Gray County|Pampa": {
+   "municipality": "Unincorporated Gray County, near Pampa",
+   "type": "unincorporated community",
+   "note": "The tracker gives no street address for the APR Energy project ('Unknown location'); its point, about 4 km west of central Pampa, falls outside every city on the US Census Bureau boundary file. Pampa is the nearest city and the postal name. Unless the real site turns out to be inside the Pampa city limits, where the Pampa City Commission would zone, no city zoning applies; the Gray County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone. City of Pampa officials were not collected.",
+   "confidence": "medium",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.004&y=35.54431&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ],
+   "checked": "2026-11-30"
+  }
+ }
+}

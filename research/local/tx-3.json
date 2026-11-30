@@ -1,0 +1,295 @@
+{
+ "state": "TX",
+ "checked": "2026-11-30",
+ "counties": {
+  "Briscoe County": {
+   "seat": "Silverton",
+   "website": "https://www.co.briscoe.tx.us/",
+   "leadershipPage": "https://www.co.briscoe.tx.us/page/briscoe.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Rank Cogdell",
+     "title": "County Judge",
+     "email": "briscoejudge@co.briscoe.tx.us",
+     "url": "https://www.co.briscoe.tx.us/page/briscoe.County.Judge",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Shad Schlueter",
+     "title": "County Judge",
+     "url": "https://www.co.briscoe.tx.us/upload/page/5196/11.03.2026%20General%20Election%20Official%20Results.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Ross Estes",
+     "title": "Commissioner, Precinct 1",
+     "email": "bcp1@co.briscoe.tx.us",
+     "url": "https://www.co.briscoe.tx.us/page/briscoe.Commissioners.Court"
+    },
+    {
+     "name": "Jack Wellman",
+     "title": "Commissioner, Precinct 2",
+     "email": "bcp2@co.briscoe.tx.us",
+     "url": "https://www.co.briscoe.tx.us/page/briscoe.Commissioners.Court"
+    },
+    {
+     "name": "Danny Francis",
+     "title": "Commissioner, Precinct 3",
+     "email": "bcp3@co.briscoe.tx.us",
+     "url": "https://www.co.briscoe.tx.us/page/briscoe.Commissioners.Court"
+    },
+    {
+     "name": "John Burson",
+     "title": "Commissioner, Precinct 4",
+     "email": "bcp4@co.briscoe.tx.us",
+     "url": "https://www.co.briscoe.tx.us/page/briscoe.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "briscoejudge@co.briscoe.tx.us",
+    "phone": "(806) 823-2131",
+    "address": "Briscoe County Courthouse, 415 Main St (P.O. Box 153), Silverton, TX 79257",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The county's Elections page posts 'Nov. 3, 2026 Official Results', a scanned summary report headed 'OFFICIAL RESULTS' (5 of 5 precincts), alongside the 'Election Reconciliation - Official Totals'. It shows: County Judge - Shad Schlueter (REP) 542, unopposed (Judge Rank Cogdell was not on the ballot); County Commissioner Pct 2 - Jack Wellman (REP, incumbent) 126, unopposed; County Commissioner Pct 4 - John Burson (REP, incumbent) 159, unopposed. The page does not post the canvass order itself. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address. Commissioners' phones: Pct 1 (806) 847-7044, Pct 2 (806) 269-0260, Pct 3 (806) 292-2034, Pct 4 (806) 823-2020. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.briscoe.tx.us/",
+    "https://www.co.briscoe.tx.us/page/briscoe.Commissioners.Court",
+    "https://www.co.briscoe.tx.us/page/briscoe.County.Judge",
+    "https://www.co.briscoe.tx.us/page/briscoe.Elections",
+    "https://www.co.briscoe.tx.us/upload/page/5196/11.03.2026%20General%20Election%20Official%20Results.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Dickens County": {
+   "seat": "Dickens",
+   "website": "https://www.co.dickens.tx.us/",
+   "leadershipPage": "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Kevin Brendle",
+     "title": "County Judge",
+     "email": "dcjudge@co.dickens.tx.us",
+     "url": "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court"
+    },
+    {
+     "name": "Dennis Wyatt",
+     "title": "Commissioner, Precinct 1",
+     "email": "pct01@co.dickens.tx.us",
+     "url": "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court"
+    },
+    {
+     "name": "Mike Smith",
+     "title": "Commissioner, Precinct 2",
+     "email": "pct02@co.dickens.tx.us",
+     "url": "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court"
+    },
+    {
+     "name": "Chris Horn",
+     "title": "Commissioner, Precinct 3",
+     "email": "pct03@co.dickens.tx.us",
+     "url": "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court"
+    },
+    {
+     "name": "Greg Arnold",
+     "title": "Commissioner, Precinct 4",
+     "email": "pct04@co.dickens.tx.us",
+     "url": "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "dcjudge@co.dickens.tx.us",
+    "phone": "(806) 623-5532",
+    "address": "Dickens County Courthouse, P.O. Box 179, Dickens, TX 79229",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "No seat changes hands. The county's Elections page posts 'Official Results' for the 3 November 2026 general election (a scanned cumulative report headed 'Official Results', 9 of 9 precincts, read from the page images) next to the 'Election Reconciliation - Official'. It shows the three incumbents on the ballot re-elected unopposed: County Judge - Kevin Brendle (REP) 560; County Commissioner Precinct 2 - Mike Smith (REP) 99; County Commissioner Precinct 4 - Greg Arnold (REP) 112. The page does not post the canvass order itself. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address. Commissioners' phones: Pct 1 (806) 781-9740, Pct 2 806-269-4040, Pct 3 (303) 562-7945, Pct 4 (806) 269-6338. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.dickens.tx.us/",
+    "https://www.co.dickens.tx.us/page/dickens.Commissioners.Court",
+    "https://www.co.dickens.tx.us/page/dickens.County.Judge",
+    "https://www.co.dickens.tx.us/page/dickens.Elections",
+    "https://www.co.dickens.tx.us/upload/page/1679/Offical%20Results.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Carson County": {
+   "seat": "Panhandle",
+   "website": "https://www.co.carson.tx.us/",
+   "leadershipPage": "https://www.co.carson.tx.us/page/carson.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Dan Looten",
+     "title": "County Judge",
+     "email": "dan.looten@co.carson.tx.us",
+     "url": "https://www.co.carson.tx.us/page/carson.Commissioners.Court"
+    },
+    {
+     "name": "Marvin \"Jigger\" Britten",
+     "title": "Commissioner, Precinct 1",
+     "email": "marvin.britten@co.carson.tx.us",
+     "url": "https://www.co.carson.tx.us/page/carson.Commissioners.Court"
+    },
+    {
+     "name": "James Martin",
+     "title": "Commissioner, Precinct 2",
+     "email": "51jamesmartin@gmail.com",
+     "url": "https://www.co.carson.tx.us/page/carson.Commissioners.Court",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Jimmy Vance",
+     "title": "Commissioner, Precinct 2",
+     "url": "https://www.co.carson.tx.us/upload/page/1423/2026/2026%20Nov/Summary%20of%20precinct%20returns%20for%20Carson%20Co%2011032026%20Canvass.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "David Lanier",
+     "title": "Commissioner, Precinct 3",
+     "email": "david.lanier@co.carson.tx.us",
+     "url": "https://www.co.carson.tx.us/page/carson.Commissioners.Court"
+    },
+    {
+     "name": "Trent Taylor",
+     "title": "Commissioner, Precinct 4",
+     "email": "trent.taylor@co.carson.tx.us",
+     "url": "https://www.co.carson.tx.us/page/carson.Commissioners.Court"
+    }
+   ],
+   "contact": {
+    "email": "dan.looten@co.carson.tx.us",
+    "phone": "806-537-3622",
+    "address": "Carson County Courthouse, 501 Main St (P.O. Box 369), Panhandle, TX 79068",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "PRECINCT 2 COMMISSIONER CHANGES ON 1 JANUARY 2027. The county's Elections page posts the canvass documents for the 3 November 2026 general election: the 'Canvass of General Election' signed by the canvassing board (Judge Dan Looten and Commissioners Jigger Britten and Trent Taylor) on 16 November 2026, the 'Summary of Precinct Returns' and the Secretary of State 'Canvass County Votes Report'. They show: County Judge - Dan Looten (REP, incumbent) 2,108, unopposed; County Commissioner Pct 2 - Jimmy Vance (REP) 595, unopposed (Commissioner James Martin was not on the ballot; the state canvass report prints the winner as 'Jimmy Calliham Vance'); County Commissioner Pct 4 - Trent Taylor (REP, incumbent) 509, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address; the Precinct 2 commissioner's published address is a personal mailbox, as printed on the county page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.carson.tx.us/",
+    "https://www.co.carson.tx.us/page/carson.Commissioners.Court",
+    "https://www.co.carson.tx.us/page/carson.County.Judge",
+    "https://www.co.carson.tx.us/page/carson.Elections",
+    "https://www.co.carson.tx.us/upload/page/1423/2026/2026%20Nov/Summary%20of%20precinct%20returns%20for%20Carson%20Co%2011032026%20Canvass.pdf",
+    "https://www.co.carson.tx.us/upload/page/1423/2026/2026%20Nov/Carson%20Co%20Canvass%2011032026.pdf",
+    "https://www.co.carson.tx.us/upload/page/1423/2026/2026%20Nov/Carson%20Co%20Canvassed%20Results%2011032026.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Wharton County": {
+   "seat": "Wharton",
+   "website": "https://www.co.wharton.tx.us/",
+   "leadershipPage": "https://www.co.wharton.tx.us/page/wharton.Commissioners.Court",
+   "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+   "leaders": [
+    {
+     "name": "Phillip Spenrath",
+     "title": "County Judge",
+     "email": "judge.spenrath@co.wharton.tx.us",
+     "url": "https://www.co.wharton.tx.us/page/wharton.County.Judge"
+    },
+    {
+     "name": "Richard Zahn",
+     "title": "Commissioner, Precinct 1",
+     "email": "richard.zahn@co.wharton.tx.us",
+     "url": "https://www.co.wharton.tx.us/page/wharton.Comm1"
+    },
+    {
+     "name": "Bud Graves",
+     "title": "Commissioner, Precinct 2",
+     "email": "bud.graves@co.wharton.tx.us",
+     "url": "https://www.co.wharton.tx.us/page/wharton.Comm2"
+    },
+    {
+     "name": "Steven Goetsch",
+     "title": "Commissioner, Precinct 3",
+     "email": "steven.goetsch@co.wharton.tx.us",
+     "url": "https://www.co.wharton.tx.us/page/wharton.Comm3"
+    },
+    {
+     "name": "Doug Mathews",
+     "title": "Commissioner, Precinct 4",
+     "email": "doug.mathews@co.wharton.tx.us",
+     "url": "https://www.co.wharton.tx.us/page/wharton.Comm4",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "A J Kresta",
+     "title": "Commissioner, Precinct 4",
+     "url": "https://www.co.wharton.tx.us/upload/page/7010/Official%20Election%20Day%20Results%2011.03.2026.pdf",
+     "from": "2027-01-01"
+    }
+   ],
+   "contact": {
+    "email": "judge.spenrath@co.wharton.tx.us",
+    "phone": "(979) 532-4612",
+    "address": "Wharton County Courthouse, 100 S. Fulton Street, Suite 100, Wharton, TX 77488",
+    "label": "the County Judge's office"
+   },
+   "confidence": "high",
+   "note": "PRECINCT 4 COMMISSIONER CHANGES ON 1 JANUARY 2027. The county's Election Results page posts 'Official Election Day Results' for the 3 November 2026 general election: a scanned summary report headed 'OFFICIAL ELECTION RESULTS', dated 12 November 2026 (read from the page images). It shows: County Judge - Phillip Spenrath (REP, incumbent) 10,402, unopposed; County Commissioner Pct 2 - W.D. \"Bud\" Graves (REP, incumbent) 2,694, unopposed; County Commissioner Pct 4 - A J Kresta (REP) 1,668, unopposed (Commissioner Doug Mathews was not on the ballot). The winner's name is given exactly as the official results print it, with initials; no fuller name was found on the county site. The page does not post the canvass order itself. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The contact email is the county judge's own published address. Precinct offices: Pct 1 (979) 532-1991, Pct 2 (979) 335-7541, Pct 3 (979) 543-0091, Pct 4 (979) 543-3561. The court's page links the county's tax abatement guidelines and application. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "sources": [
+    "https://www.co.wharton.tx.us/",
+    "https://www.co.wharton.tx.us/page/wharton.Commissioners.Court",
+    "https://www.co.wharton.tx.us/page/wharton.County.Judge",
+    "https://www.co.wharton.tx.us/page/wharton.Comm1",
+    "https://www.co.wharton.tx.us/page/wharton.Comm2",
+    "https://www.co.wharton.tx.us/page/wharton.Comm3",
+    "https://www.co.wharton.tx.us/page/wharton.Comm4",
+    "https://www.co.wharton.tx.us/page/wharton.ElectionsResults",
+    "https://www.co.wharton.tx.us/upload/page/7010/Official%20Election%20Day%20Results%2011.03.2026.pdf"
+   ],
+   "checked": "2026-11-30"
+  }
+ },
+ "munis": {
+  "Briscoe County|Silverton": {
+   "municipality": "Unincorporated Briscoe County, south-east of Silverton",
+   "type": "unincorporated community",
+   "note": "The Project Dorothy site (9985 County Road F) is not in the City of Silverton: it falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. Silverton is the postal name. No city zoning applies; the Briscoe County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.315926&y=34.39186&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Dickens County|Afton": {
+   "municipality": "Afton (unincorporated Dickens County)",
+   "type": "unincorporated community",
+   "note": "Afton is an unincorporated community in northern Dickens County with no city government. The Helios Data Center site (984 County Road 112) falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. No city zoning applies; the Dickens County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-100.86909&y=33.77858&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Carson County|Amarillo": {
+   "municipality": "Unincorporated Carson County, by the Pantex Plant",
+   "type": "unincorporated community",
+   "note": "The Fermi America HyperGrid (Project Matador) site near the Pantex Plant and US Highway 60 is not in the City of Amarillo, which lies in Potter and Randall counties to the west: the point falls outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. Amarillo is only the tracker's postal name. No city zoning applies; the Carson County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.554&y=35.28762&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Wharton County|Boling": {
+   "municipality": "Boling (unincorporated Wharton County)",
+   "type": "unincorporated community",
+   "note": "Boling is an unincorporated community (a census-designated place) with no city government. The AWS Project Eagle site, between FM 1301 and FM 442, falls inside the Boling census-designated place and outside every city on the US Census Bureau boundary file and on the Texas Department of Transportation city boundary layer, with no city limit within 8 km. No city zoning applies; the Wharton County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+   "confidence": "high",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.951324&y=29.264883&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_City_Boundaries/FeatureServer/0"
+   ],
+   "checked": "2026-11-30"
+  }
+ }
+}
