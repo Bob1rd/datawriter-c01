@@ -1,0 +1,482 @@
+{
+ "state": "OR",
+ "checked": "2026-11-30",
+ "counties": {
+  "Gilliam County": {
+   "seat": "Condon",
+   "website": "https://www.gilliamcountyor.gov/",
+   "leadershipPage": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php",
+   "governmentType": "County Court (County Judge and 2 Commissioners; nonpartisan)",
+   "leaders": [
+    {
+     "name": "Cris Patnode",
+     "title": "County Judge (chairs the County Court)",
+     "url": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php"
+    },
+    {
+     "name": "Leah Watkins",
+     "title": "County Commissioner, Position 1",
+     "url": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Gary Bettencourt",
+     "title": "County Commissioner, Position 1",
+     "url": "https://www.gilliamcountyor.gov/Official%20May%2019%202026%20Primary%20Abstract.pdf?t=202608311400100",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Grant Wilkins",
+     "title": "County Commissioner",
+     "url": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Gilliam County Planning Commission",
+     "role": "planning",
+     "url": "https://www.gilliamcountyor.gov/government/offices/planning/planning_agendas___minutes/index.php",
+     "email": "michelle.colby@gilliamcountyor.gov",
+     "phone": "541-351-9342",
+     "address": "Gilliam County Planning, 221 S. Oregon Street, PO Box 427, Condon, OR 97823",
+     "members": [
+      {
+       "name": "Erin Hansell-Heideman",
+       "title": "Member"
+      },
+      {
+       "name": "Marta Mikkalo",
+       "title": "Member"
+      },
+      {
+       "name": "Kelly Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Donald Jamieson",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Michelle Colby",
+     "title": "Planning Director",
+     "email": "michelle.colby@gilliamcountyor.gov",
+     "url": "https://www.gilliamcountyor.gov/government/offices/planning/index.php"
+    },
+    {
+     "name": "Anja Mundy",
+     "title": "Executive Assistant, County Court",
+     "email": "anja.mundy@gilliamcountyor.gov",
+     "url": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php"
+    }
+   ],
+   "contact": {
+    "email": "anja.mundy@gilliamcountyor.gov",
+    "phone": "541-351-9499",
+    "address": "Gilliam County Court, 221 S. Oregon Street, Condon, OR 97823",
+    "label": "the County Court office"
+   },
+   "confidence": "high",
+   "note": "ELECTION. Commissioner Position 1 was decided at the 19 May 2026 primary, not in November. The county clerk's 'Official Abstract' of the primary (certified by the clerk in June 2026; a scanned PDF, the Non-Partisan page was read as an image) gives Gary Bettencourt 450, Commissioner Leah Watkins 289, Jennifer Bold 41, write-ins 5. Bettencourt has a majority, and 'if a candidate for nonpartisan office receives a majority of votes cast for the office, that candidate is elected' at the primary (ORS 249.088(1)(b)); no County Court office is on the clerk's November candidate list or November abstract. So Watkins is dated to 4 January 2027 and Bettencourt from that day: the term 'commences on the first Monday of January next following election' (ORS 204.020). This is a certified primary result, so it does not wait for the state's 10 December certification of the November election. Watkins is taken to hold Position 1 because she ran for it as a sitting commissioner; the County Court page does not print position numbers, and Grant Wilkins holds the other seat. The County Judge (6-year term) was not on the 2026 ballot. No email is published for the judge or the commissioners; the County Court's Executive Assistant is the published contact. The Planning Commission page lists four members and one vacancy. What the County Court can decide for a data center: outside city limits it adopts the county's comprehensive plan and zoning ordinance and hears appeals; the Planning Commission hears land use applications. Inside Arlington or Condon the city council decides. Building permits for the county and its cities are issued by the City of Boardman under contract.",
+   "sources": [
+    "https://www.gilliamcountyor.gov/government/offices/county_court/index.php",
+    "https://www.gilliamcountyor.gov/government/offices/county_clerk/elections/index.php",
+    "https://www.gilliamcountyor.gov/Official%20May%2019%202026%20Primary%20Abstract.pdf?t=202608311400100",
+    "https://www.gilliamcountyor.gov/Official%20November%203%202026%20Abstract.pdf?t=202611251156040",
+    "https://www.gilliamcountyor.gov/2026%20General%20Candidates%20rev2.pdf?t=202610011859490",
+    "https://www.gilliamcountyor.gov/government/offices/planning/index.php",
+    "https://www.gilliamcountyor.gov/government/offices/planning/planning_agendas___minutes/index.php",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors204.html",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors249.html"
+   ]
+  },
+  "Wasco County": {
+   "seat": "The Dalles",
+   "website": "https://www.wascocountyor.gov/",
+   "leadershipPage": "https://www.wascocountyor.gov/departments/board_of_county_commissioners/index.php",
+   "governmentType": "Board of County Commissioners (3, by position; nonpartisan)",
+   "leaders": [
+    {
+     "name": "Scott Hege",
+     "title": "Chair, County Commissioner",
+     "email": "ScottH@wascocountyor.gov",
+     "url": "https://www.wascocountyor.gov/departments/board_of_county_commissioners/index.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Rodger Nichols",
+     "title": "Vice-Chair, County Commissioner",
+     "email": "Rodgern@wascocountyor.gov",
+     "url": "https://www.wascocountyor.gov/departments/board_of_county_commissioners/index.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Jeff Justesen",
+     "title": "County Commissioner",
+     "email": "JeffJ@wascocountyor.gov",
+     "url": "https://www.wascocountyor.gov/departments/board_of_county_commissioners/index.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Wasco County Planning Commission",
+     "role": "planning",
+     "url": "https://www.wascocountyor.gov/departments/planning/planning_commission.php",
+     "email": "wcplanning@wascocountyor.gov",
+     "phone": "541-506-2560",
+     "address": "Wasco County Planning, 2705 E 2nd St, The Dalles, OR 97058",
+     "members": [
+      {
+       "name": "Vicki Ashley",
+       "title": "Chair, Position #1"
+      },
+      {
+       "name": "James Foster",
+       "title": "Vice Chair, Position #7"
+      },
+      {
+       "name": "Russell Hargrave",
+       "title": "Member, Position #2"
+      },
+      {
+       "name": "Marcus Swift",
+       "title": "Member, Position #3"
+      },
+      {
+       "name": "Lynne MacIntyre",
+       "title": "Member, Position #4"
+      },
+      {
+       "name": "Mike Davis",
+       "title": "Member, Position #5"
+      },
+      {
+       "name": "Rodger Nichols",
+       "title": "Member, Position #6"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Daniel Dougherty",
+     "title": "Planning Director",
+     "email": "danield@wascocountyor.gov",
+     "url": "https://www.wascocountyor.gov/departments/planning/planning_commission.php"
+    },
+    {
+     "name": "Christine McNamara",
+     "title": "Executive Assistant, Board of County Commissioners",
+     "email": "christinemc@wascocountyor.gov",
+     "url": "https://www.wascocountyor.gov/departments/board_of_county_commissioners/index.php"
+    }
+   ],
+   "contact": {
+    "email": "christinemc@wascocountyor.gov",
+    "phone": "(541) 506-2520",
+    "address": "Board of County Commissioners, 401 E. 3rd St., Ste. 200, The Dalles, OR 97058",
+    "label": "the Board of County Commissioners office"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026), NO WINNER ADDED: TWO OF THE THREE SEATS CHANGE HANDS. Commissioner Positions #1 and #3 were on the November ballot. The clerk's page lists the candidates as Lisa Gambee and John Grant (Position #1) and Mike Urness (Position #3); neither sitting commissioner whose term ends is among them. The board's page gives Scott Hege's term as 1 January 2023 to 31 December 2026 and Rodger Nichols's as 15 July 2026 to 31 December 2026 (he fills the rest of a term mid-year). Both are dated to 4 January 2027, the first Monday of January, when a commissioner's term commences (ORS 204.020). The clerk's results page still showed only unofficial November reports, and the batch instruction was to add no Oregon winner before the state certifies on 10 December 2026. Which of Positions #1 and #3 each man holds is not printed on the pages read, so their titles carry no position number. Jeff Justesen's term runs to 31 December 2028. Rodger Nichols is also still listed on the Planning Commission (Position #6). The link behind Nichols's email on the board's page still points at his predecessor's mailbox; the address recorded is the one printed in the text and on the Planning Commission page. What the board can decide for a data center: outside city limits it makes the final decision on plan and zoning changes after the Planning Commission's recommendation; a hearings officer or the commission decides site-specific permits. Inside The Dalles the city council decides. The board also votes on county tax agreements for data centers.",
+   "sources": [
+    "https://www.wascocountyor.gov/departments/board_of_county_commissioners/index.php",
+    "https://www.wascocountyor.gov/departments/board_of_county_commissioners/meet_the_commissioners.php",
+    "https://www.wascocountyor.gov/departments/planning/planning_commission.php",
+    "https://www.wascocountyor.gov/departments/clerk/november_2026_general_election.php",
+    "https://www.wascocountyor.gov/departments/clerk/election_results.php",
+    "https://www.wascocountyor.gov/departments/planning/index.php",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors204.html"
+   ]
+  },
+  "Umatilla County": {
+   "seat": "Pendleton",
+   "website": "https://www.umatillacounty.gov/",
+   "leadershipPage": "https://www.umatillacounty.gov/departments/board-of-commissioners",
+   "governmentType": "Board of County Commissioners (3, by position; nonpartisan; home-rule charter)",
+   "leaders": [
+    {
+     "name": "Dan Dorran",
+     "title": "Board Chair, Commissioner",
+     "email": "dan.dorran@umatillacounty.gov",
+     "url": "https://www.umatillacounty.gov/departments/board-of-commissioners/dan-dorran"
+    },
+    {
+     "name": "John Shafer",
+     "title": "Board Vice-Chair, Commissioner, Position 2",
+     "email": "john.shafer@umatillacounty.gov",
+     "url": "https://www.umatillacounty.gov/departments/board-of-commissioners/john-shafer",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Cindy Timmons",
+     "title": "Commissioner, Position 1",
+     "email": "cindy.timmons@umatillacounty.gov",
+     "url": "https://www.umatillacounty.gov/departments/board-of-commissioners/cindy-timmons",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Umatilla County Planning Division (staff to the Planning Commission)",
+     "role": "planning",
+     "url": "https://www.umatillacounty.gov/departments/community-development",
+     "email": "planning@umatillacounty.gov",
+     "phone": "541-278-6252"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Robert Waldher",
+     "title": "Community Development Director",
+     "email": "robert.waldher@umatillacounty.gov",
+     "url": "https://www.umatillacounty.gov/departments/community-development/staff-directory"
+    },
+    {
+     "name": "Megan Davchevski",
+     "title": "Planning Division Manager",
+     "email": "megan.davchevski@umatillacounty.gov",
+     "url": "https://www.umatillacounty.gov/departments/community-development/staff-directory"
+    }
+   ],
+   "contact": {
+    "email": "askyourcommissioners@umatillacounty.gov",
+    "phone": "541-278-6204",
+    "label": "the Board of Commissioners office"
+   },
+   "confidence": "high",
+   "note": "ELECTION (3 November 2026), NO RESULT RECORDED. Commissioner Positions 1 and 2 were on the November ballot and both sitting commissioners ran. The county's results page says 'Results are unofficial until certified', and its November report, which is not marked official, shows Position 1: Celinda A Timmons 15,170 (76.71%), Eddy J Antoniello 4,430; Position 2: John Shafer 16,497 (97.66%), no opponent. Because no certified result could be read (the state certifies on 10 December 2026), both carry an end date of 4 January 2027, the first Monday of January (ORS 204.020; the county charter was searched and no different start date was found). If the certified result confirms them, remove both end dates; nothing else changes. Dan Dorran's seat was not on the ballot. Cindy Timmons appears on the ballot as Celinda A Timmons. No mailing address for the board was found on the county pages read, so only the phone and email are given; the county seat is Pendleton. The Planning Commission's roster was not found either; the Planning Division's mailbox and phone are recorded instead. What the board can decide for a data center: outside city limits it adopts plan and zoning changes after the Planning Commission's hearing. Inside Hermiston or the City of Umatilla the city council decides. The board also votes on county tax agreements for data centers.",
+   "sources": [
+    "https://www.umatillacounty.gov/departments/board-of-commissioners",
+    "https://www.umatillacounty.gov/departments/board-of-commissioners/dan-dorran",
+    "https://www.umatillacounty.gov/departments/board-of-commissioners/john-shafer",
+    "https://www.umatillacounty.gov/departments/board-of-commissioners/cindy-timmons",
+    "https://www.umatillacounty.gov/departments/elections/election-results",
+    "https://umatillacounty.net/fileadmin/user_upload/Elections/Results/2026/General/November/all.php",
+    "https://www.umatillacounty.gov/departments/community-development/staff-directory",
+    "https://www.umatillacounty.gov/departments/community-development",
+    "https://www.umatillacounty.gov/fileadmin/user_upload/BCC/Charter/CHARTER.pdf",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors204.html"
+   ]
+  }
+ },
+ "munis": {
+  "Gilliam County|Arlington": {
+   "municipality": "City of Arlington",
+   "type": "city",
+   "website": "https://cityofarlingtonoregon.com/",
+   "bodies": [
+    {
+     "name": "Mayor and Arlington City Council",
+     "role": "governing",
+     "url": "https://cityofarlingtonoregon.com/our-city-council/",
+     "email": "cityofa@gorge.net",
+     "phone": "(541) 454-2743",
+     "address": "City Hall, 500 West 1st Street, Arlington, OR 97812 (mail: PO Box 68, Arlington, OR 97812)",
+     "members": [
+      {
+       "name": "Jeffery Bufton",
+       "title": "Mayor",
+       "email": "cityofamayor@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/"
+      },
+      {
+       "name": "Kayla Rayburn",
+       "title": "Councilor, Position 1",
+       "email": "cityofa.c1@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/"
+      },
+      {
+       "name": "Jerry Hanan",
+       "title": "Councilor, Position 2",
+       "email": "cityofa.c2@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/"
+      },
+      {
+       "name": "Mark Davidson",
+       "title": "Councilor, Position 3",
+       "email": "cityofa.c3@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/"
+      },
+      {
+       "name": "Matthew Irby",
+       "title": "Councilor, Position 4",
+       "email": "cityofa.c4@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/"
+      },
+      {
+       "name": "Marshall Swope",
+       "title": "Councilor, Position 5",
+       "email": "cityofa.c5@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "Denise Ball",
+       "title": "Councilor, Position 6",
+       "email": "cityofa.c6@gorge.net",
+       "url": "https://cityofarlingtonoregon.com/our-city-council/"
+      }
+     ]
+    },
+    {
+     "name": "Arlington Planning Commission",
+     "role": "planning",
+     "url": "https://cityofarlingtonoregon.com/our-city-council/",
+     "email": "cityofa@gorge.net",
+     "phone": "(541) 454-2743",
+     "address": "City Hall, 500 West 1st Street, Arlington, OR 97812 (mail: PO Box 68, Arlington, OR 97812)",
+     "members": [
+      {
+       "name": "Nathan Hammer",
+       "title": "Member"
+      },
+      {
+       "name": "Ann Deen",
+       "title": "Member"
+      },
+      {
+       "name": "Joe Claughton",
+       "title": "Member"
+      },
+      {
+       "name": "Seth Danze",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "email": "cityofa@gorge.net",
+    "phone": "(541) 454-2743",
+    "address": "City Hall, 500 West 1st Street, Arlington, OR 97812 (mail: PO Box 68, Arlington, OR 97812)",
+    "label": "Arlington City Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker site ('mesa above Arlington', 45.72153, -120.189) is inside the City of Arlington on the US Census Bureau boundary file, so the Arlington City Council decides zoning, with the city's Planning Commission. ELECTION (3 November 2026), NO NEW MEMBER ADDED. Council Positions 1, 3 and 5 were on the ballot, each with one candidate. Gilliam County's 'Official Abstract' of 3 November 2026, certified by the county clerk and posted 25 November 2026, gives Kayla Rayburn 197 (Position 1), Mark Davidson 186 (Position 3) and Joanne Smith 193 (Position 5). Rayburn and Davidson are the sitting councilors (the city's page marks them 'Incumbent') and carry no dates. Position 5 changes hands: Marshall Swope's term 'expires December 2026', so he is dated to 1 January 2027, an estimate because the city prints only the month and its meeting schedule was not found. Joanne Smith is NOT added yet: the batch instruction was to add no Oregon winner before the state certifies on 10 December 2026; add her as Councilor, Position 5 after that. The mayor and Positions 2, 4 and 6 run to December 2028. Email addresses are the gorge.net mailboxes printed on the city's own page (the city does not use a .gov domain). The planning commission roster shows four names and a vacancy notice.",
+   "sources": [
+    "https://cityofarlingtonoregon.com/our-city-council/",
+    "https://cityofarlingtonoregon.com/contact/",
+    "https://www.gilliamcountyor.gov/Official%20November%203%202026%20Abstract.pdf?t=202611251156040",
+    "https://www.gilliamcountyor.gov/2026%20General%20Candidates%20rev2.pdf?t=202610011859490",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-120.189&y=45.72153&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Wasco County|The Dalles": {
+   "municipality": "City of The Dalles",
+   "type": "city",
+   "website": "https://www.thedalles.gov/",
+   "bodies": [
+    {
+     "name": "Mayor and The Dalles City Council",
+     "role": "governing",
+     "url": "https://www.thedalles.gov/government/city_council/index.php",
+     "email": "amell@thedalles.gov",
+     "phone": "(541) 296-5481",
+     "address": "City of The Dalles, 313 Court Street, The Dalles, OR",
+     "members": [
+      {
+       "name": "Richard Mays",
+       "title": "Mayor",
+       "email": "rmays@thedalles.gov",
+       "url": "https://www.thedalles.gov/government/city_council/index.php",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "Timothy McGlothlin",
+       "title": "Council President, Councilor, Position #1",
+       "email": "tmcglothlin@thedalles.gov",
+       "url": "https://www.thedalles.gov/government/city_council/index.php",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "Ben Wring",
+       "title": "Councilor, Position #2",
+       "email": "bwring@thedalles.gov",
+       "url": "https://www.thedalles.gov/government/city_council/index.php"
+      },
+      {
+       "name": "Scott Randall",
+       "title": "Councilor, Position #3",
+       "email": "srandall@thedalles.gov",
+       "url": "https://www.thedalles.gov/government/city_council/index.php",
+       "until": "2027-01-01"
+      },
+      {
+       "name": "Dan Richardson",
+       "title": "Councilor, Position #4",
+       "email": "drichardson@thedalles.gov",
+       "url": "https://www.thedalles.gov/government/city_council/index.php"
+      },
+      {
+       "name": "Rod Runyon",
+       "title": "Councilor, Position #5",
+       "email": "rrunyon@thedalles.gov",
+       "url": "https://www.thedalles.gov/government/city_council/index.php"
+      }
+     ]
+    },
+    {
+     "name": "The Dalles Planning Commission",
+     "role": "planning",
+     "url": "https://www.thedalles.gov/government/boards_commissions_committees.php",
+     "email": "CDD@thedalles.gov",
+     "phone": "(541) 296-5481",
+     "address": "Community Development Department, 313 Court Street, The Dalles, OR"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Joshua Chandler",
+     "title": "Community Development Director",
+     "email": "CDD@thedalles.gov",
+     "url": "https://www.thedalles.gov/department/community_development_planning/index.php"
+    },
+    {
+     "name": "Amie Ell",
+     "title": "City Elections Official",
+     "email": "amell@thedalles.gov",
+     "url": "https://www.thedalles.gov/government/elections.php"
+    }
+   ],
+   "contact": {
+    "email": "CDD@thedalles.gov",
+    "phone": "(541) 296-5481",
+    "address": "City of The Dalles, 313 Court Street, The Dalles, OR",
+    "label": "City Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker site (4200 Columbia Road) is inside the City of The Dalles on the US Census Bureau boundary file, so the City Council decides zoning and development agreements; the Planning Commission (seven members appointed by the mayor) hears land use applications. ELECTION (3 November 2026), NO WINNER ADDED. The mayor and Council Positions #1 and #3 were on the ballot; the council page gives all three terms as expiring 12/31/26, so the three holders are dated to 1 January 2027. The city's elections page lists the candidates: Mayor: Timothy McGlothlin, Darcy Long and Joseph W Slusher, none the sitting mayor, so Richard Mays leaves office; Position #1: Tristan Sheppard and Kim Morgan, both new, so the seat changes hands (McGlothlin, who holds it, ran for mayor); Position #3: Councilor Scott Randall was the only candidate qualified for the ballot. Wasco County's results page still showed only unofficial reports and the state certifies on 10 December 2026, so no result was read: if Randall is confirmed re-elected remove his end date, and if McGlothlin is elected mayor add him as Mayor from January 2027. Positions #2, #4 and #5 run to 12/31/28. The Planning Commission roster is in a separate document that was not read, so no members are listed. The street address is printed without a postcode on the page read.",
+   "sources": [
+    "https://www.thedalles.gov/government/city_council/index.php",
+    "https://www.thedalles.gov/government/elections.php",
+    "https://www.thedalles.gov/department/community_development_planning/index.php",
+    "https://www.thedalles.gov/government/boards_commissions_committees.php",
+    "https://www.wascocountyor.gov/departments/clerk/election_results.php",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.2&y=45.63318&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  },
+  "Umatilla County|Umatilla": {
+   "municipality": "Unincorporated Umatilla County (east of the City of Umatilla)",
+   "type": "unincorporated community",
+   "website": "https://www.umatillacounty.gov/",
+   "contact": {
+    "email": "planning@umatillacounty.gov",
+    "phone": "541-278-6252",
+    "label": "the Umatilla County Planning Division"
+   },
+   "confidence": "medium",
+   "note": "The tracker's coordinates for this project (Beach Access Rd, 45.927284, -119.27303) fall outside every incorporated place on the US Census Bureau boundary file (Hermiston-Umatilla census division); the nearest point found inside the City of Umatilla is more than a kilometre to the south-west. On that evidence the land is unincorporated and the Umatilla County Board of Commissioners decides, after the county Planning Commission (see the county record). The site is close to the City of Umatilla, so it may lie in that city's urban growth area or have been annexed since the boundary file was drawn; if so the Umatilla City Council decides instead. That was not confirmed, the city's officials are not recorded, and confidence is medium. The county's unofficial November 2026 report shows contests for the City of Umatilla's mayor and four council seats, so the city's roster will change in January in any case.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.27303&y=45.927284&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-119.28&y=45.915&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.umatillacounty.gov/departments/board-of-commissioners",
+    "https://www.umatillacounty.gov/departments/community-development",
+    "https://umatillacounty.net/fileadmin/user_upload/Elections/Results/2026/General/November/all.php"
+   ]
+  }
+ }
+}

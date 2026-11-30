@@ -1012,6 +1012,97 @@
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.9269&y=42.68763&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
    ],
    "checked": "2026-11-30"
+  },
+  "Rock County|Beloit": {
+   "municipality": "Town of Beloit",
+   "type": "town",
+   "website": "https://www.townofbeloitwi.gov/",
+   "bodies": [
+    {
+     "name": "Beloit Town Board",
+     "role": "governing",
+     "url": "https://www.townofbeloitwi.gov/1194/Town-Board",
+     "email": "qbennett@townofbeloitwi.gov",
+     "phone": "608-364-2980",
+     "address": "Town of Beloit, 3000 S. Bartells Drive, Beloit, WI 53511",
+     "members": [
+      {
+       "name": "Diane Greenlee",
+       "title": "Town Chairperson",
+       "email": "dgreenlee@town.beloit.wi.us"
+      },
+      {
+       "name": "John Pelock",
+       "title": "Town Board Supervisor",
+       "email": "jpelock@town.beloit.wi.us"
+      },
+      {
+       "name": "Ronald Northrop",
+       "title": "Town Board Supervisor",
+       "email": "rnorthrop@town.beloit.wi.us"
+      },
+      {
+       "name": "Steve Walrath",
+       "title": "Town Board Supervisor",
+       "email": "swalrath@town.beloit.wi.us"
+      },
+      {
+       "name": "Carl McMillan",
+       "title": "Town Board Supervisor",
+       "email": "cmcmillan@town.beloit.wi.us"
+      }
+     ]
+    },
+    {
+     "name": "Town of Beloit Planning Commission",
+     "role": "planning",
+     "url": "https://www.townofbeloitwi.gov/1208/Planning-Commission",
+     "phone": "608-364-2980",
+     "address": "Town of Beloit, 3000 S. Bartells Drive, Beloit, WI 53511",
+     "members": []
+    },
+    {
+     "name": "Town of Beloit Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.townofbeloitwi.gov/1201/Board-of-Adjustment",
+     "phone": "608-364-2980",
+     "address": "Town of Beloit, 3000 S. Bartells Drive, Beloit, WI 53511",
+     "members": []
+    }
+   ],
+   "staff": [
+    {
+     "name": "John Malizio",
+     "title": "Town Administrator/Finance Director/Treasurer",
+     "email": "jmalizio@town.beloit.wi.us",
+     "url": "https://www.townofbeloitwi.gov/1212/Administration"
+    },
+    {
+     "name": "Quinn Bennett",
+     "title": "Town Clerk",
+     "email": "qbennett@townofbeloitwi.gov",
+     "url": "https://www.townofbeloitwi.gov/1212/Administration"
+    }
+   ],
+   "contact": {
+    "email": "qbennett@townofbeloitwi.gov",
+    "phone": "608-364-2980",
+    "address": "Town of Beloit, 3000 S. Bartells Drive, Beloit, WI 53511",
+    "label": "the Town Board, care of the Town Clerk"
+   },
+   "confidence": "medium",
+   "note": "NOT THE CITY OF BELOIT, AND THE TOWN IS NOT SETTLED. 'Beloit' is the postal name. The site is described as lying between Town Line Rd, South Prairie Ave and East Philhower Rd, north of the City of Beloit. South Prairie Avenue is the line between the Town of Beloit (west) and the Town of Turtle (east): the U.S. Census geocoder places the tracker's coordinates (42.57651, -88.99512) in the Town of Turtle, about a kilometre east of that line, while points west of Prairie Avenue at the same latitude are in the Town of Beloit. The Town of Beloit is recorded because East Philhower Road and the land enclosed by the three named roads lie on the Town of Beloit side, and because the town's own site carries a 'Data Center Study' page (marked under construction, no details). The Town of Turtle's site lists its Resolution 2026-09, 'Enactment of a Moratorium on Data Center Development', so it is plainly concerned too; if the parcel is east of Prairie Avenue the Town of Turtle board decides (6916 S. County Road J, Beloit, WI 53511, 608-362-0655; its roster page loads by script and could not be read). Confirm the parcel in the Rock County land records before writing. Either town board decides rezoning and conditional use under its own zoning after its plan commission; the City of Beloit would decide only if it annexed the land, and nothing on the city's home page says it has. Roster read on 30 November 2026: a chairperson and four supervisors; town boards are elected at the April spring election, so nothing was on the 3 November 2026 ballot. Emails are the addresses the town's page publishes behind its email-protection script. The Planning Commission and Board of Adjustment pages give meeting details but no members.",
+   "sources": [
+    "https://www.townofbeloitwi.gov/1194/Town-Board",
+    "https://www.townofbeloitwi.gov/1208/Planning-Commission",
+    "https://www.townofbeloitwi.gov/1201/Board-of-Adjustment",
+    "https://www.townofbeloitwi.gov/1212/Administration",
+    "https://www.townofbeloitwi.gov/1393/DATA-CENTER-STUDY",
+    "https://www.townofturtlewi.gov/",
+    "https://www.beloitwi.gov/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.99512&y=42.57651&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ],
+   "checked": "2026-11-30"
   }
  }
 }

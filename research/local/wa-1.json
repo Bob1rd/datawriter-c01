@@ -141,7 +141,7 @@
     {
      "name": "Kelly Raap",
      "title": "Commissioner, District 3",
-     "url": "https://results.votewa.gov/results/public/grant-county-wa/elections/20261103",
+     "url": "https://results.votewa.gov/results/public/api/elections/grant-county-wa/20261103/data",
      "from": "2027-01-01"
     }
    ],
@@ -767,7 +767,7 @@
     "label": "the City Clerk's Office"
    },
    "confidence": "low",
-   "note": "NO COUNCIL ROSTER COULD BE READ. The city's website (www.richlandwa.gov) refused every request on 29 November 2026 ('Access Denied'), and its legislative portal returned no content, so the mayor, the six other council members and the Planning Commission are NOT recorded; confidence is low. The only city document read was the council's agenda for 16 June 2026 (hosted by the city's meeting-video provider), which gives the City Hall address, the City Clerk's Office phone and the two staff names recorded here as of that date; it names council members by surname only, which is not enough to address a letter. Richland has a council-manager government with seven council members elected at large who choose the mayor among themselves; no city seat appears in the official 3 November 2026 county results. WHICH GOVERNMENT. The tracker's point (2100 Horn Rapids Rd, 46.355118, -119.3108) falls just outside the city on the US Census Bureau boundary file, while land a few hundred metres north of it is inside the City of Richland on the same file, so the point sits on the city limit along Horn Rapids Road. The 16 June 2026 council agenda includes a resolution on a power interconnection agreement with 'Atlas Agro Data Center, LLC', so the city is treated as the deciding government; if the parcel proves to be outside the city, the Benton County commissioners decide (see the county record). Re-read the city's council page before using this record.",
+   "note": "NO COUNCIL ROSTER COULD BE READ. The city's website (www.richlandwa.gov) refused every request on 29 November 2026 ('Access Denied'), and its legislative portal returned no content, so the mayor, the six other council members and the Planning Commission are NOT recorded; confidence is low. The only city document read was the council's agenda for 16 June 2026 (hosted by the city's meeting-video provider), which gives the City Hall address, the City Clerk's Office phone and the two staff names recorded here as of that date; it names council members by surname only, which is not enough to address a letter. The agenda refers to a City Manager, a City Council and a Mayor; no Richland city seat appears in the official 3 November 2026 county results. WHICH GOVERNMENT. The tracker's point (2100 Horn Rapids Rd, 46.355118, -119.3108) falls just outside the city on the US Census Bureau boundary file, while land a few hundred metres north of it is inside the City of Richland on the same file, so the point sits on the city limit along Horn Rapids Road. The 16 June 2026 council agenda includes a resolution on a power interconnection agreement with 'Atlas Agro Data Center, LLC', so the city is treated as the deciding government; if the parcel proves to be outside the city, the Benton County commissioners decide (see the county record). Re-read the city's council page before using this record.",
    "sources": [
     "https://swagit-attachments.granicus.com/uploads/video/agenda_file/391466/2026.06.16_City_Council_Agenda__1_.pdf",
     "https://results.votewa.gov/results/public/benton-county-wa/elections/20261103",

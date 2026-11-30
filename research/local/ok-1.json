@@ -1,6 +1,6 @@
 {
  "state": "OK",
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "counties": {
   "Wagoner County": {
    "seat": "Wagoner",
@@ -294,7 +294,7 @@
     "label": "the commissioners' executive assistant"
    },
    "confidence": "medium",
-   "note": "ELECTION RESULTS NOT READ; DISTRICT 1 CHANGES HANDS. Districts 1 and 3 were on the 3 November 2026 ballot. The State Election Board's November list of elections gives the contests: District 1 - Toby Graves (Republican) against Adam Ward (Libertarian); District 3 - Randy Pierce (Republican) against Gaye Brewer (Independent). The Board's results application refused every request, so no result was read and no winner is added. The sitting District 1 commissioner, Alva Martin, was not a candidate in November, so that seat changes hands on 4 January 2027 whoever won. Randy Pierce, the sitting District 3 commissioner, was on the ballot and may have been re-elected; he is given the same end date because the result was not read. Start of the new terms: 4 January 2027 (State Election Board, Terms of Office; 19 O.S. 131). TO DO: read the two results and add the winners with from 2027-01-04. District 2 (Steve Grossman) is next elected in 2028. No commissioner emails are published and the page does not say who chairs the board. The county's site lists no planning or zoning office, planning commission or board of adjustment, and whether Mayes County has adopted county zoning was not confirmed. What the board can decide for a data center: in Oklahoma county commissioners decide zoning outside city limits only where the county has adopted zoning; in any case they act on county roads, bridges and county tax incentives. Inside Pryor Creek the city council decides. The MidAmerica Industrial Park, where the tracker's projects are, is run by its own public trust, which controls the sale and lease of park land.",
+   "note": "ELECTION RESULTS NOT READ; DISTRICT 1 CHANGES HANDS. Districts 1 and 3 were on the 3 November 2026 ballot. The State Election Board's November list of elections gives the contests: District 1 - Toby Graves (Republican) against Adam Ward (Libertarian); District 3 - Randy Pierce (Republican) against Gaye Brewer (Independent). The Board's results application refused every request, so no result was read and no winner is added. The sitting District 1 commissioner, Alva Martin, was not a candidate in November, so that seat changes hands on 4 January 2027 whoever won. Randy Pierce, the sitting District 3 commissioner, was on the ballot and may have been re-elected; he is given the same end date because the result was not read. Start of the new terms: 4 January 2027 (State Election Board, Terms of Office; 19 O.S. 131). TO DO: read the two results and add the winners with from 2027-01-04. District 2 (Steve Grossman) is next elected in 2028. No commissioner emails are published and the page does not say who chairs the board. The county's site lists no planning or zoning office, planning commission or board of adjustment, and whether Mayes County has adopted county zoning was not confirmed. What the board can decide for a data center: in Oklahoma county commissioners decide zoning outside city limits only where the county has adopted zoning; in any case they act on county roads, bridges and county tax incentives. Inside Pryor Creek the city council decides. The MidAmerica Industrial Park, where the tracker's projects are, describes itself as owned and operated by a self-sustaining public trust with a five-member board of trustees, 'regulatory sovereignty' and no building inspection process before construction; the trust sells and leases park land.",
    "sources": [
     "https://mayes.okcounties.org/",
     "https://mayes.okcounties.org/offices/board-of-county-commissioners",
@@ -303,6 +303,124 @@
     "https://mayes.okcounties.org/offices/commissioner-district-3",
     "https://mayes.okcounties.org/offices/commissioners-executive-assistant",
     "https://mayes.okcounties.org/offices/election-board",
+    "https://hosting.okelections.gov/electionlist.html",
+    "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf",
+    "https://maip.com/about-midamerica/about-us/",
+    "https://maip.com/about-midamerica/board-of-trustees/"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Rogers County": {
+   "seat": "Claremore",
+   "website": "https://www.rogerscounty.org/",
+   "leadershipPage": "https://www.rogerscounty.org/182/Rogers-County-Commissioners",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Dan DeLozier",
+     "title": "County Commissioner, District 1",
+     "email": "district1@rogerscounty.org",
+     "url": "https://www.rogerscounty.org/182/Rogers-County-Commissioners",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Steve Hendrix",
+     "title": "County Commissioner, District 2",
+     "email": "district2@rogerscounty.org",
+     "url": "https://www.rogerscounty.org/182/Rogers-County-Commissioners"
+    },
+    {
+     "name": "Ron Burrows",
+     "title": "County Commissioner, District 3",
+     "email": "district3@rogerscounty.org",
+     "url": "https://www.rogerscounty.org/182/Rogers-County-Commissioners",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Claremore-Rogers County Metropolitan Area Planning Commission",
+     "role": "planning",
+     "url": "https://www.rogerscounty.org/185/Planning-Commission",
+     "email": "planning@rogerscounty.org",
+     "phone": "918-923-4874",
+     "address": "200 S. Lynn Riggs Blvd, Claremore, OK 74017"
+    },
+    {
+     "name": "Rogers County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.rogerscounty.org/191/Board-of-Adjustments",
+     "email": "planning@rogerscounty.org",
+     "phone": "918-923-4874",
+     "address": "200 S. Lynn Riggs Blvd, Claremore, OK 74017"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Missy Richardson",
+     "title": "Director, Planning Commission office",
+     "email": "planning@rogerscounty.org",
+     "url": "https://www.rogerscounty.org/185/Planning-Commission"
+    }
+   ],
+   "contact": {
+    "phone": "918-923-4798",
+    "address": "Board of County Commissioners, Rogers County Courthouse, 200 S. Lynn Riggs Blvd, Claremore, OK 74017",
+    "label": "the County Commissioners' office"
+   },
+   "confidence": "medium",
+   "note": "ELECTION RESULTS NOT READ. Districts 1 and 3 were on the 2026 ballot. The State Election Board's November list of elections shows a District 3 contest on 3 November between Ron Burrows (Republican, the sitting commissioner) and Thomas Trolinger (Democrat), and no District 1 contest, which means District 1 was settled at filing, at the 16 June primary or at the 25 August runoff. The Board's results application refused every request and the county's Election Board page carries no results, so no result was read and no winner is added. Both sitting commissioners (Dan DeLozier, District 1; Ron Burrows, District 3) are given an end date of 4 January 2027, when the new terms begin (State Election Board, Terms of Office; 19 O.S. 131); either may have been re-elected. TO DO: read the two results and add the winners with from 2027-01-04, or remove the end dates. District 2 (Steve Hendrix) is next elected in 2028. The county page still names the chairman for 2025 only, so no chair is recorded (the chair rotates each January). Commissioner emails are the district mailboxes. No member rosters are published for the planning commission or the Board of Adjustment; the planning director's address is the office mailbox. What the board can decide for a data center: Rogers County has zoning in the unincorporated area (the City of Claremore-Rogers County Metropolitan Zoning Ordinance), so outside city limits the Board of County Commissioners votes on rezonings after the planning commission's hearing; inside Claremore, Catoosa, Owasso and the other cities the city council decides.",
+   "sources": [
+    "https://www.rogerscounty.org/182/Rogers-County-Commissioners",
+    "https://www.rogerscounty.org/185/Planning-Commission",
+    "https://www.rogerscounty.org/191/Board-of-Adjustments",
+    "https://www.rogerscounty.org/186/Election-Board",
+    "https://hosting.okelections.gov/electionlist.html",
+    "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Canadian County": {
+   "seat": "El Reno",
+   "website": "https://www.canadiancounty.org/",
+   "leadershipPage": "https://www.canadiancounty.org/869/Commissioners",
+   "governmentType": "Board of County Commissioners (3, by district)",
+   "leaders": [
+    {
+     "name": "Tomas Manske",
+     "title": "County Commissioner, District 1",
+     "email": "mansket@canadiancounty.org",
+     "url": "https://www.canadiancounty.org/917/Commissioner-District-1-Tomas-Manske",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Lacey Dawson",
+     "title": "County Commissioner, District 2",
+     "email": "dawsonl@canadiancounty.org",
+     "url": "https://www.canadiancounty.org/947/Commissioner-District-2-Lacey-Dawson"
+    },
+    {
+     "name": "Tracey Rider",
+     "title": "County Commissioner, District 3",
+     "email": "RiderT@canadiancounty.org",
+     "url": "https://www.canadiancounty.org/949/Commissioner-District-3-Tracey-Rider",
+     "until": "2027-01-04"
+    }
+   ],
+   "contact": {
+    "phone": "(405) 295-6200",
+    "address": "Canadian County Commissioners, 215 N Evans, El Reno, OK 73036",
+    "label": "the county commissioners' office (number printed on the District 1 page)"
+   },
+   "confidence": "medium",
+   "note": "ELECTION RESULTS NOT READ. Districts 1 and 3 were on the 2026 ballot. The State Election Board's November list of elections shows no county commissioner contest in Canadian County on 3 November, which means both seats were settled at filing, at the 16 June primary or at the 25 August runoff. The Board's results application refused every request, and the county's Election Results page only links to the state site, so no result was read and no winner is added. The two sitting commissioners (Tomas Manske, District 1; Tracey Rider, District 3) are given an end date of 4 January 2027, when the new terms begin (State Election Board, Terms of Office; 19 O.S. 131); either may have been re-elected. TO DO: read the two results and add the winners with from 2027-01-04, or remove the end dates. District 2 (Lacey Dawson) is next elected in 2028. The page does not say who chairs the board. The county's site has a permit office and a floodplain board but lists no planning commission, zoning office or board of adjustment, and whether Canadian County has adopted county zoning was not confirmed. What the board can decide for a data center: in Oklahoma county commissioners decide zoning outside city limits only where the county has adopted zoning; they also act on county roads, floodplain permits and county incentives. Inside Piedmont, El Reno, Yukon, Mustang and Oklahoma City the city council decides.",
+   "sources": [
+    "https://www.canadiancounty.org/869/Commissioners",
+    "https://www.canadiancounty.org/917/Commissioner-District-1-Tomas-Manske",
+    "https://www.canadiancounty.org/947/Commissioner-District-2-Lacey-Dawson",
+    "https://www.canadiancounty.org/949/Commissioner-District-3-Tracey-Rider",
+    "https://www.canadiancounty.org/1199/Election-Results",
+    "https://www.canadiancounty.org/sitemap",
     "https://hosting.okelections.gov/electionlist.html",
     "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf"
    ],
@@ -602,7 +720,7 @@
    "type": "town",
    "website": "https://townoflutherok.com/",
    "confidence": "low",
-   "note": "NO ROSTER READ. The example site (NE 206th St corridor, 35.684746, -97.21583) is inside the Town of Luther on the US Census Bureau boundary file, so the Luther Board of Trustees decides rezonings, after the town's planning commission where one sits. The town's website (townoflutherok.com, the address Oklahoma County's District 3 page links to) could not be opened: its security certificate failed verification on every request on 30 November 2026, so no names, emails, phone or mailing address were read and none are given. Town offices are filled at municipal elections held in odd-numbered years, not on the 3 November 2026 ballot (the State Election Board's November list shows no Luther contest). If the site proves to be outside the town limits, Oklahoma County's commissioners decide (see the county record).",
+   "note": "NO ROSTER READ. The example site (NE 206th St corridor, 35.684746, -97.21583) is inside the Town of Luther on the US Census Bureau boundary file, so the Luther Board of Trustees decides rezonings, after the town's planning commission where one sits. The town's website (townoflutherok.com, the address Oklahoma County's District 3 page links to) could not be opened: its security certificate failed verification on every request on 30 November 2026, so no names, emails, phone or mailing address were read and none are given. The State Election Board's November 2026 list of elections shows no Luther contest, so no town office was on the 3 November ballot. If the site proves to be outside the town limits, Oklahoma County's commissioners decide (see the county record).",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.21583&y=35.684746&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.oklahomacounty.org/Elected-Offices/Commissioners/District-3",
@@ -615,11 +733,171 @@
    "type": "unincorporated community",
    "website": "https://mayes.okcounties.org/",
    "confidence": "medium",
-   "note": "NOT INSIDE THE CITY OF PRYOR CREEK. The example site (Lambda Data Center, MidAmerica Industrial Park, 36.246696, -95.286156) is outside every city and town on the US Census Bureau boundary file, in unincorporated Mayes County south of Pryor. The local elected body is the Mayes County Board of County Commissioners (see the county record; two of its three seats were on the 2026 ballot). Whether Mayes County has adopted county zoning was not confirmed, and the county's site lists no planning office, so the commissioners may have no rezoning vote here: in Oklahoma they zone only where the county has adopted zoning. The industrial park is run by its own public trust, which decides who may buy or lease park land; that trust's roster was not researched. The Pryor Creek City Council would decide only if the land were inside the city.",
+   "note": "NOT INSIDE THE CITY OF PRYOR CREEK. The example site (Lambda Data Center, MidAmerica Industrial Park, 36.246696, -95.286156) is outside every city and town on the US Census Bureau boundary file, in unincorporated Mayes County south of Pryor; the park's own announcement, 'Lambda to Build New Data Center at MidAmerica', confirms the project is in the park. The park says it is owned and operated by a self-sustaining public trust governed by a five-member board of trustees, that the trust sells and leases park land, and that it has 'regulatory sovereignty' with no building inspection process requiring approval before construction. So the decision on a project inside the park rests largely with the park's board of trustees (MidAmerica Industrial Park, 4075 Sanders Mitchell St, Pryor, OK 74361, (918) 825-3500; its roster is on the park's Board of Trustees page and was not recorded here). The local elected body is the Mayes County Board of County Commissioners (see the county record; two of its three seats were on the 2026 ballot); whether Mayes County has adopted county zoning was not confirmed, and the county's site lists no planning office. The Pryor Creek City Council would decide only if the land were inside the city.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.286156&y=36.246696&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://mayes.okcounties.org/",
-    "https://mayes.okcounties.org/offices/board-of-county-commissioners"
+    "https://mayes.okcounties.org/offices/board-of-county-commissioners",
+    "https://maip.com/news/article/lambda-to-build-new-data-center-at-midamerica",
+    "https://maip.com/about-midamerica/about-us/",
+    "https://maip.com/about-midamerica/board-of-trustees/"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Rogers County|Claremore": {
+   "municipality": "City of Claremore",
+   "type": "city",
+   "website": "https://www.claremore.com/",
+   "confidence": "low",
+   "note": "NO ROSTER READ. The example site (Project Mustang, Claremore Industrial Park, 36.343464, -95.60581) is inside the Claremore city limits on the US Census Bureau boundary file, so the Claremore City Council decides rezonings, after a hearing by the planning commission. The city's website (www.claremore.com) refused every request made on 30 November 2026 and no other official city page could be read, so no names, emails, phone or mailing address are given. The State Election Board's November 2026 list of elections shows no Claremore contest, so no city office was on the 3 November ballot. Rogers County's planning office (918-923-4874) staffs the joint City of Claremore-Rogers County planning commission named on the county's site and can say which body hears a given case.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.60581&y=36.343464&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.rogerscounty.org/185/Planning-Commission",
+    "https://hosting.okelections.gov/electionlist.html"
+   ],
+   "checked": "2026-11-30"
+  },
+  "Canadian County|Piedmont": {
+   "municipality": "City of Piedmont",
+   "type": "city",
+   "website": "https://www.piedmont-ok.gov/",
+   "bodies": [
+    {
+     "name": "Piedmont City Council",
+     "role": "governing",
+     "url": "https://www.piedmont-ok.gov/180/City-Council",
+     "phone": "405-373-2000",
+     "address": "City of Piedmont, 314 Edmond Road NW, P.O. Box 240, Piedmont, OK 73078",
+     "members": [
+      {
+       "name": "Kurt Mayabb",
+       "title": "Mayor",
+       "email": "mayor@piedmont-ok.gov"
+      },
+      {
+       "name": "Matthew Myers",
+       "title": "Mayor Pro Tem; Councilmember, Ward 1",
+       "email": "ward1@piedmont-ok.gov"
+      },
+      {
+       "name": "Ron Cardwell",
+       "title": "Council Member, Ward 2",
+       "email": "Ward2@piedmont-ok.gov"
+      },
+      {
+       "name": "Rob Jones",
+       "title": "Council Member, Ward 3",
+       "email": "Ward3@piedmont-ok.gov"
+      },
+      {
+       "name": "Jonathan Hisey",
+       "title": "Council Member, Ward 4",
+       "email": "Ward4@piedmont-ok.gov"
+      },
+      {
+       "name": "Byron Schlomach",
+       "title": "Council Member, Ward 5",
+       "email": "Ward5@piedmont-ok.gov"
+      }
+     ]
+    },
+    {
+     "name": "Piedmont Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.piedmont-ok.gov/175/Planning-Zoning-Commission",
+     "email": "julies@piedmont-ok.gov",
+     "phone": "405-373-2000",
+     "address": "City of Piedmont, 314 Edmond Road NW, P.O. Box 240, Piedmont, OK 73078",
+     "members": [
+      {
+       "name": "Patrick Scott",
+       "title": "Chairman",
+       "email": "thepatrickscott@gmail.com"
+      },
+      {
+       "name": "Jennifer Ochoa",
+       "title": "Member",
+       "email": "IFYE99@Gmail.com"
+      },
+      {
+       "name": "Asa Warlick",
+       "title": "Member",
+       "email": "asawarlick1@gmail.com"
+      },
+      {
+       "name": "James Fickes",
+       "title": "Member",
+       "email": "JFickes82212@yahoo.com"
+      },
+      {
+       "name": "Brock Garrison",
+       "title": "Member",
+       "email": "brockpnz@gmail.com"
+      }
+     ]
+    },
+    {
+     "name": "Piedmont Board of Adjustments",
+     "role": "zoning",
+     "url": "https://www.piedmont-ok.gov/174/Board-of-Adjustments",
+     "email": "julies@piedmont-ok.gov",
+     "phone": "405-373-2000",
+     "address": "City of Piedmont, 314 Edmond Road NW, P.O. Box 240, Piedmont, OK 73078",
+     "members": [
+      {
+       "name": "Bill Long",
+       "title": "Chairman",
+       "email": "bill.long@bandbmedical.com"
+      },
+      {
+       "name": "John Bickerstaff",
+       "title": "Member"
+      },
+      {
+       "name": "Gary Layton",
+       "title": "Member"
+      },
+      {
+       "name": "Britt Stanley",
+       "title": "Member",
+       "email": "britt.stanley@icloud.com"
+      },
+      {
+       "name": "Don Woodard",
+       "title": "Member",
+       "email": "marjorfirewood@sbcglobal.net"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Joshua Williams",
+     "title": "City Manager",
+     "url": "https://www.piedmont-ok.gov/directory.aspx"
+    },
+    {
+     "name": "Julie Steele",
+     "title": "Community Development Director",
+     "email": "julies@piedmont-ok.gov",
+     "url": "https://www.piedmont-ok.gov/directory.aspx"
+    }
+   ],
+   "contact": {
+    "phone": "405-373-2000",
+    "address": "City of Piedmont, 314 Edmond Road NW, P.O. Box 240, Piedmont, OK 73078",
+    "label": "Piedmont City Hall (the City Manager's office)"
+   },
+   "confidence": "high",
+   "note": "The example site (Cloverleaf Data Center / Project Open Sky, Azalea, Richland and Moffat Roads NW) is inside the Piedmont city limits on the US Census Bureau boundary file, and the city's own 'Data Center Transparency Portal' carries the Project Open Sky PUD and a petition for annexation (alongside a second project, Beltline Energy). So the Piedmont City Council (mayor elected citywide and five ward members) decides the PUD, rezoning and annexation after the Planning & Zoning Commission's hearing. No Piedmont office appears on the State Election Board's November 2026 list of elections, so none was on the 3 November ballot. The city's pages still list planning commissioners Jennifer Ochoa and James Fickes and three Board of Adjustments members (John Bickerstaff, Gary Layton, Britt Stanley) with terms shown as ending 31 May 2026, so those rosters may be out of date. Commission and board members' emails are the personal addresses the city publishes; the Community Development Director's address is given as the boards' mailbox. No email is published for the City Manager.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.787&y=35.72121&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://www.piedmont-ok.gov/180/City-Council",
+    "https://www.piedmont-ok.gov/175/Planning-Zoning-Commission",
+    "https://www.piedmont-ok.gov/174/Board-of-Adjustments",
+    "https://www.piedmont-ok.gov/323/Data-Center-Transparency-Portal",
+    "https://www.piedmont-ok.gov/directory.aspx",
+    "https://hosting.okelections.gov/electionlist.html"
    ],
    "checked": "2026-11-30"
   }

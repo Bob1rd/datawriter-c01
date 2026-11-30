@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (174)
+## No successor on file (186)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -82,6 +82,10 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Isavel Gonzalez | not on file |
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Richard Rockwell | not on file |
 | 2027-01-01 | OR | Morrow County|Boardman / Boardman City Council | Councilor | Michael Hughes | not on file |
+| 2027-01-01 | OR | Gilliam County|Arlington / Mayor and Arlington City Council | Councilor, Position 5 | Marshall Swope | not on file |
+| 2027-01-01 | OR | Wasco County|The Dalles / Mayor and The Dalles City Council | Mayor | Richard Mays | not on file |
+| 2027-01-01 | OR | Wasco County|The Dalles / Mayor and The Dalles City Council | Council President, Councilor, Position #1 | Timothy McGlothlin | not on file |
+| 2027-01-01 | OR | Wasco County|The Dalles / Mayor and The Dalles City Council | Councilor, Position #3 | Scott Randall | not on file |
 | 2027-01-01 | SC | Colleton County | Vice Chairman, Seat at Large | Bubba Trippe | not on file |
 | 2027-01-01 | TX | Bexar County | County Judge | Peter Sakai | not on file |
 | 2027-01-01 | TX | Haskell County | County Judge | Kenny Thompson | not on file |
@@ -144,9 +148,17 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | OK | Oklahoma County | County Commissioner, District 1 | Jason Lowe | not on file |
 | 2027-01-04 | OK | Mayes County | County Commissioner, District 1 | Alva Martin | not on file |
 | 2027-01-04 | OK | Mayes County | County Commissioner, District 3 | Randy Pierce | not on file |
+| 2027-01-04 | OK | Rogers County | County Commissioner, District 1 | Dan DeLozier | not on file |
+| 2027-01-04 | OK | Rogers County | County Commissioner, District 3 | Ron Burrows | not on file |
+| 2027-01-04 | OK | Canadian County | County Commissioner, District 1 | Tomas Manske | not on file |
+| 2027-01-04 | OK | Canadian County | County Commissioner, District 3 | Tracey Rider | not on file |
 | 2027-01-04 | OR | Washington County | Vice Chair, Commissioner, District 4 | Jerry Willey | not on file |
 | 2027-01-04 | OR | Morrow County | Chair, Commissioner, Position 3 | David Sykes | not on file |
 | 2027-01-04 | OR | Morrow County | Vice-Chair, Commissioner, Position 2 | Jeff Wenholz | not on file |
+| 2027-01-04 | OR | Wasco County | Chair, County Commissioner | Scott Hege | not on file |
+| 2027-01-04 | OR | Wasco County | Vice-Chair, County Commissioner | Rodger Nichols | not on file |
+| 2027-01-04 | OR | Umatilla County | Board Vice-Chair, Commissioner, Position 2 | John Shafer | not on file |
+| 2027-01-04 | OR | Umatilla County | Commissioner, Position 1 | Cindy Timmons | not on file |
 | 2027-01-04 | WY | Laramie County | Chairman | Gunnar Malm | not on file |
 | 2027-01-04 | WY | Laramie County | Vice Chairman | Troy Thompson | not on file |
 | 2027-01-04 | WY | Laramie County | Commissioner | Linda Heath | not on file |
@@ -185,7 +197,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (142)
+## Successor on file (143)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -287,6 +299,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | NV | Washoe County | Commissioner, District 2 | Michael Clark | Marie Rodriguez |
 | 2027-01-04 | NV | Washoe County | Commissioner, District 5 | Jeanne Herman | Brian Wadsworth |
 | 2027-01-04 | OR | Washington County | Commissioner, District 2 | Pam Treece | Felicita Monteblanco |
+| 2027-01-04 | OR | Gilliam County | County Commissioner, Position 1 | Leah Watkins | Gary Bettencourt |
 | 2027-01-04 | SD | State | Attorney General of South Dakota | Marty Jackley | Lance Russell |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat A | Vicki Lyman | Kevin Don Morris |
 | 2027-01-04 | UT | Millard County | Commissioner, Seat B | Trevor Johnson | Louis Howard Quackenbush II |
