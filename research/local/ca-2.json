@@ -731,6 +731,104 @@
     "https://alamedacountyca.gov/rovresults/260"
    ],
    "checked": "2026-11-28"
+  },
+  "Contra Costa County": {
+   "seat": "Martinez",
+   "website": "https://www.contracosta.ca.gov/",
+   "leadershipPage": "https://contra-costa.legistar.com/People.aspx",
+   "governmentType": "Board of Supervisors (5)",
+   "leaders": [
+    {
+     "name": "John Gioia",
+     "title": "Supervisor, District I",
+     "email": "John.Gioia@bos.cccounty.us",
+     "url": "https://contra-costa.legistar.com/People.aspx"
+    },
+    {
+     "name": "Candace Andersen",
+     "title": "Supervisor, District II",
+     "email": "Candace.Andersen@bos.cccounty.us",
+     "url": "https://contra-costa.legistar.com/People.aspx"
+    },
+    {
+     "name": "Diane Burgis",
+     "title": "Supervisor, District III",
+     "email": "Diane.Burgis@bos.cccounty.us",
+     "url": "https://contra-costa.legistar.com/People.aspx"
+    },
+    {
+     "name": "Ken Carlson",
+     "title": "Supervisor, District IV",
+     "email": "Ken.Carlson@bos.cccounty.us",
+     "url": "https://contra-costa.legistar.com/People.aspx"
+    },
+    {
+     "name": "Shanelle Scales-Preston",
+     "title": "Supervisor, District V",
+     "url": "https://contra-costa.legistar.com/People.aspx"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Contra Costa County Planning Commission",
+     "role": "planning",
+     "url": "https://contra-costa.legistar1.com/contra-costa/meetings/2026/11/4396_A_Contra_Costa_County_Planning_Commission_26-11-18_AGENDA.pdf",
+     "email": "planninghearing@dcd.cccounty.us",
+     "phone": "(925) 655-2860",
+     "address": "Department of Conservation and Development, 30 Muir Road, Martinez, CA 94553",
+     "members": [
+      {
+       "name": "Kevin Van Buskirk",
+       "title": "Chair"
+      },
+      {
+       "name": "Bhupen Amin",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Donna Allen",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Bob Mankin",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Ross Hillesheim",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Joseph Calabrigo",
+       "title": "Commissioner"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Monica Nino",
+     "title": "County Administrator",
+     "url": "https://contra-costa.legistar1.com/contra-costa/meetings/2026/11/3446_A_BOARD_OF_SUPERVISORS_26-11-17_AGENDA.pdf"
+    }
+   ],
+   "contact": {
+    "email": "clerkoftheboard@cob.cccounty.us",
+    "phone": "(925) 655-2000",
+    "address": "Clerk of the Board, 1025 Escobar Street, First Floor, Martinez, CA 94553",
+    "label": "the Clerk of the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "The county's website (contracosta.ca.gov) refused every scripted request (HTTP 403) and its elections site (contracostavote.gov) returned an empty page, so the roster was read on the county's legislative portal (contra-costa.legistar.com: People page and office records) and on the cover of the Board's 17 November 2026 agenda. Which supervisor chairs the Board was not read. The portal's email for Supervisor Scales-Preston is spelled differently from her name ('Shannelle.'), so it is left out; write to her through the Clerk of the Board. The planning director was not read. ELECTION: NO SEAT CHANGES HANDS. Districts I and IV were decided at the 2 June 2026 primary: the Clerk-Recorder's Statement of Votes Cast (25 June 2026), accepted by the Board as the certified results (file 26-2993), shows John Gioia and Ken Carlson each unopposed, so neither carries a date and there was no supervisor contest on 3 November. The office records show every supervisor's entry ending on 31 December 2026, which is a record-keeping date, not the end of a term. What the board can decide for a data center: on unincorporated land the Board of Supervisors decides general plan amendments and rezonings after the County Planning Commission; the Planning Commission and the Zoning Administrator act on land use permits. Inside a city (Pittsburg, Antioch, Concord) the city council decides.",
+   "sources": [
+    "https://contra-costa.legistar.com/People.aspx",
+    "https://webapi.legistar.com/v1/contra-costa/Bodies/138/OfficeRecords",
+    "https://webapi.legistar.com/v1/contra-costa/Bodies/296/OfficeRecords",
+    "https://contra-costa.legistar1.com/contra-costa/meetings/2026/11/3446_A_BOARD_OF_SUPERVISORS_26-11-17_AGENDA.pdf",
+    "https://contra-costa.legistar1.com/contra-costa/meetings/2026/11/4396_A_Contra_Costa_County_Planning_Commission_26-11-18_AGENDA.pdf",
+    "https://webapi.legistar.com/v1/contra-costa/Matters/19683",
+    "https://contra-costa.legistar1.com/contra-costa/attachments/f34331ba-b5c6-4986-afbb-77a431b00fd4.pdf"
+   ],
+   "checked": "2026-11-29"
   }
  },
  "munis": {
@@ -963,6 +1061,18 @@
     "https://oakland.legistar1.com/oakland/meetings/2026/12/9622_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-12-01__Agenda.pdf"
    ],
    "checked": "2026-11-28"
+  },
+  "Contra Costa County|Pittsburg": {
+   "municipality": "City of Pittsburg",
+   "type": "city",
+   "website": "https://www.pittsburgca.gov/",
+   "confidence": "low",
+   "note": "NO NAMES AND NO CONTACT DETAILS RECORDED. The example site (AVAIO Perseus Data Center, Golf Club Road) is inside the Pittsburg city limits on the US Census Bureau boundary file, so the Pittsburg City Council decides, after its Planning Commission. The city's website (pittsburgca.gov) refused every scripted request (HTTP 403) on 29 and 30 November 2026, and its meeting archive (pittsburg.granicus.com) lists nothing after 2025 and dropped the connection when an agenda was opened, so no roster, email, phone or address could be read on an official page and none is given. ELECTION NOT READ: council seats were on the 3 November 2026 ballot, but the Contra Costa County elections site (contracostavote.gov) could not be read either, and California counties have until 3 December 2026 to certify. Read the council and planning commission rosters on pittsburgca.gov and the certified results before using this record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.90993&y=38.012596&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://pittsburg.granicus.com/ViewPublisher.php?view_id=2"
+   ],
+   "checked": "2026-11-30"
   }
  }
 }

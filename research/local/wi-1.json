@@ -1,6 +1,6 @@
 {
  "state": "WI",
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "counties": {
   "Dodge County": {
    "seat": "Juneau",
@@ -241,6 +241,212 @@
     "https://www.co.dodge.wi.gov/government/land-resources-parks"
    ],
    "checked": "2026-11-29"
+  },
+  "Ozaukee County": {
+   "seat": "Port Washington",
+   "website": "https://www.ozaukeecounty.gov/",
+   "leadershipPage": "https://www.ozaukeecounty.gov/1040/County-Board",
+   "governmentType": "Board of Supervisors (26)",
+   "leaders": [
+    {
+     "name": "Lee Schlenvogt",
+     "title": "Chairperson, Supervisor, District 4",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Patrick Foy",
+     "title": "Vice-Chairperson, Supervisor, District 26",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Thomas R. Bichler",
+     "title": "Supervisor, District 1",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Bruce S. Paape",
+     "title": "Supervisor, District 2",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Marcia Nosko",
+     "title": "Supervisor, District 3",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Scott R. Fischer",
+     "title": "Supervisor, District 5",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Richard C. Nelson",
+     "title": "Supervisor, District 6",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Tony Matera",
+     "title": "Supervisor, District 7",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board",
+     "email": "tmatera@co.ozaukee.wi.us"
+    },
+    {
+     "name": "Dave Larson",
+     "title": "Supervisor, District 8",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Tom Grabow",
+     "title": "Supervisor, District 9",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Daniel E. Vogel",
+     "title": "Supervisor, District 10",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Kevin Kennedy",
+     "title": "Supervisor, District 11",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Melissa Custer",
+     "title": "Supervisor, District 12",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Todd Ambs",
+     "title": "Supervisor, District 13",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Derek DeMent",
+     "title": "Supervisor, District 14",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Timothy Maguire",
+     "title": "Supervisor, District 15",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Connie Kincaide",
+     "title": "Supervisor, District 16",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Jack Arnett",
+     "title": "Supervisor, District 17",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Eric Stelter",
+     "title": "Supervisor, District 18",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Jennifer Mackinnon",
+     "title": "Supervisor, District 19",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Monis Khan",
+     "title": "Supervisor, District 20",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Jacob Delahaut",
+     "title": "Supervisor, District 21",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Rob Holyoke",
+     "title": "Supervisor, District 22",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Kurt Schoessow",
+     "title": "Supervisor, District 23",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Jeffrey Hansher",
+     "title": "Supervisor, District 24",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    },
+    {
+     "name": "Matthew Dolsky",
+     "title": "Supervisor, District 25",
+     "url": "https://www.ozaukeecounty.gov/1040/County-Board"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Ozaukee County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.ozaukeecounty.gov/694/Board-of-Adjustment",
+     "phone": "262-284-8257",
+     "address": "Planning and Parks Department, 121 W. Main St., P.O. Box 994, Port Washington, WI 53074",
+     "members": [
+      {
+       "name": "Philip E. Steinke",
+       "title": "Chairperson"
+      },
+      {
+       "name": "Marjie Tomter",
+       "title": "Member"
+      },
+      {
+       "name": "Robert Hubing",
+       "title": "Member"
+      },
+      {
+       "name": "Joel Kasten",
+       "title": "Member"
+      },
+      {
+       "name": "Rick Fellenz",
+       "title": "Alternate"
+      },
+      {
+       "name": "Thomas Winker",
+       "title": "Alternate"
+      },
+      {
+       "name": "Michael Haggenjos",
+       "title": "Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jason Dzwinel",
+     "title": "County Administrator",
+     "url": "https://www.ozaukeecounty.gov/2483/County-Administrator-Home"
+    },
+    {
+     "name": "Andrew Struck",
+     "title": "Planning & Parks Director",
+     "url": "https://www.ozaukeecounty.gov/551/Planning-Division"
+    }
+   ],
+   "contact": {
+    "form": "https://www.ozaukeecounty.gov/FormCenter/Email-Forms-28/Email-County-Board-285",
+    "phone": "262-284-8198",
+    "address": "Ozaukee County Administration Center, 121 W. Main St., Port Washington, WI 53074",
+    "label": "the County Board (County Board Email Form; County Administrator's office phone)"
+   },
+   "confidence": "high",
+   "checked": "2026-11-29",
+   "note": "All 26 supervisors were read on the county board page on 29 November 2026. County supervisors are elected at the April spring election in even-numbered years (last 7 April 2026), so nothing was on the 3 November 2026 ballot and no dates are set. Emails: the page's visible 'Email' link for each supervisor opens a county web form, not an address, except for District 7 (Tony Matera), whose link is a county address; the page's source also carries unlabelled private addresses that appear to be left over from earlier holders of the seats, and those are not used. Use the County Board Email Form to reach all members. No personal address is published for the administrator (262-284-8202) or the planning director (262-284-8257), only web forms. What the board can decide for a data center: very little on land use. In Ozaukee County each city, village and town has its own zoning (the Vantage campus is in the City of Port Washington); the county's zoning is confined to shoreland and floodplain areas and county-owned land, with variances heard by its Board of Adjustment, and the county has no general planning commission (the Comprehensive Planning Board is advisory). The county board controls county highways and any county-level incentive.",
+   "sources": [
+    "https://www.ozaukeecounty.gov/1040/County-Board",
+    "https://www.ozaukeecounty.gov/694/Board-of-Adjustment",
+    "https://www.ozaukeecounty.gov/2483/County-Administrator-Home",
+    "https://www.ozaukeecounty.gov/540/Planning-Parks",
+    "https://www.ozaukeecounty.gov/551/Planning-Division"
+   ]
   }
  },
  "munis": {
