@@ -1,0 +1,1091 @@
+{
+ "state": "GA",
+ "checked": "2026-12-01",
+ "counties": {
+  "Candler County": {
+   "seat": "Metter",
+   "website": "https://www.candlerco-ga.gov/",
+   "leadershipPage": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: at-large chairman and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Brad Jones",
+     "title": "Chairman",
+     "url": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners"
+    },
+    {
+     "name": "David Morales",
+     "title": "Commissioner, District 1",
+     "url": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners"
+    },
+    {
+     "name": "Jonathan Williamson",
+     "title": "Commissioner, District 2",
+     "url": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners"
+    },
+    {
+     "name": "Tre' Ross",
+     "title": "Commissioner, District 3",
+     "url": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners"
+    },
+    {
+     "name": "Blake Hendrix",
+     "title": "Commissioner, District 4",
+     "url": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Candler County Planning & Zoning Board",
+     "role": "planning",
+     "url": "https://www.candlerco-ga.gov/1235/Zoning-Change-Applications",
+     "email": "crader@candlerco-ga.gov",
+     "phone": "912-685-2835",
+     "address": "Candler County Board of Commissioners, 1075 East Hiawatha Street, Suite A, Metter, GA 30439"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Bryan Aasheim",
+     "title": "County Administrator",
+     "email": "BAasheim@candlerco-ga.gov",
+     "url": "https://www.candlerco-ga.gov/1192/Board-of-Commissioners"
+    },
+    {
+     "name": "Crystal Turner",
+     "title": "Zoning Administrator",
+     "email": "crader@candlerco-ga.gov",
+     "url": "https://www.candlerco-ga.gov/Directory.aspx"
+    },
+    {
+     "name": "Kellie Lank",
+     "title": "County Clerk",
+     "email": "klank@candlerco-ga.gov",
+     "url": "https://www.candlerco-ga.gov/Directory.aspx"
+    }
+   ],
+   "contact": {
+    "email": "klank@candlerco-ga.gov",
+    "phone": "912-685-2835",
+    "address": "Candler County Board of Commissioners, 1075 East Hiawatha Street, Suite A, Metter, GA 30439",
+    "label": "the County Clerk (Kellie Lank)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and conditional uses on unincorporated land; in Candler County the Planning & Zoning Board holds a hearing and recommends, and the Board of Commissioners decides. The tracked project (Canoochee River RV Resort, LLC, case 2026-7, 2700 Airport Rd) asks to rezone AG-3 to PUD for a data center; the county's Zoning Change Applications page and Data Center Information Hub post a Board of Commissioners public hearing notice for 8 December 2026, a PUD staff report and a draft data center ordinance (Sec. 74-200). Seats on the 3 November 2026 ballot: Districts 2 and 4. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 2 - Jonathan H. Williamson (incumbent, Rep) unopposed, 619; District 4 - Blake Hendrix (incumbent, Rep) unopposed, 943. Both re-elected, so no seat changes hands. The county page gives no individual commissioner emails; write through the County Clerk. The county site names the Planning & Zoning Board but publishes no roster, so no members are given; it is reached through the Zoning Administrator. No zoning appeals board roster is published. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.candlerco-ga.gov/1192/Board-of-Commissioners",
+    "https://www.candlerco-ga.gov/1226/Government",
+    "https://www.candlerco-ga.gov/Directory.aspx",
+    "https://www.candlerco-ga.gov/1235/Zoning-Change-Applications",
+    "https://www.candlerco-ga.gov/1236/Data-Center-Information-Hub",
+    "https://www.candlerco-ga.gov/DocumentCenter/View/497/PUD-Staff-Report-PDF",
+    "https://results.sos.ga.gov/results/public/candler-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Irwin County": {
+   "seat": "Ocilla",
+   "website": "https://irwincounty-ga.gov/",
+   "leadershipPage": "https://irwincounty-ga.gov/commissioners/",
+   "governmentType": "Board of Commissioners (5: county chairman and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Vince Thompson",
+     "title": "County Chairman",
+     "url": "https://irwincounty-ga.gov/commissioners/"
+    },
+    {
+     "name": "Paul McIntyre",
+     "title": "Commissioner, District 1",
+     "url": "https://irwincounty-ga.gov/commissioners/"
+    },
+    {
+     "name": "Don Hickey",
+     "title": "Commissioner, District 2",
+     "url": "https://irwincounty-ga.gov/commissioners/"
+    },
+    {
+     "name": "Aldene Tyson",
+     "title": "Commissioner, District 3",
+     "url": "https://irwincounty-ga.gov/commissioners/"
+    },
+    {
+     "name": "Chris Paulk",
+     "title": "Commissioner, District 4",
+     "url": "https://irwincounty-ga.gov/commissioners/",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Donald Hal Roach",
+     "title": "Commissioner, District 4",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/irwin-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Ocilla/Irwin County Planning Advisory Commission",
+     "role": "planning",
+     "url": "https://irwincounty-ga.gov/information/boards-and-authorities/",
+     "form": "https://irwincounty-ga.gov/contact-us/",
+     "phone": "229-468-9441",
+     "address": "Irwin County Administration, 225 E. 4th Street, Ocilla, GA 31774",
+     "members": [
+      {
+       "name": "Melvin Harper",
+       "title": "Chairman"
+      },
+      {
+       "name": "Tara Smith",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Alan Smith",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Arlinda Murrell",
+       "title": "Member"
+      },
+      {
+       "name": "DeDee Arnold",
+       "title": "Member"
+      },
+      {
+       "name": "Nancy Mitchell",
+       "title": "Member"
+      },
+      {
+       "name": "Tra Miller",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Irwin County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://irwincounty-ga.gov/information/boards-and-authorities/",
+     "form": "https://irwincounty-ga.gov/contact-us/",
+     "phone": "229-468-9441",
+     "address": "Irwin County Administration, 225 E. 4th Street, Ocilla, GA 31774",
+     "members": [
+      {
+       "name": "Vernon Wells",
+       "title": "Chairman"
+      },
+      {
+       "name": "Tara Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Russell Hickey",
+       "title": "Member"
+      },
+      {
+       "name": "Frank White",
+       "title": "Member"
+      },
+      {
+       "name": "Nancy Mitchell",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "form": "https://irwincounty-ga.gov/contact-us/",
+    "phone": "229-468-9441",
+    "address": "Irwin County Administration, 225 E. 4th Street, Ocilla, GA 31774",
+    "label": "Irwin County Administration"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special uses on unincorporated land; in Irwin County the joint Ocilla/Irwin County Planning Advisory Commission advises and the Board of Commissioners decides. The county home page links a final Data Center Ordinance (April 2026 upload), but it is a scanned PDF and its text was not read. Seats on the 3 November 2026 ballot: Districts 2 and 4. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 2 - Don Hickey (incumbent, Rep) unopposed, 605, re-elected; District 4 - Donald Hal Roach (Rep) 695 defeated Helen Rainey (Dem) 229. Sitting District 4 Commissioner Chris Paulk was not on the general-election ballot, so District 4 changes hands. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site does not state it and the county's local act was not read, so confirm before relying on the exact day. Party labels are those printed in the results. The county publishes no commissioner email addresses; its 'Email' buttons open web contact forms, so the commissioners page form is given. The 'Elections Recount Notice' on the home page is a June 2026 upload and does not concern the November contests. The county lists no administrator or planning director by name. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://irwincounty-ga.gov/",
+    "https://irwincounty-ga.gov/commissioners/",
+    "https://irwincounty-ga.gov/contact-us/",
+    "https://irwincounty-ga.gov/information/boards-and-authorities/",
+    "https://irwincounty-ga.gov/wp-content/uploads/2026/04/Data-Center-Ordinance-Final.pdf",
+    "https://results.sos.ga.gov/results/public/irwin-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Effingham County": {
+   "seat": "Springfield",
+   "website": "https://www.effinghamcounty.org/",
+   "leadershipPage": "https://www.effinghamcounty.org/384/County-Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (6: chairman at large and five district commissioners)",
+   "leaders": [
+    {
+     "name": "Damon Rahn",
+     "title": "Chairman At Large",
+     "email": "drahn@effinghamcounty.org",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=90"
+    },
+    {
+     "name": "Forrest Floyd",
+     "title": "Commissioner, District 1",
+     "email": "ffloyd@effinghamcounty.org",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=91"
+    },
+    {
+     "name": "Roger Burdette",
+     "title": "Commissioner, District 2",
+     "email": "RBurdette@effinghamcounty.org",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=92"
+    },
+    {
+     "name": "Jamie DeLoach",
+     "title": "Commissioner, District 3",
+     "email": "jamiedeloachdistrict3@gmail.com",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=93"
+    },
+    {
+     "name": "Beth Helmly",
+     "title": "Commissioner, District 4",
+     "email": "bhelmly@effinghamcounty.org",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=94"
+    },
+    {
+     "name": "Phil Kieffer",
+     "title": "Commissioner, District 5",
+     "email": "philkiefferdistrict5@gmail.com",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=95"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Effingham County Planning Board",
+     "role": "planning",
+     "url": "https://effinghamcounty.granicus.com/boards/w/6a7937bd2b833093/boards/52364",
+     "email": "zoninginfo@effinghamcounty.org",
+     "phone": "912-754-2128",
+     "address": "Effingham County Planning & Zoning, 804 S. Laurel St., Springfield, GA 31329",
+     "members": [
+      {
+       "name": "Jake R. Patrick",
+       "title": "Vice Chair, District 2"
+      },
+      {
+       "name": "Walter R. Boykin",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "Troy Smith",
+       "title": "Member, District 1"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Tim Callanan",
+     "title": "County Manager",
+     "email": "TCallanan@effinghamcounty.org",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=117"
+    },
+    {
+     "name": "Pamela Melser",
+     "title": "Director, Development Services",
+     "url": "https://www.effinghamcounty.org/864/Meet-the-Managers"
+    },
+    {
+     "name": "Stephanie Johnson",
+     "title": "County Clerk",
+     "email": "effinghamclerk@effinghamcounty.org",
+     "url": "https://www.effinghamcounty.org/m/directory/employee?eid=123"
+    }
+   ],
+   "contact": {
+    "email": "effinghamclerk@effinghamcounty.org",
+    "phone": "912-754-2123",
+    "address": "Effingham County Board of Commissioners, 804 S Laurel Street, Springfield, GA 31329",
+    "label": "the County Clerk (Stephanie Johnson)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special uses on unincorporated land; in Effingham County the Planning Board (one member per commission district, appointed by the Board of Commissioners) reviews zoning applications and recommends, and the Board of Commissioners decides. Seats on the 3 November 2026 ballot: Districts 2, 3 and 5. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 2 - Roger Burdette (incumbent, Rep) 2,987 defeated Darlene L. Ainsworth (Dem) 2,452; District 3 - Jamie DeLoach (incumbent, Rep) 3,352 defeated Scott Hoffman (Dem) 1,932; District 5 - Phil Kieffer (incumbent, Rep) 3,182 defeated James Daniels 977. All three re-elected, so no seat changes hands. The county site shows these three terms as Jan. 2023 - Dec. 2026; the new terms follow from January 2027. The emails for the District 3 and District 5 commissioners are personal Gmail addresses, but they are the ones the county's own directory publishes. The Planning Board roster (county's Granicus boards portal, linked from the county site as 'Civic Boards') lists three members and two vacancies (Districts 4 and 5 not shown); the District 2 and 3 members' terms run to 31 January 2027 and are reappointed by the Board of Commissioners at its first January meeting after the election. No zoning appeals board roster is published (variances are handled through Planning & Zoning). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.effinghamcounty.org/384/County-Board-of-Commissioners",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=90",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=91",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=92",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=93",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=94",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=95",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=117",
+    "https://www.effinghamcounty.org/m/directory/employee?eid=123",
+    "https://www.effinghamcounty.org/864/Meet-the-Managers",
+    "https://www.effinghamcounty.org/241/Planning-Zoning",
+    "https://www.effinghamcounty.org/224/Development-Services",
+    "https://effinghamcounty.granicus.com/boards/w/6a7937bd2b833093/boards/52364",
+    "https://results.sos.ga.gov/results/public/effingham-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Walton County": {
+   "seat": "Monroe",
+   "website": "https://www.waltoncountyga.gov/",
+   "leadershipPage": "https://www.waltoncountyga.gov/322/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (7: chair and six district commissioners)",
+   "leaders": [
+    {
+     "name": "David Thompson",
+     "title": "Chair",
+     "email": "davidg.thompson@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners"
+    },
+    {
+     "name": "Amarie Warren",
+     "title": "Commissioner, District 1",
+     "email": "amarie.warren@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Danny Nelson",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/walton-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Pete Myers",
+     "title": "Commissioner, District 2",
+     "email": "pete.myers@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners"
+    },
+    {
+     "name": "Timmy Shelnutt",
+     "title": "Commissioner, District 3",
+     "email": "timmy@andersongrading.com",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners"
+    },
+    {
+     "name": "Lee Bradford",
+     "title": "Commissioner, District 4",
+     "email": "bradford4walton@gmail.com",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners"
+    },
+    {
+     "name": "Jeremy Adams",
+     "title": "Commissioner, District 5",
+     "email": "dradams@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners"
+    },
+    {
+     "name": "Kirklyn Dixon",
+     "title": "Commissioner, District 6",
+     "email": "kirklyn.dixon@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/322/Board-of-Commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Walton County Planning Commission",
+     "role": "planning",
+     "url": "https://www.waltoncountyga.gov/DocumentCenter/View/9332/2026-Planning-Commission-Members",
+     "email": "kparr@co.walton.ga.us",
+     "phone": "770-267-1485",
+     "address": "Walton County Planning & Development, Walton County Annex I, 126 Court Street, Monroe, GA 30655",
+     "members": [
+      {
+       "name": "Josh Ferguson",
+       "title": "Member, District 1"
+      },
+      {
+       "name": "Chris Alexander",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Robert Post",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "Michelle Trammel",
+       "title": "Member, District 4"
+      },
+      {
+       "name": "Tim Hinton",
+       "title": "Chairman, District 5"
+      },
+      {
+       "name": "Timothy J. Kemp",
+       "title": "Vice Chairman, District 6"
+      },
+      {
+       "name": "Mark Banks",
+       "title": "Member, At Large"
+      }
+     ]
+    },
+    {
+     "name": "Walton County Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.waltoncountyga.gov/DocumentCenter/View/9274/2026-BOA-Members",
+     "email": "kparr@co.walton.ga.us",
+     "phone": "770-267-1485",
+     "address": "Walton County Planning & Development, Walton County Annex I, 126 Court Street, Monroe, GA 30655",
+     "members": [
+      {
+       "name": "Jim Cleveland",
+       "title": "Member, District 1"
+      },
+      {
+       "name": "Mariellen Barnes",
+       "title": "Member, District 2"
+      },
+      {
+       "name": "Henry Kines",
+       "title": "Member, District 3"
+      },
+      {
+       "name": "William Malcom",
+       "title": "Member, District 4"
+      },
+      {
+       "name": "Josh Parker",
+       "title": "Member, District 5"
+      },
+      {
+       "name": "Harold Moon Jr.",
+       "title": "Member, District 6"
+      },
+      {
+       "name": "Billy Mitchell",
+       "title": "Member, At Large"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "John A. Ward",
+     "title": "County Manager",
+     "email": "john.ward@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/m/directory/department?did=61"
+    },
+    {
+     "name": "Kristi Parr",
+     "title": "Director, Planning & Development",
+     "email": "kparr@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/m/directory/department?did=20"
+    },
+    {
+     "name": "Rhonda Hawk",
+     "title": "County Clerk",
+     "email": "rhonda.hawk@co.walton.ga.us",
+     "url": "https://www.waltoncountyga.gov/340/Board-of-Commissioners-Clerk"
+    }
+   ],
+   "contact": {
+    "email": "rhonda.hawk@co.walton.ga.us",
+    "phone": "770-267-1301",
+    "address": "Walton County Board of Commissioners, 111 S. Broad Street, Monroe, GA 30655",
+    "label": "the County Clerk (Rhonda Hawk)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and conditional uses on unincorporated land, and the city council decides inside a city; in Walton County the Planning Commission (one member per district plus one at large, appointed by the Board of Commissioners) hears cases and recommends, the Board of Commissioners decides, and the Board of Appeals hears variances. The tracked Social Circle site is inside the City of Social Circle, so the county board does not decide its zoning (see the Social Circle record). Seats on the 3 November 2026 ballot: Districts 1, 4 and 5. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 1 - Danny Nelson (Rep) unopposed, 5,874; District 4 - Lee Bradford (incumbent, Rep) unopposed, 7,758; District 5 - Jeremy Todd Adams (incumbent, Rep) unopposed, 7,097. Sitting District 1 Commissioner Amarie Warren was not on the general-election ballot, so District 1 changes hands. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state it and the county's local act was not read, so confirm before relying on the exact day. Party labels are those printed in the results. The District 3 and District 4 emails are non-county addresses, but they are the ones the county's Board of Commissioners page publishes. The Planning Commission roster (as of 14 April 2026) says members' terms run with their district commissioner's term, so the District 1 planning seat may be reappointed when the new commissioner takes office; the Board of Appeals roster is the county's 2026 list. Commissioner phone numbers are printed in the roster PDFs but are not repeated here. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.waltoncountyga.gov/322/Board-of-Commissioners",
+    "https://www.waltoncountyga.gov/m/directory/department?did=44",
+    "https://www.waltoncountyga.gov/m/directory/department?did=61",
+    "https://www.waltoncountyga.gov/m/directory/department?did=20",
+    "https://www.waltoncountyga.gov/m/directory/department?did=59",
+    "https://www.waltoncountyga.gov/340/Board-of-Commissioners-Clerk",
+    "https://www.waltoncountyga.gov/321/Boards-Commissions",
+    "https://www.waltoncountyga.gov/448/Planning-Commission",
+    "https://www.waltoncountyga.gov/449/Board-of-Appeals",
+    "https://www.waltoncountyga.gov/DocumentCenter/View/9332/2026-Planning-Commission-Members",
+    "https://www.waltoncountyga.gov/DocumentCenter/View/9274/2026-BOA-Members",
+    "https://www.waltoncountyga.gov/233/Planning-Development",
+    "https://results.sos.ga.gov/results/public/walton-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Upson County": {
+   "seat": "Thomaston",
+   "website": "https://www.upsoncountyga.org/",
+   "leadershipPage": "https://www.upsoncountyga.org/285/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: chairman at large and four district commissioners); chairman seat vacant",
+   "leaders": [
+    {
+     "name": "Christopher Biggs",
+     "title": "Commissioner, District 1",
+     "email": "cbiggs@upsoncountyga.org",
+     "url": "https://www.upsoncountyga.org/Directory.aspx?EID=118"
+    },
+    {
+     "name": "James Ellington",
+     "title": "Commissioner, District 2",
+     "email": "jellington@upsoncountyga.org",
+     "url": "https://www.upsoncountyga.org/directory.aspx?EID=119"
+    },
+    {
+     "name": "Paul Jones",
+     "title": "Commissioner, District 3",
+     "email": "pjones@upsoncountyga.org",
+     "url": "https://www.upsoncountyga.org/Directory.aspx?EID=120",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Brian \"Bud\" Johnston",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://results.sos.ga.gov/results/public/upson-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Benjamin Watson",
+     "title": "Commissioner, District 4",
+     "email": "bwatson@upsoncountyga.org",
+     "url": "https://www.upsoncountyga.org/Directory.aspx?EID=121"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Upson County Planning Commission",
+     "role": "planning",
+     "url": "https://www.upsoncountyga.org/480/Upson-County-Planning-Commission",
+     "email": "jgilbert@upsoncountyga.org",
+     "phone": "706-647-1297",
+     "address": "Upson County Building & Zoning, 106 E. Lee St., Suite 210, Thomaston, GA 30286",
+     "members": [
+      {
+       "name": "Charles Rush",
+       "title": "Member"
+      },
+      {
+       "name": "Marty Murphy",
+       "title": "Member"
+      },
+      {
+       "name": "Judy Greene",
+       "title": "Member"
+      },
+      {
+       "name": "Jacklyn Lewis",
+       "title": "Member"
+      },
+      {
+       "name": "Phillip Fallin",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Lonnie Joyce",
+     "title": "County Manager",
+     "email": "ljoyce@upsoncountyga.org",
+     "url": "https://www.upsoncountyga.org/Directory.aspx?EID=39"
+    },
+    {
+     "name": "Jeremy Gilbert",
+     "title": "Building & Zoning Director",
+     "email": "jgilbert@upsoncountyga.org",
+     "url": "https://www.upsoncountyga.org/158/Building-Zoning-and-Code-Enforcement"
+    },
+    {
+     "name": "Jessica Jones",
+     "title": "County Clerk",
+     "url": "https://www.upsoncountyga.org/285/Board-of-Commissioners"
+    }
+   ],
+   "contact": {
+    "email": "ljoyce@upsoncountyga.org",
+    "phone": "706-647-7012",
+    "address": "Upson County Administration, 106 E Lee Street, Suite 110, Thomaston, GA 30286",
+    "label": "Upson County Administration (County Manager Lonnie Joyce)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special uses on unincorporated land; in Upson County the Building & Zoning Department administers the Unified Development Ordinance, the Upson County Planning Commission (three to five members appointed by the Board of Commissioners from the unincorporated area) reviews zoning matters and recommends, and the Board of Commissioners decides. The county's Board of Commissioners page lists the Chairman seat as 'Vacant'; no successor or special election for it was found on the county site or in the 3 November 2026 results, so no chairman is given. Seats on the 3 November 2026 ballot: Districts 3 and 4. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 3 - Brian \"Bud\" Johnston (Rep) unopposed, 2,309; District 4 - Benjamin Watson, IV (incumbent, Rep) unopposed, 1,545, re-elected. Sitting District 3 Commissioner Paul Jones was not on the general-election ballot, so District 3 changes hands. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site does not state it and the county's local act was not read, so confirm before relying on the exact day. The name is given as printed in the results. Planning Commission terms of Jacklyn Lewis and Phillip Fallin are listed as ending 31 December 2026; reappointments were not published. No zoning appeals board roster is published. The County Clerk's email was not found on the pages read. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.upsoncountyga.org/285/Board-of-Commissioners",
+    "https://www.upsoncountyga.org/Directory.aspx?EID=118",
+    "https://www.upsoncountyga.org/directory.aspx?EID=119",
+    "https://www.upsoncountyga.org/Directory.aspx?EID=120",
+    "https://www.upsoncountyga.org/Directory.aspx?EID=121",
+    "https://www.upsoncountyga.org/Directory.aspx?EID=39",
+    "https://www.upsoncountyga.org/480/Upson-County-Planning-Commission",
+    "https://www.upsoncountyga.org/158/Building-Zoning-and-Code-Enforcement",
+    "https://results.sos.ga.gov/results/public/upson-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "McDuffie County": {
+   "seat": "Thomson",
+   "website": "https://www.thomson-mcduffie.gov/",
+   "leadershipPage": "https://www.thomson-mcduffie.gov/173/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (5: county-wide chairman and four district commissioners in Districts 1 and 2, Seats A and B)",
+   "leaders": [
+    {
+     "name": "Chase Beggs",
+     "title": "Chairman",
+     "email": "Chase.Beggs@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/Directory.aspx?EID=15"
+    },
+    {
+     "name": "Sammie Wilson Sr.",
+     "title": "Vice Chairman, District 1, Seat A",
+     "email": "Sammie.Wilson@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/Directory.aspx?EID=19",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Larry Adaway",
+     "title": "Commissioner, District 1, Seat A",
+     "party": "D",
+     "url": "https://results.sos.ga.gov/results/public/mcduffie-county-ga/elections/11032026GeneralAndSpecialElection",
+     "from": "2027-01-01",
+     "succeeds": "Sammie Wilson Sr."
+    },
+    {
+     "name": "Fred Favors",
+     "title": "Commissioner, District 1, Seat B",
+     "email": "Fred.Favors@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/Directory.aspx?EID=16"
+    },
+    {
+     "name": "Steven Hollimon",
+     "title": "Commissioner, District 2, Seat A",
+     "email": "Steven.Hollimon@Thomson-McDuffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/Directory.aspx?EID=18"
+    },
+    {
+     "name": "Bill Jopling",
+     "title": "Commissioner, District 2, Seat B",
+     "email": "Bill.Jopling@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/Directory.aspx?EID=17"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "McDuffie County Planning Commission (consolidated planning board for McDuffie County, Thomson and Dearing)",
+     "role": "planning",
+     "url": "https://www.thomson-mcduffie.gov/178/Planning-Commission-Board",
+     "email": "tparsons@thomson-mcduffie.gov",
+     "phone": "706-597-7282",
+     "address": "Planning & Zoning, Government Services Center, 210 Railroad Street, Suite 1544, Thomson, GA 30824",
+     "members": [
+      {
+       "name": "Paul Coughlan",
+       "title": "Chairman (Town of Dearing appointee)"
+      },
+      {
+       "name": "Steve Wilson",
+       "title": "Member (McDuffie County appointee)"
+      },
+      {
+       "name": "Georgia Hobbs",
+       "title": "Member (McDuffie County appointee)"
+      },
+      {
+       "name": "Bud Lunceford",
+       "title": "Member (City of Thomson appointee)"
+      },
+      {
+       "name": "Penny Lowe",
+       "title": "Member (City of Thomson appointee)"
+      },
+      {
+       "name": "Caitlin Rodgers",
+       "title": "Member (Town of Dearing appointee)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Brandon Burton",
+     "title": "County Manager",
+     "email": "Brandon.Burton@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/m/directory/department?did=9"
+    },
+    {
+     "name": "Brett Parsons",
+     "title": "Director, Planning & Zoning",
+     "email": "tparsons@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/m/directory/department?did=27"
+    },
+    {
+     "name": "Ashtyn Goodyear",
+     "title": "County Clerk",
+     "email": "ashtyn.goodyear@thomson-mcduffie.gov",
+     "url": "https://www.thomson-mcduffie.gov/m/directory/department?did=9"
+    }
+   ],
+   "contact": {
+    "email": "ashtyn.goodyear@thomson-mcduffie.gov",
+    "phone": "706-597-7300",
+    "address": "McDuffie County Board of Commissioners, 210 Railroad Street, Thomson, GA 30824",
+    "label": "the County Clerk (Ashtyn Goodyear)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special exceptions on unincorporated land. In McDuffie County a consolidated Planning Commission (two members each from the county, Thomson and Dearing) holds the zoning hearing and recommends, and the Board of Commissioners makes the final decision for county land. The tracked project, Project Azalea (about 200 acres on Randall Hunt Road), is a special exception request; the county's Project Azalea page takes comments at projectazaleacomments@thomson-mcduffie.gov, which are forwarded to the Planning Commission and Board of Commissioners. Seats on the 3 November 2026 ballot: District 1 Seats A and B. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 1A - Larry Adaway (Dem) 2,351 defeated Greg Derry (Rep) 1,257; District 1B - Frederick D. Favors (incumbent, Dem) unopposed, 2,956, re-elected. The sitting District 1 Seat A holder, Vice Chairman Sammie Wilson Sr., was not on the general-election ballot, so the seat changes hands; the new commissioner does not inherit the vice chairmanship. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county's directory lists the District 1 terms as 2023-2026 but gives no day, and the county's local act was not read, so confirm the exact day. Party labels are those printed in the results. Courtesy titles (Mr., Dr., Rev.) shown on the county site are left off the names. The directory still shows 2021-2024 terms for the District 2 commissioners, so that line on the county site is out of date. The Planning Commission roster shows the two City of Thomson appointees with terms that have run out (2020-2023 and 2020-2025); they are listed as the page shows them. No separate zoning appeals board is published (the Planning Commission hears variances). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.thomson-mcduffie.gov/173/Board-of-Commissioners",
+    "https://www.thomson-mcduffie.gov/Directory.aspx?EID=15",
+    "https://www.thomson-mcduffie.gov/Directory.aspx?EID=16",
+    "https://www.thomson-mcduffie.gov/Directory.aspx?EID=17",
+    "https://www.thomson-mcduffie.gov/Directory.aspx?EID=18",
+    "https://www.thomson-mcduffie.gov/Directory.aspx?EID=19",
+    "https://www.thomson-mcduffie.gov/m/directory/department?did=15",
+    "https://www.thomson-mcduffie.gov/m/directory/department?did=9",
+    "https://www.thomson-mcduffie.gov/m/directory/department?did=27",
+    "https://www.thomson-mcduffie.gov/161/McDuffie-County",
+    "https://www.thomson-mcduffie.gov/178/Planning-Commission-Board",
+    "https://www.thomson-mcduffie.gov/391/Project-Azalea",
+    "https://results.sos.ga.gov/results/public/mcduffie-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Lowndes County": {
+   "seat": "Valdosta",
+   "website": "https://www.lowndescounty.com/",
+   "leadershipPage": "https://www.lowndescounty.com/181/Board-of-Commissioners",
+   "governmentType": "Board of Commissioners (6: chairman at large and five district commissioners)",
+   "leaders": [
+    {
+     "name": "Bill Slaughter",
+     "title": "Chairman, At-Large",
+     "url": "https://www.lowndescounty.com/181/Board-of-Commissioners"
+    },
+    {
+     "name": "Joyce E. Evans",
+     "title": "Commissioner, District 1",
+     "url": "https://www.lowndescounty.com/329/District-1"
+    },
+    {
+     "name": "Scott Orenstein",
+     "title": "Commissioner, District 2",
+     "url": "https://www.lowndescounty.com/330/District-2"
+    },
+    {
+     "name": "Mark Wisenbaker",
+     "title": "Commissioner, District 3",
+     "url": "https://www.lowndescounty.com/331/District-3"
+    },
+    {
+     "name": "Demarcus Marshall",
+     "title": "Commissioner, District 4",
+     "url": "https://www.lowndescounty.com/332/District-4"
+    },
+    {
+     "name": "Michael Smith",
+     "title": "Commissioner, District 5",
+     "url": "https://www.lowndescounty.com/333/District-5"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Greater Lowndes Planning Commission",
+     "role": "planning",
+     "url": "https://www.valdostacity.com/node/95",
+     "email": "jdillard@lowndescounty.com",
+     "phone": "229-671-2430",
+     "address": "Lowndes County Planning, 327 N. Ashley St., 2nd Floor, Valdosta, GA 31601",
+     "members": [
+      {
+       "name": "Steve Miller",
+       "title": "Chairman (City of Remerton appointee)"
+      },
+      {
+       "name": "James Miller",
+       "title": "Vice Chair (City of Valdosta appointee)"
+      },
+      {
+       "name": "Franklin Bailey",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "Tommy Willis",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "Calvin Graham",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "C. E. \"Ed\" Hightower",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "George Foreman",
+       "title": "Member (City of Valdosta appointee)"
+      },
+      {
+       "name": "Chip Wildes",
+       "title": "Member (City of Valdosta appointee)"
+      },
+      {
+       "name": "Ronney J. Bythwood",
+       "title": "Member (City of Valdosta appointee)"
+      },
+      {
+       "name": "Chris Webb",
+       "title": "Member (City of Dasher appointee)"
+      },
+      {
+       "name": "Vicki T. Rountree",
+       "title": "Member (City of Hahira appointee)"
+      },
+      {
+       "name": "Shawana \"Shay\" Griffith",
+       "title": "Member (City of Lake Park appointee)"
+      }
+     ]
+    },
+    {
+     "name": "Valdosta-Lowndes County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.lowndescounty.com/362/Zoning-Board-of-Appeals",
+     "email": "tamiot@lowndescounty.com",
+     "phone": "229-671-2430",
+     "address": "Lowndes County Zoning, 327 N. Ashley St., 2nd Floor, Valdosta, GA 31601",
+     "members": [
+      {
+       "name": "Gary Wisenbaker",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "Travis Cox",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "Marion Ramsey",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "John M. McCall",
+       "title": "Member (Lowndes County appointee)"
+      },
+      {
+       "name": "Allan Strickland",
+       "title": "Member (City of Valdosta appointee)"
+      },
+      {
+       "name": "Rodney K. Godfrey, Sr.",
+       "title": "Member (City of Valdosta appointee)"
+      },
+      {
+       "name": "Nancy Hobby",
+       "title": "Member (City of Valdosta appointee)"
+      },
+      {
+       "name": "Nathan Brantley",
+       "title": "Member (City of Valdosta appointee)"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Paige Dukes",
+     "title": "County Manager",
+     "email": "cmanager@lowndescounty.com",
+     "url": "https://www.lowndescounty.com/130/County-Manager"
+    },
+    {
+     "name": "JD Dillard",
+     "title": "County Planner",
+     "email": "jdillard@lowndescounty.com",
+     "url": "https://www.lowndescounty.com/156/Planning"
+    },
+    {
+     "name": "Trinni Amiot",
+     "title": "Zoning Administrator",
+     "email": "tamiot@lowndescounty.com",
+     "url": "https://www.lowndescounty.com/174/Zoning"
+    },
+    {
+     "name": "Belinda Lovern",
+     "title": "County Clerk",
+     "email": "belinda@lowndescounty.com",
+     "url": "https://www.lowndescounty.com/181/Board-of-Commissioners"
+    }
+   ],
+   "contact": {
+    "email": "commissioner@lowndescounty.com",
+    "phone": "229-671-2442",
+    "address": "Lowndes County Board of Commissioners, 327 N. Ashley St., 3rd Floor, Valdosta, GA 31601",
+    "label": "the Board of Commissioners (shared mailbox)"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings and special uses on unincorporated land. In Lowndes County the County Planner presents land use cases to the Greater Lowndes Planning Commission (a joint body appointed by the county and the cities), which recommends, and the Lowndes County Board of Commissioners decides; variances go to the joint Valdosta-Lowndes County Zoning Board of Appeals. The county's Planning and Zoning pages post a 'Data Center Considerations' presentation. Seats on the 3 November 2026 ballot: Districts 2, 3 and 4. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): District 2 - Scott \"Scottie\" Orenstein (incumbent, Rep) unopposed, 10,721; District 3 - Tally M Wisenbaker (incumbent, Rep) 9,034, write-in Ken Smith 55; District 4 - Demarcus Marshall (incumbent, Dem) unopposed, 11,377. All three re-elected, so no seat changes hands (the county's District 3 page names him Tally M. \"Mark\" Wisenbaker, Jr.). Each commissioner's page links only the shared Board of Commissioners mailbox (commissioner@lowndescounty.com), so no individual emails are given. The Greater Lowndes Planning Commission roster was read on the City of Valdosta's official page, which hosts it; it lists Tommy Willis's term as expiring 10/25/25 and Shawana Griffith's line as 'Term Expired 08/06/29' as printed. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.lowndescounty.com/181/Board-of-Commissioners",
+    "https://www.lowndescounty.com/329/District-1",
+    "https://www.lowndescounty.com/330/District-2",
+    "https://www.lowndescounty.com/331/District-3",
+    "https://www.lowndescounty.com/332/District-4",
+    "https://www.lowndescounty.com/333/District-5",
+    "https://www.lowndescounty.com/130/County-Manager",
+    "https://www.lowndescounty.com/156/Planning",
+    "https://www.lowndescounty.com/174/Zoning",
+    "https://www.lowndescounty.com/362/Zoning-Board-of-Appeals",
+    "https://www.valdostacity.com/node/95",
+    "https://results.sos.ga.gov/results/public/lowndes-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Houston County": {
+   "seat": "Perry",
+   "website": "https://www.houstoncountyga.gov/",
+   "leadershipPage": "https://www.houstoncountyga.gov/commissioner/contact-information.cms",
+   "governmentType": "Board of Commissioners (5, elected county-wide by post; full-time chairman in Post 1)",
+   "leaders": [
+    {
+     "name": "Dan Perdue",
+     "title": "Chairman, Post 1",
+     "email": "Chairman@houstoncountyga.gov",
+     "url": "https://www.houstoncountyga.gov/commissioner/contact-information.cms"
+    },
+    {
+     "name": "Shane Gottwals",
+     "title": "Commissioner, Post 2",
+     "email": "post2@houstoncountyga.gov",
+     "url": "https://www.houstoncountyga.gov/commissioner/contact-information.cms"
+    },
+    {
+     "name": "Gail Robinson",
+     "title": "Commissioner, Post 3",
+     "email": "post3@houstoncountyga.gov",
+     "url": "https://www.houstoncountyga.gov/commissioner/contact-information.cms"
+    },
+    {
+     "name": "Tal Talton",
+     "title": "Commissioner, Post 4",
+     "email": "post4@houstoncountyga.gov",
+     "url": "https://www.houstoncountyga.gov/commissioner/contact-information.cms"
+    },
+    {
+     "name": "Mark Byrd",
+     "title": "Commissioner, Post 5",
+     "email": "post5@houstoncountyga.gov",
+     "url": "https://www.houstoncountyga.gov/commissioner/contact-information.cms"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Houston County Planning Commission",
+     "role": "planning",
+     "url": "https://www.houstoncountyga.gov/business/building-inspection.cms",
+     "phone": "478-542-2018",
+     "address": "Houston County Building Inspection, Planning & Zoning, 200 Carl Vinson Parkway, Warner Robins, GA 31088"
+    },
+    {
+     "name": "Houston County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.houstoncountyga.gov/business/building-inspection.cms",
+     "phone": "478-542-2018",
+     "address": "Houston County Building Inspection, Planning & Zoning, 200 Carl Vinson Parkway, Warner Robins, GA 31088"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Robbie Dunbar",
+     "title": "Director of Administration",
+     "email": "administration@houstoncountyga.gov",
+     "url": "https://www.houstoncountyga.gov/commissioner/contact-information.cms"
+    },
+    {
+     "name": "Timothy Andrews",
+     "title": "Building Official / Planning & Zoning Administrator",
+     "url": "https://www.houstoncountyga.gov/business/building-inspection.cms"
+    }
+   ],
+   "contact": {
+    "email": "administration@houstoncountyga.gov",
+    "phone": "478-542-2115",
+    "address": "Houston County Board of Commissioners, 200 Carl Vinson Parkway, Warner Robins, GA 31088",
+    "label": "the Director of Administration's office"
+   },
+   "confidence": "high",
+   "note": "In Georgia the county Board of Commissioners decides rezonings on unincorporated land; in Houston County the Houston County Planning Commission reviews zoning and subdivision matters and recommends, the Board of Commissioners decides, and the Board of Zoning Appeals hears variances. Land on Robins Air Force Base is federal and outside county zoning (see the Warner Robins record). Seats on the 3 November 2026 ballot: Chairman (Post 1) and Post 2. Official results (Georgia Secretary of State results site, marked official as of 20 November 2026): Chairman - Dan Perdue (incumbent, Rep) unopposed, 45,327; Post 2 - Shane Gottwals (incumbent, Rep) 32,391 defeated Rutha Jackson (Dem) 31,991. Both re-elected, so no seat changes hands; the Post 2 margin (400 votes, about 0.6 percent) is above Georgia's 0.5 percent recount threshold and no recount is shown on the results site. The county page gives one mailbox per post, which are the addresses used here. The county's Building Inspection, Planning & Zoning page links 2026 meeting schedules for the Planning Commission and Board of Zoning Appeals but publishes no member rosters, so no members are given. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.houstoncountyga.gov/commissioner/contact-information.cms",
+    "https://www.houstoncountyga.gov/business/building-inspection.cms",
+    "https://results.sos.ga.gov/results/public/houston-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  }
+ },
+ "munis": {
+  "Candler County|Metter": {
+   "municipality": "Metter postal area (unincorporated Candler County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Metter is an incorporated city, but the tracker's example address (Canoochee River RV Resort data center: 2700 Airport Rd; 32.372753, -82.081345) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Candler County, outside the Metter city limits and inside no city. The county's own zoning case 2026-7 for this address (AG-3 to PUD) confirms the county handles it: the Candler County Planning & Zoning Board recommends and the Candler County Board of Commissioners decides, with a public hearing noticed for 8 December 2026. Write to the county board (see the county record). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.081345&y=32.372753&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.candlerco-ga.gov/1235/Zoning-Change-Applications"
+   ]
+  },
+  "Irwin County|Ocilla": {
+   "municipality": "Ocilla area (unincorporated Irwin County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Ocilla is an incorporated city, but the tracker's example location (Project Arrowhead: between Ponderosa and Pinetta Rd; 31.59873, -83.37431) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Irwin County (Irwinville census division), outside the Ocilla city limits and inside no city. The Irwin County Board of Commissioners decides land use there, advised by the Ocilla/Irwin County Planning Advisory Commission; write to the county board (see the county record). The location given by the tracker is approximate (between two roads), so only those coordinates were checked. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.37431&y=31.59873&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://irwincounty-ga.gov/commissioners/"
+   ]
+  },
+  "Effingham County|Rincon": {
+   "municipality": "Rincon area (unincorporated Effingham County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Rincon is an incorporated city, but the tracker's example location (Project Camelia: Savannah Gateway Industrial Hub; 32.265285, -81.24952) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Effingham County (Rincon census division), outside the Rincon city limits and inside no city. The Effingham County Board of Commissioners decides rezonings there, after a recommendation by the county Planning Board; write to the county board (see the county record). The tracker gives an industrial park name, not a street address, so only these coordinates were checked; if the land were annexed into Rincon, the Rincon City Council would decide instead. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-81.24952&y=32.265285&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.effinghamcounty.org/241/Planning-Zoning"
+   ]
+  },
+  "Walton County|Social Circle": {
+   "municipality": "City of Social Circle",
+   "type": "city",
+   "website": "https://www.socialcirclega.gov/",
+   "confidence": "low",
+   "note": "The tracker's example address (0 Social Circle Pkwy; 33.664944, -83.68987) was checked with the U.S. Census Bureau geocoder: it is inside the City of Social Circle, in the Walton County part of the city. In Georgia the city council decides zoning inside a city, so the Social Circle Mayor and City Council (mayor elected at large, council by district) decide rezonings and special uses there, after review by the city's planning commission; the Walton County Board of Commissioners does not. The city's website (socialcirclega.gov) refused every request made this session (HTTP 403 Access Denied from its web firewall, for both direct reads and the fetch tool), so no mayor, council, planning commission or zoning appeals names, emails, phone or address could be read from an official page and none are given. Social Circle city seats were not on the 3 November 2026 Walton County ballot (Georgia Secretary of State results, official as of 20 November 2026), so the roster did not change at this election. Re-check the city's Mayor and Council page (socialcirclega.gov/departments/mayor-and-council) before writing. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.68987&y=33.664944&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.socialcirclega.gov/departments/mayor-and-council",
+    "https://results.sos.ga.gov/results/public/walton-county-ga/elections/11032026GeneralAndSpecialElection"
+   ]
+  },
+  "Upson County|Thomaston": {
+   "municipality": "Thomaston area (unincorporated Upson County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Thomaston is an incorporated city, but the tracker's example address (Upson County Megasite: 795 Windsweep Farm Road; 32.885147, -84.24026) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Upson County (The Rock-Yatesville census division), outside the Thomaston city limits and inside no city. The Upson County Board of Commissioners decides land use there, after review by the Upson County Planning Commission; write to the county board (see the county record). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-84.24026&y=32.885147&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.upsoncountyga.org/285/Board-of-Commissioners"
+   ]
+  },
+  "McDuffie County|Thomson": {
+   "municipality": "Thomson area (unincorporated McDuffie County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Thomson is an incorporated city, but the tracker's example address (Project Azalea: 2660-2358 Randall Hunt Rd; 33.453014, -82.39851) was checked with the U.S. Census Bureau geocoder: it is in unincorporated McDuffie County (Dearing census division), outside both Thomson and Dearing. The county's own Project Azalea page confirms McDuffie County received the special exception request. The McDuffie County Board of Commissioners decides, after a hearing and recommendation by the consolidated McDuffie County Planning Commission; write to the county board (see the county record). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-82.39851&y=33.453014&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.thomson-mcduffie.gov/391/Project-Azalea"
+   ]
+  },
+  "Lowndes County|Valdosta": {
+   "municipality": "Valdosta postal area (unincorporated Lowndes County)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "Valdosta is an incorporated city, but the tracker's example location (Valdosta Data Center: near 4107 Quail Hollow Cir; 30.885855, -83.32822) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Lowndes County (Hahira census division), outside the Valdosta city limits and inside no city. The Lowndes County Board of Commissioners decides land use there, after a recommendation by the Greater Lowndes Planning Commission; write to the county board (see the county record). The tracker gives the site only as 'near' that address, so only those coordinates were checked; a site inside Valdosta would instead go to the Valdosta Mayor and City Council, who were not researched here. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.32822&y=30.885855&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.lowndescounty.com/156/Planning"
+   ]
+  },
+  "Houston County|Warner Robins": {
+   "municipality": "Robins Air Force Base (U.S. Air Force installation)",
+   "type": "federal military installation",
+   "confidence": "medium",
+   "note": "The tracker places this project on Robins Air Force Base (Pike Avenue and South Perimeter Road; 32.6389, -83.592094). The U.S. Census Bureau geocoder puts the point in Houston County outside the Warner Robins city limits, and the Census Bureau's TIGERweb military installation layer places it inside Robins Air Force Base. Land on a federal military installation is not subject to city or county zoning: the U.S. Air Force decides what is built there, so no local board votes on the land use and no officials are listed here. If part of the project were on land outside the base, the Houston County Board of Commissioners (unincorporated land) or the Warner Robins City Council (inside the city) would be the zoning body. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-83.592094&y=32.6389&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Special_Land_Use_Areas/MapServer/3/query?geometry=-83.592094,32.6389&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  }
+ }
+}

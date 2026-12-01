@@ -1,0 +1,1207 @@
+{
+ "state": "IL",
+ "checked": "2026-12-01",
+ "counties": {
+  "Effingham County": {
+   "seat": "Effingham",
+   "website": "https://effinghamcountyil.gov/",
+   "leadershipPage": "https://effinghamcountyil.gov/county-board/board-members/",
+   "governmentType": "County Board (9 members, one from each of Districts A to I); the board chooses its own chairman",
+   "leaders": [
+    {
+     "name": "Norbert Soltwedel",
+     "title": "County Board Member, District A",
+     "email": "nsoltwedel@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Ronald E Kelly",
+     "title": "County Board Member, District A",
+     "party": "R",
+     "url": "https://effinghamcountyil.gov/wp-content/uploads/2026/11/General-Election-11-3-26-Official-Results.pdf",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Joshua Douthit",
+     "title": "Board Chairman, District B",
+     "email": "jdouthit@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "Tim Ellis",
+     "title": "County Board Member, District C",
+     "email": "tellis@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "David Campbell",
+     "title": "Vice Chairman, District D",
+     "email": "adworkspub@gmail.com",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "Christopher Keller",
+     "title": "County Board Member, District E",
+     "email": "ckeller@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Jeremy Kyle",
+     "title": "County Board Member, District E",
+     "party": "R",
+     "url": "https://effinghamcountyil.gov/wp-content/uploads/2026/11/General-Election-11-3-26-Official-Results.pdf",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Mike Buzzard",
+     "title": "County Board Member, District F",
+     "email": "mbuzzard@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "Doug McCain",
+     "title": "County Board Member, District G",
+     "email": "dmccain@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "Sandra Rich",
+     "title": "County Board Member, District H",
+     "email": "srich@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "Jeremy Deters",
+     "title": "County Board Member, District I",
+     "email": "jdeters@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Angie Thompson",
+     "title": "Effingham County Board Administrator",
+     "email": "countyboard@effinghamcountyil.gov",
+     "url": "https://effinghamcountyil.gov/county-board/board-members/"
+    },
+    {
+     "name": "Greg A. Koester",
+     "title": "Effingham County Engineer (Highway Department)",
+     "url": "https://effinghamcountyil.gov/wp-content/uploads/2024/04/No-Zoning-rev.pdf"
+    }
+   ],
+   "contact": {
+    "email": "countyboard@effinghamcountyil.gov",
+    "phone": "217-342-4990",
+    "address": "Effingham County Office Building, 101 N 4th St, Suite 301, Effingham, IL 62401",
+    "label": "the Effingham County Board Administrator"
+   },
+   "confidence": "high",
+   "note": "ELECTION, TWO SEATS CHANGE HANDS. Districts A, B, E and H were on the 3 November 2026 ballot. The Effingham County Clerk's summary report for the 3 November 2026 general election, headed 'OFFICIAL RESULTS' (run 18 November 2026) and signed by Michelle M. Kollmann, Effingham County Clerk and Election Authority, on 20 November 2026, was read: District A, Ronald E Kelly (REP) 1,593, unopposed (Norbert Soltwedel was not on the ballot); District B, Joshua P. Douthit (REP) 1,270, re-elected; District E, Jeremy Kyle (REP) 1,637, unopposed (Christopher Keller was not on the ballot); District H, Sandra L Rich (REP) 2,014, re-elected. The clerk's write-in tally lists no write-in votes for any county board seat. Start date: the State Board of Elections 2026 Candidate's Guide (copy published by the DeKalb County Clerk) gives county board members 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). The chairman and vice chairman are chosen by the board, so those titles may change when the new board organizes in December. David Campbell's published email is a personal address (adworkspub@gmail.com), as listed on the county's board page. What the board can decide for a data center: Effingham County has no county zoning. The County Engineer's published letter says 'zoning does not currently exist in Effingham County', so no county building or occupancy permit is required on unincorporated land, but that zoning may exist within one and one-half miles of incorporated areas (it names Effingham and Teutopolis) where those municipalities enforce extraterritorial jurisdiction, and that county and township road permits and highway setbacks still apply. The county board can still act on matters such as road use, property-tax incentives and its wind and solar ordinances, but it holds no zoning vote over a data center.",
+   "sources": [
+    "https://effinghamcountyil.gov/county-board/board-members/",
+    "https://effinghamcountyil.gov/county-board/",
+    "https://effinghamcountyil.gov/county-clerk/elections/election-results/",
+    "https://effinghamcountyil.gov/wp-content/uploads/2026/11/General-Election-11-3-26-Official-Results.pdf",
+    "https://effinghamcountyil.gov/wp-content/uploads/2026/11/Write-in-info-for-website.pdf",
+    "https://effinghamcountyil.gov/wp-content/uploads/2024/04/No-Zoning-rev.pdf",
+    "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/07/2026candidatesguide_639195480298774670.pdf"
+   ]
+  },
+  "Lake County": {
+   "seat": "Waukegan",
+   "website": "https://www.lakecountyil.gov/",
+   "leadershipPage": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+   "governmentType": "County Board (19 members, one from each district); the board elects its chair and vice chair from among its members",
+   "leaders": [
+    {
+     "name": "Linda Pedersen",
+     "title": "County Board Member, District 1",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Adam Schlick",
+     "title": "County Board Member, District 2",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search="
+    },
+    {
+     "name": "Ann Maine",
+     "title": "County Board Member, District 3",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Gina Roberts",
+     "title": "County Board Member, District 4",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Kevin Hunter",
+     "title": "County Board Member, District 5",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search="
+    },
+    {
+     "name": "John Wasik",
+     "title": "County Board Member, District 6",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Carissa Casbon",
+     "title": "County Board Member, District 7",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Diane Hewitt",
+     "title": "County Board Member, District 8",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search="
+    },
+    {
+     "name": "Brandon X. Ewing",
+     "title": "County Board Member, District 9",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Jessica Vealitzek",
+     "title": "County Board Member, District 10",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Paul Frank",
+     "title": "County Board Member, District 11",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Paras Parekh",
+     "title": "County Board Member, District 12",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search="
+    },
+    {
+     "name": "Sandy Hart",
+     "title": "Chair, County Board Member, District 13",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search="
+    },
+    {
+     "name": "Angelo Kyle",
+     "title": "County Board Member, District 14",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Jennifer Clark",
+     "title": "Vice Chair, County Board Member, District 15",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Esiah Campos",
+     "title": "County Board Member, District 16",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Michael Danforth",
+     "title": "County Board Member, District 17",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Sara Knizhnik",
+     "title": "County Board Member, District 18",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search="
+    },
+    {
+     "name": "Marah Altenberg",
+     "title": "County Board Member, District 19",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+     "until": "2026-12-07"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Lake County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=9327&GUID=476A0F38-67D7-47A8-9F4C-444B79B31C56&Search=",
+     "address": "Lake County Central Permit Facility, 500 W Winchester Rd, Libertyville, IL",
+     "members": [
+      {
+       "name": "Greg Koeppen",
+       "title": "Chair"
+      },
+      {
+       "name": "Maria Peterson",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Dalila Mondragon",
+       "title": "Member"
+      },
+      {
+       "name": "Judith Garcia",
+       "title": "Member"
+      },
+      {
+       "name": "Margaret Roche",
+       "title": "Member"
+      },
+      {
+       "name": "Ronald Traub",
+       "title": "Member"
+      },
+      {
+       "name": "Thaddeus Henderson",
+       "title": "Member"
+      },
+      {
+       "name": "Roger Molina",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Planning, Building, Zoning and Environment Committee of the Lake County Board",
+     "role": "planning",
+     "url": "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=49943&GUID=F7FD393E-814B-45EB-813C-B7CE2933C774&Search=",
+     "address": "Lake County Administrative Complex, 18 N. County Street, Waukegan, IL 60085-4351",
+     "members": [
+      {
+       "name": "Marah Altenberg",
+       "title": "Chair"
+      },
+      {
+       "name": "Linda Pedersen",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Adam Schlick",
+       "title": "Member"
+      },
+      {
+       "name": "Esiah Campos",
+       "title": "Member"
+      },
+      {
+       "name": "John Wasik",
+       "title": "Member"
+      },
+      {
+       "name": "Paul Frank",
+       "title": "Member"
+      },
+      {
+       "name": "Sara Knizhnik",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "address": "Lake County Courthouse and Administrative Complex, 18 N. County Street, Waukegan, IL 60085-4351",
+    "label": "the Lake County Board (Administrative Complex, 10th floor)"
+   },
+   "confidence": "medium",
+   "note": "ELECTION RESULT NOT READ, NO WINNER ADDED. Thirteen seats (Districts 1, 3, 4, 6, 7, 9, 10, 11, 14, 15, 16, 17 and 19) were on the 3 November 2026 ballot; the county's Legistar roster gives each of those holders an end date of 6 December 2026. The county's own website (www.lakecountyil.gov), which carries the County Clerk's results and canvass, answered every request on 1 December 2026 with a browser challenge (HTTP 403), so the canvass could not be read and each holder of a seat on the ballot carries until 2026-12-07 whoever won. Start date: the State Board of Elections 2026 Candidate's Guide (copy published by the DeKalb County Clerk) gives county board members 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). The roster, titles and term dates were read on the county's official Legistar site (lakecounty.legistar.com), which publishes no emails or phone numbers; the members' own pages on lakecountyil.gov could not be opened, so no member emails are given and no board phone number could be read. Sandy Hart (District 13) is Chair and Jennifer Clark (District 15) Vice Chair (appointed 11 August 2026); the board re-elects its officers after the December reorganization, and both the PBZE committee roster below (terms to 6 December 2026) and the officers may change then. What the board can decide for a data center: Lake County zones only unincorporated land. There the Zoning Board of Appeals (members listed, from Legistar) holds the hearing on map amendments and conditional uses, the Planning, Building, Zoning and Environment Committee reviews them, and the County Board makes the final decision. Inside a village or city, the municipality zones.",
+   "sources": [
+    "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=3053&GUID=7C2D287E-80B6-47DE-88BA-EC2D4B50FB9E&Search=",
+    "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=9327&GUID=476A0F38-67D7-47A8-9F4C-444B79B31C56&Search=",
+    "https://lakecounty.legistar.com/DepartmentDetail.aspx?ID=49943&GUID=F7FD393E-814B-45EB-813C-B7CE2933C774&Search=",
+    "https://lakecounty.legistar.com/View.ashx?M=A&ID=1465702&GUID=FF42F5F6-733F-4FCD-B9C9-68B9AD643A45",
+    "https://lakecounty.legistar.com/View.ashx?M=A&ID=1255960&GUID=23FBCEA4-98B1-479D-85AE-17DA27450237",
+    "https://lakecounty.legistar.com/Departments.aspx",
+    "https://www.lakecountyil.gov/4138/November-3-2026-General-Election",
+    "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/07/2026candidatesguide_639195480298774670.pdf"
+   ]
+  },
+  "Logan County": {
+   "seat": "Lincoln",
+   "website": "https://logancountyil.gov/",
+   "leadershipPage": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+   "governmentType": "County Board (12 members, two from each of six districts); the board selects its chairman and vice chairman",
+   "leaders": [
+    {
+     "name": "Keenan Leesman",
+     "title": "County Board Member, District 1",
+     "email": "kleesman@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Gil Turner",
+     "title": "County Board Member, District 1",
+     "email": "gturner@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en"
+    },
+    {
+     "name": "James Glenn",
+     "title": "County Board Member, District 2",
+     "email": "jglenn@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Joseph Kuhlman",
+     "title": "Vice Chair, District 2",
+     "email": "jkuhlman@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en"
+    },
+    {
+     "name": "Bob Sanders",
+     "title": "County Board Member, District 3",
+     "email": "bsanders@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Kevin Knauer",
+     "title": "County Board Member, District 3",
+     "email": "kknauer@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Hannah Fitzpatrick",
+     "title": "County Board Member, District 4",
+     "email": "hfitzpatrick@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en"
+    },
+    {
+     "name": "Jim Wessbecher",
+     "title": "County Board Member, District 4",
+     "email": "jwessbecher@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Kathy Schmidt",
+     "title": "County Board Member, District 5",
+     "email": "kschmidt@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en"
+    },
+    {
+     "name": "Andrea Hinton",
+     "title": "County Board Member, District 5",
+     "email": "ahinton@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Dale Nelson",
+     "title": "County Board Member, District 6",
+     "email": "dnelson@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en"
+    },
+    {
+     "name": "J Lance Conahan",
+     "title": "Chair, District 6",
+     "email": "lconahan@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+     "until": "2026-12-07"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Logan County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=225&Itemid=602&lang=en",
+     "email": "zoning@logancountyil.gov",
+     "phone": "217-732-4773",
+     "address": "Logan County Zoning Office, 529 S McLean St, Lincoln, IL 62656"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Allan M. Green",
+     "title": "Logan County Zoning Officer",
+     "email": "agreen@logancountyil.gov",
+     "url": "https://logancountyil.gov/index.php?option=com_content&view=article&id=220&Itemid=596&lang=en"
+    }
+   ],
+   "contact": {
+    "email": "logancountyboard@logancountyil.gov",
+    "phone": "217-732-6400",
+    "address": "Logan County Board Office, P.O. Box 39, 601 Broadway St., Lincoln, IL 62656",
+    "label": "the Logan County Board Office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT CONFIRMED OFFICIAL, NO WINNER ADDED. One seat in each district, plus a two-year unexpired term in District 3, was on the 3 November 2026 ballot. The Logan County Clerk's 'Statement of Votes Cast' for the election is headed 'FINAL RESULTS' (dated 17 November 2026), but neither it nor the clerk's page calls it the official canvass (the clerk's November 2024 page was titled 'Official Results'), so no winner is recorded. The holders of the seats on the ballot carry until 2026-12-07, worked out from the clerk's official November 2024 summary, which shows the members then elected to terms running to 2028 (Gilbert Turner III, Joseph Kuhlman, Julie Bobell in District 3, Hannah E.M. Fitzpatrick, Kathy Schmidt, Dale Nelson) and the two-year unexpired terms then filled (Keenan Leesman, James A. Wessbecher, Michael A. DeRoss in District 5). The final-results leaders, not recorded as winners: District 1, Mary E Conrady (REP) 1,538, unopposed (seat now held by Keenan Leesman); District 2, John Fink (REP) 1,446, unopposed (seat now held by James Glenn); District 3 four-year term, Kevin Knauer (REP) 1,619, unopposed (incumbent); District 3 two-year unexpired term, Cindy Gleason (REP) 1,560, unopposed (the seat to which Julie Bobell was elected in 2024, now held by Bob Sanders, presumably by appointment: an inference, not read on a county page); District 4, Ryan Coughlin (REP) 750 to Faith Berger (DEM) 549 (seat now held by Jim Wessbecher); District 5, Andrea Hinton (REP) 766 to Allison Isely (IND) 395 (incumbent; she holds the seat filled by DeRoss in 2024); District 6, J Lance Conahan (REP) 1,269, unopposed (incumbent). Re-elected incumbents Knauer, Hinton and Conahan carry an end date only because the official result could not be confirmed; drop it, and add the winners from 2026-12-07, once an official canvass is read. Start date: the State Board of Elections 2026 Candidate's Guide (copy published by the DeKalb County Clerk) gives county board members 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). The chair and vice chair are chosen by the board. Andrea Hinton's email link on the board page is broken; the address given is the one printed on the page. What the board can decide for a data center: the Logan County Zoning Ordinance covers unincorporated land and villages without their own zoning ordinance. The Zoning Board of Appeals (five members appointed by the chairman, no roster published) hears special uses, conditional uses and map amendments after the Logan County Planning Commission reviews them, and the County Board decides. The county board page carries a Hut 8 presentation and a project email (logancountydatacenter@hut8.com) for the tracker's Hut 8 site.",
+   "sources": [
+    "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en",
+    "https://logancountyil.gov/index.php?option=com_content&view=article&id=2391:november-3-2026-general-election&catid=65&lang=en&Itemid=619",
+    "https://logancountyil.gov/images/Statement_of_Votes_Cast_-_General_Election_November_3_2026.pdf",
+    "https://logancountyil.gov/index.php?option=com_content&view=article&id=1991:november-5-2024-general-election-official-results&catid=65&lang=en&Itemid=619",
+    "https://logancountyil.gov/images/county_clerk/election_results/2024_nov_5_il_logan_Summary.pdf",
+    "https://logancountyil.gov/index.php?option=com_content&view=article&id=220&Itemid=596&lang=en",
+    "https://logancountyil.gov/index.php?option=com_content&view=article&id=225&Itemid=602&lang=en",
+    "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/07/2026candidatesguide_639195480298774670.pdf"
+   ]
+  },
+  "Christian County": {
+   "seat": "Taylorville",
+   "website": "https://christiancountyil.gov/",
+   "leadershipPage": "https://christiancountyil.gov/county-board",
+   "governmentType": "County Board",
+   "confidence": "low",
+   "note": "NO ROSTER READ. The county's website (christiancountyil.gov), including its county board page, meeting minutes and documents, refused every request made for this research on 1 December 2026 (HTTP 403), so no board members, planning or zoning bodies, staff, contact details or 3 November 2026 results could be read, and no names are given. The county's results are published through an election-night service (il-christian.pollresults.net) that shows nothing without running its script and does not state whether results are official. County board seats were on the 3 November 2026 ballot and new terms begin on 7 December 2026 (State Board of Elections 2026 Candidate's Guide, 55 ILCS 5/2-3009), so the roster should be read by hand after that date. What the board can decide for a data center: an Illinois county board zones only unincorporated land; there it decides map amendments and special uses after its zoning hearing body recommends.",
+   "sources": [
+    "https://christiancountyil.gov/county-board",
+    "https://il-christian.pollresults.net/",
+    "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/07/2026candidatesguide_639195480298774670.pdf"
+   ]
+  },
+  "Kane County": {
+   "seat": "Geneva",
+   "website": "https://www.kanecountyil.gov/",
+   "leadershipPage": "https://www.kanecountyil.gov/pages/countyboard/boardMembers.aspx",
+   "governmentType": "County Board (24 members, one from each district) with a Chair elected countywide",
+   "leaders": [
+    {
+     "name": "Corinne Pierog",
+     "title": "County Board Chair (elected countywide)",
+     "party": "D",
+     "email": "cpierog@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Myrna Molina",
+     "title": "County Board Member, District 1",
+     "party": "D",
+     "email": "mmolina@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Kimberley Young",
+     "title": "County Board Member, District 2",
+     "party": "D",
+     "email": "kyoung@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Ellen Nottke",
+     "title": "County Board Member, District 2",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Anita Lewis",
+     "title": "County Board Member, District 3",
+     "party": "D",
+     "email": "alewis@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Mavis Bates",
+     "title": "County Board Member, District 4",
+     "party": "D",
+     "email": "mbates@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Bill Lenert",
+     "title": "County Board Member, District 5",
+     "party": "R",
+     "email": "blenert@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Philip Silagi",
+     "title": "County Board Member, District 5",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Sonia Garcia",
+     "title": "County Board Member, District 6",
+     "party": "D",
+     "email": "sgarcia@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Alex Arroyo",
+     "title": "County Board Member, District 7",
+     "party": "D",
+     "email": "AArroyo@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Michelle Gumz",
+     "title": "County Board Member, District 8",
+     "party": "D",
+     "email": "mgumz@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Jennifer Abbatacola",
+     "title": "County Board Member, District 9",
+     "party": "R",
+     "email": "jabbatacola@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Marc A. Guttke",
+     "title": "County Board Member, District 9",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Bill Tarver",
+     "title": "County Board Member, District 10",
+     "party": "D",
+     "email": "BTarver@KaneCoBoard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Leslie Juby",
+     "title": "County Board Member, District 11",
+     "party": "D",
+     "email": "LJuby@KaneCoBoard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Julie Forbes",
+     "title": "County Board Member, District 11",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Bill Roth",
+     "title": "County Board Member, District 12",
+     "party": "R",
+     "email": "BRoth@KaneCoBoard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Michael Linder",
+     "title": "County Board Member, District 13",
+     "party": "D",
+     "email": "MLinder@KaneCoBoard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Nicolas G. \"Nico\" Jimenez",
+     "title": "County Board Member, District 13",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Jon Gripe",
+     "title": "County Board Member, District 14",
+     "party": "R",
+     "email": "jgripe@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "David Young",
+     "title": "County Board Member, District 15",
+     "party": "R",
+     "email": "DYoung@KaneCoBoard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Kate Monteleone",
+     "title": "County Board Member, District 15",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Ted Penesis",
+     "title": "County Board Member, District 16",
+     "party": "D",
+     "email": "tpenesis@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Deborah Allan",
+     "title": "County Board Member, District 17",
+     "party": "D",
+     "email": "dallan@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Rick Williams",
+     "title": "County Board Member, District 18",
+     "party": "R",
+     "email": "RWilliams@KaneCoBoard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Mohammad \"Mo\" Iqbal",
+     "title": "County Board Member, District 19",
+     "party": "D",
+     "email": "mIqbal@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Cherryl Fritz Strathmann",
+     "title": "County Board Member, District 20",
+     "party": "D",
+     "email": "cstrathmann@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Clifford Surges",
+     "title": "County Board Member, District 21",
+     "party": "R",
+     "email": "csurges@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Deborah Chabi",
+     "title": "County Board Member, District 21",
+     "party": "D",
+     "url": "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+     "from": "2026-12-07"
+    },
+    {
+     "name": "Verner (Vern) Tepe",
+     "title": "County Board Member, District 22",
+     "party": "D",
+     "email": "vtepe@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Chris Kious",
+     "title": "County Board Member, District 23",
+     "party": "D",
+     "email": "ckious@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    },
+    {
+     "name": "Jarett Sanchez",
+     "title": "County Board Member, District 24",
+     "party": "D",
+     "email": "jsanchez@kanecoboard.org",
+     "url": "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Kane County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.kanecountyil.gov/FDER/Pages/Development/BuildingAndZoning/Zoning-Petitions.aspx",
+     "email": "BerkhoutKeith@kanecountyil.gov",
+     "phone": "630-232-3495",
+     "address": "Kane County Government Center, 719 S. Batavia Ave, Building A, Geneva, IL 60134"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Keith Berkhout",
+     "title": "Kane County Zoning Planner",
+     "email": "BerkhoutKeith@kanecountyil.gov",
+     "url": "https://www.kanecountyil.gov/FDER/Pages/Development/BuildingAndZoning/Zoning-Petitions.aspx"
+    }
+   ],
+   "contact": {
+    "phone": "630-232-3400",
+    "address": "Kane County Government, 719 S. Batavia Ave, Building A, Geneva, IL 60134",
+    "label": "Kane County Government"
+   },
+   "confidence": "high",
+   "note": "ELECTION, SEVEN SEATS CHANGE HANDS. The odd-numbered districts and an unexpired two-year term in District 2 were on the 3 November 2026 ballot. The Kane County Clerk's results site, headed '2026 General Election Results - Official Contest Results' (current as of 17 November 2026), was read. Re-elected, no dates: Myrna Molina (D1, unopposed), Anita Lewis (D3, as Anita Marie Lewis), Alex Arroyo (D7, unopposed), Deborah Allan (D17, unopposed), Mohammad 'Mo' Iqbal (D19), Chris Kious (D23, as Christopher W. Kious). New from 2026-12-07: Ellen Nottke (D2 unexpired term, 5,347 to Kelly Burke, IND, 3,349; Kimberley Young was not on the ballot), Philip Silagi (D5, 4,457 to incumbent Bill Lenert 4,401, a 56-vote margin), Marc A. Guttke (D9, 5,709 to incumbent Jennifer Abbatacola 5,553), Julie Forbes (D11, 6,263 to William C. Collins 3,655; Leslie Juby was not on the ballot), Nicolas G. 'Nico' Jimenez (D13, 4,924 to Ryan Deniz 3,558; Michael Linder was not on the ballot), Kate Monteleone (D15, 4,551 to incumbent David Young 4,370) and Deborah Chabi (D21, 4,429 to incumbent Clifford Surges 3,418). The Chair's term runs to 2028 and was not on the ballot. Start date: the State Board of Elections 2026 Candidate's Guide (copy published by the DeKalb County Clerk) gives county board members 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). The roster, parties and emails come from the county's own Board Members list (the data behind its County Board Members page, which builds the page by script); the published member addresses are on kanecoboard.org. What the board can decide for a data center: Kane County zones only unincorporated land. There the Zoning Board of Appeals holds the public hearing on rezonings and special uses and the County Board votes.",
+   "sources": [
+    "https://www.kanecountyil.gov/pages/countyboard/boardMembers.aspx",
+    "https://www.kanecountyil.gov/_api/web/lists/getbytitle('Board%20Members')/items?$orderby=District",
+    "https://electionresults.kanecountyil.gov/2026-11-03/Contests/",
+    "https://www.kanecountyil.gov/FDER/Pages/Development/BuildingAndZoning/Zoning-Petitions.aspx",
+    "https://www.kanecountyil.gov/",
+    "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/07/2026candidatesguide_639195480298774670.pdf"
+   ]
+  },
+  "Sangamon County": {
+   "seat": "Springfield",
+   "website": "https://sangamonil.gov/",
+   "leadershipPage": "https://sangamonil.gov/departments/a-c/county-board/districts/members",
+   "governmentType": "County Board (29 members, one from each district); the board elects its chair",
+   "leaders": [
+    {
+     "name": "Harry \"Tom\" Fraase, Jr.",
+     "title": "County Board Member, District 1",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-1",
+     "email": "tom.fraase@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Rusty Edwards",
+     "title": "County Board Member, District 2",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-2",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "David Mendenhall",
+     "title": "County Board Member, District 3",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-3",
+     "email": "David.Mendenhall@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Lanae Clarke",
+     "title": "County Board Member, District 4",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-4",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Pam Deppe",
+     "title": "County Board Member, District 5",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-5",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Tracy Sheppard",
+     "title": "County Board Member, District 6",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-6",
+     "email": "Tracy.Sheppard@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Craig Hall",
+     "title": "County Board Member, District 7",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-7",
+     "email": "Craig.Hall@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Tom Rader",
+     "title": "County Board Member, District 8",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-8"
+    },
+    {
+     "name": "Tom Madonia, Jr.",
+     "title": "Vice Chair, County Board Member, District 9",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-9"
+    },
+    {
+     "name": "Paul Truax",
+     "title": "County Board Member, District 10",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-10",
+     "email": "paul.truax@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "James Schackmann",
+     "title": "County Board Member, District 11",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-11",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Sheila Feipel",
+     "title": "County Board Member, District 12",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-12",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Brad Miller",
+     "title": "County Board Member, District 13",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-13",
+     "email": "Brad.Miller@sangamonil.gov"
+    },
+    {
+     "name": "Joel Tjelmeland, Jr.",
+     "title": "County Board Member, District 14",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-14",
+     "email": "Joel.Tjelmeland@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Tim Krell",
+     "title": "County Board Member, District 15",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-15",
+     "email": "Tim.Krell@sangamonil.gov"
+    },
+    {
+     "name": "Nathan Caruso",
+     "title": "County Board Member, District 16",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-16"
+    },
+    {
+     "name": "Annette Fulgenzi",
+     "title": "County Board Member, District 17",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-17",
+     "email": "Annette.Fulgenzi@sangamonil.gov"
+    },
+    {
+     "name": "Sam Cahnman",
+     "title": "County Board Member, District 18",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-18",
+     "email": "Sam.Cahnman@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Vera Small",
+     "title": "County Board Member, District 19",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-19",
+     "email": "Vera.Small@sangamonil.gov"
+    },
+    {
+     "name": "Linda Douglas-Williams",
+     "title": "County Board Member, District 20",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-20",
+     "email": "Linda.Douglas-Williams@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Reggie Guyton",
+     "title": "County Board Member, District 21",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-21",
+     "email": "Reggie.Guyton@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Gina Lathan",
+     "title": "County Board Member, District 22",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-22",
+     "email": "gina.lathan@sangamonil.gov"
+    },
+    {
+     "name": "Tony DelGiorno",
+     "title": "County Board Member, District 23",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-23",
+     "email": "Tony.Delgiorno@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Andy Van Meter",
+     "title": "Chair, County Board Member, District 24",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-24",
+     "email": "Andy.VanMeter@sangamonil.gov"
+    },
+    {
+     "name": "Jennifer Deaner",
+     "title": "County Board Member, District 25",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-25"
+    },
+    {
+     "name": "Justin Davsko",
+     "title": "County Board Member, District 26",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-26",
+     "email": "Justin.Davsko@sangamonil.gov",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Abe Forsyth",
+     "title": "County Board Member, District 27",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-27",
+     "email": "abe.forsyth@sangamonil.gov"
+    },
+    {
+     "name": "Kevin McGuire",
+     "title": "County Board Member, District 28",
+     "party": "D",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-28",
+     "email": "Kevin.McGuire@sangamonil.gov"
+    },
+    {
+     "name": "Cathy Scaife",
+     "title": "County Board Member, District 29",
+     "party": "R",
+     "url": "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-29",
+     "email": "Cathy.Scaife@sangamonil.gov",
+     "until": "2026-12-07"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Sangamon County Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://sangamonil.gov/departments/a-c/building-and-zoning/zoning/zoning-board-of-appeals",
+     "phone": "217-753-6760",
+     "address": "Sangamon County Building and Zoning, 200 S. Ninth, Room 234, Springfield, IL 62701"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Trustin Harrison",
+     "title": "Zoning Administrator",
+     "url": "https://sangamonil.gov/departments/a-c/building-and-zoning/contact-us"
+    }
+   ],
+   "contact": {
+    "phone": "217-753-6650",
+    "address": "Sangamon County Board Office, 200 S. Ninth, 2nd floor, Springfield, IL 62701",
+    "label": "the Sangamon County Board Office (fax 217-753-6651)"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT CONFIRMED OFFICIAL, NO WINNER ADDED. Seventeen seats were on the 3 November 2026 ballot (Districts 1-7, 10-12, 14, 18, 20, 21, 23, 26 and 29). The Sangamon County Clerk links its results to an election-night reporting site whose data were last updated 17 November 2026; neither that site nor the clerk's page says the results are official or canvassed, and no canvass document is posted, so every holder of a seat on the ballot carries until 2026-12-07 whoever won. Unofficial leaders, not recorded as winners: incumbents ahead in Districts 1, 2, 3, 4, 6, 10, 11, 12, 14, 20, 21, 23 and 26 (Sheila Feipel, D12, 2,224 to Joel Oschwald 1,466; Reginald Guyton, D21, 1,014 to Connie Sebok 582; the rest unopposed); seats changing hands on these figures: District 5, Dan Rourke (REP, unopposed; Pam Deppe not on the ballot); District 7, Richard (Rich) King (REP) 1,599 to Tara Bergschneider (DEM) 961 (Craig Hall not on the ballot); District 18, Miguel M. Valente (DEM, unopposed; Sam Cahnman not on the ballot); District 29, Adam Davsko (REP, unopposed; Cathy Scaife not on the ballot). Re-elected incumbents carry an end date only because the official result could not be confirmed. Start date: the State Board of Elections 2026 Candidate's Guide (copy published by the DeKalb County Clerk) gives county board members 'Term begins: December 7, 2026' (55 ILCS 5/2-3009). Terms, parties and emails are from each member's district page (read 1 December 2026); members with no email there are reached through the County Board Office. Nathan Caruso (District 16) was appointed on 10 November 2026 to a term to 2028. Andy Van Meter is the board's chair and Tom Madonia, Jr. its vice-chair (appointed December 2023), both chosen by the board. What the board can decide for a data center: Sangamon County zones unincorporated land. A rezoning or conditional permitted use is heard by the Zoning Board of Appeals, reviewed by the board's Zoning and Land Use committee, and decided by the County Board. The county runs an information page on the proposed CyrusOne data center (the tracker's Waverly/Talkington Township site), with a staff report; its public hearing was held on 3 December 2025, and questions go through the county's contact form.",
+   "sources": [
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-1",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-2",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-3",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-4",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-5",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-6",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-7",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-8",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-9",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-10",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-11",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-12",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-13",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-14",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-15",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-16",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-17",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-18",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-19",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-20",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-21",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-22",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-23",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-24",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-25",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-26",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-27",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-28",
+    "https://sangamonil.gov/departments/a-c/county-board/districts/members/district-29",
+    "https://sangamonil.gov/departments/a-c/county-board/proposed-cyrusone-data-center",
+    "https://sangamonil.gov/departments/a-c/county-board/phone-directory",
+    "https://sangamonil.gov/departments/a-c/building-and-zoning/contact-us",
+    "https://sangamonil.gov/departments/a-c/building-and-zoning/zoning/zoning-board-of-appeals",
+    "https://sangamonil.gov/departments/a-c/county-clerk/elections/election-information/election-results",
+    "https://results.enr.clarityelections.com/IL/Sangamon/127490/",
+    "https://dekalbcountyclerkil.gov/wp-content/uploads/2026/07/2026candidatesguide_639195480298774670.pdf"
+   ]
+  }
+ },
+ "munis": {
+  "Effingham County|Effingham": {
+   "municipality": "City of Effingham",
+   "type": "city",
+   "website": "https://www.effinghamil.com/",
+   "bodies": [
+    {
+     "name": "Effingham City Council (Mayor and four Commissioners)",
+     "role": "governing",
+     "url": "https://www.effinghamil.com/departments/city-council/",
+     "phone": "217-342-5300",
+     "address": "City Hall, 201 E. Jefferson Avenue, P.O. Box 648, Effingham, IL 62401",
+     "members": [
+      {
+       "name": "Mike Schutzbach",
+       "title": "Mayor"
+      },
+      {
+       "name": "Larry Micenheimer",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Libby Moeller",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Hank Stephens",
+       "title": "Commissioner"
+      },
+      {
+       "name": "Jake Niebrugge",
+       "title": "Commissioner"
+      }
+     ]
+    },
+    {
+     "name": "Effingham Plan Commission",
+     "role": "planning",
+     "url": "https://www.effinghamil.com/plan-commission/",
+     "phone": "217-342-5300",
+     "address": "City Hall, 201 E. Jefferson Avenue, Effingham, IL 62401",
+     "members": [
+      {
+       "name": "Andrew Grunloh",
+       "title": "Chairman"
+      },
+      {
+       "name": "Brian Meyers",
+       "title": "Vice Chairman"
+      },
+      {
+       "name": "Don Bushue",
+       "title": "Member"
+      },
+      {
+       "name": "Michael McHugh",
+       "title": "Member"
+      },
+      {
+       "name": "Cindy Vogel",
+       "title": "Member"
+      },
+      {
+       "name": "Ken Wohltman",
+       "title": "Member"
+      },
+      {
+       "name": "Clint Spruell",
+       "title": "Member"
+      },
+      {
+       "name": "Jon Zerkel",
+       "title": "Member"
+      }
+     ]
+    },
+    {
+     "name": "Effingham Zoning Board of Appeals",
+     "role": "zoning",
+     "url": "https://www.effinghamil.com/zoning-board-of-appeals/",
+     "phone": "217-342-5300",
+     "address": "City Hall, 201 E. Jefferson Avenue, Effingham, IL 62401",
+     "members": [
+      {
+       "name": "Mike Mumm",
+       "title": "Chair"
+      },
+      {
+       "name": "Carrie Rodman",
+       "title": "Member"
+      },
+      {
+       "name": "Ken Wohltman",
+       "title": "Member"
+      },
+      {
+       "name": "Mark Thies",
+       "title": "Member"
+      },
+      {
+       "name": "Andrew Grunloh",
+       "title": "Member"
+      },
+      {
+       "name": "Brandon Weber",
+       "title": "Member"
+      },
+      {
+       "name": "Don Bushue",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Kristin Harvey",
+     "title": "Mayor's Assistant",
+     "email": "KHarvey@EffinghamIL.com",
+     "url": "https://www.effinghamil.com/departments/city-council/"
+    }
+   ],
+   "contact": {
+    "email": "KHarvey@EffinghamIL.com",
+    "phone": "217-342-5300",
+    "address": "City Hall, 201 E. Jefferson Avenue, P.O. Box 648, Effingham, IL 62401",
+    "label": "the Mayor's Assistant, Effingham City Hall"
+   },
+   "confidence": "medium",
+   "note": "WHO DECIDES IS UNCERTAIN; THE SITE IS OUTSIDE THE CITY. The example site (Gail Technology Data Center, 15244 E. 1700th Avenue; 39.16273, -88.518654) is outside every city and village on the US Census Bureau boundary file (Teutopolis Township, unincorporated Effingham County), but the Census Bureau's place layer shows the City of Effingham within 1.5 miles (2,414 m) of it. Effingham County has no zoning; the County Engineer's letter says zoning may exist within one and one-half miles of Effingham and Teutopolis where they enforce extraterritorial jurisdiction and tells applicants to check with the adjacent municipality. So if the City of Effingham's jurisdiction reaches the site, the City Council (a commission government: the Mayor and four Commissioners elected at large) decides after its Plan Commission recommends; if it does not, no local body holds a zoning vote. This record gives the City of Effingham's officials on that basis. The city's council, Plan Commission and Zoning Board of Appeals pages were read on 1 December 2026; no member emails are published, so letters go through the Mayor's Assistant. No city seat was on the 3 November 2026 ballot (councils are elected at consolidated elections in odd-numbered years).",
+   "sources": [
+    "https://www.effinghamil.com/departments/city-council/",
+    "https://www.effinghamil.com/departments/boards-and-commissions/",
+    "https://www.effinghamil.com/plan-commission/",
+    "https://www.effinghamil.com/zoning-board-of-appeals/",
+    "https://www.effinghamil.com/departments/administration/",
+    "https://effinghamcountyil.gov/wp-content/uploads/2024/04/No-Zoning-rev.pdf",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.518654&y=39.16273&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-88.518654,39.16273&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Lake County|Grayslake": {
+   "municipality": "Unincorporated Lake County (Grayslake postal name)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "GRAYSLAKE IS ONLY THE POSTAL NAME. The example site (T5 Grayslake Data Center, 30907 North Alleghany Rd; 42.313198, -88.04308) is in Fremont Township and outside every village and city on the US Census Bureau boundary file, so the Village of Grayslake does not zone it unless it is annexed. The Lake County Board decides, after a hearing before the Lake County Zoning Board of Appeals and review by its Planning, Building, Zoning and Environment Committee; see the county record. Grayslake, Hainesville, Round Lake Park, Libertyville and Mundelein all lie within 1.5 miles of the site, so an annexation request to one of them would move the decision to that village.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.04308&y=42.313198&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-88.04308,42.313198&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Logan County|Latham/ Laenna Twp": {
+   "municipality": "Unincorporated Logan County (Laenna Township, near Latham)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The example site (Hut8 Data Center, Hwy 121; 39.97475, -89.19171) is in Laenna Township and outside every village and city on the US Census Bureau boundary file; the Village of Latham is within 1.5 miles but the site is not inside it. The Logan County Board decides, after the Logan County Planning Commission and Zoning Board of Appeals; see the county record, whose board page carries the Hut 8 presentation.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-89.19171&y=39.97475&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-89.19171,39.97475&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json",
+    "https://logancountyil.gov/index.php?option=com_content&view=article&id=176&Itemid=541&lang=en"
+   ]
+  },
+  "Christian County|Palmer": {
+   "municipality": "Unincorporated Christian County (near Palmer)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "PALMER IS ONLY THE NEAREST VILLAGE. The example site (Eagle Rock Data Center, E 1100 North Road between N 800 East and N 900 East Roads; 39.504627, -89.37614) is in Bear Creek Township and outside every village and city on the US Census Bureau boundary file, and no incorporated place lies within 1.5 miles of it, so the Village of Palmer does not zone it. The Christian County Board decides; see the county record (its website could not be read).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-89.37614&y=39.504627&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-89.37614,39.504627&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Kane County|South Elgin": {
+   "municipality": "Unincorporated Kane County (South Elgin postal name)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "SOUTH ELGIN IS ONLY THE POSTAL NAME. The example site (Whiterose Partners LLC Data Center, 33W 304 Kenyon Rd; 42.00265, -88.269684) is in Elgin Township and outside every village and city on the US Census Bureau boundary file, so the Village of South Elgin does not zone it unless it is annexed. The Kane County Board decides, after a hearing before the Kane County Zoning Board of Appeals; see the county record. South Elgin, Bartlett and Elgin all lie within 1.5 miles, so an annexation would move the decision to that municipality.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-88.269684&y=42.00265&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-88.269684,42.00265&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Sangamon County|Waverly/ Talkington Twp": {
+   "municipality": "Unincorporated Sangamon County (Talkington Township, near Waverly)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The example site (CyrusOne, 13251-13627 Thayer Rd; 39.54828, -89.89837) is in Talkington Township and outside every city and village on the US Census Bureau boundary file, with no incorporated place within 1.5 miles; the City of Waverly (in Morgan County) does not zone it. The Sangamon County Board decides, after the Zoning Board of Appeals hearing; see the county record and the county's Proposed CyrusOne Data Center page.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-89.89837&y=39.54828&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-89.89837,39.54828&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json",
+    "https://sangamonil.gov/departments/a-c/county-board/proposed-cyrusone-data-center"
+   ]
+  }
+ }
+}

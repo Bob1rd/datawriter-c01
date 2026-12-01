@@ -1,0 +1,1077 @@
+{
+  "state": "TX",
+  "checked": "2026-12-01",
+  "counties": {
+    "Winkler County": {
+      "seat": "Kermit",
+      "website": "https://www.co.winkler.tx.us/",
+      "leadershipPage": "https://www.co.winkler.tx.us/186/Commissioners-Court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Charles M. Wolf",
+          "title": "County Judge",
+          "email": "Charles.wolf@co.winkler.tx.us",
+          "url": "https://www.co.winkler.tx.us/186/Commissioners-Court"
+        },
+        {
+          "name": "Billy J. Stevens",
+          "title": "Commissioner, Precinct 1",
+          "url": "https://www.co.winkler.tx.us/186/Commissioners-Court"
+        },
+        {
+          "name": "Robbie Wolf",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.co.winkler.tx.us/186/Commissioners-Court"
+        },
+        {
+          "name": "Victor Berzoza",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.co.winkler.tx.us/186/Commissioners-Court"
+        },
+        {
+          "name": "Homero Lujan",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.co.winkler.tx.us/186/Commissioners-Court"
+        }
+      ],
+      "contact": {
+        "email": "Charles.wolf@co.winkler.tx.us",
+        "phone": "432-586-6658",
+        "address": "Winkler County Courthouse, 100 E Winkler St, Kermit, TX 79745",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "NO CHANGE ON 1 JANUARY 2027. The county Elections page posts 'Winkler County Tx Precinct by Precinct official results' (a scanned Electionware summary headed 'OFFICIAL RESULTS', generated 23 November 2026, read from the page images) and the Secretary of State-format 'Election Unofficial Results Report' for the 3 November 2026 general election. County Judge - Charles M Wolf (REP, incumbent), the only candidate (shown in the official report); Commissioner Precinct 2 - Robbie Wolf (incumbent), the only candidate; Commissioner Precinct 4 - Homero Lujan (incumbent), the only candidate (these two read from the unofficial summary; both were unopposed, so the result cannot differ). Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The judge's email is from the Commissioners' Court page; the commissioners have no published email. Commissioner phones as printed on the county page: Pct 1 432-586-2233, Pct 2 432-527-3537, Pct 3 432-586-0133, Pct 4 432-586-2233. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.co.winkler.tx.us/",
+        "https://www.co.winkler.tx.us/186/Commissioners-Court",
+        "https://www.co.winkler.tx.us/directory.aspx",
+        "https://www.co.winkler.tx.us/213/Elections",
+        "https://www.co.winkler.tx.us/DocumentCenter/View/880",
+        "https://www.co.winkler.tx.us/DocumentCenter/View/877"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Bosque County": {
+      "seat": "Meridian",
+      "website": "https://www.bosquecounty.gov/",
+      "leadershipPage": "https://www.bosquecounty.gov/174/County-Commissioners",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Cindy Vanlandingham",
+          "title": "County Judge",
+          "email": "cojudgeadmin@bosquecounty.gov",
+          "url": "https://www.bosquecounty.gov/directory.aspx",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Al Poteet",
+          "title": "County Judge",
+          "url": "https://www.bosquecounty.gov/DocumentCenter/View/2881",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Billy Hall",
+          "title": "Commissioner, Precinct 1",
+          "email": "commissioner1@bosquecounty.gov",
+          "url": "https://www.bosquecounty.gov/m/directory/employee?eid=12"
+        },
+        {
+          "name": "Terry Townley",
+          "title": "Commissioner, Precinct 2",
+          "email": "bosquepct2@windstream.net",
+          "url": "https://www.bosquecounty.gov/m/directory/employee?eid=13"
+        },
+        {
+          "name": "Larry \"Shotgun\" Philipp",
+          "title": "Commissioner, Precinct 3",
+          "email": "commissioner3@bosquecounty.gov",
+          "url": "https://www.bosquecounty.gov/m/directory/employee?eid=14"
+        },
+        {
+          "name": "Gary Liardon",
+          "title": "Commissioner, Precinct 4",
+          "email": "commissioner4@bosquecounty.gov",
+          "url": "https://www.bosquecounty.gov/m/directory/employee?eid=15",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Larry Musselman",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.bosquecounty.gov/DocumentCenter/View/2881",
+          "from": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "cojudgeadmin@bosquecounty.gov",
+        "phone": "254-435-2382",
+        "address": "Bosque County, 110 South Main Street, PO Box 647, Meridian, Texas 76665",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COUNTY JUDGE AND COMMISSIONER PRECINCT 4 CHANGE ON 1 JANUARY 2027. The county's '2026 November 3rd General Election' page posts, under 'OFFICIAL RESULTS', the 'Official Grand Totals for 11.03.26' (Electionware summary headed 'OFFICIAL RESULTS', 11 of 11 precincts; a scanned document read from the page images on 1 December 2026). It shows: County Judge - Al Poteet (REP) 6,327, the only candidate on the ballot (Judge Cindy Vanlandingham was not on it); County Commissioner Pct 2 - Terry Townley (REP, incumbent) 1,455, unopposed; County Commissioner Pct 4 - Larry Musselman (REP) 1,382 (73.12%), write-in Gary Liardon (the incumbent) 336. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails and phones are from the county's staff directory; the Precinct 2 commissioner's published address is a personal (windstream.net) mailbox, as printed. Office phones: Judge 254-435-6621; Pct 1 254-435-2285; Pct 2 254-797-4242; Pct 3 254-326-5400; Pct 4 254-675-8937. The County Judge's office includes an OSSF (septic permit) clerk. Staff not otherwise collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.bosquecounty.gov/",
+        "https://www.bosquecounty.gov/174/County-Commissioners",
+        "https://www.bosquecounty.gov/177/County-Judge",
+        "https://www.bosquecounty.gov/directory.aspx",
+        "https://www.bosquecounty.gov/m/directory/employee?eid=12",
+        "https://www.bosquecounty.gov/m/directory/employee?eid=13",
+        "https://www.bosquecounty.gov/m/directory/employee?eid=14",
+        "https://www.bosquecounty.gov/m/directory/employee?eid=15",
+        "https://www.bosquecounty.gov/295/2026-November-3rd-General-Election",
+        "https://www.bosquecounty.gov/DocumentCenter/View/2881"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Victoria County": {
+      "seat": "Victoria",
+      "website": "https://www.vctx.org/",
+      "leadershipPage": "https://www.vctx.org/page/cc.CommissionersCourt",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Ben Zeller",
+          "title": "County Judge",
+          "email": "bzeller@vctx.org",
+          "url": "https://www.vctx.org/m/directory/employee?eid=11"
+        },
+        {
+          "name": "Danny Garcia",
+          "title": "Commissioner, Precinct 1",
+          "email": "dgarcia@vctx.org",
+          "url": "https://www.vctx.org/m/directory/employee?eid=12"
+        },
+        {
+          "name": "Jason Ohrt",
+          "title": "Commissioner, Precinct 2",
+          "email": "johrt@vctx.org",
+          "url": "https://www.vctx.org/m/directory/employee?eid=13"
+        },
+        {
+          "name": "Shannon Martin",
+          "title": "Commissioner, Precinct 3",
+          "email": "smartin@vctx.org",
+          "url": "https://www.vctx.org/m/directory/employee?eid=14"
+        },
+        {
+          "name": "Kenneth Sexton",
+          "title": "Commissioner, Precinct 4",
+          "email": "ksexton@vctx.org",
+          "url": "https://www.vctx.org/m/directory/employee?eid=15"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Chris Nicholson",
+          "title": "Chief of Staff, County Judge's Office",
+          "url": "https://www.vctx.org/page/cc.CommissionersCourt"
+        },
+        {
+          "name": "Maddison Heibel",
+          "title": "Projects and Planning Coordinator, County Judge's Office",
+          "url": "https://www.vctx.org/page/cc.CommissionersCourt"
+        }
+      ],
+      "contact": {
+        "email": "bzeller@vctx.org",
+        "phone": "361-575-4558",
+        "address": "Victoria County, 115 N. Bridge Street, Victoria, TX 77901",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "NO CHANGE ON 1 JANUARY 2027. The county's 'November 3 General Election' page posts the 'Official Elections Results Summary' (headed 'OFFICIAL RESULTS FINAL', certified by the Victoria County Elections Administrator). It shows: County Judge - Ben Zeller (REP, incumbent) 21,185, unopposed; County Commissioner Pct 2 - Jason D. Ohrt (REP, incumbent) 8,030, unopposed; County Commissioner Pct 4 - Kenneth Meyer Sexton (REP, incumbent) 6,317, unopposed. The county's Elections page says the canvass was scheduled for the Commissioners' Court meeting of 16 November 2026. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are from the county's staff directory entries (each 'Email' link). Precinct barn phones: Pct 1 361-575-8711, Pct 2 361-575-7932, Pct 3 361-578-8212, Pct 4 361-575-5221. The court meets most Mondays at 10:00 a.m. in Room 241 of the courthouse. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.vctx.org/",
+        "https://www.vctx.org/page/cc.CommissionersCourt",
+        "https://www.vctx.org/m/directory/employee?eid=11",
+        "https://www.vctx.org/m/directory/employee?eid=12",
+        "https://www.vctx.org/m/directory/employee?eid=13",
+        "https://www.vctx.org/m/directory/employee?eid=14",
+        "https://www.vctx.org/m/directory/employee?eid=15",
+        "https://www.vctx.org/525/Current-Election-Information",
+        "https://www.vctx.org/231/November-3-General-Election",
+        "https://www.vctx.org/DocumentCenter/View/2953"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Collin County": {
+      "seat": "McKinney",
+      "website": "https://www.collincountytx.gov/",
+      "leadershipPage": "https://www.collincountytx.gov/government/commissioners-court",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Chris Hill",
+          "title": "County Judge",
+          "email": "chill@co.collin.tx.us",
+          "url": "https://www.collincountytx.gov/government/commissioners-court/county-judge"
+        },
+        {
+          "name": "Susan Fletcher",
+          "title": "Commissioner, Precinct 1",
+          "email": "sfletcher@co.collin.tx.us",
+          "url": "https://www.collincountytx.gov/government/commissioners-court/precinct-1"
+        },
+        {
+          "name": "Cheryl Williams",
+          "title": "Commissioner, Precinct 2",
+          "email": "cdwilliams@co.collin.tx.us",
+          "url": "https://www.collincountytx.gov/government/commissioners-court/precinct-2",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Michael Slaughter",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.collincountytx.gov/docs/default-source/elections/election-results/november-3-2026---general-and-special-elections---summary-results-report---offical-final.pdf?sfvrsn=ef18b7a_3",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Darrell Hale",
+          "title": "Commissioner, Precinct 3",
+          "email": "dhale@co.collin.tx.us",
+          "url": "https://www.collincountytx.gov/government/commissioners-court/precinct-3"
+        },
+        {
+          "name": "Duncan Webb",
+          "title": "Commissioner, Precinct 4",
+          "email": "jdwebb@co.collin.tx.us",
+          "url": "https://www.collincountytx.gov/government/commissioners-court/precinct-4",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Julie Holmer",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.collincountytx.gov/docs/default-source/elections/election-results/november-3-2026---general-and-special-elections---summary-results-report---offical-final.pdf?sfvrsn=ef18b7a_3",
+          "from": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "email": "chill@co.collin.tx.us",
+        "phone": "(972) 548-4100",
+        "address": "Collin County Administration Building, 2300 Bloomdale Rd., McKinney, Texas 75071",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COMMISSIONER PRECINCTS 2 AND 4 CHANGE ON 1 JANUARY 2027. The county's Election Results page posts 'November 3, 2026 - General and Special Elections - Summary Results Report - Offical Final' (headed 'FINAL OFFICIAL'). It shows: County Judge - Chris Hill (REP, incumbent) 218,472 (50.15%), John R. Buster Brown (DEM) 217,130 (49.85%), a margin of 1,342 votes; County Commissioner Precinct 2 - Michael Slaughter (REP) 59,955, unopposed (Commissioner Cheryl Williams was not on the ballot); County Commissioner Precinct 4 - Julie Holmer (DEM) 56,688 (53.37%), Shelby Williams (REP) 49,520 (Commissioner Duncan Webb was not on the ballot). The county judge race was close; no recount notice was found on the county's elections pages on 1 December 2026, so Judge Hill is kept with no end date. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails are from each member's county page (co.collin.tx.us addresses as published). The county pages give (972) 548-4100 and (972) 424-1460 as phone numbers; all offices are at 2300 Bloomdale Rd. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.collincountytx.gov/",
+        "https://www.collincountytx.gov/government/commissioners-court",
+        "https://www.collincountytx.gov/government/commissioners-court/county-judge",
+        "https://www.collincountytx.gov/government/commissioners-court/precinct-1",
+        "https://www.collincountytx.gov/government/commissioners-court/precinct-2",
+        "https://www.collincountytx.gov/government/commissioners-court/precinct-3",
+        "https://www.collincountytx.gov/government/commissioners-court/precinct-4",
+        "https://www.collincountytx.gov/elections/election-results",
+        "https://www.collincountytx.gov/docs/default-source/elections/election-results/november-3-2026---general-and-special-elections---summary-results-report---offical-final.pdf?sfvrsn=ef18b7a_3"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Harris County": {
+      "seat": "Houston",
+      "website": "https://www.harriscountytx.gov/",
+      "leadershipPage": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Lina Hidalgo",
+          "title": "County Judge",
+          "email": "judge.hidalgo@cjo.hctx.net",
+          "url": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Letitia Plummer",
+          "title": "County Judge",
+          "url": "https://files.harrisvotes.com//harrisvotes/prd/Reports/Official-Cumulative-Results-11-10-2026-07-42-10-PM.pdf",
+          "from": "2027-01-01"
+        },
+        {
+          "name": "Rodney Ellis",
+          "title": "Commissioner, Precinct 1",
+          "email": "Comm_Ellis@cp1.hctx.net",
+          "url": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners"
+        },
+        {
+          "name": "Adrian Garcia",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners"
+        },
+        {
+          "name": "Tom S. Ramsey",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners"
+        },
+        {
+          "name": "Lesley Briones",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners"
+        }
+      ],
+      "contact": {
+        "email": "judge.hidalgo@cjo.hctx.net",
+        "phone": "(713) 274-7000",
+        "address": "Office of the County Judge, 1001 Preston, Suite 911, Houston, Texas 77002",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "COUNTY JUDGE CHANGES ON 1 JANUARY 2027. The Harris County Clerk's elections site (harrisvotes.com, Election Results archive) posts the 'Official Cumulative Results' and 'Official Canvass Results' for the 3 November 2026 General and Special Elections, both dated 10 November 2026. The cumulative report shows: County Judge - Letitia Plummer (DEM) 818,337 (60.95%), Orlando Sanchez (REP) 524,036 (39.03%) (Judge Lina Hidalgo was not on the ballot); County Commissioner Precinct 2 - Adrian Garcia (DEM, incumbent) 173,135 (65.54%), Richard Vega (REP) 91,038; County Commissioner Precinct 4 - Lesley Briones (DEM, incumbent) 189,675 (62.30%), Steve Radack (REP) 114,695. The report prints names in capitals; they are given here in ordinary case. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the 'Commissioners Court' list on the county portal (Precinct 3 is listed as 'Tom S. Ramsey, P.E.'). The judge's email and office address are from the County Judge's site (cjo.harriscountytx.gov), which is the current judge's office and will pass to the new judge. Commissioner offices: Pct 1 (713) 274-1000, 1001 Preston, 9th Floor, Comm_Ellis@cp1.hctx.net (hcp1.net); Pct 2 (713) 274-2222, 1001 Preston, 9th Floor (hcp2.com); Pct 3 pct3.com; Pct 4 1001 Preston, Suite 950 (hcp4.net). Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.harriscountytx.gov/",
+        "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+        "https://www.harriscountytx.gov/Government/Commissioners-Court",
+        "https://cjo.harriscountytx.gov/",
+        "https://www.hcp1.net/",
+        "https://www.hcp2.com/",
+        "https://www.pct3.com/",
+        "https://www.hcp4.net/",
+        "https://www.harrisvotes.com/Election-Results/Archives",
+        "https://files.harrisvotes.com//harrisvotes/prd/Reports/Official-Cumulative-Results-11-10-2026-07-42-10-PM.pdf",
+        "https://files.harrisvotes.com//harrisvotes/prd/Reports/Official-Canvass-Results-11-10-2026-08-35-10-PM.pdf"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Montgomery County": {
+      "seat": "Conroe",
+      "website": "https://www.mctx.org/",
+      "leadershipPage": "https://www.mctx.org/departments/departments_a_-_c/commissioner_s_court/county_commissioners/index.php",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Mark J. Keough",
+          "title": "County Judge",
+          "url": "https://www.mctx.org/departments/departments_a_-_c/county_judge/index.php"
+        },
+        {
+          "name": "Robert C. Walker",
+          "title": "Commissioner, Precinct 1",
+          "url": "https://www.mctx.org/departments/departments_a_-_c/commissioner_s_court/county_commissioners/index.php"
+        },
+        {
+          "name": "Charlie Riley",
+          "title": "Commissioner, Precinct 2",
+          "url": "https://www.mctx.org/departments/departments_a_-_c/commissioner_s_court/county_commissioners/index.php"
+        },
+        {
+          "name": "Ritch Wheeler",
+          "title": "Commissioner, Precinct 3",
+          "url": "https://www.mctx.org/departments/departments_a_-_c/commissioner_s_court/county_commissioners/index.php"
+        },
+        {
+          "name": "Matt Gray",
+          "title": "Commissioner, Precinct 4",
+          "url": "https://www.mctx.org/departments/departments_a_-_c/commissioner_s_court/county_commissioners/index.php"
+        }
+      ],
+      "contact": {
+        "phone": "(936) 539-7812",
+        "address": "Montgomery County Judge, 501 North Thompson St., Conroe, Texas 77301",
+        "label": "the County Judge's office"
+      },
+      "confidence": "high",
+      "note": "NO CHANGE ON 1 JANUARY 2027. The county Elections Office site (elections.mctx.org) shows 'November 3, 2026 Joint Election - Official Results' and its 'Cumulative Results' report headed 'Official Results' (121 of 121 precincts). It shows: County Judge - Mark Keough (REP, incumbent) 166,424 (65.44%), James Graf (DEM) 87,885; County Commissioner Precinct No. 2 - Charlie Riley (REP, incumbent) 59,694, unopposed; County Commissioner Precinct No. 4 - Matt Gray (REP, incumbent) 36,279, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The county pages publish no emails for the court members. Commissioner offices as printed: Pct 1, 510 Highway 75 North, Willis, TX 77378, 936-539-7815; Pct 2, 19110 Unity Park Drive, Magnolia, TX 77355, 936-539-7816 or 281-259-6492; Pct 3, 1130 Pruitt Rd, Spring, TX 77380, 936-522-9300; Pct 4, PO Box 84, New Caney, TX 77357. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.mctx.org/",
+        "https://www.mctx.org/departments/departments_a_-_c/county_judge/index.php",
+        "https://www.mctx.org/departments/departments_a_-_c/commissioner_s_court/county_commissioners/index.php",
+        "https://elections.mctx.org/",
+        "https://elections.mctx.org/Results.asp",
+        "https://elections.mctx.org/pdf/GEN110326/Cumulative%20Results.pdf"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Brazos County": {
+      "seat": "Bryan",
+      "website": "https://brazoscountytx.gov/",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "contact": {
+        "email": "thancock@brazoscountytx.gov",
+        "phone": "979-361-5770",
+        "address": "Brazos County Election Administrator's Office, 300 E. William Joel Bryan Parkway, Bryan, Texas 77803",
+        "label": "the Brazos County Elections Administrator (the only county office whose details could be read)"
+      },
+      "confidence": "low",
+      "note": "NO NAMES GIVEN: the county's website (brazoscountytx.gov) and its elections site (elections.brazoscountytx.gov, reached from brazosvotes.org) refused every request made for this research on 1 December 2026 (HTTP 403), so the commissioners court roster and the 3 November 2026 results for the county judge and the two commissioner seats on that ballot could not be read. The only county contact details given are the Elections Administrator's, as printed in the City of Bryan's notice of runoff election. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://brazoscountytx.gov/",
+        "https://www.bryantx.gov/news/posts/notice-of-runoff-election/"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Lubbock County": {
+      "seat": "Lubbock",
+      "website": "https://www.lubbockcounty.gov/",
+      "leadershipPage": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "leaders": [
+        {
+          "name": "Curtis Parrish",
+          "title": "County Judge",
+          "email": "cparrish@lubbockcounty.gov",
+          "url": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Mike Dalby",
+          "title": "Commissioner, Precinct 1",
+          "email": "MDalby@lubbockcounty.gov",
+          "url": "https://www.lubbockcounty.gov/department/index.php?structureid=7"
+        },
+        {
+          "name": "Jason Corley",
+          "title": "Commissioner, Precinct 2",
+          "email": "JECorley@lubbockcounty.gov",
+          "url": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+          "until": "2027-01-01"
+        },
+        {
+          "name": "Cary Shaw",
+          "title": "Commissioner, Precinct 3",
+          "email": "CShaw@lubbockcounty.gov",
+          "url": "https://www.lubbockcounty.gov/department/index.php?structureid=7"
+        },
+        {
+          "name": "Jordan Rackler",
+          "title": "Commissioner, Precinct 4",
+          "email": "JRackler@lubbockcounty.gov",
+          "url": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+          "until": "2027-01-01"
+        }
+      ],
+      "contact": {
+        "phone": "(806) 775-1335",
+        "address": "Lubbock County Commissioners Court, 904 Broadway St, Suite 101, Lubbock, TX 79401",
+        "email": "cparrish@lubbockcounty.gov",
+        "label": "the Commissioners Court office"
+      },
+      "confidence": "medium",
+      "note": "ELECTION RESULT NOT READ. The roster, emails and phones are from the county's Commissioner's Court page (read 1 December 2026), which gives service dates of 2019-current for the judge, 2025-current for Precincts 1 to 3 and 2023-current for Precinct 4. The county judge and two commissioner seats (Precincts 2 and 4 on the usual Texas cycle) were on the 3 November 2026 ballot, but the county elections site (votelubbock.org) refused every request (HTTP 403 or an empty response), so the official results could not be read. Following the rule for an unread result, the judge and the Precinct 2 and 4 commissioners carry an end date of 1 January 2027; if they were re-elected, they simply continue. Which two commissioner seats were on the ballot was not confirmed on an official page. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The court meets on the 2nd and 4th Mondays at 10:00 a.m. in the Commissioner's Courtroom, 5th floor of the courthouse, 904 Broadway. The page links tax abatement notices (Dura-Line LLC, Leprino Foods). Judge's office phone 806-775-1679; road maintenance 806-775-1665. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.lubbockcounty.gov/",
+        "https://www.lubbockcounty.gov/departments",
+        "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+        "https://www.votelubbock.org/"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Johnson County": {
+      "seat": "Cleburne",
+      "website": "https://www.johnsoncountytx.org/",
+      "leadershipPage": "https://www.johnsoncountytx.org/government/county-judge",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "confidence": "low",
+      "note": "NO NAMES OR CONTACT DETAILS GIVEN: the county's website (johnsoncountytx.org, including its elections office pages) refused every request made for this research on 1 December 2026 (HTTP 403 'Access Denied'), so neither the commissioners court roster nor the 3 November 2026 results for the county judge and the two commissioner seats on that ballot could be read. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://www.johnsoncountytx.org/",
+        "https://www.johnsoncountytx.org/government/county-judge"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Hays County": {
+      "seat": "San Marcos",
+      "website": "https://hayscountytx.gov/",
+      "leadershipPage": "https://hayscountytx.gov/court-members",
+      "governmentType": "Commissioners Court (county judge + 4 commissioners)",
+      "confidence": "low",
+      "note": "NO NAMES OR CONTACT DETAILS GIVEN: the county's website (hayscountytx.gov) refused every request made for this research on 1 December 2026 (HTTP 403), and the official canvass for the 3 November 2026 general election could not be found on the county's document host (egovlink.com, where earlier Hays canvass reports are posted). The county judge and two commissioner seats were on that ballot; news reports describe a change of county judge, but no name is given here because no official page could be read. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "sources": [
+        "https://hayscountytx.gov/",
+        "https://hayscountytx.gov/court-members",
+        "https://hayscountytx.gov/county-commissioners"
+      ],
+      "checked": "2026-12-01"
+    }
+  },
+  "munis": {
+    "Winkler County|Wink": {
+      "municipality": "Unincorporated Winkler County, south-east of Wink",
+      "type": "unincorporated community",
+      "note": "The example site (Black Pearl Data Center, 11786 Co Rd 209, at 31.6948, -103.0831) is about 9 km south-east of the Town of Wink and outside any city's limits: the U.S. Census Bureau geocoder (current incorporated-place layer) returns no incorporated place for these coordinates. 'Wink' is only the postal name here. No city zoning applies; the Winkler County Commissioners Court decides county tax abatements, subdivision plats and county road and drainage rules.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-103.08312&y=31.694809&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ]
+    },
+    "Bosque County|Whitney": {
+      "municipality": "Unincorporated Bosque County (Whitney postal name)",
+      "type": "unincorporated community",
+      "note": "The example site (CyrusOne DFW10, next to the Thad Hill Energy Center, at 31.8607, -97.3586) is in Bosque County outside any city's limits: the U.S. Census Bureau geocoder (current incorporated-place layer) returns no incorporated place for these coordinates. Whitney is the postal name only; the site is not inside the City of Whitney. No city zoning applies; the Bosque County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.35856&y=31.860664&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ]
+    },
+    "Victoria County|Victoria": {
+      "municipality": "Unincorporated Victoria County (Port of Victoria)",
+      "type": "unincorporated community",
+      "note": "The example site (Crusoe / Blue Energy data center at the Port of Victoria, 28.6891, -96.9617) is south of the City of Victoria and outside any city's limits: the U.S. Census Bureau geocoder (current incorporated-place layer) returns no incorporated place for these coordinates. 'Victoria' is the postal name. The City of Victoria council does not zone there. The Victoria County Commissioners Court is the local general-purpose body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "high",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.96172&y=28.689142&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ]
+    },
+    "Collin County|Plano": {
+      "municipality": "City of Plano",
+      "type": "city",
+      "website": "https://www.plano.gov/",
+      "bodies": [
+        {
+          "name": "Plano City Council",
+          "role": "governing",
+          "url": "https://plano.legistar.com/DepartmentDetail.aspx?ID=54229&GUID=DCD13BF4-54AF-4058-9884-05E1045CA4A2&Mode=MainBody",
+          "email": "councilcomments@plano.gov",
+          "phone": "972-941-7152",
+          "address": "Plano Municipal Center, 1520 K Avenue, Plano, TX 75074",
+          "members": [
+            {
+              "name": "John Muns",
+              "title": "Mayor",
+              "email": "johnmuns@plano.gov"
+            },
+            {
+              "name": "Rick Horne",
+              "title": "Mayor Pro Tem",
+              "email": "rickhorne@plano.gov"
+            },
+            {
+              "name": "Vidal Quintanilla",
+              "title": "Deputy Mayor Pro Tem",
+              "email": "VidalQuintanilla@plano.gov"
+            },
+            {
+              "name": "Bob Kehr",
+              "title": "Council Member",
+              "email": "BobKehr@plano.gov"
+            },
+            {
+              "name": "Chris Downs",
+              "title": "Council Member",
+              "email": "ChrisDowns@plano.gov"
+            },
+            {
+              "name": "Maria Tu",
+              "title": "Council Member",
+              "email": "mtu@plano.gov"
+            },
+            {
+              "name": "Steve Lavine",
+              "title": "Council Member",
+              "email": "SteveLavine@plano.gov"
+            },
+            {
+              "name": "Shun Thomas",
+              "title": "Council Member",
+              "email": "ShunThomas@plano.gov"
+            }
+          ]
+        },
+        {
+          "name": "Plano Planning & Zoning Commission",
+          "role": "planning",
+          "url": "https://plano.legistar.com/View.ashx?M=A&ID=1461594&GUID=CB27A554-C940-43DF-948F-8DE7D3622CF7",
+          "phone": "972-941-7152",
+          "address": "Plano Municipal Center, 1520 K Avenue, Plano, TX 75074"
+        }
+      ],
+      "contact": {
+        "email": "councilcomments@plano.gov",
+        "phone": "972-941-7152",
+        "address": "Plano Municipal Center, 1520 K Avenue, Plano, TX 75074",
+        "label": "the City Council"
+      },
+      "confidence": "medium",
+      "note": "The example site (Aligned DFW Plano campus, 2800 Summit Avenue, 33.0092, -96.6745) is inside the City of Plano on the U.S. Census Bureau geocoder, so the Plano City Council decides zoning after a recommendation from the Planning & Zoning Commission. Council roster and emails were read from the city's Legistar body page (people list with terms: Muns, Kehr, Downs, Tu and Quintanilla to 31 May 2029; Horne, Thomas and Lavine to 31 May 2027) and match the member list on plano.gov's Mayor and City Council page. Plano holds its city elections in May, so the 3 November 2026 ballot did not change the council. Place numbers were not shown on any page that could be read. The council's comment address and City Hall address are from the 23 November 2026 council agenda; the phone given is the number that agenda prints for help with accessibility requests (the city's own website served only page menus to scripted requests). The Planning & Zoning Commission's members could not be read: the plano.gov pages served no body text, and the Legistar body page lists only four people without titles, which is not the full commission, so no names are given. Its meetings are at 1520 K Avenue (Senator Florence Shapiro Council Chambers); comments on zoning cases go through share.plano.gov/ZoningResponse.",
+      "sources": [
+        "https://www.plano.gov/mayor-and-city-council",
+        "https://plano.legistar.com/DepartmentDetail.aspx?ID=54229&GUID=DCD13BF4-54AF-4058-9884-05E1045CA4A2&Mode=MainBody",
+        "https://plano.legistar.com/DepartmentDetail.aspx?ID=54241&GUID=B98AD5BA-22C2-433F-BF1B-BC60FF320E53&Mode=MainBody",
+        "https://plano.legistar.com/View.ashx?M=A&ID=1445992&GUID=C085C136-B7B3-4F9E-AF5A-DD6D7D13F170",
+        "https://plano.legistar.com/View.ashx?M=A&ID=1461594&GUID=CB27A554-C940-43DF-948F-8DE7D3622CF7",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.6745&y=33.00918&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Harris County|Houston": {
+      "municipality": "City of Houston",
+      "type": "city",
+      "website": "https://www.houstontx.gov/",
+      "bodies": [
+        {
+          "name": "Houston City Council",
+          "role": "governing",
+          "url": "https://www.houstontx.gov/council/",
+          "phone": "832.393.0791",
+          "address": "City Hall, 901 Bagby, Second Floor, Houston, TX 77002",
+          "members": [
+            {
+              "name": "John Whitmire",
+              "title": "Mayor",
+              "email": "mayor@houstontx.gov",
+              "url": "https://www.houstontx.gov/mayor/"
+            },
+            {
+              "name": "Amy Peck",
+              "title": "Council Member, District A (Vice Mayor Pro Tem)",
+              "email": "districta@houstontx.gov"
+            },
+            {
+              "name": "Tarsha Jackson",
+              "title": "Council Member, District B",
+              "email": "districtb@houstontx.gov"
+            },
+            {
+              "name": "Joe Panzarella",
+              "title": "Council Member, District C",
+              "email": "districtc@houstontx.gov"
+            },
+            {
+              "name": "Carolyn Evans-Shabazz",
+              "title": "Council Member, District D",
+              "email": "districtd@houstontx.gov"
+            },
+            {
+              "name": "Fred Flickinger",
+              "title": "Council Member, District E",
+              "email": "districte@houstontx.gov"
+            },
+            {
+              "name": "Tiffany D. Thomas",
+              "title": "Council Member, District F",
+              "email": "districtf@houstontx.gov"
+            },
+            {
+              "name": "Mary Nan Huffman",
+              "title": "Council Member, District G",
+              "email": "districtg@houstontx.gov"
+            },
+            {
+              "name": "Mario Castillo",
+              "title": "Council Member, District H",
+              "email": "districth@houstontx.gov"
+            },
+            {
+              "name": "Joaquin Martinez",
+              "title": "Council Member, District I",
+              "email": "districti@houstontx.gov"
+            },
+            {
+              "name": "Edward Pollard",
+              "title": "Council Member, District J",
+              "email": "districtj@houstontx.gov"
+            },
+            {
+              "name": "Martha Castex-Tatum",
+              "title": "Council Member, District K (Mayor Pro Tem)",
+              "email": "districtk@houstontx.gov"
+            },
+            {
+              "name": "Julian Ramirez",
+              "title": "Council Member, At-Large Position 1",
+              "email": "atlarge1@houstontx.gov"
+            },
+            {
+              "name": "Willie Davis",
+              "title": "Council Member, At-Large Position 2",
+              "email": "atlarge2@houstontx.gov"
+            },
+            {
+              "name": "Twila Carter",
+              "title": "Council Member, At-Large Position 3",
+              "email": "atlarge3@houstontx.gov"
+            },
+            {
+              "name": "Alejandra Salinas",
+              "title": "Council Member, At-Large Position 4",
+              "email": "atlarge4@houstontx.gov"
+            },
+            {
+              "name": "Sallie Alcorn",
+              "title": "Council Member, At-Large Position 5",
+              "email": "atlarge5@houstontx.gov"
+            }
+          ]
+        },
+        {
+          "name": "Houston Planning Commission",
+          "role": "planning",
+          "url": "https://houstontx.gov/planning/Commissions/commiss_plan.html",
+          "email": "speakercomments.pc@houstontx.gov",
+          "phone": "832.393.6600",
+          "address": "Planning & Development Department, 611 Walker, 6th Floor, Houston, TX 77002",
+          "members": [
+            {
+              "name": "Lisa Clark",
+              "title": "Chair"
+            },
+            {
+              "name": "M. Sonny Garza",
+              "title": "Vice Chair"
+            },
+            {
+              "name": "Bill Baldwin",
+              "title": "Member"
+            },
+            {
+              "name": "Brooks Ballard",
+              "title": "Member"
+            },
+            {
+              "name": "Barbara A. Carroll",
+              "title": "Member"
+            },
+            {
+              "name": "Adrian Garcia",
+              "title": "Member"
+            },
+            {
+              "name": "KP George",
+              "title": "Member"
+            },
+            {
+              "name": "Rodney Heisch",
+              "title": "Member"
+            },
+            {
+              "name": "Daimian S. Hines",
+              "title": "Member"
+            },
+            {
+              "name": "Randall L. Jones",
+              "title": "Member"
+            },
+            {
+              "name": "Lydia Mares",
+              "title": "Member"
+            },
+            {
+              "name": "Beatrice Naranjo",
+              "title": "Member"
+            },
+            {
+              "name": "Cindy Pham",
+              "title": "Member"
+            },
+            {
+              "name": "Stephen Pierce",
+              "title": "Member"
+            },
+            {
+              "name": "Linda Porras-Pirtle",
+              "title": "Member"
+            },
+            {
+              "name": "Juliet Serem",
+              "title": "Member"
+            },
+            {
+              "name": "Dekecha Shepherd",
+              "title": "Member"
+            },
+            {
+              "name": "Megan R. Sigler",
+              "title": "Member"
+            },
+            {
+              "name": "Mark Sikes",
+              "title": "Member"
+            },
+            {
+              "name": "Ritch Wheeler",
+              "title": "Member"
+            },
+            {
+              "name": "Vonn Tran",
+              "title": "Secretary"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "email": "mayor@houstontx.gov",
+        "phone": "832.393.0791",
+        "address": "City Hall, 901 Bagby, Houston, TX 77002",
+        "label": "the Mayor's office / Administrative Office of City Council (phone)"
+      },
+      "confidence": "high",
+      "note": "The example site (CyrusOne Houston West III, 1003 Corporate Centre Dr, 29.8440, -95.5609) is inside the City of Houston on the U.S. Census Bureau geocoder. HOUSTON HAS NO ZONING: the Planning Department's page links a 'No Zoning Letter'. Development is governed by the city's land development ordinance (Chapter 42), which the City Council adopts; the Planning Commission approves plats and decides variances from Chapter 42, but its page says its platting authority 'does not extend to land use', so it cannot refuse a plat because of the intended use. Council members and the mayor are elected every four years with terms beginning 2 January (council page); the next city election is not the 3 November 2026 ballot, so no change is expected. The council page names Martha Castex-Tatum as Mayor Pro-Tem and Amy Peck as Vice Mayor Pro-Tem; it prints names in capitals, given here in ordinary case. Council district phones are on the council page (832.393.30xx). Planning Commission members are as listed on its page; 'Honorable' members Adrian Garcia (also Harris County Commissioner, Precinct 2), KP George and Ritch Wheeler are listed without their other offices; the page also lists alternate and ex-officio members, not given here. Vonn Tran is listed as the commission's Secretary.",
+      "sources": [
+        "https://www.houstontx.gov/council/",
+        "https://www.houstontx.gov/mayor/",
+        "https://houstontx.gov/council/aocc.html",
+        "https://www.houstontx.gov/planning/",
+        "https://houstontx.gov/planning/Commissions/commiss_plan.html",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.5609&y=29.84402&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Montgomery County|Willis": {
+      "municipality": "City of Willis",
+      "type": "city",
+      "website": "https://www.ci.willis.tx.us/",
+      "bodies": [
+        {
+          "name": "Willis City Council",
+          "role": "governing",
+          "url": "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+          "email": "mquintanilla@ci.willis.tx.us",
+          "phone": "936-856-4611",
+          "address": "City of Willis, 200 N. Bell St., Willis, TX 77378",
+          "members": [
+            {
+              "name": "William Brown",
+              "title": "Mayor",
+              "email": "wbrown@willistx.gov",
+              "url": "https://www.ci.willis.tx.us/directory.aspx"
+            },
+            {
+              "name": "Ashley Nixon",
+              "title": "Council Member No. 1",
+              "email": "anixon@willistx.gov"
+            },
+            {
+              "name": "Barney Stone",
+              "title": "Council Member No. 2",
+              "email": "bstone@willistx.gov"
+            },
+            {
+              "name": "Thomas Belinoski",
+              "title": "Council Member No. 3",
+              "email": "tbelinoski@willistx.gov"
+            },
+            {
+              "name": "Thomas Luster",
+              "title": "Council Member No. 4",
+              "email": "tluster@willistx.gov"
+            },
+            {
+              "name": "Kaye Maglitto",
+              "title": "Council Member No. 5",
+              "email": "kmaglitto@willistx.gov",
+              "url": "https://www.ci.willis.tx.us/86/Mayor-City-Council"
+            }
+          ]
+        },
+        {
+          "name": "Willis Planning & Zoning Commission",
+          "role": "planning",
+          "url": "https://www.ci.willis.tx.us/238/Planning-Zoning-Commission",
+          "email": "jcross@willistx.gov",
+          "phone": "936-856-4611",
+          "address": "City of Willis, 200 N. Bell St., Willis, TX 77378"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Jeff Cross",
+          "title": "Director of Community Development",
+          "email": "jcross@willistx.gov",
+          "url": "https://www.ci.willis.tx.us/178/Planning-Zoning"
+        }
+      ],
+      "contact": {
+        "email": "mquintanilla@ci.willis.tx.us",
+        "phone": "936-856-4611",
+        "address": "City of Willis, 200 N. Bell St., Willis, TX 77378",
+        "label": "the City Secretary (City Council)"
+      },
+      "confidence": "high",
+      "note": "The example site (Willis Data Center, 606 TX-75, 30.4308, -95.4817) is inside the City of Willis on the U.S. Census Bureau geocoder, so the Willis City Council is the deciding local body, with the Planning & Zoning Commission reviewing plats and recommending zoning changes. Mayor and council were read from the city's 'Mayor & City Council' page and staff directory (Council Member No. 5 Kaye Maglitto's number is from the 'Mayor & City Council' page). Willis holds its city elections in May, so the 3 November 2026 ballot did not change the council. The council meets at 5:30 p.m. on the third Tuesday of each month at 200 N Bell Street. The Planning & Zoning Commission page lists its duties (nine members appointed by the mayor with council approval; 'currently three vacancies') but publishes no member names, so none are given; its contact here is the Director of Community Development. No zoning board of adjustment is listed among the city's boards and commissions. The mayor's directory phone is 936-380-7369; the City Manager's email (sipaye@willistx.gov) and the City Secretary's (mquintanilla@willistx.gov) are in the staff directory.",
+      "sources": [
+        "https://www.ci.willis.tx.us/86/Mayor-City-Council",
+        "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+        "https://www.ci.willis.tx.us/directory.aspx",
+        "https://www.ci.willis.tx.us/238/Planning-Zoning-Commission",
+        "https://www.ci.willis.tx.us/178/Planning-Zoning",
+        "https://www.ci.willis.tx.us/84/Boards-Commissions",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-95.4817&y=30.43083&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Brazos County|Bryan": {
+      "municipality": "City of Bryan",
+      "type": "city",
+      "website": "https://www.bryantx.gov/",
+      "bodies": [
+        {
+          "name": "Bryan City Council",
+          "role": "governing",
+          "url": "https://www.bryantx.gov/mayor-city-council/",
+          "email": "CouncilWeb@bryantx.gov",
+          "phone": "979-209-5008",
+          "address": "Bryan City Hall, 300 S. Texas Ave., Bryan, TX 77803 (mail: City of Bryan, P.O. Box 1000, Bryan, TX 77805)",
+          "members": [
+            {
+              "name": "Bobby Gutierrez",
+              "title": "Mayor"
+            },
+            {
+              "name": "Paul Torres",
+              "title": "Councilmember, Single Member District 1"
+            },
+            {
+              "name": "Ray Arrington",
+              "title": "Councilmember, Single Member District 2"
+            },
+            {
+              "name": "Jared Salvato",
+              "title": "Councilmember, Single Member District 3"
+            },
+            {
+              "name": "James Edge",
+              "title": "Councilmember, Single Member District 4 (Mayor Pro Tem)"
+            },
+            {
+              "name": "Marca Ewers-Shurtleff",
+              "title": "Councilmember, Single Member District 5"
+            },
+            {
+              "name": "Kevin Boriskie",
+              "title": "Councilmember, At Large, Place 6"
+            }
+          ]
+        },
+        {
+          "name": "Bryan Planning and Zoning Commission",
+          "role": "planning",
+          "url": "https://onboard.bryantx.gov/board/1751",
+          "phone": "979-209-5030",
+          "address": "Bryan City Hall, 300 S. Texas Ave., Bryan, TX 77803 (mail: City of Bryan, P.O. Box 1000, Bryan, TX 77805)",
+          "members": [
+            {
+              "name": "Leo Gonzalez",
+              "title": "Member, Seat 1"
+            },
+            {
+              "name": "John R. Clark",
+              "title": "Member, Seat 2"
+            },
+            {
+              "name": "Clint Cooper",
+              "title": "Member, Seat 3"
+            },
+            {
+              "name": "Anne Catherine McBroom Balke",
+              "title": "Member, Seat 4"
+            },
+            {
+              "name": "Clayton Watson",
+              "title": "Member, Seat 5"
+            },
+            {
+              "name": "Jack Allen Valerius, Jr.",
+              "title": "Member, Seat 6"
+            },
+            {
+              "name": "Greg S. Owens",
+              "title": "Member, Seat 7"
+            },
+            {
+              "name": "Steven Nash Porter, Jr",
+              "title": "Member, Seat 8"
+            },
+            {
+              "name": "Andrew Harlan Ball",
+              "title": "Member, Seat 9"
+            }
+          ]
+        },
+        {
+          "name": "Bryan Zoning Board of Adjustment",
+          "role": "zoning",
+          "url": "https://onboard.bryantx.gov/board/1759",
+          "phone": "979-209-5030",
+          "address": "Bryan City Hall, 300 S. Texas Ave., Bryan, TX 77803 (mail: City of Bryan, P.O. Box 1000, Bryan, TX 77805)",
+          "members": [
+            {
+              "name": "Matt Barton",
+              "title": "Member, Seat 1"
+            },
+            {
+              "name": "Daryl Gene Massey",
+              "title": "Member, Seat 2"
+            },
+            {
+              "name": "Glenda C. Mariott",
+              "title": "Member, Seat 3"
+            },
+            {
+              "name": "Steven Nash Porter, Jr",
+              "title": "Member, Seat 4"
+            },
+            {
+              "name": "Andre P. Malone",
+              "title": "Member, Seat 5"
+            },
+            {
+              "name": "Lynred Crookshank Hoepfner",
+              "title": "Alternate, Seat 6"
+            },
+            {
+              "name": "James Addison Suydam",
+              "title": "Alternate, Seat 7"
+            }
+          ]
+        }
+      ],
+      "staff": [
+        {
+          "name": "Allison Kay",
+          "title": "Planning Administrator",
+          "url": "https://onboard.bryantx.gov/board/1751"
+        }
+      ],
+      "contact": {
+        "email": "CouncilWeb@bryantx.gov",
+        "phone": "979-209-5008",
+        "address": "Bryan City Hall, 300 S. Texas Ave., Bryan, TX 77803 (mail: City of Bryan, P.O. Box 1000, Bryan, TX 77805)",
+        "label": "the Mayor and City Council"
+      },
+      "confidence": "high",
+      "note": "The example site (Research and AI Compute Center, 3100 TX-47, 30.6421, -96.4703) is inside the City of Bryan on the U.S. Census Bureau geocoder, so the Bryan City Council decides zoning after the Planning and Zoning Commission's recommendation; the Zoning Board of Adjustment hears variances. DISTRICT 2 RUNOFF: Bryan elected its mayor and Single Member Districts 1 and 2 on 3 November 2026. The city's Elections page says no District 2 candidate won 50%, so Chrissy Ransome and Jeannette Stewart Moseley go to a runoff on Saturday 12 December 2026; Councilmember Ray Arrington, who ran, is not in it. No District 2 successor is added and no end date is given for Mr Arrington, because the runoff winner and the date the new member takes office are not yet known. The council page already shows Mayor Bobby Gutierrez and District 1 Councilmember Paul Torres with terms running to November 2030, i.e. re-elected (the city's own results page could not be read: it loads by script and says results are unofficial until canvass). All members share the council mailbox CouncilWeb@bryantx.gov and phone 979-209-5008 (City Secretary, who runs city elections). Commission and board rosters are from the city's OnBoard system: P&Z (nine seats, 0 vacancies; seats 1 to 3 have terms ending 31 December 2026) contact Allison Kay, Planning Administrator, 979-209-5030; ZBA (five members and two alternates; several terms end 31 December 2026) contact Mikaela Dickenson, Staff Planner. Steven Nash Porter, Jr is listed on both bodies.",
+      "sources": [
+        "https://www.bryantx.gov/mayor-city-council/",
+        "https://www.bryantx.gov/elections/",
+        "https://docs.bryantx.gov/electionresults/",
+        "https://www.bryantx.gov/news/posts/notice-of-runoff-election/",
+        "https://www.bryantx.gov/city-secretarys-office/boards-commissions-committees/",
+        "https://onboard.bryantx.gov/board/1751",
+        "https://onboard.bryantx.gov/board/1759",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-96.47028&y=30.642149&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Lubbock County|Lubbock": {
+      "municipality": "City of Lubbock",
+      "type": "city",
+      "website": "https://www.mylubbock.us/",
+      "confidence": "low",
+      "note": "The example site (Texas Solarworks LLC, E Municipal Dr, 33.6203, -101.7919) is inside the City of Lubbock on the U.S. Census Bureau geocoder, so the Lubbock City Council decides zoning after its Planning and Zoning Commission reports. NO NAMES GIVEN: the city's website (mylubbock.us, also reached from ci.lubbock.tx.us) refused every request on 1 December 2026 (HTTP 403), and its Legistar portal returned an empty page, so neither the council nor the commission roster nor any contact details could be read.",
+      "sources": [
+        "https://www.mylubbock.us/",
+        "https://lubbock.legistar.com/Departments.aspx",
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-101.7919&y=33.62028&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ],
+      "checked": "2026-12-01"
+    },
+    "Johnson County|Venus": {
+      "municipality": "Unincorporated Johnson County, near Venus",
+      "type": "unincorporated community",
+      "note": "The example site ('Midlothian 6 Data Center', Farm-to-Market 157, 32.3797, -97.0997) is in Johnson County outside any city's limits: the U.S. Census Bureau geocoder (current incorporated-place layer) returns no incorporated place for these coordinates. Venus is the postal name (and the project is named for Midlothian); neither city zones the site unless it has annexed the land since the boundary file. No city zoning applies; the Johnson County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.0997&y=32.3797&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ]
+    },
+    "Hays County|New Braunfels": {
+      "municipality": "Unincorporated Hays County, near San Marcos (tracker says New Braunfels)",
+      "type": "unincorporated community",
+      "note": "THE TRACKER'S PLACE IS WRONG FOR THE ADDRESS. The example site (CloudBurst Data Center, 2955 Francis Harris Lane, 29.7620, -97.9909) is in Hays County, not in the City of New Braunfels: the U.S. Census Bureau geocoder returns Hays County and no incorporated place for these coordinates. It is near San Marcos but outside its limits on that boundary file; if San Marcos has annexed the land since, its council would zone it. No city zoning applies otherwise; the Hays County Commissioners Court is the local body (tax abatements, subdivision plats, county road rules), and it cannot zone.",
+      "confidence": "medium",
+      "sources": [
+        "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-97.9909&y=29.76201&benchmark=Public_AR_Current&vintage=Current_Current&layers=Incorporated%20Places,Counties&format=json"
+      ]
+    }
+  }
+}

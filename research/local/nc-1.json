@@ -1,0 +1,470 @@
+{
+ "state": "NC",
+ "checked": "2026-12-01",
+ "counties": {
+  "Lee County": {
+   "seat": "Sanford",
+   "website": "https://leecountync.gov/",
+   "leadershipPage": "https://leecountync.gov/government/board_of_commissions/comm_roster.php",
+   "governmentType": "Board of Commissioners (7: 4 districts, 3 at-large)",
+   "leaders": [
+    {
+     "name": "Samantha Martin",
+     "title": "Chair, At-Large",
+     "email": "samantha.martin@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php"
+    },
+    {
+     "name": "Andre Knecht",
+     "title": "Vice Chair, District III",
+     "email": "aknecht@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php"
+    },
+    {
+     "name": "Cameron Sharpe",
+     "title": "Commissioner, At-Large",
+     "email": "csharpe@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php"
+    },
+    {
+     "name": "Mark Lovick",
+     "title": "Commissioner, At-Large",
+     "email": "mlovick@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php"
+    },
+    {
+     "name": "Robert T. Reives",
+     "title": "Commissioner, District I",
+     "email": "rreives@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php"
+    },
+    {
+     "name": "Kirk D. Smith",
+     "title": "Commissioner, District II",
+     "email": "ksmith@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php"
+    },
+    {
+     "name": "Eric Davidson",
+     "title": "Commissioner, District IV",
+     "email": "eric.davidson@leecountync.gov",
+     "url": "https://leecountync.gov/government/board_of_commissions/comm_roster.php",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Jamey Laudate",
+     "title": "Commissioner, District IV",
+     "party": "D",
+     "url": "https://er.ncsbe.gov/?election_dt=11/03/2026&county_id=53&office=ALL&contest=0",
+     "from": "2026-12-07"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Lee County Planning Board",
+     "role": "planning",
+     "url": "https://leecountync.gov/Document%20Center/Department/Planning%20Board/2026-2027%20FY%20LCPB-Roster%20(Amy%20McNeill).pdf",
+     "email": "amy.mcneill@sanfordnc.net",
+     "phone": "919-718-4656",
+     "address": "Sanford/Lee County Community Development, 115 Chatham Street, Suite 1, Sanford, NC 27330",
+     "members": [
+      {
+       "name": "Jonathan Hilliard",
+       "title": "Chair"
+      },
+      {
+       "name": "Stephen Baber",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Darrik Farmer",
+       "title": "Member"
+      },
+      {
+       "name": "Rex Hair",
+       "title": "Member"
+      },
+      {
+       "name": "Brad Kelly",
+       "title": "Member"
+      },
+      {
+       "name": "Kristen Mellette",
+       "title": "Member"
+      },
+      {
+       "name": "Chanel Simpson",
+       "title": "Member"
+      },
+      {
+       "name": "Chuck Baker",
+       "title": "1st Alternate"
+      },
+      {
+       "name": "Jeremy Cleary",
+       "title": "2nd Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Lee County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://leecountync.gov/departments/lee_county_board_of_adjustment/index.php",
+     "phone": "919-718-4656",
+     "address": "Sanford/Lee County Community Development, 115 Chatham Street, Suite 1, Sanford, NC 27330"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Lisa G. Minter",
+     "title": "County Manager",
+     "url": "https://leecountync.gov/departments/county_manager/index.php"
+    },
+    {
+     "name": "Hailey Hall",
+     "title": "Clerk to the Board of County Commissioners",
+     "email": "hhall@leecountync.gov",
+     "url": "https://leecountync.gov/departments/county_manager/index.php"
+    },
+    {
+     "name": "Marshall Downey",
+     "title": "Director, Sanford/Lee County Community Development",
+     "email": "marshall.downey@sanfordnc.net",
+     "url": "https://leecountync.gov/Document%20Center/Department/Planning%20Board/2026-2027%20FY%20LCPB-Roster%20(Amy%20McNeill).pdf"
+    }
+   ],
+   "contact": {
+    "email": "hhall@leecountync.gov",
+    "phone": "919-718-4605",
+    "address": "408 Summit Drive, Sanford, NC 27330",
+    "label": "the Clerk to the Board of Commissioners"
+   },
+   "confidence": "high",
+   "note": "Roster, districts, emails and terms read on the county's commissioner roster page. Districts I-IV (terms expiring 12/2026) were on the 3 November 2026 ballot. The State Board of Elections results feed, titled '11/03/2026 OFFICIAL GENERAL ELECTION RESULTS - LEE' (county canvass submitted 13 November 2026), shows Robert Reives (D1), Kirk D. Smith (D2) and Andre Knecht (D3) re-elected, and Jamey Laudate (DEM, 4,038) defeating Eric N. Davidson (REP, 2,766) in District IV. Newly elected commissioners take the oath on the first Monday in December after the election (G.S. 153A-26), 7 December 2026. The board's chair and vice chair are chosen again at that meeting. Lee County, the City of Sanford and the Town of Broadway share one Unified Development Ordinance and one planning staff (Sanford/Lee County Community Development); the county Planning Board recommends and the Board of Commissioners decides rezonings in the county's jurisdiction, and the Board of Adjustment decides special use permits and variances. The county's 1 October 2026 statement says the Board rezoned the Lower Moncure Road data center property to Light Industrial in September 2025 and that supplemental data center standards went to the Joint Planning Commission. The Board of Adjustment roster posted is for 2023-2024, so no members are given. The county's Planning Board roster prints members' personal email addresses; they are left out here, so write to the planning staff (Amy McNeill, Senior Planner).",
+   "sources": [
+    "https://leecountync.gov/government/board_of_commissions/comm_roster.php",
+    "https://leecountync.gov/departments/county_manager/index.php",
+    "https://leecountync.gov/departments/lcpb.php",
+    "https://leecountync.gov/Document%20Center/Department/Planning%20Board/2026-2027%20FY%20LCPB-Roster%20(Amy%20McNeill).pdf",
+    "https://leecountync.gov/departments/lee_county_board_of_adjustment/index.php",
+    "https://leecountync.gov/news_detail_T12_R305.php",
+    "https://er.ncsbe.gov/enr/20261103/data/county.txt",
+    "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+    "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_153A/GS_153A-26.html"
+   ]
+  },
+  "Yadkin County": {
+   "seat": "Yadkinville",
+   "website": "https://www.yadkincountync.gov/",
+   "leadershipPage": "https://www.yadkincountync.gov/92/County-Commissioners",
+   "governmentType": "Board of Commissioners (5, at-large)",
+   "leaders": [
+    {
+     "name": "David Moxley",
+     "title": "Chair",
+     "url": "https://www.yadkincountync.gov/92/County-Commissioners"
+    },
+    {
+     "name": "Frank Zachary",
+     "title": "Vice Chair",
+     "url": "https://www.yadkincountync.gov/92/County-Commissioners"
+    },
+    {
+     "name": "Cliff Collins",
+     "title": "Commissioner",
+     "url": "https://www.yadkincountync.gov/92/County-Commissioners",
+     "until": "2026-12-07"
+    },
+    {
+     "name": "Tim Parks",
+     "title": "Commissioner",
+     "url": "https://www.yadkincountync.gov/92/County-Commissioners"
+    },
+    {
+     "name": "Ricky Oliver",
+     "title": "Commissioner",
+     "url": "https://www.yadkincountync.gov/92/County-Commissioners"
+    },
+    {
+     "name": "Todd Martin",
+     "title": "Commissioner",
+     "party": "R",
+     "url": "https://er.ncsbe.gov/?election_dt=11/03/2026&county_id=99&office=ALL&contest=0",
+     "from": "2026-12-07"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Yadkin County Planning Board",
+     "role": "planning",
+     "url": "https://www.yadkincountync.gov/146/Planning-Board",
+     "email": "planning_dept@yadkincountync.gov",
+     "phone": "336-849-7905",
+     "address": "Planning and Permits Building, 213 E. Elm Street, P.O. Box 1278, Yadkinville, NC 27055",
+     "members": [
+      {
+       "name": "Resha Peregrino-Brimah",
+       "title": "Chair"
+      },
+      {
+       "name": "Hiram Poplin",
+       "title": "Member"
+      },
+      {
+       "name": "Steve Brown",
+       "title": "Member"
+      },
+      {
+       "name": "Sam Wagoner",
+       "title": "Member"
+      },
+      {
+       "name": "James Hobson",
+       "title": "Member"
+      },
+      {
+       "name": "Danny Cater",
+       "title": "Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Yadkin County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.yadkincountync.gov/145/Board-of-Adjustment",
+     "email": "planning_dept@yadkincountync.gov",
+     "phone": "336-849-7905",
+     "address": "Planning and Permits Building, 213 E. Elm Street, P.O. Box 1278, Yadkinville, NC 27055",
+     "members": [
+      {
+       "name": "Richard Foster",
+       "title": "Chair"
+      },
+      {
+       "name": "Jeff Smith",
+       "title": "Member"
+      },
+      {
+       "name": "Scott Pipes",
+       "title": "Member"
+      },
+      {
+       "name": "Bud Matthews",
+       "title": "Member"
+      },
+      {
+       "name": "Chuck Wooten",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Michael Silverman",
+     "title": "County Manager",
+     "email": "county_admin@yadkincountync.gov",
+     "url": "https://www.yadkincountync.gov/137/County-Manager"
+    },
+    {
+     "name": "Tanya Gentry",
+     "title": "Clerk to the Board",
+     "email": "tgentry@yadkincountync.gov",
+     "url": "https://www.yadkincountync.gov/92/County-Commissioners"
+    }
+   ],
+   "contact": {
+    "email": "tgentry@yadkincountync.gov",
+    "phone": "336-849-7900",
+    "address": "217 E. Willow Street, P.O. Box 220, Yadkinville, NC 27055",
+    "label": "the Clerk to the Board of Commissioners"
+   },
+   "confidence": "high",
+   "note": "Members read on the county's County Commissioners page, which publishes no individual emails (write to the Clerk to the Board). Commissioners are elected at large to staggered terms. Three seats were on the 3 November 2026 ballot: the two elected in 2022 (Cliff Collins, Frank Zachary; State Board 2022 results) and the seat Ricky Oliver won in 2024. The State Board of Elections results feed, titled '11/03/2026 OFFICIAL GENERAL ELECTION RESULTS - YADKIN' (county canvass submitted 18 November 2026), shows three candidates for three seats: Todd Martin (REP), Frank C. Zachary (REP) and Ricky Oliver (REP), all elected. Cliff Collins was not on the ballot, so Todd Martin takes his seat. New commissioners take the oath on the first Monday in December after the election (G.S. 153A-26), 7 December 2026; the chair and vice chair may change at that meeting. The Planning Board recommends and the Board of Commissioners decides rezonings in the county's zoning jurisdiction; the Board of Adjustment decides variances and conditional use permits. Inside the Town of Yadkinville and its extraterritorial jurisdiction the town decides.",
+   "sources": [
+    "https://www.yadkincountync.gov/92/County-Commissioners",
+    "https://www.yadkincountync.gov/146/Planning-Board",
+    "https://www.yadkincountync.gov/145/Board-of-Adjustment",
+    "https://www.yadkincountync.gov/163/Planning",
+    "https://www.yadkincountync.gov/137/County-Manager",
+    "https://er.ncsbe.gov/enr/20261103/data/county.txt",
+    "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+    "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2024_11_05/results_pct_20241105.zip",
+    "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2022_11_08/results_pct_20221108.zip",
+    "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_153A/GS_153A-26.html"
+   ]
+  }
+ },
+ "munis": {
+  "Lee County|Sanford": {
+   "municipality": "Unincorporated Lee County (West Sanford township), outside the City of Sanford",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "The tracker's example (Deep River Data AI Data Center: near the Lee/Chatham county line, south of Rt 421; 35.53914, -79.25537) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Lee County, outside the City of Sanford's limits. The Lee County Board of Commissioners decides rezonings there on the Lee County Planning Board's recommendation (see the county record). The City of Sanford has an extraterritorial jurisdiction under the shared Sanford/Lee County/Broadway Unified Development Ordinance; whether the site falls inside it was not checked, and if it does the Sanford City Council decides. Sanford/Lee County Community Development (919-718-4656) can confirm the jurisdiction.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-79.25537&y=35.53914&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://leecountync.gov/departments/lcpb.php"
+   ]
+  },
+  "Yadkin County|Yadkinville": {
+   "municipality": "Town of Yadkinville",
+   "type": "town",
+   "website": "https://www.yadkinville.org/",
+   "bodies": [
+    {
+     "name": "Yadkinville Board of Commissioners",
+     "role": "governing",
+     "url": "https://www.yadkinville.org/mayor-and-commissioners",
+     "phone": "336-679-8732",
+     "address": "Town Hall, 213 S Van Buren Street, Yadkinville, NC 27055",
+     "members": [
+      {
+       "name": "Eddie Norman",
+       "title": "Mayor",
+       "email": "enorman@yadkinville.org"
+      },
+      {
+       "name": "Monta Davis-Oliver",
+       "title": "Mayor Pro Tem",
+       "email": "mdoliver@yadkinville.org"
+      },
+      {
+       "name": "Tony Hall",
+       "title": "Commissioner",
+       "email": "thall@yadkinville.org"
+      },
+      {
+       "name": "Chris Matthews",
+       "title": "Commissioner",
+       "email": "cmatthews@yadkinville.org"
+      },
+      {
+       "name": "Richie Parker",
+       "title": "Commissioner",
+       "email": "rparker@yadkinville.org"
+      },
+      {
+       "name": "Scott Winebarger",
+       "title": "Commissioner",
+       "email": "swinebarger@yadkinville.org"
+      }
+     ]
+    },
+    {
+     "name": "Yadkinville Planning Board",
+     "role": "planning",
+     "url": "https://www.yadkinville.org/boards-committees/planning-board",
+     "email": "planning@yadkinville.org",
+     "phone": "336-679-8732",
+     "address": "Town Hall, 213 S Van Buren Street, Yadkinville, NC 27055",
+     "members": [
+      {
+       "name": "Anna Logan Howe",
+       "title": "Chair"
+      },
+      {
+       "name": "Danny Coe",
+       "title": "In-Town Representative"
+      },
+      {
+       "name": "Walter Smith",
+       "title": "In-Town Representative"
+      },
+      {
+       "name": "Christy Ellington",
+       "title": "In-Town Representative"
+      },
+      {
+       "name": "Virgil Dodson",
+       "title": "ETJ Representative"
+      },
+      {
+       "name": "Tony Snow",
+       "title": "ETJ Representative"
+      },
+      {
+       "name": "R. J. Speaks",
+       "title": "ETJ Representative"
+      },
+      {
+       "name": "Steve Brown",
+       "title": "In-Town Alternate"
+      }
+     ]
+    },
+    {
+     "name": "Yadkinville Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.yadkinville.org/boards-committees/board-adjustment",
+     "email": "planning@yadkinville.org",
+     "phone": "336-679-8732",
+     "address": "Town Hall, 213 S Van Buren Street, Yadkinville, NC 27055",
+     "members": [
+      {
+       "name": "Anna Logan Howe",
+       "title": "Chair"
+      },
+      {
+       "name": "Danny Coe",
+       "title": "In-Town Representative"
+      },
+      {
+       "name": "Walter Smith",
+       "title": "In-Town Representative"
+      },
+      {
+       "name": "Christy Ellington",
+       "title": "In-Town Representative"
+      },
+      {
+       "name": "Virgil Dodson",
+       "title": "ETJ Representative"
+      },
+      {
+       "name": "Tony Snow",
+       "title": "ETJ Representative"
+      },
+      {
+       "name": "R. J. Speaks",
+       "title": "ETJ Representative"
+      },
+      {
+       "name": "Steve Brown",
+       "title": "In-Town Alternate"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mike Koser",
+     "title": "Town Manager",
+     "email": "mkoser@yadkinville.org",
+     "url": "https://www.yadkinville.org/departments/administration"
+    },
+    {
+     "name": "Meredith Detsch",
+     "title": "Planning Director",
+     "email": "planning@yadkinville.org",
+     "url": "https://www.yadkinville.org/planning-zoning"
+    }
+   ],
+   "contact": {
+    "phone": "336-679-8732",
+    "address": "Town Hall, 213 S Van Buren Street, Yadkinville, NC 27055",
+    "label": "Yadkinville Town Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker's example address (WhiteFiber Data Centers NC-2 and NC-3: 601 E Main St; 36.13893, -80.6504) was checked with the U.S. Census Bureau geocoder: it is inside the Town of Yadkinville, so the town's Board of Commissioners decides rezonings there on the Planning Board's recommendation; the Board of Adjustment decides variances. The town's home page announced a public question-and-answer session with WhiteFiber in October. Mayor, commissioners, emails and board rosters read on the town's own pages; the town lists the same members for the Planning Board and the Board of Adjustment. Town offices are elected in odd-numbered years, so none was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.yadkinville.org/mayor-and-commissioners",
+    "https://www.yadkinville.org/boards-committees/planning-board",
+    "https://www.yadkinville.org/boards-committees/board-adjustment",
+    "https://www.yadkinville.org/planning-zoning",
+    "https://www.yadkinville.org/departments/administration",
+    "https://www.yadkinville.org/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-80.6504&y=36.13893&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  }
+ }
+}

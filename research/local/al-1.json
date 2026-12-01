@@ -1,0 +1,242 @@
+{
+ "state": "AL",
+ "checked": "2026-12-01",
+ "counties": {
+  "Madison County": {
+   "seat": "Huntsville",
+   "website": "https://www.madisoncountyal.gov/",
+   "leadershipPage": "https://www.madisoncountyal.gov/government/about-your-county/commission-chairman",
+   "governmentType": "County Commission (7: chairman elected at large and six district commissioners)",
+   "leaders": [
+    {
+     "name": "Ronald \"Rex\" Vaughn II",
+     "title": "Chairman, Madison County Commission",
+     "url": "https://governor.alabama.gov/newsroom/2026/03/governor-ivey-appoints-ronald-rex-vaughn-ii-as-chairman-of-the-madison-county-commission/"
+    }
+   ],
+   "confidence": "low",
+   "note": "In Alabama a county commission can zone unincorporated land only where a local act of the Legislature gives it that power; most counties, unlike cities, have no zoning outside city limits. Whether and where Madison County zones could not be confirmed, because the county's website (madisoncountyal.gov) refused every request made this session (HTTP 403 Access Denied from its web firewall, for direct reads and for the fetch tool). The county commission still controls county roads and rights-of-way, subdivision and building permits it administers, the county budget and county tax-abatement and incentive decisions; land inside Huntsville, Madison and other cities is zoned by their city councils, and federal land on Redstone Arsenal is outside local control. Because the county site could not be read, the six district commissioners, staff, emails, phone and mailing address are left out. The chairman is taken from the Office of the Governor's press release of 2 March 2026, which announces Governor Ivey's appointment of Ronald \"Rex\" Vaughn II as Chairman of the Madison County Commission, effective immediately, to fill the vacancy left by Chairman Mac McCutcheon's retirement on 1 March 2026. No Madison County Commission contest appears in the Alabama Secretary of State's 3 November 2026 county results page (those pages are unofficial election-night results and leave out uncontested races), so whether the chairmanship or any district seat was on the 2026 ballot could not be confirmed from an official result. Confirm the full roster on the county's commission pages before writing. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://governor.alabama.gov/newsroom/2026/03/governor-ivey-appoints-ronald-rex-vaughn-ii-as-chairman-of-the-madison-county-commission/",
+    "https://www.madisoncountyal.gov/government/county-commission",
+    "https://www2.alabamavotes.gov/electionNight/countyResultsByContest.aspx?cid=47&ecode=1001305"
+   ]
+  },
+  "Tuscaloosa County": {
+   "seat": "Tuscaloosa",
+   "website": "https://www.tuscco.com/",
+   "leadershipPage": "https://www.tuscco.com/county-officials/county-commission/",
+   "governmentType": "County Commission (5: Probate Judge as chairman, elected countywide, and four district commissioners)",
+   "leaders": [
+    {
+     "name": "Ward D. \"Rob\" Robertson, III",
+     "title": "Commission Chairman and Probate Judge",
+     "email": "probatejudge@tuscco.com",
+     "url": "https://www.tuscco.com/county-officials/county-commission/"
+    },
+    {
+     "name": "Stan Acker",
+     "title": "Commissioner, District 1",
+     "email": "district1@tuscco.com",
+     "url": "https://www.tuscco.com/county-officials/county-commission/"
+    },
+    {
+     "name": "Jerry Tingle",
+     "title": "Commissioner, District 2",
+     "email": "district2@tuscco.com",
+     "url": "https://www.tuscco.com/county-officials/county-commission/"
+    },
+    {
+     "name": "Mark Nelson",
+     "title": "Commissioner, District 3",
+     "email": "district3@tuscco.com",
+     "url": "https://www.tuscco.com/county-officials/county-commission/"
+    },
+    {
+     "name": "Reginald Murray",
+     "title": "Commissioner, District 4",
+     "email": "district4@tuscco.com",
+     "url": "https://www.tuscco.com/county-officials/county-commission/"
+    }
+   ],
+   "contact": {
+    "email": "probatejudge@tuscco.com",
+    "phone": "205-464-8212",
+    "address": "Tuscaloosa County Commission, Tuscaloosa County Courthouse, 714 Greensboro Avenue, Tuscaloosa, AL 35401",
+    "label": "the County Commission office"
+   },
+   "confidence": "medium",
+   "note": "In Alabama a county commission can zone unincorporated land only where a local act gives it that power, and most counties have no zoning outside city limits. The Tuscaloosa County site read here shows no county zoning or planning commission page; county Public Works regulates the subdivision of land under the Tuscaloosa County Subdivision Regulations (Subdivision Coordinator, 205-345-6600). For a data center on unincorporated land the County Commission therefore decides matters such as county roads and rights-of-way, county permits it administers, and county tax abatements and incentives, rather than a rezoning; inside a city (Tuscaloosa, Northport, Brookwood and others) the city council zones. The roster, district emails and phone were read on the county's commission page through the fetch tool; direct reads of tuscco.com were refused by its web firewall (HTTP 403), so the page text was read only as the fetch tool returned it, and confidence is set to medium for that reason. The county phone directory lists the County Commission at 205-464-8212 and names no county administrator or engineer. No Tuscaloosa County Commission contest appears in the Alabama Secretary of State's 3 November 2026 county results page, which is unofficial election-night reporting and leaves out uncontested races; so whether any commission seat was filled at that election, and whether the county page was updated after commissioners took office in November, could not be checked against an official result. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.tuscco.com/",
+    "https://www.tuscco.com/county-officials/county-commission/",
+    "https://www.tuscco.com/directory/",
+    "https://www.tuscco.com/public-works/subdivision-regulation/",
+    "https://www2.alabamavotes.gov/electionNight/countyResultsByContest.aspx?cid=63&ecode=1001305"
+   ]
+  },
+  "Shelby County": {
+   "seat": "Columbiana",
+   "website": "https://www.shelbyal.com/",
+   "leadershipPage": "https://www.shelbyal.com/93/County-Commission",
+   "governmentType": "County Commission (9 district commissioners; chairman elected annually by the commission)",
+   "leaders": [
+    {
+     "name": "Kevin Morris",
+     "title": "Commissioner, District 1",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Tommy Edwards",
+     "title": "Commissioner, District 2",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Jon Parker",
+     "title": "Chairman, District 3",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Ward Williams",
+     "title": "Commissioner, District 4",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Elwyn Bearden",
+     "title": "Commissioner, District 5",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Josh Sisk",
+     "title": "Commissioner, District 6",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Lindsey Allison",
+     "title": "Commissioner, District 7",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Rick Shepherd",
+     "title": "Commissioner, District 8",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    },
+    {
+     "name": "Robbie Hayes",
+     "title": "Vice Chairman, District 9",
+     "url": "https://www.shelbyal.com/93/County-Commission"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Shelby County Planning Commission",
+     "role": "planning",
+     "url": "https://www.shelbyal.com/233/Planning-Commission",
+     "email": "josborne@shelbyal.com",
+     "phone": "205-620-6650",
+     "address": "Shelby County Development Services, 1123 County Services Dr., Pelham, AL 35124-6128",
+     "members": [
+      {
+       "name": "James Davis",
+       "title": "Chair"
+      },
+      {
+       "name": "Michael O'Kelley",
+       "title": "Vice-Chair"
+      },
+      {
+       "name": "Floyd Collins",
+       "title": "Member"
+      },
+      {
+       "name": "Samuetta Nesbitt",
+       "title": "Member"
+      },
+      {
+       "name": "Lannette Thomas",
+       "title": "Member"
+      },
+      {
+       "name": "Kenneth F. Wilder",
+       "title": "Member"
+      },
+      {
+       "name": "Brett Winford",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Chad Scroggins",
+     "title": "County Manager",
+     "url": "https://www.shelbyal.com/221/County-Manager"
+    },
+    {
+     "name": "Christie Hester",
+     "title": "Director, Development Services",
+     "email": "chester@shelbyal.com",
+     "url": "https://www.shelbyal.com/Directory.aspx?DID=4"
+    },
+    {
+     "name": "Josh Osborne",
+     "title": "Manager, Planning & Community Development",
+     "email": "josborne@shelbyal.com",
+     "url": "https://www.shelbyal.com/Directory.aspx?DID=4"
+    }
+   ],
+   "contact": {
+    "form": "https://www.shelbyal.com/FormCenter/Shelby-County-Forms-3/Send-Stefanie-Knight-Email-Form-38",
+    "phone": "205-670-6500",
+    "address": "Shelby County Administration Building, 200 W. College St., Rm 123, Columbiana, AL 35051",
+    "label": "the County Manager's office"
+   },
+   "confidence": "high",
+   "note": "In Alabama a county commission can zone unincorporated land only where a local act gives it that power. Shelby County is one of the counties that does: under Act 82-693 the seven-member Shelby County Planning Commission considers rezonings, conditional uses (which need its approval), variances and subdivisions in the zoned parts of unincorporated Shelby County, and the county's Development Services FAQ distinguishes zoned from unzoned areas (in unzoned areas no rezoning is needed). Shelby County also administers zoning and subdivision review for the towns of Montevallo, Vincent and Wilsonville. The County Commission adopts the budget, selects the county manager, and controls county roads, permits and incentives; the pages read do not spell out its role in rezonings. The commission page and the county's commissioner contact listing (which gives home or office phone numbers and addresses for each commissioner, not repeated here) publish no commissioner emails, so contact goes through the County Manager's office form. No Shelby County Commission contest appears in the Alabama Secretary of State's 3 November 2026 county results page, which is unofficial election-night reporting and leaves out uncontested races, so the roster could not be checked against an official result; it is given as the county page shows it on 1 December 2026. The tracker misspells the county 'Shleby'. No zoning appeals board roster was found (the Planning Commission hears variances). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://www.shelbyal.com/93/County-Commission",
+    "https://www.shelbyal.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=35",
+    "https://www.shelbyal.com/221/County-Manager",
+    "https://www.shelbyal.com/227/Development-Services",
+    "https://www.shelbyal.com/233/Planning-Commission",
+    "https://www.shelbyal.com/Directory.aspx?DID=4",
+    "https://www.shelbyal.com/FAQ.aspx",
+    "https://www2.alabamavotes.gov/electionNight/countyResultsByContest.aspx?cid=58&ecode=1001305"
+   ]
+  }
+ },
+ "munis": {
+  "Madison County|Redstone Arsenal": {
+   "municipality": "Redstone Arsenal (U.S. Army installation)",
+   "type": "federal military installation",
+   "confidence": "medium",
+   "note": "The tracker places this project (US Space Command data center) on Redstone Arsenal (34.648544, -86.655075). The U.S. Census Bureau geocoder puts the point in the Redstone Arsenal census designated place, outside any incorporated city, and the Census Bureau's TIGERweb military installation layer places it inside Redstone Arsenal. Land on a federal military installation is not subject to city or county zoning: the U.S. Army and the Department of Defense decide what is built there, so no local board votes on the land use and no officials are listed here. If part of the project were on land outside the installation, the Huntsville City Council (inside the city) or the Madison County Commission would be the local body. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-86.655075&y=34.648544&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Special_Land_Use_Areas/MapServer/3/query?geometry=-86.655075,34.648544&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Tuscaloosa County|Brookwood": {
+   "municipality": "Brookwood area (unincorporated Tuscaloosa County)",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "Brookwood is an incorporated town, but the tracker's example location (Applied Digital Delta Forge 2: north of 17490 Brookwood Parkway; 33.223476, -87.27922) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Tuscaloosa County (Coaling-Vance census division), outside the Brookwood town limits and inside no city. No county zoning applies there as far as the county site shows, so no rezoning vote by a city council or county planning board is expected; the Tuscaloosa County Commission is the local body (roads, county permits, subdivision regulation through Public Works, and tax abatements). Write to the county commission (see the county record). The tracker gives the site only as 'north of' an address, so only those coordinates were checked; land annexed into Brookwood would be zoned by the Brookwood Town Council instead. Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.27922&y=33.223476&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.tuscco.com/public-works/subdivision-regulation/"
+   ]
+  },
+  "Shelby County|Wilsonville": {
+   "municipality": "Wilsonville area (unincorporated Shelby County)",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "Wilsonville is an incorporated town, but the tracker's example location (Wilsonville Data Center: Shelby County Highway 61; 33.257, -86.495) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Shelby County (Wilsonville census division), outside the Wilsonville town limits and inside no city. Shelby County decides land use there: if the parcel is in a zoned area, the Shelby County Planning Commission hears any rezoning or conditional use; if it is unzoned, no rezoning is needed and the County Commission's say is over roads, permits and incentives. Whether this parcel is zoned was not checked (the county says zoning can be verified on its GIS or with Planning Services at 205-620-6650, option 2). The tracker gives only a highway and rounded coordinates, so only that point was checked; if the site is inside Wilsonville, Shelby County Development Services still administers the town's zoning, but the Wilsonville Town Council would decide. Write to the county commission and Planning Commission (see the county record). Pages for this record were read on 1 December 2026.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-86.495&y=33.257&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.shelbyal.com/FAQ.aspx",
+    "https://www.shelbyal.com/233/Planning-Commission"
+   ]
+  }
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "state": "IA",
+ "checked": "2026-12-01",
+ "counties": {
+  "Boone County": {
+   "seat": "Boone",
+   "website": "https://www.boonecounty.iowa.gov/",
+   "leadershipPage": "https://www.boonecounty.iowa.gov/board_of_supervisors/",
+   "governmentType": "Board of Supervisors (3, elected countywide)",
+   "leaders": [
+    {
+     "name": "Erich Kretzinger",
+     "title": "Chairman",
+     "email": "ekretzinger@boonecounty.iowa.gov",
+     "url": "https://www.boonecounty.iowa.gov/board_of_supervisors/"
+    },
+    {
+     "name": "Shawn Bryant",
+     "title": "Vice-Chairman",
+     "email": "sbryant@boonecounty.iowa.gov",
+     "url": "https://www.boonecounty.iowa.gov/board_of_supervisors/"
+    },
+    {
+     "name": "Scott Longhorn",
+     "title": "Supervisor",
+     "email": "slonghorn@boonecounty.iowa.gov",
+     "url": "https://www.boonecounty.iowa.gov/board_of_supervisors/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Boone County Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.boonecounty.iowa.gov/board_of_supervisors/boards_commissions/",
+     "phone": "515-433-0550",
+     "address": "Boone County Courthouse, 201 State St., Boone, IA 50036",
+     "members": [
+      { "name": "Eric Crossman", "title": "Chair" },
+      { "name": "Wayde Burkhart", "title": "Vice Chair" },
+      { "name": "Mark Hansen", "title": "Member" },
+      { "name": "Monica Hanson", "title": "Member" },
+      { "name": "Adam Ostert", "title": "Member" },
+      { "name": "Steve Pfannes", "title": "Member" },
+      { "name": "Kay Rice", "title": "Member" },
+      { "name": "Eileen Westrum", "title": "Member" },
+      { "name": "Mitch Wilkening", "title": "Member" }
+     ]
+    },
+    {
+     "name": "Boone County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.boonecounty.iowa.gov/board_of_supervisors/boards_commissions/",
+     "phone": "515-433-0550",
+     "address": "Boone County Courthouse, 201 State St., Boone, IA 50036",
+     "members": [
+      { "name": "Sam Fisher", "title": "Chair" },
+      { "name": "Steve Kieffer", "title": "Vice Chair" },
+      { "name": "Ruth Berglund", "title": "Member" },
+      { "name": "Nathan Cottington", "title": "Member" },
+      { "name": "Holly Kilstrom", "title": "Member" }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mike Salati",
+     "title": "Planning and Development Director",
+     "email": "msalati@boonecounty.iowa.gov",
+     "url": "https://www.boonecounty.iowa.gov/planning_development/"
+    },
+    {
+     "name": "Jennifer Davies",
+     "title": "Board Secretary",
+     "email": "jdavies@boonecounty.iowa.gov",
+     "url": "https://www.boonecounty.iowa.gov/board_of_supervisors/"
+    }
+   ],
+   "contact": {
+    "email": "bos@boonecounty.iowa.gov",
+    "phone": "515-433-0500",
+    "address": "Boone County Courthouse, 201 State St., Boone, IA 50036",
+    "label": "the Board of Supervisors"
+   },
+   "confidence": "high",
+   "note": "Board roster, emails and terms read on the county's Board of Supervisors page (Longhorn and Kretzinger: term expires 2028; Bryant: term expires 2026). Bryant's seat was on the 3 November 2026 ballot; the county's results page offers only the end-of-night unofficial report, which shows Shawn Bryant (REP) as the only candidate on the ballot. As the sole candidate and incumbent he is kept with no dates; the canvassed result was not read. Iowa counties zone the unincorporated area (Iowa Code chapter 335); the Planning and Zoning Commission recommends and the Board of Supervisors adopts rezonings. Inside a city's limits the city council decides. The planning commission and board of adjustment rosters come from the county's Boards & Commissions page; the county is also forming a Data Center Project Committee (Planning & Development page).",
+   "sources": [
+    "https://www.boonecounty.iowa.gov/board_of_supervisors/",
+    "https://www.boonecounty.iowa.gov/board_of_supervisors/boards_commissions/",
+    "https://www.boonecounty.iowa.gov/planning_development/",
+    "https://www.boonecounty.iowa.gov/auditor/election_results/",
+    "https://www.boonecounty.iowa.gov/files/election_results/2026_general_election_november_3_2026_2026_11_03_30282.pdf"
+   ]
+  },
+  "Clinton County": {
+   "seat": "Clinton",
+   "website": "https://www.clintoncounty-ia.gov/",
+   "leadershipPage": "https://www.clintoncounty-ia.gov/board_of_supervisors/",
+   "governmentType": "Board of Supervisors (3)",
+   "leaders": [
+    {
+     "name": "Dan Srp",
+     "title": "Chairperson",
+     "email": "dsrp@clintoncounty-ia.gov",
+     "url": "https://www.clintoncounty-ia.gov/board_of_supervisors/"
+    },
+    {
+     "name": "Erin George",
+     "title": "Vice Chairperson",
+     "email": "egeorge@clintoncounty-ia.gov",
+     "url": "https://www.clintoncounty-ia.gov/board_of_supervisors/"
+    },
+    {
+     "name": "Jim Irwin, Jr.",
+     "title": "Supervisor",
+     "email": "jirwin@clintoncounty-ia.gov",
+     "url": "https://www.clintoncounty-ia.gov/board_of_supervisors/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Clinton County Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.clintoncounty-ia.gov/board_of_supervisors/boards_commissions/",
+     "email": "tbarnes@clintoncounty-ia.gov",
+     "phone": "563-659-8149",
+     "address": "Clinton County Zoning, 226 11th St., DeWitt, IA 52742",
+     "members": [
+      { "name": "Jerome Burken", "title": "Member" },
+      { "name": "Christopher Frame", "title": "Member" },
+      { "name": "Murl McClulloh", "title": "Member" },
+      { "name": "Peter Whitman", "title": "Member" }
+     ]
+    },
+    {
+     "name": "Clinton County Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.clintoncounty-ia.gov/board_of_supervisors/boards_commissions/",
+     "email": "tbarnes@clintoncounty-ia.gov",
+     "phone": "563-659-8149",
+     "address": "Clinton County Zoning, 226 11th St., DeWitt, IA 52742",
+     "members": [
+      { "name": "Earl Burken", "title": "Board Member" },
+      { "name": "Chris Frame", "title": "Board Member" },
+      { "name": "Wayne Grantz", "title": "Board Member" },
+      { "name": "John Tuthill", "title": "Board Member" }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Thomas Barnes",
+     "title": "Zoning Director",
+     "email": "tbarnes@clintoncounty-ia.gov",
+     "url": "https://www.clintoncounty-ia.gov/zoning/"
+    }
+   ],
+   "contact": {
+    "email": "boardofsupervisors@clintoncounty-ia.gov",
+    "phone": "563-244-0575",
+    "address": "P.O. Box 2957, Clinton, IA 52733 (Administration Building, 1900 N. Third Street, Clinton)",
+    "label": "the Board of Supervisors"
+   },
+   "confidence": "medium",
+   "note": "Board roster and emails read on the county's Board of Supervisors page and the November 2026 agendas (Dan Srp, Chairperson; Erin George, Vice-Chairperson; Jim Irwin). Supervisors serve staggered four-year terms, so at least one seat was on the 3 November 2026 ballot, but which seat and who won could not be read: the county's elections site (elections.clintoncounty-ia.gov) and the Iowa Secretary of State's site refused every scripted request (HTTP 403, 1 December 2026), and the minutes of the 10 November 2026 canvass were not yet posted. No end dates or winners are recorded; check the canvassed results before relying on the roster after 31 December 2026. The planning and zoning commission and board of adjustment rosters on the county's Boards & Commissions page list only four members each of five-member boards, some with terms shown as already ended, so they may be out of date. Iowa counties zone the unincorporated area (Iowa Code chapter 335): the Planning and Zoning Commission recommends and the Board of Supervisors adopts rezonings. Inside a city's limits the city council decides.",
+   "sources": [
+    "https://www.clintoncounty-ia.gov/board_of_supervisors/",
+    "https://www.clintoncounty-ia.gov/board_of_supervisors/boards_commissions/",
+    "https://www.clintoncounty-ia.gov/zoning/",
+    "https://www.clintoncounty-ia.gov/files/meetings/2026-11-10_agenda_board_of_supervisors_26009.pdf",
+    "https://www.clintoncounty-ia.gov/files/meetings/2026-11-16_agenda_3786.pdf"
+   ]
+  }
+ },
+ "munis": {
+  "Boone County|Boone": {
+   "municipality": "City of Boone",
+   "type": "city",
+   "website": "https://www.boonegov.com/",
+   "bodies": [
+    {
+     "name": "Boone City Council",
+     "role": "governing",
+     "url": "https://www.boonegov.com/department/board.php?structureid=46",
+     "phone": "515-432-4211",
+     "address": "City Hall, 923 8th St, Boone, IA 50036",
+     "members": [
+      { "name": "Dave Casotti", "title": "Mayor" },
+      { "name": "Jordan Hammer", "title": "Council Member, First Ward" },
+      { "name": "Cory Henson", "title": "Council Member, Second Ward" },
+      { "name": "Lisa Kahookele", "title": "Council Member, Third Ward" },
+      { "name": "Terry Moorman", "title": "Council Member, Fourth Ward" },
+      { "name": "Kole Hilsabeck", "title": "Council Member, Fifth Ward" },
+      { "name": "Linda Williamson", "title": "Council Member, At-Large" },
+      { "name": "Kyle Angstrom", "title": "Council Member, At-Large" }
+     ]
+    },
+    {
+     "name": "Boone Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.boonegov.com/department/board.php?structureid=51",
+     "phone": "515-433-0633",
+     "address": "City Hall, 923 8th St, Boone, IA 50036"
+    },
+    {
+     "name": "Boone Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.boonegov.com/boards",
+     "phone": "515-433-0633",
+     "address": "City Hall, 923 8th St, Boone, IA 50036"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Ondrea Elmquist",
+     "title": "City Administrator",
+     "url": "https://www.boonegov.com/department/index.php?structureid=12"
+    },
+    {
+     "name": "Dave Ades",
+     "title": "Building Official",
+     "email": "dades@booneiowa.gov",
+     "url": "https://www.boonegov.com/department/index.php?structureid=14"
+    }
+   ],
+   "contact": {
+    "phone": "515-432-4211",
+    "address": "City Hall, 923 8th St, Boone, IA 50036",
+    "label": "Boone City Hall"
+   },
+   "confidence": "high",
+   "note": "The tracker's example address (LightEdge Data Center: 1920 Lakewood Dr; 42.032692, -93.865456) was checked with the U.S. Census Bureau geocoder: it is inside the City of Boone, so the Boone City Council decides rezonings there on the Planning & Zoning Commission's recommendation (Iowa Code chapter 414). Mayor and council read on the city's Council Members page (the page splits the First Ward member's surname as 'Hamme r'). City offices were elected in November 2025 and none was on the 3 November 2026 ballot. The city publishes no member emails and no roster for the Planning & Zoning Commission or the Zoning Board of Adjustment, so those boards carry contact details only (the Building Department, which staffs them).",
+   "sources": [
+    "https://www.boonegov.com/department/board.php?structureid=46",
+    "https://www.boonegov.com/council",
+    "https://www.boonegov.com/boards",
+    "https://www.boonegov.com/government",
+    "https://www.boonegov.com/department/board.php?structureid=51",
+    "https://www.boonegov.com/department/index.php?structureid=12",
+    "https://www.boonegov.com/department/index.php?structureid=14",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-93.865456&y=42.032692&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Clinton County|Delmar": {
+   "municipality": "City of Maquoketa",
+   "type": "city",
+   "website": "https://www.maquoketaia.com/",
+   "bodies": [
+    {
+     "name": "Maquoketa City Council",
+     "role": "governing",
+     "url": "https://www.maquoketaia.com/1235/City-Council",
+     "phone": "563-652-2484",
+     "address": "Maquoketa City Hall, 201 E Pleasant St, Maquoketa, IA 52060",
+     "members": [
+      { "name": "Tom Messerli", "title": "Mayor", "email": "mayortom652@gmail.com" },
+      { "name": "Josh Collister", "title": "Council Member, At Large", "email": "colljosh@aol.com" },
+      { "name": "Rhonda Pape", "title": "Council Member, At Large", "email": "rhondapape@maquoketaia.com" },
+      { "name": "Ron Horan", "title": "Council Member, 1st Ward", "email": "ronhoran@maquoketaia.com" },
+      { "name": "Justin Hayward", "title": "Council Member, 2nd Ward", "email": "justinhayward@maquoketaia.com" },
+      { "name": "Caroline Ehlinger", "title": "Council Member, 3rd Ward", "email": "carolineehlinger@maquoketaia.com" },
+      { "name": "Dick Rickerl", "title": "Council Member, 4th Ward", "email": "rrickerl55@gmail.com" },
+      { "name": "Mark Lyon", "title": "Council Member, 5th Ward", "email": "marklyon@maquoketaia.com" }
+     ]
+    },
+    {
+     "name": "Maquoketa Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.maquoketaia.com/1228/Planning-Zoning-Commission",
+     "phone": "563-652-2484",
+     "address": "Maquoketa City Hall, 201 E Pleasant St, Maquoketa, IA 52060",
+     "members": [
+      { "name": "Duane Stickley", "title": "Chair" },
+      { "name": "Jim Trivette", "title": "Member" },
+      { "name": "Patrick Denlinger", "title": "Member" },
+      { "name": "Tiffany Mangler", "title": "Member" },
+      { "name": "Mark Beck", "title": "Member" },
+      { "name": "Benjamin Davison", "title": "Member" },
+      { "name": "Dale Scott", "title": "Member" }
+     ]
+    },
+    {
+     "name": "Maquoketa Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.maquoketaia.com/1223/Zoning-Board-of-Adjustment",
+     "email": "inspector@maquoketaia.com",
+     "phone": "563-652-2484",
+     "address": "Maquoketa City Hall, 201 E Pleasant St, Maquoketa, IA 52060",
+     "members": [
+      { "name": "Ken Cottrill", "title": "Member" },
+      { "name": "Jennie Wilcox", "title": "Member" },
+      { "name": "Dennis Miller", "title": "Member" },
+      { "name": "Bob Laughlin", "title": "Member" },
+      { "name": "Barb Schroeder", "title": "Member" }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Josh Boldt",
+     "title": "City Manager",
+     "email": "manager@maquoketaia.com",
+     "url": "https://www.maquoketaia.com/1198/Office-Directory"
+    },
+    {
+     "name": "Christina Schneider",
+     "title": "Building Inspector/Code Enforcement",
+     "email": "inspector@maquoketaia.com",
+     "url": "https://www.maquoketaia.com/1198/Office-Directory"
+    }
+   ],
+   "contact": {
+    "phone": "563-652-2484",
+    "address": "Maquoketa City Hall, 201 East Pleasant Street, Maquoketa, IA 52060",
+    "label": "Maquoketa City Hall"
+   },
+   "confidence": "high",
+   "note": "Delmar is not where the site is. The tracker's example (Jackson County Data Center: off Hwy 61; 42.02969, -90.659424) was checked with the U.S. Census Bureau geocoder: the point is in Clinton County but inside the city limits of Maquoketa, whose boundary extends south across the Jackson-Clinton county line along U.S. 61 (a point slightly north returns Maquoketa in Jackson County). So the Maquoketa City Council decides zoning there, on the Planning & Zoning Commission's recommendation; the city's council page says the council approves zoning changes. Mayor, council, emails and board rosters read on the city's own pages. City offices were elected in November 2025; none was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.maquoketaia.com/1235/City-Council",
+    "https://www.maquoketaia.com/1228/Planning-Zoning-Commission",
+    "https://www.maquoketaia.com/1223/Zoning-Board-of-Adjustment",
+    "https://www.maquoketaia.com/1198/Office-Directory",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-90.659424&y=42.02969&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  }
+ }
+}

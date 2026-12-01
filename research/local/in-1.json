@@ -1,0 +1,162 @@
+{
+ "state": "IN",
+ "checked": "2026-12-01",
+ "counties": {
+  "Howard County": {
+   "seat": "Kokomo",
+   "website": "https://www.in.gov/counties/howard/",
+   "leadershipPage": "https://www.in.gov/counties/howard/departments/commissioners",
+   "governmentType": "Board of Commissioners (3) + County Council (7)",
+   "leaders": [
+    {
+     "name": "Jack Dodd",
+     "title": "Commissioner",
+     "email": "jack.dodd@howardcountyin.gov",
+     "url": "https://www.in.gov/counties/howard/departments/commissioners"
+    },
+    {
+     "name": "Brad Bray",
+     "title": "Commissioner",
+     "email": "brad.bray@howardcountyin.gov",
+     "url": "https://www.in.gov/counties/howard/departments/commissioners"
+    },
+    {
+     "name": "Jeff Lipinski",
+     "title": "Commissioner, District 1",
+     "email": "jeff.lipinski@howardcountyin.gov",
+     "url": "https://www.in.gov/counties/howard/departments/commissioners"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Kokomo-Howard County Plan Commission",
+     "role": "planning",
+     "url": "https://www.in.gov/counties/howard/departments/howard-county-plan-commission",
+     "email": "khcpc@cityofkokomo.org",
+     "phone": "765-456-2330",
+     "address": "224 N. Main Street, Kokomo, IN 46901"
+    },
+    {
+     "name": "Howard County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.in.gov/counties/howard/departments/howard-county-plan-commission",
+     "email": "khcpc@cityofkokomo.org",
+     "phone": "765-456-2330",
+     "address": "224 N. Main Street, Kokomo, IN 46901"
+    }
+   ],
+   "contact": {
+    "phone": "765-456-2234",
+    "address": "Howard County Administration Center, 220 North Main Street, Kokomo, IN 46901",
+    "label": "the Board of Commissioners"
+   },
+   "confidence": "high",
+   "note": "Commissioners and emails read on the county's Commissioners page, which gives no districts; Jeff Lipinski's district comes from the state results. The District 1 seat was on the 3 November 2026 ballot: the Indiana Election Division's results feed (enr.indianavoters.in.gov, read 1 December 2026, marked not yet certified) shows the incumbent, Jeffrey Lipinski (R), winning over Lisa Washington (D), so no dates are recorded (a re-elected incumbent needs none; Howard County's own page offers only unofficial reports, whose links no longer open). In Indiana the county commissioners are the legislative body that adopts zoning map changes for the unincorporated area, on the plan commission's recommendation; the Board of Zoning Appeals decides special exceptions and variances. The planning office is shared with the City of Kokomo. The only member lists the county posts for the plan commission and BZA date from 2020, so no members are given.",
+   "sources": [
+    "https://www.in.gov/counties/howard/departments/commissioners",
+    "https://www.in.gov/counties/howard/departments/county-commissioners",
+    "https://www.in.gov/counties/howard/departments/howard-county-plan-commission",
+    "https://www.in.gov/counties/howard/elections/2026-general",
+    "https://enr.indianavoters.in.gov/site/index.html",
+    "https://enr.indianavoters.in.gov/site/data/OffCatC_1024_B.json"
+   ]
+  },
+  "White County": {
+   "seat": "Monticello",
+   "website": "https://www.in.gov/counties/white/",
+   "leadershipPage": "https://www.in.gov/counties/white/departments/county-commissioners",
+   "governmentType": "Board of Commissioners (3) + County Council (7)",
+   "leaders": [
+    {
+     "name": "David Davis",
+     "title": "Commissioner, District 1",
+     "email": "david.davis@whitecounty.in.gov",
+     "url": "https://www.in.gov/counties/white/departments/county-commissioners"
+    },
+    {
+     "name": "Kaleb Pass",
+     "title": "Commissioner, District 2",
+     "email": "kaleb.pass@whitecounty.in.gov",
+     "url": "https://www.in.gov/counties/white/departments/county-commissioners"
+    },
+    {
+     "name": "Mike Smolek",
+     "title": "Commissioner, District 3",
+     "email": "mike.smolek@whitecounty.in.gov",
+     "url": "https://www.in.gov/counties/white/departments/county-commissioners",
+     "until": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "White County Area Plan Commission",
+     "role": "planning",
+     "url": "https://www.in.gov/counties/white/departments/area-plan",
+     "email": "jenilynne.kyburz@whitecounty.in.gov",
+     "phone": "574-583-7355",
+     "address": "P.O. Box 851, Monticello, IN 47960 (White County Government Center, 110 N Main Street, second floor)"
+    },
+    {
+     "name": "White County Board of Zoning Appeals",
+     "role": "zoning",
+     "url": "https://www.in.gov/counties/white/departments/area-plan",
+     "email": "jenilynne.kyburz@whitecounty.in.gov",
+     "phone": "574-583-7355",
+     "address": "P.O. Box 851, Monticello, IN 47960 (White County Government Center, 110 N Main Street, second floor)"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Jenilynne Kyburz",
+     "title": "Executive Director, Area Plan Office",
+     "email": "jenilynne.kyburz@whitecounty.in.gov",
+     "url": "https://www.in.gov/counties/white/departments/area-plan"
+    },
+    {
+     "name": "Katie Sherrick",
+     "title": "Secretary to the Commissioners",
+     "email": "katie.sherrick@whitecounty.in.gov",
+     "url": "https://www.in.gov/counties/white/departments/county-commissioners"
+    }
+   ],
+   "contact": {
+    "email": "katie.sherrick@whitecounty.in.gov",
+    "phone": "574-583-4879",
+    "address": "P.O. Box 260, 110 North Main Street, Monticello, IN 47960",
+    "label": "the Board of Commissioners (secretary)"
+   },
+   "confidence": "medium",
+   "note": "Commissioners, districts and emails read on the county's Commissioners page. The District 3 seat was on the 3 November 2026 ballot and the incumbent, Mike Smolek, was not a candidate: the county's results site (results.whitecountyin.us) shows only the election-night report, and the Indiana Election Division's feed (read 1 December 2026) is marked not yet certified; both show Jim Bolen (R) as the only candidate. No certified result was read, so no successor is recorded and Smolek carries an end date. Commissioners' terms begin on 1 January after the election (Indiana Code 36-2-2-3(b)). The Area Plan Commission and Board of Zoning Appeals publish no member roster; the Area Plan Office staffs both. The county's Area Plan page links a six-month data center moratorium (October 2025). In Indiana the county commissioners adopt zoning map changes for the unincorporated area on the Area Plan Commission's recommendation; the BZA decides special exceptions and variances.",
+   "sources": [
+    "https://www.in.gov/counties/white/departments/county-commissioners",
+    "https://www.in.gov/counties/white/departments/area-plan",
+    "https://www.in.gov/counties/white/departments/voter-information",
+    "https://results.whitecountyin.us/",
+    "https://enr.indianavoters.in.gov/site/data/OffCatC_1024_B.json",
+    "https://knoxcounty.in.gov/commissioners"
+   ]
+  }
+ },
+ "munis": {
+  "Howard County|Kokomo": {
+   "municipality": "Unincorporated Howard County (Howard Township), outside the City of Kokomo",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "The tracker's example (Digital Realty: Industrial Park North, US 31 and County Road 400 North; 40.53475, -86.123055) was checked with the U.S. Census Bureau geocoder: it is in Howard Township, unincorporated Howard County, outside the City of Kokomo's limits as the Census Bureau records them. The Howard County Commissioners decide rezonings there on the Kokomo-Howard County Plan Commission's recommendation (see the county record). If the city has annexed the site since the Census boundaries were last updated, the Kokomo Common Council would decide instead.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-86.123055&y=40.53475&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.in.gov/counties/howard/departments/howard-county-plan-commission"
+   ]
+  },
+  "White County|Wolcott": {
+   "municipality": "Unincorporated White County (Princeton Township), outside the Town of Wolcott",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The tracker's example (Blue Ladder Data Center 'Project Wolcott': south of Hwy 24; 40.76224, -87.089355) was checked with the U.S. Census Bureau geocoder: it is in Princeton Township, unincorporated White County, outside the Town of Wolcott. The White County Commissioners decide rezonings there on the White County Area Plan Commission's recommendation (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-87.089355&y=40.76224&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.in.gov/counties/white/departments/area-plan"
+   ]
+  }
+ }
+}
