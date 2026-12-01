@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (255)
+## No successor on file (262)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -115,6 +115,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
 | 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | not on file |
+| 2027-01-01 | NJ | Atlantic County|Hammonton / Hamilton Township Committee | Committeeman | Eric Aiken | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
 | 2027-01-01 | OH | Hamilton County | President, Board of County Commissioners | Stephanie Summerow Dumas | not on file |
 | 2027-01-01 | OH | Coshocton County | County Commissioner | Gary L. Fischer | not on file |
@@ -228,6 +229,12 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | OR | Wasco County | Vice-Chair, County Commissioner | Rodger Nichols | not on file |
 | 2027-01-04 | OR | Umatilla County | Board Vice-Chair, Commissioner, Position 2 | John Shafer | not on file |
 | 2027-01-04 | OR | Umatilla County | Commissioner, Position 1 | Cindy Timmons | not on file |
+| 2027-01-04 | UT | Iron County | County Commissioner, Seat A | Mike Bleak | not on file |
+| 2027-01-04 | UT | Iron County | County Commissioner, Seat B | Paul Cozzens | not on file |
+| 2027-01-04 | UT | Beaver County | Commissioner, Seat A | Tammy Pearson | not on file |
+| 2027-01-04 | UT | Beaver County | Commissioner, Seat B | Brandon Yardley | not on file |
+| 2027-01-04 | UT | Carbon County | Commissioner | Larry Jensen | not on file |
+| 2027-01-04 | UT | Carbon County | Commissioner/Surveyor | Tony Martines | not on file |
 | 2027-01-04 | WY | Laramie County | Chairman | Gunnar Malm | not on file |
 | 2027-01-04 | WY | Laramie County | Vice Chairman | Troy Thompson | not on file |
 | 2027-01-04 | WY | Laramie County | Commissioner | Linda Heath | not on file |
@@ -266,7 +273,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (188)
+## Successor on file (192)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -421,6 +428,10 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | UT | Utah County | Commissioner, Seat B | Brandon Gordon | David M. Spencer |
 | 2027-01-04 | UT | Box Elder County | County Commissioner, Seat A | Boyd Bingham | Vance Smith |
 | 2027-01-04 | UT | Box Elder County | County Commissioner, Seat B | Lee Perry | Nathan Tueller |
+| 2027-01-04 | UT | Tooele County | Council Member, District 2 | Kendal Thomas | Michael Rapich |
+| 2027-01-04 | UT | Salt Lake County | Council Member, At-Large A | Laurie Stringham | Zach Robinson |
+| 2027-01-04 | UT | Salt Lake County | Chair, Council Member, District 3 | Aimee Winder Newton | Luke Maynes |
+| 2027-01-04 | UT | Salt Lake County | Council Member, District 5 | Sheldon Stewart | Traci Crockett |
 | 2027-01-04 | WY | State | Governor | Mark Gordon | Eric Barlow |
 | 2027-01-04 | WY | Uinta County | Commissioner | Eric South | Jon R. Conrad |
 | 2027-01-05 | FL | State | Governor of Florida | Ron DeSantis | Byron Donalds |

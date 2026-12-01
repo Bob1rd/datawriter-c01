@@ -1,0 +1,220 @@
+{
+ "state": "NJ",
+ "checked": "2026-12-01",
+ "counties": {
+  "Hunterdon County": {
+   "seat": "Flemington",
+   "website": "https://www.co.hunterdon.nj.us/",
+   "leadershipPage": "https://www.co.hunterdon.nj.us/864/Board-of-County-Commissioners",
+   "governmentType": "Board of County Commissioners (5, at-large)",
+   "leaders": [
+    {
+     "name": "John E. Lanza",
+     "title": "County Commissioner Director",
+     "email": "commissioners@co.hunterdon.nj.us",
+     "url": "https://www.co.hunterdon.nj.us/Directory.aspx?EID=115"
+    },
+    {
+     "name": "Jeff Kuhl",
+     "title": "County Commissioner Deputy Director",
+     "email": "jkuhl@co.hunterdon.nj.us",
+     "url": "https://www.co.hunterdon.nj.us/directory.aspx?EID=172"
+    },
+    {
+     "name": "Zachary T. Rich",
+     "title": "County Commissioner",
+     "email": "zrich@co.hunterdon.nj.us",
+     "url": "https://www.co.hunterdon.nj.us/Directory.aspx?EID=117"
+    },
+    {
+     "name": "Susan J. Soloway",
+     "title": "County Commissioner",
+     "email": "ssoloway@co.hunterdon.nj.us",
+     "url": "https://www.co.hunterdon.nj.us/Directory.aspx?EID=118"
+    },
+    {
+     "name": "Shaun C. Van Doren",
+     "title": "County Commissioner",
+     "email": "svandoren@co.hunterdon.nj.us",
+     "url": "https://www.co.hunterdon.nj.us/Directory.aspx?EID=119"
+    }
+   ],
+   "contact": {
+    "email": "commissioners@co.hunterdon.nj.us",
+    "phone": "908-788-1102",
+    "address": "PO Box 2900, Flemington, NJ 08822 (71 Main Street, Building 1, 3rd Floor)",
+    "label": "the Clerk to the Board of County Commissioners"
+   },
+   "confidence": "high",
+   "note": "The 2026 board, titles and emails read on the county's Board of County Commissioners page and each member's directory entry. One seat was on the 3 November 2026 ballot: the county's official results ('OFFICIAL G26 RESULTS', Hunterdon County Clerk) show the incumbent, Shaun C. Van Doren (REP, 30,851), re-elected over Jason Blazakis (DEM, 30,291), so no dates are needed. The director and deputy director are chosen again at the January reorganization. New Jersey counties do not zone: the municipality's governing body adopts zoning and its planning or land use board decides site plans and variances; the county planning board reviews only matters affecting county roads and drainage.",
+   "sources": [
+    "https://www.co.hunterdon.nj.us/864/Board-of-County-Commissioners",
+    "https://www.co.hunterdon.nj.us/994/ElectionVoter-History",
+    "https://www.co.hunterdon.nj.us/DocumentCenter/View/21201"
+   ]
+  },
+  "Atlantic County": {
+   "seat": "Mays Landing",
+   "website": "https://www.atlanticcountynj.gov/",
+   "governmentType": "County Executive + Board of County Commissioners (9: 5 districts, 4 at-large)",
+   "contact": {
+    "phone": "609-645-5900",
+    "address": "201 Shore Rd, Northfield, NJ 08225",
+    "label": "the Board of County Commissioners"
+   },
+   "confidence": "low",
+   "note": "No names are given: the county's website (atlanticcountynj.gov) refused every request from this session (HTTP 403, 1 December 2026), so the commissioner roster could not be read. The board's address and phone come from the Atlantic County Clerk's County Offices page. Commissioner seats were on the 3 November 2026 ballot (two at-large seats and District 3). The Clerk's results page (Clarity, last updated 19 November 2026) shows Jonathan Marcellus (DEM, 51,209) and Kyle Gornick (DEM, 50,997) ahead of John W. Risley, Jr. (REP) and June Byrnes (REP) at-large, and Richard Healey (DEM, 10,891) ahead of Andrew Parker (REP, 8,736) in District 3, but the page says election-night results are unofficial until certified and does not say these have been certified, and New Jersey's Division of Elections has posted official 2026 county results only for federal offices; no winners are recorded. New Jersey counties do not zone: the municipality's governing body adopts zoning and its planning and zoning boards decide site plans and variances.",
+   "sources": [
+    "https://www.atlanticcountyclerk.org/about/contacts/county-offices/",
+    "https://www.atlanticcountyclerk.org/elections/elections-results/",
+    "https://results.enr.clarityelections.com/NJ/Atlantic/127487/web.345435/#/summary",
+    "https://www.nj.gov/state/elections/election-information-2026.shtml"
+   ]
+  }
+ },
+ "munis": {
+  "Hunterdon County|Clinton": {
+   "municipality": "Town of Clinton",
+   "type": "town",
+   "website": "https://www.clintonnj.gov/",
+   "bodies": [
+    {
+     "name": "Clinton Town Council",
+     "role": "governing",
+     "url": "https://www.clintonnj.gov/380/Mayor-Council",
+     "phone": "908-735-8616",
+     "address": "Municipal Building, 43 Leigh St., Clinton, NJ 08809",
+     "members": [
+      { "name": "Janice Kovach", "title": "Mayor", "email": "jkovach@clintonnj.gov", "url": "https://www.clintonnj.gov/387/Mayor-Janice-Kovach" },
+      { "name": "Nick Bruno", "title": "Councilman", "email": "nbruno@clintonnj.gov", "url": "https://www.clintonnj.gov/383/Councilman-Nick-Bruno" },
+      { "name": "John Kashwick", "title": "Councilman", "email": "jkashwick@clintonnj.gov", "url": "https://www.clintonnj.gov/381/Councilman-John-Kashwick" },
+      { "name": "Molly Padmos", "title": "Councilwoman", "email": "mpadmos@clintonnj.gov", "url": "https://www.clintonnj.gov/386/Councilwoman-Molly-Padmos" },
+      { "name": "Kyle Perloff", "title": "Councilman", "email": "kperloff@clintonnj.gov", "url": "https://www.clintonnj.gov/382/Councilman-Kyle-Perloff" },
+      { "name": "Kim Stentz", "title": "Councilwoman", "email": "kstentz@clintonnj.gov", "url": "https://www.clintonnj.gov/385/Councilwoman-Kim-Stentz" },
+      { "name": "Ross Traphagen", "title": "Councilman", "email": "rtraphagen@clintonnj.gov", "url": "https://www.clintonnj.gov/384/Councilman-Ross-Traphagen" }
+     ]
+    },
+    {
+     "name": "Clinton Land Use Board",
+     "role": "planning",
+     "url": "https://www.clintonnj.gov/261/Land-Use-Board",
+     "phone": "908-735-2275",
+     "address": "Municipal Building, 43 Leigh St., Clinton, NJ 08809",
+     "members": [
+      { "name": "Craig Sailer", "title": "Chairman, Class IV" },
+      { "name": "James Smith", "title": "Vice Chairman, Class IV" },
+      { "name": "Janice Kovach", "title": "Mayor, Class I" },
+      { "name": "Jay Joyce", "title": "Class II" },
+      { "name": "Ross Traphagen", "title": "Councilman, Class III" },
+      { "name": "Bryan Lubsen", "title": "Class IV" },
+      { "name": "Ken Carberry", "title": "Class IV" },
+      { "name": "Neil Viotto", "title": "Class IV" },
+      { "name": "Jonas DeVita", "title": "Class IV" },
+      { "name": "Ches Snider", "title": "Alternate No. 1, Class IV" },
+      { "name": "Brad Cohen", "title": "Alternate No. 2, Class IV" }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "908-735-8616",
+    "address": "Town of Clinton, 43 Leigh Street, Clinton, NJ 08809",
+    "label": "Clinton Municipal Building"
+   },
+   "confidence": "high",
+   "note": "The tracker's example address (Comcast Data Center: 92 W Main St; 40.63284, -74.9191) was checked with the U.S. Census Bureau geocoder: it is inside the Town of Clinton (not Clinton Township), so the Town Council adopts zoning there and the Land Use Board, which combines the planning board and the zoning board of adjustment, decides site plans, subdivisions and variances. Mayor, council, emails and the Land Use Board roster read on the town's own pages (the town's main council page misprints the mayor's address; her own page gives jkovach@clintonnj.gov). Two council seats were on the 3 November 2026 ballot; Hunterdon County's official results show the incumbents John Kashwick (DEM, 889) and Kimberly A. Stentz (DEM, 863) re-elected over Susan DeGasperis and Jonathan Price (REP), so no dates are needed. The mayor's seat was not on the ballot.",
+   "sources": [
+    "https://www.clintonnj.gov/380/Mayor-Council",
+    "https://www.clintonnj.gov/387/Mayor-Janice-Kovach",
+    "https://www.clintonnj.gov/261/Land-Use-Board",
+    "https://www.co.hunterdon.nj.us/DocumentCenter/View/21201",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-74.9191&y=40.63284&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  },
+  "Atlantic County|Hammonton": {
+   "municipality": "Township of Hamilton (Atlantic County)",
+   "type": "township",
+   "website": "https://www.hamiltonatlnj.gov/",
+   "bodies": [
+    {
+     "name": "Hamilton Township Committee",
+     "role": "governing",
+     "url": "https://www.hamiltonatlnj.gov/government/mayor",
+     "phone": "609-625-1511",
+     "address": "6101 Thirteenth Street, Mays Landing, NJ 08330",
+     "members": [
+      { "name": "Carl Pitale", "title": "Mayor" },
+      { "name": "Richard Cheek", "title": "Deputy Mayor" },
+      { "name": "Eric Aiken", "title": "Committeeman", "until": "2027-01-01" },
+      { "name": "Tracy Thompson", "title": "Committeewoman" },
+      { "name": "Thelma Witherspoon", "title": "Committeewoman" }
+     ]
+    },
+    {
+     "name": "Hamilton Township Planning Board",
+     "role": "planning",
+     "url": "https://www.hamiltonatlnj.gov/boards/planning",
+     "phone": "609-625-0368",
+     "address": "6101 Thirteenth Street, Mays Landing, NJ 08330",
+     "members": [
+      { "name": "Harry Bilicki", "title": "Chairman, Class IV" },
+      { "name": "Allan Womelsdorf", "title": "Vice-Chairman, Class IV" },
+      { "name": "Carl Pitale", "title": "Mayor, Class I" },
+      { "name": "Tom Kohler", "title": "Class II, Township Official" },
+      { "name": "Richard Cheek", "title": "Class III, Township Committee Member" },
+      { "name": "Wayne Choyce", "title": "Class IV" },
+      { "name": "Angela Harris-Moore", "title": "Class IV" },
+      { "name": "E. Dennis Kell", "title": "Class IV" },
+      { "name": "Harry Rogers", "title": "Class IV" },
+      { "name": "Aline Dix", "title": "Alternate I" },
+      { "name": "Terrence Malloy", "title": "Alternate II" }
+     ]
+    },
+    {
+     "name": "Hamilton Township Zoning Board of Adjustment",
+     "role": "zoning",
+     "url": "https://www.hamiltonatlnj.gov/boards/zone",
+     "phone": "609-625-0368",
+     "address": "6101 Thirteenth Street, Mays Landing, NJ 08330",
+     "members": [
+      { "name": "Elaine Valentino", "title": "Chairperson" },
+      { "name": "Wayne R. Choyce", "title": "Vice-Chairperson" },
+      { "name": "William Christman", "title": "Member" },
+      { "name": "Diane Fox", "title": "Member" },
+      { "name": "Robert Kahrmann", "title": "Member" },
+      { "name": "Peter R. D'Amico", "title": "Member" },
+      { "name": "Mark Cohen", "title": "Member" },
+      { "name": "Joelle Bridgers", "title": "Alternate I" }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Brett Noll",
+     "title": "Township Administrator",
+     "url": "https://www.hamiltonatlnj.gov/departments/administrator"
+    },
+    {
+     "name": "Deborah Ohnemuller",
+     "title": "Planning Board Secretary/Land Use Administrator",
+     "url": "https://www.hamiltonatlnj.gov/boards/planning"
+    }
+   ],
+   "contact": {
+    "phone": "609-625-1511",
+    "address": "Township of Hamilton, 6101 Thirteenth Street, Mays Landing, NJ 08330",
+    "label": "Hamilton Township municipal building"
+   },
+   "confidence": "medium",
+   "note": "Hammonton is not where the site is. The tracker's example address (Hexa Data Center: 3043 Black Horse Pike; 39.564133, -74.82161) was checked with the U.S. Census Bureau geocoder: it is in Hamilton Township, Atlantic County, outside the Town of Hammonton, so the Hamilton Township Committee adopts zoning there and the Planning Board and Zoning Board of Adjustment decide site plans and variances. Members read on the township's own pages; the site hides emails behind a script, so none are given (Administrator's office 609-625-1511 x441; boards 609-625-0368). The township rotates the mayor and deputy mayor titles at its January reorganization. One committee seat was on the 3 November 2026 ballot: the Atlantic County Clerk's results page (last updated 19 November 2026) shows Maria L. Newman (DEM, 5,624) ahead of the incumbent, Eric Aiken (REP, 4,398), but it does not say the results are certified, so no successor is recorded and Aiken carries an end date. New Jersey elective terms begin on 1 January after the election (N.J.S.A. 40A:9-156).",
+   "sources": [
+    "https://www.hamiltonatlnj.gov/government/mayor",
+    "https://www.hamiltonatlnj.gov/boards/planning",
+    "https://www.hamiltonatlnj.gov/boards/zone",
+    "https://www.hamiltonatlnj.gov/departments/administrator",
+    "https://www.atlanticcountyclerk.org/elections/elections-results/",
+    "https://results.enr.clarityelections.com/NJ/Atlantic/127487/web.345435/#/summary",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-74.82161&y=39.564133&benchmark=Public_AR_Current&vintage=Current_Current&format=json"
+   ]
+  }
+ }
+}

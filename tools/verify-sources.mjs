@@ -48,12 +48,11 @@ const surname = (name) => { const w = name.replace(/["“”(].*?["“”)]/g, '
 const AGENT = 'Mozilla/5.0 (X11; Linux x86_64) officials-research-check';
 async function getText(url) {
   // A PDF is read with pdftotext (from poppler) when it is installed; without it the PDF counts as unread.
-  if (/\.pdf($|\?)/i.test(url)) {
-    const { stdout } = await run('sh', ['-c', 'curl -sSL --fail -m 60 -A "$0" "$1" | pdftotext - -', AGENT, url], { maxBuffer: 32 * 1024 * 1024 });
-    return stdout;
-  }
-  if (process.env.HTTPS_PROXY || process.env.https_proxy) {
-    const { stdout } = await run('curl', ['-sSL', '--fail', '-m', '40', '-A', AGENT, url], { maxBuffer: 32 * 1024 * 1024 });
+  // Not every PDF link ends in .pdf, so the file itself is checked: one that starts with "%PDF" is read
+  // with pdftotext.
+  const PDF = 'f=$(mktemp); trap "rm -f $f" EXIT; curl -sSL --fail -m 60 -A "$0" -o "$f" "$1" || exit 1; if head -c 5 "$f" | grep -q "%PDF"; then pdftotext "$f" -; else cat "$f"; fi';
+  if (/\.pdf($|\?)/i.test(url) || process.env.HTTPS_PROXY || process.env.https_proxy) {
+    const { stdout } = await run('sh', ['-c', PDF, AGENT, url], { maxBuffer: 64 * 1024 * 1024 });
     return stdout;
   }
   const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(30000), headers: { 'user-agent': AGENT, accept: 'text/html,*/*' } });

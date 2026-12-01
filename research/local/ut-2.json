@@ -1,0 +1,528 @@
+{
+ "state": "UT",
+ "checked": "2026-12-01",
+ "counties": {
+  "Iron County": {
+   "seat": "Parowan",
+   "website": "https://ironcountyut.gov/",
+   "leadershipPage": "https://ironcountyut.gov/commission",
+   "governmentType": "County Commission (3); the commissioners elect a chairman annually",
+   "leaders": [
+    {
+     "name": "Mike Bleak",
+     "title": "County Commissioner, Seat A",
+     "url": "https://ironcountyut.gov/commission",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Paul Cozzens",
+     "title": "County Commissioner, Seat B",
+     "url": "https://ironcountyut.gov/commission",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Ken Robinson",
+     "title": "County Commissioner, Seat C",
+     "url": "https://ironcountyut.gov/commission"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Iron County Planning Commission",
+     "role": "planning",
+     "url": "https://ironcountyut.gov/commission",
+     "phone": "435-477-8300",
+     "address": "Iron County, 68 S 100 E, Parowan, UT 84761",
+     "members": [
+      {
+       "name": "Roger Thomas",
+       "title": "Member"
+      },
+      {
+       "name": "Mark Halterman",
+       "title": "Member"
+      },
+      {
+       "name": "Laine Sutherland",
+       "title": "Member"
+      },
+      {
+       "name": "Mike Platt",
+       "title": "Member"
+      },
+      {
+       "name": "Jared Christiansen",
+       "title": "Member"
+      },
+      {
+       "name": "Michelle Tullis",
+       "title": "Member"
+      },
+      {
+       "name": "Erick Cox",
+       "title": "Member"
+      },
+      {
+       "name": "Merilee Wilson",
+       "title": "Member"
+      },
+      {
+       "name": "Terry Palmer",
+       "title": "Member"
+      },
+      {
+       "name": "Mike Bleak",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "435-477-8300",
+    "address": "Iron County Commission, 68 S 100 E, Parowan, UT 84761",
+    "label": "Iron County (Parowan offices)"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT READ AS OFFICIAL, NO WINNER ADDED. Commission Seats A and B were on the 3 November 2026 ballot. The newest results the Iron County Clerk posts are a summary dated 16 November 2026 and headed 'UNOFFICIAL RESULTS'; no canvassed report is posted on the county's site, and the state results site builds its pages by script and could not be read, so both holders carry until 2027-01-04. On the unofficial summary, Seat A: Mike Bleak (REP) 13,341, unopposed; Seat B: K. Rand Bettridge (REP) 12,549 to Wesley B. Curtis (UNA) 4,202. Paul Cozzens won Seat B in 2022 (clerk's 2022 results) and was not on the 2026 ballot, so Seat B changes hands whoever is certified; Kenneth L. Robinson holds the third seat (County Commission 'C' on the 2024 ballot). Once the canvass is read, drop Bleak's end date and add the Seat B winner from 2027-01-04. Start date: county officers elected on 3 November 2026 take office at noon on the first Monday in January, 4 January 2027 (Utah Code 17-66-202, as cited in this project's Utah state file). The commission page publishes a direct phone for each commissioner (Ken Robinson 435-691-5014, Mike Bleak 435-590-9666, Paul Cozzens 435-590-7618) but no emails, and names no current chairman; the planning commission roster is from the county's board list on the same page. What the commission can decide for a data center: In Utah only the county legislative body can enact zoning on unincorporated land, after its planning commission holds a public hearing and recommends (Utah Code 17-79-501 and 17-79-502, as cited in this project's Utah state file). The site at the tracker's Cedar City entry is on unincorporated land, so the three-member commission decides.",
+   "sources": [
+    "https://ironcountyut.gov/commission",
+    "https://ironcountyut.gov/clerk/elections",
+    "https://ironcountyut.gov/clerk/election-results",
+    "https://ironcountyut.gov/files/clerk/elections/results/iron-results-summary-11-16.pdf",
+    "https://ironcountyut.gov/files/clerk/elections/general-election-certification.pdf",
+    "https://ironcountyut.gov/files/clerk/elections/results/results-2022.pdf",
+    "https://ironcountyut.gov/files/clerk/elections/results/2024-election-results.pdf"
+   ]
+  },
+  "Tooele County": {
+   "seat": "Tooele",
+   "website": "https://tooeleco.gov/",
+   "leadershipPage": "https://tooeleco.gov/council/council_members.php",
+   "governmentType": "County Council (5, elected by district) with an appointed County Manager",
+   "leaders": [
+    {
+     "name": "Scott Wardle",
+     "title": "Vice Chair, Council Member, District 1",
+     "url": "https://tooeleco.gov/council/council_members.php"
+    },
+    {
+     "name": "Kendal Thomas",
+     "title": "Council Member, District 2",
+     "url": "https://tooeleco.gov/council/council_members.php",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Michael Rapich",
+     "title": "Council Member, District 2",
+     "party": "R",
+     "url": "https://tooeleco.gov/26G%20Official%20Full%20Election%20Summary%2011-16.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Tye Hoffmann",
+     "title": "Council Member, District 3",
+     "url": "https://tooeleco.gov/council/council_members.php"
+    },
+    {
+     "name": "Jared Hamner",
+     "title": "Chair, Council Member, District 4",
+     "url": "https://tooeleco.gov/council/council_members.php"
+    },
+    {
+     "name": "Erik Stromberg",
+     "title": "Council Member, District 5",
+     "url": "https://tooeleco.gov/council/council_members.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Tooele County Planning Commission",
+     "role": "planning",
+     "url": "https://tooeleco.gov/departments/elected_officials/departments/developmentdepartments/departments/development/index.php",
+     "email": "mili.pioquinto@tooeleco.gov",
+     "phone": "435-843-3100",
+     "address": "Tooele County Development Department, 47 S. Main St., Tooele, UT 84074"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Rachelle Custer",
+     "title": "Development Director",
+     "url": "https://tooeleco.gov/departments/elected_officials/departments/developmentdepartments/departments/development/index.php"
+    },
+    {
+     "name": "Mili Pioquinto",
+     "title": "Planner",
+     "email": "mili.pioquinto@tooeleco.gov",
+     "url": "https://tooeleco.gov/departments/elected_officials/departments/developmentdepartments/departments/development/index.php"
+    },
+    {
+     "name": "Stephanie Eastburn",
+     "title": "Community Development Administrator",
+     "email": "stephanie.eastburn@tooeleco.gov",
+     "url": "https://tooeleco.gov/departments/elected_officials/departments/developmentdepartments/departments/development/index.php"
+    }
+   ],
+   "contact": {
+    "phone": "435-843-3100",
+    "address": "Tooele County, 47 S. Main St., Tooele, UT 84074",
+    "label": "Tooele County (main line)"
+   },
+   "confidence": "high",
+   "note": "ELECTION, ONE SEAT CHANGES HANDS. Council Districts 2 and 5 were on the 3 November 2026 ballot. The Tooele County Clerk's '26G Official Full Election Summary' (headed OFFICIAL RESULTS, posted 16-18 November 2026) was read: District 2, Michael Rapich (REP) 2,994, unopposed (Kendal Thomas was not on the ballot); District 5, Erik A. Stromberg (REP) 3,198, unopposed, re-elected. Start date: county officers elected on 3 November 2026 take office at noon on the first Monday in January, 4 January 2027 (Utah Code 17-66-202, as cited in this project's Utah state file). The council page names Jared Hamner as Chair and Scott Wardle as Vice Chair and publishes no member emails or phones, so letters go to the county's main line or address; the council may choose new officers in January. The name 'Kendal Thomas' is spelled as on the council page. The planning commission roster is not published on the development department page; its staff are listed. What the council can decide for a data center: In Utah only the county legislative body can enact zoning on unincorporated land, after its planning commission holds a public hearing and recommends (Utah Code 17-79-501 and 17-79-502, as cited in this project's Utah state file). The Development Department staffs the Planning Commission and Appeals Board for unincorporated Tooele County.",
+   "sources": [
+    "https://tooeleco.gov/council/council_members.php",
+    "https://tooeleco.gov/council/index.php",
+    "https://tooeleco.gov/departments/elections/elec_results.php",
+    "https://tooeleco.gov/26G%20Official%20Full%20Election%20Summary%2011-16.pdf",
+    "https://tooeleco.gov/departments/elected_officials/departments/developmentdepartments/departments/development/index.php"
+   ]
+  },
+  "Beaver County": {
+   "seat": "Beaver",
+   "website": "https://beaver.utah.gov/",
+   "leadershipPage": "https://beaver.utah.gov/108/Commissioners",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Wade Hollingshead",
+     "title": "Commission Chair",
+     "url": "https://beaver.utah.gov/108/Commissioners"
+    },
+    {
+     "name": "Tammy Pearson",
+     "title": "Commissioner, Seat A",
+     "url": "https://beaver.utah.gov/108/Commissioners",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Brandon Yardley",
+     "title": "Commissioner, Seat B",
+     "url": "https://beaver.utah.gov/108/Commissioners",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Beaver County Planning Commission",
+     "role": "planning",
+     "url": "https://beaver.utah.gov/261/Planning-Zoning",
+     "phone": "435-438-6484",
+     "address": "Beaver County Planning & Zoning, 105 East Center Street, Beaver, UT 84713"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Kyle Blackner",
+     "title": "Zoning Administrator",
+     "url": "https://beaver.utah.gov/261/Planning-Zoning"
+    },
+    {
+     "name": "Jared Gillins",
+     "title": "Deputy Zoning Administrator",
+     "url": "https://beaver.utah.gov/261/Planning-Zoning"
+    },
+    {
+     "name": "Matt Sterzer",
+     "title": "Commission Coordinator",
+     "url": "https://beaver.utah.gov/108/Commissioners"
+    }
+   ],
+   "contact": {
+    "phone": "435-438-6464",
+    "address": "Beaver County Commission, P. O. Box 789, Beaver, UT 84713 (offices at 105 East Center Street)",
+    "label": "the Beaver County Commission office"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT READ, NO WINNER ADDED. Commission Seats A and B (the two terms the county page shows expiring in 2026) were on the 3 November 2026 ballot. Beaver County posts its general-election results only through the state's results site, which builds its pages by script and could not be read, and its results archive held no 2026 general-election report on 1 December 2026, so both holders carry until 2027-01-04 whoever won. The county's official June 2026 primary results show Jonathan L. Caldwell defeating Commissioner Tammy Pearson for the Republican nomination for Seat A (1,028 to 978), so Seat A changes hands in January whatever the final count; Brandon Yardley sought a new term in Seat B. Add the winners once the canvass is read. Start date: county officers elected on 3 November 2026 take office at noon on the first Monday in January, 4 January 2027 (Utah Code 17-66-202, as cited in this project's Utah state file). The commission page lists each commissioner's phone (Wade Hollingshead 435-421-1949, Tammy Pearson 435-691-2409, Brandon Yardley 435-691-4438) and links to email forms rather than printing addresses; seat letters for Pearson and Yardley are inferred from the 2022 official results (Yardley won Seat B then) and the 2026 primary. What the commission can decide for a data center: In Utah only the county legislative body can enact zoning on unincorporated land, after its planning commission holds a public hearing and recommends (Utah Code 17-79-501 and 17-79-502, as cited in this project's Utah state file). The county's planning commission recommends rezonings after a public hearing and the commission makes the final decision; its June 2026 agenda included a work meeting on data centers.",
+   "sources": [
+    "https://beaver.utah.gov/108/Commissioners",
+    "https://beaver.utah.gov/85/Board-of-Commissioners",
+    "https://beaver.utah.gov/87/Elections",
+    "https://beaver.utah.gov/530/Election-Results---Archive",
+    "https://beaver.utah.gov/DocumentCenter/View/3700/Beaver-County-Official-Results-Primary-Election-Summary-July-6-2026",
+    "https://beaver.utah.gov/DocumentCenter/View/1744/311_PALL_Election_Summary_FINAL",
+    "https://beaver.utah.gov/261/Planning-Zoning"
+   ]
+  },
+  "Carbon County": {
+   "seat": "Price",
+   "website": "https://www.carbon.utah.gov/",
+   "leadershipPage": "https://www.carbon.utah.gov/department/commission/",
+   "governmentType": "Board of County Commissioners (3)",
+   "leaders": [
+    {
+     "name": "Jared Haddock",
+     "title": "Commissioner",
+     "email": "jared.haddock@carbon.utah.gov",
+     "url": "https://www.carbon.utah.gov/department/commission/"
+    },
+    {
+     "name": "Larry Jensen",
+     "title": "Commissioner",
+     "email": "larry.jensen@carbon.utah.gov",
+     "url": "https://www.carbon.utah.gov/department/commission/",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Tony Martines",
+     "title": "Commissioner/Surveyor",
+     "email": "tony.martines@carbon.utah.gov",
+     "url": "https://www.carbon.utah.gov/department/commission/",
+     "until": "2027-01-04"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Carbon County Planning Commission",
+     "role": "planning",
+     "url": "https://www.carbon.utah.gov/department/planning-zoning/",
+     "email": "planning@carbon.utah.gov",
+     "phone": "435-636-3260",
+     "address": "Carbon County Planning & Zoning, 751 E 100 N, Suite 2600, Price, UT 84501"
+    }
+   ],
+   "contact": {
+    "email": "commission@carbon.utah.gov",
+    "phone": "435-636-3226",
+    "address": "Carbon County Commission, 751 E 100 N Ste 2700, Price, UT 84501",
+    "label": "the Commission Office Secretary"
+   },
+   "confidence": "high",
+   "note": "ELECTION RESULT NOT READ, NO WINNER ADDED. The commission page gives Larry Jensen and Tony Martines terms of 2023-2026, so their two seats were on the 3 November 2026 ballot (Jared Haddock's term runs 2025-2028). The county canvassed on 13 November 2026 (its election calendar), but it posts 2026 results only through the state's results site, which builds its pages by script and could not be read, and no 2026 official report is posted on the county's own results page, so both holders carry until 2027-01-04 whoever won. Add the winners, or drop the dates of re-elected incumbents, once the canvass is read. Start date: county officers elected on 3 November 2026 take office at noon on the first Monday in January, 4 January 2027 (Utah Code 17-66-202, as cited in this project's Utah state file). Emails and phones are as printed on the commission page (Haddock 435-636-3272, Jensen 435-636-3273, Martines 435-636-3271); Jensen's assignments include Planning and Zoning. The page names no chair. What the commission can decide for a data center: In Utah only the county legislative body can enact zoning on unincorporated land, after its planning commission holds a public hearing and recommends (Utah Code 17-79-501 and 17-79-502, as cited in this project's Utah state file). The Carbon County Planning Commission recommends zoning ordinances, map amendments and conditional use permits to the County Commission.",
+   "sources": [
+    "https://www.carbon.utah.gov/department/commission/",
+    "https://www.carbon.utah.gov/service/current-general-election/",
+    "https://www.carbon.utah.gov/election-results/",
+    "https://www.carbon.utah.gov/department/planning-zoning/"
+   ]
+  },
+  "Salt Lake County": {
+   "seat": "Salt Lake City",
+   "website": "https://www.saltlakecounty.gov/",
+   "leadershipPage": "https://www.saltlakecounty.gov/council/",
+   "governmentType": "County Mayor and County Council (9: three at-large, six by district)",
+   "leaders": [
+    {
+     "name": "Jenny Wilson",
+     "title": "County Mayor",
+     "url": "https://www.saltlakecounty.gov/mayor/"
+    },
+    {
+     "name": "Laurie Stringham",
+     "title": "Council Member, At-Large A",
+     "email": "LLStringham@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Zach Robinson",
+     "title": "Council Member, At-Large A",
+     "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/2026-elections/26g-canvass-documents.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Suzanne Harrison",
+     "title": "Council Member, At-Large B",
+     "email": "SuHarrison@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/"
+    },
+    {
+     "name": "Natalie Pinkney",
+     "title": "Council Member, At-Large C",
+     "email": "NPinkney@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/"
+    },
+    {
+     "name": "Jiro Johnson",
+     "title": "Council Member, District 1",
+     "email": "JiJohnson@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/"
+    },
+    {
+     "name": "Carlos A. Moreno",
+     "title": "Council Member, District 2",
+     "email": "CarlosMoreno@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/"
+    },
+    {
+     "name": "Aimee Winder Newton",
+     "title": "Chair, Council Member, District 3",
+     "email": "ANewton@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Luke Maynes",
+     "title": "Council Member, District 3",
+     "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/2026-elections/26g-canvass-documents.pdf",
+     "from": "2027-01-04",
+     "succeeds": "Aimee Winder Newton"
+    },
+    {
+     "name": "Ross Romero",
+     "title": "Council Member, District 4",
+     "email": "RRomero@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/"
+    },
+    {
+     "name": "Sheldon Stewart",
+     "title": "Council Member, District 5",
+     "email": "SStewart@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Traci Crockett",
+     "title": "Council Member, District 5",
+     "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/2026-elections/26g-canvass-documents.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Dea Theodore",
+     "title": "Council Member, District 6",
+     "email": "DHTheodore@saltlakecounty.gov",
+     "url": "https://www.saltlakecounty.gov/council/"
+    }
+   ],
+   "contact": {
+    "email": "Council@saltlakecounty.gov",
+    "phone": "385-468-7500",
+    "address": "Salt Lake County Council, 2001 South State Street, Ste N2-200, Salt Lake City, Utah 84114-4575",
+    "label": "the County Council office"
+   },
+   "confidence": "high",
+   "note": "ELECTION, THREE SEATS CHANGE HANDS. At-Large A and Districts 1, 3 and 5 were on the 3 November 2026 ballot. The Salt Lake County Clerk's 2026 general-election canvass documents, headed 'FINAL OFFICIAL ELECTION RESULTS' (17 November 2026), were read: At-Large A, Zach Robinson 242,696 to Kathleen Anderson 130,434 and Gregory Beglarian 9,778 (Laurie Stringham was not on the ballot); District 1, Jiro Johnson 45,847 to Casey Poe 7,331, re-elected; District 3, Luke Maynes 31,954 to Mike Bird 22,172 (Aimee Winder Newton was not on the ballot); District 5, Traci Crockett 33,706 to Sara Cimmers 27,736 (Sheldon Stewart was not on the ballot). The canvass gives no party labels, so none are given for the new members. Start date: county officers elected on 3 November 2026 take office at noon on the first Monday in January, 4 January 2027 (Utah Code 17-66-202, as cited in this project's Utah state file). The council page names Aimee Winder Newton as Chair; the council elects a new chair, so the title may move in January. The mayor's term was not on the ballot. What the council can decide for a data center: the County Council is the legislative body that zones unincorporated Salt Lake County. The tracker's West Jordan site is inside West Jordan city, where the West Jordan City Council decides (see that record); the county has no zoning vote there.",
+   "sources": [
+    "https://www.saltlakecounty.gov/council/",
+    "https://www.saltlakecounty.gov/mayor/",
+    "https://www.saltlakecounty.gov/clerk/elections/election-results/",
+    "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/2026-elections/26g-canvass-documents.pdf"
+   ]
+  }
+ },
+ "munis": {
+  "Iron County|Cedar City": {
+   "municipality": "Unincorporated Iron County (Cedar City postal name)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "CEDAR CITY IS ONLY THE POSTAL NAME. The example site (Antelope Data Center, West Antelope Springs Rd; 37.795376, -113.37061) is in the Beryl-Newcastle census division, far west of Cedar City, outside every city and town on the US Census Bureau boundary file and with none within 1.5 miles. The Cedar City Council does not zone it; the Iron County Commission decides after the Iron County Planning Commission recommends. See the county record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-113.37061&y=37.795376&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-113.37061,37.795376&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Tooele County|Dugway": {
+   "municipality": "Unincorporated Tooele County (Dugway)",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "DUGWAY IS NOT A CITY OR TOWN. The example site (Dugway Proving Ground Data Center, near Starks Rd; 40.218567, -112.74486) is in the Dugway-Wendover census division and outside every city and town on the US Census Bureau boundary file, with none within 1.5 miles, so no municipal council zones it. On private or county land the Tooele County Council decides after the Tooele County Planning Commission recommends; see the county record. The project's name points to the Army's Dugway Proving Ground: if the site is on federal land, county zoning does not apply and the Army decides, which this research could not confirm from an official page.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-112.74486&y=40.218567&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-112.74486,40.218567&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Beaver County|Milford": {
+   "municipality": "Unincorporated Beaver County (Milford postal name)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "MILFORD IS ONLY THE NEAREST CITY. The example site (Google Data Center, E Jon Cristian Dr; 38.498005, -112.91599) is in the Milford-Minersville census division, outside every city and town on the US Census Bureau boundary file and with none within 1.5 miles, so the Milford City Council does not zone it. The Beaver County Commission decides after the Beaver County Planning Commission recommends; see the county record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-112.91599&y=38.498005&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-112.91599,38.498005&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Carbon County|near Price": {
+   "municipality": "Unincorporated Carbon County (near Price)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "NOT IN PRICE. The example site (Project Beehive; 39.61103, -110.69218) lies east of Price in the Helper census division, outside every city and town on the US Census Bureau boundary file and with none within 1.5 miles, so the Price City Council does not zone it. The Carbon County Commission decides after the Carbon County Planning Commission recommends; see the county record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-110.69218&y=39.61103&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-110.69218,39.61103&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Salt Lake County|West Jordan": {
+   "municipality": "City of West Jordan",
+   "type": "city",
+   "website": "https://www.westjordan.utah.gov/",
+   "bodies": [
+    {
+     "name": "West Jordan City Council",
+     "role": "governing",
+     "url": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+     "email": "councilcomments@westjordan.utah.gov",
+     "phone": "801-569-5017",
+     "address": "Office of the City Council, Suite 301, 8000 South Redwood Road, West Jordan, UT 84088",
+     "members": [
+      {
+       "name": "Dirk Burton",
+       "title": "Mayor",
+       "email": "mayor@westjordan.utah.gov",
+       "url": "https://www.westjordan.utah.gov/mayor/"
+      },
+      {
+       "name": "Chad Lamb",
+       "title": "Council Member, District 1"
+      },
+      {
+       "name": "Bob Bedore",
+       "title": "Council Member, District 2"
+      },
+      {
+       "name": "Zach Jacob",
+       "title": "Council Member, District 3"
+      },
+      {
+       "name": "Kent Shelton",
+       "title": "Council Member, District 4"
+      },
+      {
+       "name": "Annette Harris",
+       "title": "Council Member, At-Large"
+      },
+      {
+       "name": "Kayleen Whitelock",
+       "title": "Council Member, At-Large"
+      },
+      {
+       "name": "Jessica Wignall",
+       "title": "Council Member, At-Large"
+      }
+     ]
+    },
+    {
+     "name": "West Jordan Planning Commission",
+     "role": "planning",
+     "url": "https://www.westjordan.utah.gov/planning-zoning/",
+     "email": "wjplanning@westjordan.utah.gov",
+     "phone": "801-569-5060",
+     "address": "West Jordan Community Development, 8000 S. Redwood Rd, West Jordan, UT 84084"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Larry Gardner",
+     "title": "City Planner",
+     "email": "larry.gardner@westjordan.utah.gov",
+     "url": "https://www.westjordan.utah.gov/planning-zoning/"
+    }
+   ],
+   "contact": {
+    "email": "councilcomments@westjordan.utah.gov",
+    "phone": "801-569-5017",
+    "address": "Office of the City Council, Suite 301, 8000 South Redwood Road, West Jordan, UT 84088",
+    "label": "the West Jordan City Council office (comments are forwarded to all members)"
+   },
+   "confidence": "high",
+   "note": "The example site (SLC Data Center Campus, 3333 W 9000 S; 40.58617, -111.97) is inside the West Jordan city limits on the US Census Bureau boundary file, so the West Jordan City Council (council-mayor form: seven members, four by district and three at large) decides zoning after the Planning Commission recommends; Salt Lake County has no zoning vote there. The council and mayor pages were read on 1 December 2026; the council page marks a Chair, Vice Chair and Past Chair, but its layout does not make clear which member holds each, so officer titles are left out. Members are written to through the council's shared address, which the city says is forwarded to all members. The Planning Commission roster is not published on the planning page; its shared address and the City Planner are given. No West Jordan seat was on the 3 November 2026 ballot (municipal elections are in odd-numbered years).",
+   "sources": [
+    "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+    "https://www.westjordan.utah.gov/mayor-and-city-council",
+    "https://www.westjordan.utah.gov/mayor/",
+    "https://www.westjordan.utah.gov/planning-zoning/",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-111.97&y=40.58617&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  }
+ }
+}
