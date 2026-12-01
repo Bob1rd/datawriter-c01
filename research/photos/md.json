@@ -20,13 +20,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "md-baltimore-county-michael-p-mike-ertel": {
-  "name": "Michael P. (Mike) Ertel",
-  "page": "https://countycouncil.baltimorecountymd.gov/",
-  "image": "https://countycouncil.baltimorecountymd.gov/wp-content/uploads/2024/02/mike-ertel.png",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "md-calvert-county-catherine-m-grasso": {
   "name": "Catherine M. Grasso",
   "page": "https://www.calvertcountymd.gov/3557/Grasso-Catherine",
@@ -298,13 +291,6 @@
   "page": "https://www.wicomicocounty.org/185/County-Council",
   "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12439",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "md-wicomico-county-joseph-holloway": {
-  "name": "Joseph Holloway",
-  "page": "https://www.wicomicocounty.org/185/County-Council",
-  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12438",
-  "match": "last",
   "read": "2026-12-01"
  },
  "md-wicomico-county-joshua-a-hastings": {

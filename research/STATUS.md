@@ -69,7 +69,9 @@ checked against the election. Only their state-level blocks were refreshed.
 ### 5. Before release
 
 - Write to FracTracker Alliance for consent (README, "FracTracker's terms").
-- Portraits for officials researched in November 2026.
+- Portraits: 2,173 were collected on 1 December 2026 by `tools/build-photos.py` (4,344 of 14,799 people now
+  have one). They were matched by name, not compared by eye. Read through `research/photos/` for the `card`
+  and `last` matches, or spot-check faces against the cited pages. Run the collector again after new research.
 - Run `node tools/verify-sources.mjs` and read its "not found" list.
 
 ## Rules that were enforced at merge

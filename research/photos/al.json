@@ -1,9 +1,9 @@
 {
  "al-bessemer-cynthia-s-donald": {
   "name": "Cynthia S. Donald",
-  "page": "https://www.bessemeral.org/members/district-3",
+  "page": "https://www.bessemeral.org/government/government-city-council",
   "image": "https://cdn.prod.website-files.com/68ed882ce33f53910e4212b5/6ae48ada0127c95d04019bd9_Cythia%20S.%20Donald%20-%20Square.jpg",
-  "match": "last",
+  "match": "card",
   "read": "2026-12-01"
  },
  "al-bessemer-kelvin-d-eades": {
@@ -24,13 +24,6 @@
   "name": "Bart Mercer",
   "page": "https://www.elmoreco.org/commissioner-bart-mercer",
   "image": "https://irp.cdn-website.com/6209cf0a/dms3rep/multi/opt/Mercer-9a8b4f5d-1920w-1920x2298-1920w.png",
-  "match": "last",
-  "read": "2026-12-01"
- },
- "al-elmore-county-brad-davis": {
-  "name": "Brad Davis",
-  "page": "https://www.elmoreco.org/commissioner-district-2",
-  "image": "https://irp.cdn-website.com/6209cf0a/dms3rep/multi/opt/Davis-dc25fcc4-1920w.jpg",
   "match": "last",
   "read": "2026-12-01"
  },
@@ -59,7 +52,7 @@
   "name": "Dickson Farrior",
   "page": "https://www.lowndes-al.gov/government/commissioners/dickson_farrior/index.php",
   "image": "https://www.lowndes-al.gov/Commissioner%20Farrior.png",
-  "match": "card",
+  "match": "last",
   "read": "2026-12-01"
  },
  "al-lowndes-county-fletcher-hayes": {
@@ -69,24 +62,10 @@
   "match": "card",
   "read": "2026-12-01"
  },
- "al-lowndes-county-joseph-barganier": {
-  "name": "Joseph Barganier",
-  "page": "https://www.lowndes-al.gov/government/commissioners/joseph_barganier/index.php",
-  "image": "https://www.lowndes-al.gov/Barganier1.png",
-  "match": "card",
-  "read": "2026-12-01"
- },
  "al-madison-county-ronald-rex-vaughn-ii": {
   "name": "Ronald \"Rex\" Vaughn II",
-  "page": "https://governor.alabama.gov/newsroom/2026/03/governor-ivey-appoints-ronald-rex-vaughn-ii-as-chairman-of-the-madison-county-commission/",
-  "image": "https://governor.alabama.gov/wp-content/uploads/2026/03/Ronald-Rex-Vaughn-Photo.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "al-montgomery-county-carmen-moore-zeigler": {
-  "name": "Carmen Moore-Zeigler",
-  "page": "https://www.montgomerycountyal.gov/government/county-commission/district-2-carmen-moore-zeigler",
-  "image": "https://www.montgomerycountyal.gov/home/showpublishedimage/2297/639299121497970000",
+  "page": "https://www.madisoncountyal.gov/government/about-your-county/commission-chairman",
+  "image": "https://www.madisoncountyal.gov/home/showpublishedimage/5607/639143452728230000",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -106,7 +85,7 @@
  },
  "al-state-chris-v-beeker-iii": {
   "name": "Chris V. Beeker III",
-  "page": "https://psc.alabama.gov/chris-chip-beeker-commissioner-place-2/",
+  "page": "https://psc.alabama.gov/",
   "image": "https://psc.alabama.gov/wp-content/uploads/2024/10/Chris-Beeker-Official-Headshot1.jpg",
   "match": "alt",
   "read": "2026-12-01"
@@ -120,7 +99,7 @@
  },
  "al-state-jeremy-h-oden": {
   "name": "Jeremy H. Oden",
-  "page": "https://psc.alabama.gov/jeremy-h-oden-commissioner-place-1/",
+  "page": "https://psc.alabama.gov/",
   "image": "https://psc.alabama.gov/wp-content/uploads/2023/01/OdenNewestHomePic.jpg",
   "match": "alt",
   "read": "2026-12-01"

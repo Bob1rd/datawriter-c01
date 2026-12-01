@@ -188,17 +188,24 @@
   "match": "alt",
   "read": "2026-12-01"
  },
+ "ut-utah-county-amelia-powers-gardner": {
+  "name": "Amelia Powers Gardner",
+  "page": "https://commission.utahcounty.gov/",
+  "image": "https://commission.utahcounty.gov/_next/image?url=%2Fcommission%2Fcommissioner-gardner.jpg&w=3840&q=75",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
  "ut-utah-county-brandon-gordon": {
   "name": "Brandon Gordon",
-  "page": "https://www.utahcounty.gov/portfolio/brandon-gordon",
-  "image": "https://www.utahcounty.gov/_next/image?url=%2Fimgs%2FelectedOfficials%2FBrandonGordon.webp&w=3840&q=75",
+  "page": "https://commission.utahcounty.gov/",
+  "image": "https://commission.utahcounty.gov/_next/image?url=%2Fcommission%2Fcommissioner-gordon.jpg&w=3840&q=75",
   "match": "alt",
   "read": "2026-12-01"
  },
  "ut-utah-county-skyler-beltran": {
   "name": "Skyler Beltran",
-  "page": "https://www.utahcounty.gov/portfolio/skyler-beltran",
-  "image": "https://www.utahcounty.gov/_next/image?url=%2Fimgs%2FelectedOfficials%2FBeltran.webp&w=3840&q=75",
+  "page": "https://commission.utahcounty.gov/",
+  "image": "https://commission.utahcounty.gov/_next/image?url=%2Fcommission%2Fcommissioner-beltran.jpg&w=3840&q=75",
   "match": "alt",
   "read": "2026-12-01"
  },

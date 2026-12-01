@@ -15,6 +15,13 @@ Datawriter c.01 is a fork of Datawriter. Its own history starts at c.01; Datawri
 - Removed: steering the tracker's map through the page, the per-state tracker pages, the jobs and approvals blocks (FracTracker records neither), and Datawriter's user guide, which described the other tracker. A new, shorter guide is in `docs/instructions/` in all three languages.
 - Fixes carried from the fork point: the "as your constituent" check failed in Spanish because the county name arrived translated; Louisiana ZIPs were labelled "County"; the company role chip showed its catalog key.
 
+### c.01 demo · December 1, 2026
+
+- **Portraits.** `tools/build-photos.py` reads the page each official's record cites, takes the image that page ties to their name, requires that it show exactly one face, and shrinks it to 96 px. 2,173 portraits were collected this way; 4,344 of 14,799 people now have one. `research/photos/` records where each one came from.
+- **Demo package.** `sh tools/build-zip.sh --demo` writes `dist/datawriter-c01-demo.zip`: one folder to unzip and choose with "Load unpacked", with a `START-HERE.txt` in three languages and the guide. Its version reads "c.01 demo".
+- **Examples in the popup.** Before the first search, the popup offers four places to try.
+- Seats awaiting certified results: a first pass on December 1 filled what official sources showed. 209 seats remain; see `research/STATUS.md`.
+
 ---
 
 Datawriter's history, up to the fork point:

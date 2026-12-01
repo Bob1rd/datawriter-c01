@@ -20,13 +20,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "me-lewiston-joshua-l-nagine": {
-  "name": "Joshua L. Nagine",
-  "page": "https://www.lewistonmaine.gov/1340/Ward-1-Councilor-Joshua-Nagine",
-  "image": "https://www.lewistonmaine.gov/ImageRepository/Document?documentId=16475",
-  "match": "last",
-  "read": "2026-12-01"
- },
  "me-lewiston-scott-a-harriman": {
   "name": "Scott A. Harriman",
   "page": "https://www.lewistonmaine.gov/1184/Ward-3-Councilor-Scott-A-Harriman",
@@ -34,25 +27,11 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "me-sanford-nathan-hitchcock": {
-  "name": "Nathan Hitchcock",
-  "page": "https://www.sanfordmaine.org/government/city_council/meet_the_council.php",
-  "image": "https://www.sanfordmaine.org/bus-directory/Nate%20Hitchcock%202%20-%20Copy%20-%20Copy.jpg?t=202508140933060",
-  "match": "last",
-  "read": "2026-12-01"
- },
  "me-sanford-pete-tranchemontagne": {
   "name": "Pete Tranchemontagne",
   "page": "https://www.sanfordmaine.org/government/city_council/meet_the_council.php",
   "image": "https://www.sanfordmaine.org/bus-directory/Pete%20Tranchemontagne%20Headshot%202%20-%20Copy%20-%20Copy%20-%20Copy.jpg?t=202508141422350",
   "match": "file",
-  "read": "2026-12-01"
- },
- "me-state-carolyn-c-gilbert": {
-  "name": "Carolyn C. Gilbert",
-  "page": "https://www.maine.gov/mpuc/about/commissioners",
-  "image": "https://www.maine.gov/mpuc/sites/maine.gov.mpuc/files/inline-images/CGilbert_NEWIEE_gray.jpg",
-  "match": "last",
   "read": "2026-12-01"
  }
 }

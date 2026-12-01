@@ -90,11 +90,25 @@
   "match": "card",
   "read": "2026-12-01"
  },
- "tn-mcminnville-ryle-chastain": {
-  "name": "Ryle Chastain",
-  "page": "https://www.mcminnvilletn.gov/city_government/board_of_mayor_and_aldermen/alderman_ryle_chastain.php",
-  "image": "https://www.mcminnvilletn.gov/McMinnvilleAlderman-4132%20Chastain-min.jpg?t=201812061547100",
-  "match": "last",
+ "tn-state-clay-r-good": {
+  "name": "Clay R. Good",
+  "page": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership/commissioner-clay-r--good.html",
+  "image": "https://www.tn.gov/content/dam/tn/publicutility/images/CommissionerClayGood.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-state-david-jones": {
+  "name": "David Jones",
+  "page": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership/tra-director-david-jones.html",
+  "image": "https://www.tn.gov/content/dam/tn/publicutility/images/djonesedited.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-state-herbert-h-hilliard": {
+  "name": "Herbert H. Hilliard",
+  "page": "https://www.tn.gov/tpuc/agency/tra-history-and-leadership/tra-director-hilliard-bio-page.html",
+  "image": "https://www.tn.gov/content/dam/tn/publicutility/images/hilliardedited.jpg",
+  "match": "alt",
   "read": "2026-12-01"
  }
 }

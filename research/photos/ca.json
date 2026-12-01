@@ -302,9 +302,9 @@
  },
  "ca-san-francisco-county-rafael-mandelman": {
   "name": "Rafael Mandelman",
-  "page": "https://www.sf.gov/profile--rafael-mandelman/",
-  "image": "https://media.api.sf.gov/original_images/D08-Rafael_Mandelman_2025_profile.png",
-  "match": "file",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D08-Rafael_Mandelman_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
   "read": "2026-12-01"
  },
  "ca-san-francisco-county-shamann-walton": {
@@ -526,16 +526,9 @@
  },
  "ca-state-dee-dee-myers": {
   "name": "Dee Dee Myers",
-  "page": "https://business.ca.gov/about/go-biz-team-page/",
-  "image": "https://business.ca.gov/wp-content/uploads/2020/12/DeeDee_Myers.jpg",
+  "page": "https://www.gov.ca.gov/about/cabinet/",
+  "image": "https://www.gov.ca.gov/wp-content/uploads/2024/04/Director-Dee-Dee-Myers.png",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "ca-state-eleni-kounalakis": {
-  "name": "Eleni Kounalakis",
-  "page": "https://ltg.ca.gov/about/",
-  "image": "https://ltg.ca.gov/wp-content/uploads/sites/247/2023/02/LG-Signing-pt.-1.jpg",
-  "match": "last",
   "read": "2026-12-01"
  },
  "ca-state-john-reynolds": {

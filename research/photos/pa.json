@@ -139,13 +139,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "pa-chester-county-nathan-cline-p-e": {
-  "name": "Nathan Cline, P.E.",
-  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
-  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardCline.jpg",
-  "match": "last",
-  "read": "2026-12-01"
- },
  "pa-chester-county-roberta-cosentino": {
   "name": "Roberta Cosentino",
   "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",

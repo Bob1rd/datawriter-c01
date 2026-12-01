@@ -97,31 +97,10 @@
   "match": "file",
   "read": "2026-12-01"
  },
- "in-state-bob-deig": {
-  "name": "Bob Deig",
-  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
-  "image": "https://www.in.gov/dA/4988bdef4d/Commissioner-Bob-Deig_March26.png?force_download=1&filename=Commissioner-Bob-Deig_March26.png",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "in-state-david-ziegner": {
   "name": "David Ziegner",
   "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
   "image": "https://www.in.gov/dA/b03e267890/Commissioner_David_Ziegner.jpg?force_download=1&filename=Commissioner_David_Ziegner.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "in-state-joby-jerrells": {
-  "name": "Joby Jerrells",
-  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
-  "image": "https://www.in.gov/dA/a684cc8fdd/Joby%20Jerrells%209555%20copy.jpg?force_download=1&filename=Joby%20Jerrells%209555%20copy.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "in-state-joshua-bain": {
-  "name": "Joshua Bain",
-  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
-  "image": "https://www.in.gov/dA/c671e67196/Joshua%20Bain%209582%20copy.jpg?force_download=1&filename=Joshua%20Bain%209582%20copy.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },

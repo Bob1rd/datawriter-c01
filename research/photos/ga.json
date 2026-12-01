@@ -41,13 +41,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "ga-barnesville-richard-newbern": {
-  "name": "Richard Newbern",
-  "page": "https://www.cityofbarnesville.com/government/city_manager_s_office/index.php",
-  "image": "https://www.cityofbarnesville.com/government/city_manager_s_office/images/Screenshot%202026-03-13%20172632%20-%20Copy%20-%20Copy.jpg?t=20260313173034584",
-  "match": "card",
-  "read": "2026-12-01"
- },
  "ga-barnesville-walter-goodson": {
   "name": "Walter Goodson",
   "page": "https://www.cityofforsyth.net/mayor-city-council",
@@ -293,13 +286,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "ga-clarke-county-bob-cowell": {
-  "name": "Bob Cowell",
-  "page": "https://www.accgov.com/738/Manager",
-  "image": "https://www.accgov.com/ImageRepository/Document?documentID=113957",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "ga-clarke-county-dexter-fisher": {
   "name": "Dexter Fisher",
   "page": "https://www.accgov.com/8665/District-5",
@@ -365,16 +351,16 @@
  },
  "ga-clayton-county-alaina-reaves": {
   "name": "Alaina Reaves",
-  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/",
+  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/chairwoman/",
   "image": "https://www.claytoncountyga.gov/wp-content/uploads/2026/02/commissioner-alaina-reeves.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },
  "ga-clayton-county-demont-davis": {
   "name": "DeMont Davis",
-  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/",
-  "image": "https://www.claytoncountyga.gov/wp-content/uploads/2022/06/demont-davis.jpg",
-  "match": "alt",
+  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/district-4/",
+  "image": "https://www.claytoncountyga.gov/wp-content/uploads/2022/05/demontdavissml-200x300.jpg",
+  "match": "file",
   "read": "2026-12-01"
  },
  "ga-clayton-county-detrick-stanford": {
@@ -393,14 +379,14 @@
  },
  "ga-clayton-county-gail-hambrick": {
   "name": "Gail Hambrick",
-  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/",
+  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/district-2/",
   "image": "https://www.claytoncountyga.gov/wp-content/uploads/2024/12/Hambrick.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },
  "ga-clayton-county-tashe-allen": {
   "name": "Tashe' Allen",
-  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/",
+  "page": "https://www.claytoncountyga.gov/government/board-of-commissioners/district-3/",
   "image": "https://www.claytoncountyga.gov/wp-content/uploads/2024/12/Tashe-Allen.jpg",
   "match": "alt",
   "read": "2026-12-01"
@@ -424,13 +410,6 @@
   "page": "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
   "image": "https://www.columbiacountyga.gov/ImageRepository/Document?documentId=6064",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "ga-columbia-county-mike-carraway": {
-  "name": "Mike Carraway",
-  "page": "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
-  "image": "https://www.columbiacountyga.gov/ImageRepository/Document?documentId=2949",
-  "match": "last",
   "read": "2026-12-01"
  },
  "ga-columbia-county-scott-d-johnson": {
@@ -587,6 +566,13 @@
   "match": "alt",
   "read": "2026-12-01"
  },
+ "ga-douglas-county-allison-duncan": {
+  "name": "Allison Duncan",
+  "page": "https://www.douglascountyga.gov/292/Planning-Zoning-Board",
+  "image": "https://www.douglascountyga.gov/ImageRepository/Document?documentID=12612",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
  "ga-douglas-county-dr-romona-jackson-jones": {
   "name": "Dr. Romona Jackson Jones",
   "page": "https://www.douglascountyga.gov/335/Dr-Romona-Jackson-Jones",
@@ -606,13 +592,6 @@
   "page": "https://www.douglascountyga.gov/331/Mark-Alcarez",
   "image": "https://www.douglascountyga.gov/ImageRepository/Document?documentID=9205",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "ga-douglas-county-martin-raxton": {
-  "name": "Martin Raxton",
-  "page": "https://www.douglascountyga.gov/332/Martin-Raxton",
-  "image": "https://www.douglascountyga.gov/ImageRepository/Document?documentId=10897",
-  "match": "last",
   "read": "2026-12-01"
  },
  "ga-douglas-county-tiffany-stewart-stanley": {
@@ -879,6 +858,13 @@
   "page": "https://fayettecountyga.gov/government/county_administrator.php",
   "image": "https://fayettecountyga.gov/Images/Government/County%20Administrator/SRapson-2021%20-%20Copy.jpg?t=202511260950060",
   "match": "card",
+  "read": "2026-12-01"
+ },
+ "ga-floyd-county-brice-wood": {
+  "name": "Brice Wood",
+  "page": "https://www.romega.us/285/Planning-Zoning",
+  "image": "https://www.romega.us/ImageRepository/Document?documentID=4300",
+  "match": "alt",
   "read": "2026-12-01"
  },
  "ga-floyd-county-david-thornton": {
@@ -1529,13 +1515,6 @@
   "name": "John Ambrose",
   "page": "https://www.monroecoga.org/commissioners/",
   "image": "https://www.monroecoga.org/wp-content/uploads/2021/09/JohnAmbrose2021.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "ga-monroe-county-lamarcus-davis": {
-  "name": "Lamarcus Davis",
-  "page": "https://www.monroecoga.org/commissioners/",
-  "image": "https://www.monroecoga.org/wp-content/uploads/2026/04/Lamarcus-Davis-ACCG-Board-of-Managers.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },

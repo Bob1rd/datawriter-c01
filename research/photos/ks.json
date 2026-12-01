@@ -62,13 +62,6 @@
   "match": "file",
   "read": "2026-12-01"
  },
- "ks-edgerton-deb-lebakken": {
-  "name": "Deb Lebakken",
-  "page": "https://edgertonks.org/city-council-profiles/",
-  "image": "https://edgertonks.org/wp-content/uploads/Deb-Lebakken-2022.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "ks-edgerton-donald-roberts": {
   "name": "Donald Roberts",
   "page": "https://edgertonks.org/city-council-profiles/",

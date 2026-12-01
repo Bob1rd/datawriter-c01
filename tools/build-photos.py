@@ -121,6 +121,14 @@ def only_last(text, keys, own):
     return True
 
 
+TITLE_THEN = re.compile(r'\b(?:commissioner|councilmember|councilman|councilwoman|supervisor|mayor|judge|alderman|trustee|chair|chairman) ([a-z]{3,})')
+
+
+def names_someone_else(label, own):
+    """True when alt text reads "Commissioner Daugherty" and Daugherty is not this person."""
+    return any(w not in own and w not in PLAIN for w in TITLE_THEN.findall(label))
+
+
 GOV_HOST = re.compile(r'(\.gov|\.mil|\.us)$')
 LG_FILE = re.compile(r'(^|[^a-z])(lg|ltgov|ltg|lieutenant)([^a-z]|$)')
 
@@ -373,7 +381,7 @@ def work_host(pages, wanted_by_page, roster_by_page, found, stats):
                     claims[i][nm] = 3
                 elif cards[i] and k[1] in cw and k[0] & cw:
                     claims[i][nm] = 2
-                elif len(k[1]) >= 5 and k[1] not in COMMON and last_count[k[1]] == 1 and (only_last(label, k, set(nm.split())) or only_last(stem, k, set(nm.split()))):
+                elif len(k[1]) >= 5 and k[1] not in COMMON and last_count[k[1]] == 1 and not names_someone_else(label, set(nm.split())) and (only_last(label, k, set(nm.split())) or only_last(stem, k, set(nm.split()))):
                     claims[i][nm] = 1
         method = {4: 'alt', 3: 'file', 2: 'card', 1: 'last'}
         for p in wanted:

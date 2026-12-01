@@ -269,14 +269,14 @@
   "name": "Scott Randall",
   "page": "https://www.thedalles.gov/government/city_council/index.php",
   "image": "https://www.thedalles.gov/Randall.jpg?t=202204191944430",
-  "match": "card",
+  "match": "last",
   "read": "2026-12-01"
  },
  "or-the-dalles-timothy-mcglothlin": {
   "name": "Timothy McGlothlin",
   "page": "https://www.thedalles.gov/government/city_council/index.php",
   "image": "https://www.thedalles.gov/McGlothlin.jpg?t=202204191940550",
-  "match": "card",
+  "match": "last",
   "read": "2026-12-01"
  },
  "or-umatilla-county-cindy-timmons": {

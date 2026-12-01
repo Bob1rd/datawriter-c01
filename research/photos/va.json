@@ -139,13 +139,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "va-botetourt-county-gary-larrowe": {
-  "name": "Gary Larrowe",
-  "page": "https://www.botetourtva.gov/368/County-Administration",
-  "image": "https://www.botetourtva.gov/ImageRepository/Document?documentID=4160",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "va-botetourt-county-linda-rottman": {
   "name": "Linda Rottman",
   "page": "https://www.botetourtva.gov/338/Board-of-Supervisors",
@@ -176,28 +169,28 @@
  },
  "va-caroline-county-jeffery-m-sili": {
   "name": "Jeffery M. Sili",
-  "page": "https://co.caroline.va.us/Directory.aspx?EID=97",
+  "page": "https://co.caroline.va.us/m/directory/department?did=24",
   "image": "https://co.caroline.va.us/ImageRepository/Document?documentID=9766",
   "match": "alt",
   "read": "2026-12-01"
  },
  "va-caroline-county-jeffrey-s-black": {
   "name": "Jeffrey S. Black",
-  "page": "https://co.caroline.va.us/Directory.aspx?EID=95",
+  "page": "https://co.caroline.va.us/m/directory/department?did=24",
   "image": "https://co.caroline.va.us/ImageRepository/Document?documentID=9767",
   "match": "alt",
   "read": "2026-12-01"
  },
  "va-caroline-county-nancy-l-long": {
   "name": "Nancy L. Long",
-  "page": "https://co.caroline.va.us/Directory.aspx?EID=128",
+  "page": "https://co.caroline.va.us/m/directory/department?did=24",
   "image": "https://co.caroline.va.us/ImageRepository/Document?documentID=9771",
   "match": "alt",
   "read": "2026-12-01"
  },
  "va-caroline-county-reginald-l-underwood": {
   "name": "Reginald L. Underwood",
-  "page": "https://co.caroline.va.us/Directory.aspx?EID=94",
+  "page": "https://co.caroline.va.us/m/directory/department?did=24",
   "image": "https://co.caroline.va.us/ImageRepository/Document?documentID=9769",
   "match": "alt",
   "read": "2026-12-01"
@@ -556,13 +549,6 @@
   "name": "James N. Bierman, Jr.",
   "page": "https://www.fairfaxcounty.gov/dranesville/",
   "image": "https://www.fairfaxcounty.gov/dranesville/sites/dranesville/files/Assets/images/Bierman-portrait.jpg",
-  "match": "card",
-  "read": "2026-12-01"
- },
- "va-fairfax-county-jeffrey-c-mckay": {
-  "name": "Jeffrey C. McKay",
-  "page": "https://www.fairfaxcounty.gov/chairman",
-  "image": "https://www.fairfaxcounty.gov/chairman/sites/chairman/files/Assets/images2/mckay-podium.jpeg",
   "match": "last",
   "read": "2026-12-01"
  },
@@ -654,7 +640,7 @@
   "name": "Daniel E. Dwyer",
   "page": "https://www.farmvilleva.com/191/Daniel-E-Dwyer",
   "image": "https://www.farmvilleva.com/ImageRepository/Document?documentId=921",
-  "match": "card",
+  "match": "last",
   "read": "2026-12-01"
  },
  "va-farmville-donald-l-hunter": {
@@ -682,6 +668,27 @@
   "name": "Thomas M. Pairet",
   "page": "https://www.farmvilleva.com/193/Thomas-M-Pairet",
   "image": "https://www.farmvilleva.com/ImageRepository/Document?documentId=940",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "va-goochland-county-curt-pituck": {
+  "name": "Curt Pituck",
+  "page": "https://www.goochlandva.us/207/Planning-Commission",
+  "image": "https://www.goochlandva.us/ImageRepository/Document?documentId=10596",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "va-goochland-county-guy-kemmerly": {
+  "name": "Guy Kemmerly",
+  "page": "https://www.goochlandva.us/207/Planning-Commission",
+  "image": "https://www.goochlandva.us/ImageRepository/Document?documentId=10594",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "va-goochland-county-martin-s-dean": {
+  "name": "Martin S. Dean",
+  "page": "https://www.goochlandva.us/207/Planning-Commission",
+  "image": "https://www.goochlandva.us/ImageRepository/Document?documentId=12712",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -783,34 +790,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "va-henrico-county-jody-k-rogish": {
-  "name": "Jody K. Rogish",
-  "page": "https://henrico.gov/supervisors/tuckahoe-district/",
-  "image": "https://i.ytimg.com/vi/CLEGUCesBIY/maxresdefault.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "va-henrico-county-misty-d-roundtree": {
-  "name": "Misty D. Roundtree",
-  "page": "https://henrico.gov/supervisors/three-chopt-district/",
-  "image": "https://i.ytimg.com/vi/pMEzR9CYO-s/maxresdefault.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "va-henrico-county-roscoe-d-cooper-iii": {
-  "name": "Roscoe D. Cooper III",
-  "page": "https://henrico.gov/supervisors/fairfield-district/",
-  "image": "https://i.ytimg.com/vi/knOtAVnPD-4/maxresdefault.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "va-henrico-county-tyrone-e-nelson": {
-  "name": "Tyrone E. Nelson",
-  "page": "https://henrico.gov/supervisors/varina-district/",
-  "image": "https://i.ytimg.com/vi/44yMqGCs9mk/maxresdefault.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "va-king-george-county-bryan-metts": {
   "name": "Bryan Metts",
   "page": "https://www.kinggeorgecountyva.gov/956/Board-of-Supervisors",
@@ -904,9 +883,9 @@
  },
  "va-loudoun-county-phyllis-j-randall": {
   "name": "Phyllis J. Randall",
-  "page": "https://www.loudoun.gov/2223/Chair-Phyllis-J-Randall",
-  "image": "https://www.loudoun.gov/ImageRepository/Document?documentID=190000",
-  "match": "alt",
+  "page": "https://www.loudoun.gov/86/Board-of-Supervisors",
+  "image": "https://www.loudoun.gov/ImageRepository/Document?documentID=190007",
+  "match": "card",
   "read": "2026-12-01"
  },
  "va-loudoun-county-sylvia-r-glass": {
@@ -965,13 +944,6 @@
   "match": "card",
   "read": "2026-12-01"
  },
- "va-louisa-county-tommy-j-barlow": {
-  "name": "Tommy J. Barlow",
-  "page": "https://www.louisacounty.gov/462/Board-of-Supervisors",
-  "image": "https://www.louisacounty.gov/ImageRepository/Document?documentID=12229",
-  "match": "card",
-  "read": "2026-12-01"
- },
  "va-mecklenburg-county-alex-gottschalk": {
   "name": "Alex Gottschalk",
   "page": "https://www.mecklenburgva.com/Directory.aspx?DID=6",
@@ -997,13 +969,6 @@
   "name": "Ed M. Van Hoven",
   "page": "https://www.orangecountyva.gov/575/district-two",
   "image": "https://www.orangecountyva.gov/ImageRepository/Document?documentID=5990",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "va-orange-county-glenda-bradley-paul": {
-  "name": "Glenda Bradley Paul",
-  "page": "https://www.orangecountyva.gov/144/Administration",
-  "image": "https://www.orangecountyva.gov/ImageRepository/Document?documentID=7364",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -1196,11 +1161,11 @@
   "match": "file",
   "read": "2026-12-01"
  },
- "va-prince-edward-county-llewellyn-w-gilliam-jr": {
-  "name": "Llewellyn W. Gilliam Jr.",
+ "va-prince-edward-county-llew-w-gilliam-jr": {
+  "name": "Llew W. Gilliam, Jr.",
   "page": "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors",
   "image": "https://www.co.prince-edward.va.us/files/assets/county/v/1/govboard/images/llew-gilliam-jr-10-2022.jpg?dimension=userprofile&w=150&h=150",
-  "match": "card",
+  "match": "file",
   "read": "2026-12-01"
  },
  "va-prince-edward-county-odessa-pride": {
@@ -1483,13 +1448,6 @@
   "match": "last",
   "read": "2026-12-01"
  },
- "va-spotsylvania-county-jacob-lane": {
-  "name": "Jacob Lane",
-  "page": "https://www.spotsylvania.va.us/1203/Livingston-District-Supervisor",
-  "image": "https://www.spotsylvania.va.us/ImageRepository/Document?documentID=40326",
-  "match": "card",
-  "read": "2026-12-01"
- },
  "va-spotsylvania-county-lori-hayes": {
   "name": "Lori Hayes",
   "page": "https://www.spotsylvania.va.us/1202/Lee-Hill-District-Supervisor",
@@ -1592,6 +1550,13 @@
   "name": "Samuel T. Towell",
   "page": "https://www.scc.virginia.gov/about-the-scc/about-the-commissioners/",
   "image": "https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/about-the-commissioners/sttowell.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "va-surry-county-david-harrison": {
+  "name": "David Harrison",
+  "page": "https://www.surrycountyva.gov/161/County-Administration",
+  "image": "https://www.surrycountyva.gov/ImageRepository/Document?documentId=2177",
   "match": "alt",
   "read": "2026-12-01"
  },

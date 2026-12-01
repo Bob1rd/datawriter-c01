@@ -69,6 +69,13 @@
   "match": "alt",
   "read": "2026-12-01"
  },
+ "wa-king-county-rebecca-saldana": {
+  "name": "Rebecca Saldaña",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/rebecca-saldana/councilmember_rebecca-saldana_600x600.jpg?h=250&w=250&rev=8ea1ac65a0f0404587f1b05c322857b3&hash=82B185E8C5C6580DF58A0F5BD1AF0C9C",
+  "match": "file",
+  "read": "2026-12-01"
+ },
  "wa-king-county-rod-dembowski": {
   "name": "Rod Dembowski",
   "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
@@ -192,13 +199,6 @@
   "name": "Dionne Foster",
   "page": "https://www.seattle.gov/council/members",
   "image": "https://www.seattle.gov/images/images/Council/Members/Foster/foster_300x300%20.jpg",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "wa-seattle-dylan-glosecki": {
-  "name": "Dylan Glosecki",
-  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
-  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Dylan-Glosecki-portrait-2024.png",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -344,9 +344,9 @@
  },
  "wa-state-sarah-clifthorne": {
   "name": "Sarah Clifthorne",
-  "page": "https://www.commerce.wa.gov/about/leadership/",
-  "image": "https://www.commerce.wa.gov/wp-content/uploads/2025/09/Sarah-Clifthorne-2025-scaled.jpg",
-  "match": "file",
+  "page": "https://governor.wa.gov/office-governor/executive-cabinet",
+  "image": "https://governor.wa.gov/sites/default/files/styles/bio_tile_image/public/2026-02/Sarah-Clifthorne-2025-300x300.jpg?itok=kfN-IIRn",
+  "match": "alt",
   "read": "2026-12-01"
  }
 }

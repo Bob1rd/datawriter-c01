@@ -43,6 +43,9 @@ check('alt text', full('Commissioner Iliana Holguin', 'Iliana Holguin'), True)
 check('file name run together', full('johnsmithson', 'John Smithson'), True)
 check('nickname', full('Bubba McDonald', 'Lauren "Bubba" McDonald'), True)
 check('different first name', full('Nona Johnson', 'Fred Johnson'), False)
+# Alt text that names a different person than the file name does.
+check('alt names someone else', bp.names_someone_else(bp.fold('Commissioner Daugherty'), {'brad', 'davis'}), True)
+check('alt names this person', bp.names_someone_else(bp.fold('District 4 - Councilmember Robinson'), {'derrick', 'robinson'}), False)
 # An image filed as the lieutenant governor's.
 check('LG file', bool(bp.LG_FILE.search(bp.fold('LG-Headshot-Circle'))), True)
 check('not an LG file', bool(bp.LG_FILE.search(bp.fold('Elgin-Headshot'))), False)

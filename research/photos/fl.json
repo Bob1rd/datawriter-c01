@@ -6,6 +6,13 @@
   "match": "file",
   "read": "2026-12-01"
  },
+ "fl-duval-county-donna-deegan": {
+  "name": "Donna Deegan",
+  "page": "https://www.jacksonville.gov/mayor/about-the-mayor",
+  "image": "https://www.jacksonville.gov/getContentAsset/53c3e604-d719-4002-bc85-32d8e92395b9/bd714d09-ccf8-4e86-a041-57e2011ebfe4/Deegan_Donna-3327b.jpg?language=en",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
  "fl-duval-county-jimmy-peluso": {
   "name": "Jimmy Peluso",
   "page": "https://www.jacksonville.gov/city-council",
@@ -242,6 +249,13 @@
   "page": "https://www.jacksonville.gov/city-council",
   "image": "https://www.jacksonville.gov/getContentAsset/c839f3b8-a1c5-4031-ae8f-ffc8d4bbae68/bd714d09-ccf8-4e86-a041-57e2011ebfe4/Miller,-Chris.jpg?language=en",
   "match": "file",
+  "read": "2026-12-01"
+ },
+ "fl-jacksonville-donna-deegan": {
+  "name": "Donna Deegan",
+  "page": "https://www.jacksonville.gov/mayor/about-the-mayor",
+  "image": "https://www.jacksonville.gov/getContentAsset/53c3e604-d719-4002-bc85-32d8e92395b9/bd714d09-ccf8-4e86-a041-57e2011ebfe4/Deegan_Donna-3327b.jpg?language=en",
+  "match": "alt",
   "read": "2026-12-01"
  },
  "fl-jacksonville-jimmy-peluso": {
@@ -529,13 +543,6 @@
   "page": "https://www.tampa.gov/city-council",
   "image": "https://www.tampa.gov/sites/default/files/styles/card_image_vertical/public/card-images/2025-11/guido-maniscalco.jpg?h=ed8eec07&itok=_3VDWRWX",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "fl-tampa-jane-castor": {
-  "name": "Jane Castor",
-  "page": "https://www.tampa.gov/mayor",
-  "image": "https://www.tampa.gov/sites/default/files/styles/slick_media/public/slideshow/slides/mayor_castor_headshot_2023-wide.jpg?itok=G2SWHO4d",
-  "match": "last",
   "read": "2026-12-01"
  },
  "fl-tampa-jess-louk": {

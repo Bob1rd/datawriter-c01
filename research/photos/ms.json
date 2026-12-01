@@ -118,13 +118,6 @@
   "match": "card",
   "read": "2026-12-01"
  },
- "ms-southaven-judy-jenkins": {
-  "name": "Judy Jenkins",
-  "page": "https://southaven.org/directory.aspx?EID=87",
-  "image": "https://southaven.org/ImageRepository/Document?documentId=19251",
-  "match": "card",
-  "read": "2026-12-01"
- },
  "ms-southaven-william-jerome": {
   "name": "William Jerome",
   "page": "https://southaven.org/directory.aspx?EID=89",
@@ -143,13 +136,6 @@
   "name": "Joel Gallagher",
   "page": "https://southaven.org/directory.aspx?EID=90",
   "image": "https://southaven.org/ImageRepository/Document?documentId=19249",
-  "match": "card",
-  "read": "2026-12-01"
- },
- "ms-southhaven-judy-jenkins": {
-  "name": "Judy Jenkins",
-  "page": "https://southaven.org/directory.aspx?EID=87",
-  "image": "https://southaven.org/ImageRepository/Document?documentId=19251",
   "match": "card",
   "read": "2026-12-01"
  },

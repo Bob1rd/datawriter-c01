@@ -274,8 +274,8 @@
  },
  "ok-state-john-budd": {
   "name": "John Budd",
-  "page": "https://www.okcommerce.gov/about-us/",
-  "image": "https://i0.wp.com/www.okcommerce.gov/wp-content/uploads/John-Budd.jpg?fit=360%2C420&quality=80&ssl=1",
+  "page": "https://oklahoma.gov/governor/about/governors-advisors.html",
+  "image": "https://oklahoma.gov/content/dam/ok/en/governor/images/advisors/ceo-john-budd-2.png",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -291,13 +291,6 @@
   "page": "https://oklahoma.gov/occ/about/commissioners.html",
   "image": "https://oklahoma.gov/occ/about/commissioners/_jcr_content/responsivegrid/image_copy_copy.coreimg.jpeg/1685482388899/hiett-portrait-for-homepage.jpeg",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "ok-tulsa-county-kelly-dunkerley": {
-  "name": "Kelly Dunkerley",
-  "page": "https://www2.tulsacounty.org/government/elected-officials/kelly-dunkerley/",
-  "image": "https://www2.tulsacounty.org/media/fvxj0uzj/dunkerley-heashot-pdf.jpg",
-  "match": "last",
   "read": "2026-12-01"
  },
  "ok-wagoner-county-james-hanning": {

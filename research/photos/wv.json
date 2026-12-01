@@ -62,6 +62,13 @@
   "match": "alt",
   "read": "2026-12-01"
  },
+ "wv-state-matthew-herridge": {
+  "name": "Matthew Herridge",
+  "page": "https://commerce.wv.gov/about/",
+  "image": "https://commerce.wv.gov/wp-content/uploads/2025/01/Matthew_Herridge.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
  "wv-state-randy-e-smith": {
   "name": "Randy E. Smith",
   "page": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith",

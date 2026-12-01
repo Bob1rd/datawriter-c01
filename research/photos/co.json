@@ -344,15 +344,8 @@
  },
  "co-state-dianne-primavera": {
   "name": "Dianne Primavera",
-  "page": "https://ltgovernor.colorado.gov/",
-  "image": "https://ltgovernor.colorado.gov/sites/g/files/lrnvjt4316/files/styles/large/public/2019-07/diannep_cropped_0.jpg?itok=RpcjbOaq",
-  "match": "alt",
-  "read": "2026-12-01"
- },
- "co-state-eve-lieberman": {
-  "name": "Eve Lieberman",
-  "page": "https://oedit.colorado.gov/about/leadership",
-  "image": "https://oedit.colorado.gov/sites/g/files/lrnvjt4431/files/styles/medium_thumbnail_250x250_/public/eve_lieberman_resized_headshot-min_0.jpg?itok=qL7Dh9uY",
+  "page": "https://www.colorado.gov/governor/",
+  "image": "https://www.colorado.gov/governor/sites/default/files/2019-04/DianneP%20cropped_0.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -365,8 +358,8 @@
  },
  "co-state-jill-hunsaker-ryan": {
   "name": "Jill Hunsaker Ryan",
-  "page": "https://cdphe.colorado.gov/about-cdphe/leadership",
-  "image": "https://cdphe.colorado.gov/sites/g/files/lrnvjt4656/files/styles/large_thumbnail_450x450_/public/jhr_0.png?itok=pLCb84ab",
+  "page": "https://www.colorado.gov/governor/cabinet",
+  "image": "https://www.colorado.gov/governor/sites/default/files/styles/medium/public/2019-04/Jill%20Ryan%20CDPHE.JPG?itok=_jkj9xq0",
   "match": "alt",
   "read": "2026-12-01"
  },

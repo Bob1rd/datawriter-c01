@@ -15,8 +15,8 @@
  },
  "wi-state-karen-hyun": {
   "name": "Karen Hyun",
-  "page": "https://dnr.wisconsin.gov/about/secretary",
-  "image": "https://widnr.widen.net/content/4dcgijtuzr/jpeg/KarenHyun2025.jpeg?w=568&h=378&keep=c&crop=yes&color=ffffffff&quality=80",
+  "page": "https://evers.wi.gov/Pages/about/cabinet.aspx",
+  "image": "https://evers.wi.gov/PublishingImages/Pages/About/Cabinet/karen%20transparent.png",
   "match": "alt",
   "read": "2026-12-01"
  },
@@ -43,9 +43,9 @@
  },
  "wi-state-summer-strand": {
   "name": "Summer Strand",
-  "page": "https://psc.wi.gov/Pages/AboutPSC/Commissioners.aspx",
-  "image": "https://psc.wi.gov/PublishingImages/AboutPSCW/Headshots2024/186A1685_websize.jpg",
-  "match": "card",
+  "page": "https://evers.wi.gov/Pages/about/cabinet.aspx",
+  "image": "https://evers.wi.gov/PublishingImages/Pages/About/Cabinet/SummerStrand.png",
+  "match": "alt",
   "read": "2026-12-01"
  },
  "wi-sturtevant-david-degroot": {
@@ -74,6 +74,13 @@
   "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
   "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=4870",
   "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-jim-venturini": {
+  "name": "Jim Venturini",
+  "page": "https://www.mtpleasantwi.gov/2229/Contact-a-Trustee",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentID=3926",
+  "match": "alt",
   "read": "2026-12-01"
  },
  "wi-sturtevant-nancy-washburn": {

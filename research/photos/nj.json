@@ -223,13 +223,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "nj-state-michael-bange": {
-  "name": "Michael Bange",
-  "page": "https://www.nj.gov/bpu/about/commissioners/bange.html",
-  "image": "https://www.nj.gov/bpu/library/commissioner_bange_v2_2026.jpg",
-  "match": "card",
-  "read": "2026-12-01"
- },
  "nj-state-shirley-u-emehelu": {
   "name": "Shirley U. Emehelu",
   "page": "https://nj.gov/governor/admin/ltgovernor",

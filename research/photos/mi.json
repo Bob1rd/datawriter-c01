@@ -183,8 +183,8 @@
  },
  "mi-state-shaquila-myers": {
   "name": "Shaquila Myers",
-  "page": "https://www.michigan.gov/mpsc/about/commissioners/shaquila-myers",
-  "image": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/about/Shaquila_Myers.jpg?rev=4625288db0e34f8f90a52575dd9b09f5&hash=56F771C4518D231BC9B60E4064C3CD49&mw=720",
+  "page": "https://www.michigan.gov/mpsc/about",
+  "image": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/about/Shaquila_Myers.jpg?rev=4625288db0e34f8f90a52575dd9b09f5&hash=56F771C4518D231BC9B60E4064C3CD49&mw=768",
   "match": "alt",
   "read": "2026-12-01"
  },

@@ -181,20 +181,6 @@
   "match": "last",
   "read": "2026-12-01"
  },
- "oh-stark-county-alan-harold": {
-  "name": "Alan Harold",
-  "page": "https://starkcountyohio.gov/government/offices/commissioners/meet_the_commissioners.php",
-  "image": "https://starkcountyohio.gov/County%20Images/Commissioners/Resized.SCC%20Harold.jpg?t=202605050734100",
-  "match": "last",
-  "read": "2026-12-01"
- },
- "oh-stark-county-richard-regula": {
-  "name": "Richard Regula",
-  "page": "https://starkcountyohio.gov/government/offices/commissioners/meet_the_commissioners.php",
-  "image": "https://starkcountyohio.gov/County%20Images/Commissioners/Resized.SCC%20Regula.jpg?t=202605050730250",
-  "match": "last",
-  "read": "2026-12-01"
- },
  "oh-state-daniel-r-conway": {
   "name": "Daniel R. Conway",
   "page": "https://puco.ohio.gov/about-us/commissioner-bios/daniel-r-conway",

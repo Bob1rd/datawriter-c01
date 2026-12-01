@@ -6,13 +6,6 @@
   "match": "last",
   "read": "2026-12-01"
  },
- "mt-cascade-county-james-l-larson": {
-  "name": "James L. Larson",
-  "page": "https://www.cascadecountymt.gov/470/Commissioners",
-  "image": "https://www.cascadecountymt.gov/ImageRepository/Document?documentId=1308",
-  "match": "last",
-  "read": "2026-12-01"
- },
  "mt-cascade-county-joe-briggs": {
   "name": "Joe Briggs",
   "page": "https://www.cascadecountymt.gov/470/Commissioners",

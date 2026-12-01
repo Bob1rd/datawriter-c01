@@ -283,7 +283,7 @@
   "name": "Erica Bryant",
   "page": "https://caddo.gov/administration/",
   "image": "https://caddo.gov/wp-content/uploads/2023/05/bryant-erica.jpeg",
-  "match": "alt",
+  "match": "file",
   "read": "2026-12-01"
  },
  "la-caddo-parish-jake-brown": {
@@ -405,6 +405,41 @@
   "match": "card",
   "read": "2026-12-01"
  },
+ "la-livingston-parish-deedee-delatte": {
+  "name": "DeeDee Delatte",
+  "page": "https://www.livingstonparishla.gov/planningAndDevelopment",
+  "image": "https://cdn.myocv.com/ocvapps/a128970754/files/68274fb9320b9-deedee_delatte_.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-shreveport-gary-brooks": {
+  "name": "Gary Brooks",
+  "page": "https://www.shreveportla.gov/",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=23928",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-shreveport-grayson-boucher": {
+  "name": "Grayson Boucher",
+  "page": "https://www.shreveportla.gov/",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=23929",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-shreveport-james-green": {
+  "name": "James Green",
+  "page": "https://www.shreveportla.gov/",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=23930",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-shreveport-jim-taliaferro": {
+  "name": "Jim Taliaferro",
+  "page": "https://www.shreveportla.gov/",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=23931",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
  "la-shreveport-tom-arceneaux": {
   "name": "Tom Arceneaux",
   "page": "https://www.shreveportla.gov/3487/Office-of-the-Mayor",
@@ -414,9 +449,9 @@
  },
  "la-shreveport-tom-dark": {
   "name": "Tom Dark",
-  "page": "https://www.shreveportla.gov/218/Chief-Administrative-Office",
-  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=24996",
-  "match": "card",
+  "page": "https://www.shreveportla.gov/3487/Office-of-the-Mayor",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=26855",
+  "match": "alt",
   "read": "2026-12-01"
  },
  "la-state-courtney-j-burdette": {
@@ -428,28 +463,28 @@
  },
  "la-state-davante-lewis": {
   "name": "Davante Lewis",
-  "page": "https://www.lpsc.louisiana.gov/District3",
+  "page": "https://www.lpsc.louisiana.gov/",
   "image": "https://www.lpsc.louisiana.gov/images/commissioners/DavanteLewis.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },
  "la-state-eric-skrmetta": {
   "name": "Eric Skrmetta",
-  "page": "https://www.lpsc.louisiana.gov/District1",
+  "page": "https://www.lpsc.louisiana.gov/",
   "image": "https://www.lpsc.louisiana.gov/images/commissioners/EricSkrmetta.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },
  "la-state-foster-l-campbell": {
   "name": "Foster L. Campbell",
-  "page": "https://www.lpsc.louisiana.gov/District5",
+  "page": "https://www.lpsc.louisiana.gov/",
   "image": "https://www.lpsc.louisiana.gov/images/commissioners/FosterCampbell.jpg",
   "match": "alt",
   "read": "2026-12-01"
  },
  "la-state-jean-paul-p-coussan": {
   "name": "Jean-Paul P. Coussan",
-  "page": "https://www.lpsc.louisiana.gov/District2",
+  "page": "https://www.lpsc.louisiana.gov/",
   "image": "https://www.lpsc.louisiana.gov/images/commissioners/JeanPaulPCoussan.jpg",
   "match": "alt",
   "read": "2026-12-01"
@@ -463,7 +498,7 @@
  },
  "la-state-mike-francis": {
   "name": "Mike Francis",
-  "page": "https://www.lpsc.louisiana.gov/District4",
+  "page": "https://www.lpsc.louisiana.gov/",
   "image": "https://www.lpsc.louisiana.gov/images/commissioners/MikeFrancis.jpg",
   "match": "alt",
   "read": "2026-12-01"

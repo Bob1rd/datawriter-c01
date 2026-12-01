@@ -107,7 +107,13 @@ node tools/coverage.mjs research/snapshot/<file>.json         # docs/coverage.md
 
 `build-leaders.mjs` prints a "to review by hand" list: sources and emails that are not on a `.gov` or `.us` address or the record's own site. Many towns publish on `.org` and `.com`, so these are checked, not refused.
 
-Portraits are not collected for new research yet. People without one show their initials.
+### Portraits
+
+`tools/build-photos.py` collects portraits after research. It reads the page a person's record cites and takes the image that page ties to the person's name: by alt text, by file name, or by the short block the image sits in. The image must show exactly one face. An image two names share is a placeholder and is dropped. The portrait is cropped to the face and shrunk to 96 px.
+
+It looks nowhere else. A page that draws its images with scripts, refuses scripted reading or is a PDF yields no portrait, and the person shows their initials. `research/photos/<xx>.json` records the page and the image address of every portrait collected this way, and how it matched (`alt`, `file`, `card` or `last`), so a wrong face can be traced and removed.
+
+The match is by name, not by eye. Nobody has compared each face with the person. A wrong portrait is possible where a site labels an image wrongly. To remove one, delete its line from `extension/data/photos/<xx>.js` and its entry in `research/photos/<xx>.json`, then run `node tools/build-leaders.mjs`.
 
 ### Known gaps in this fork (November 2026)
 
@@ -116,7 +122,7 @@ Portraits are not collected for new research yet. People without one show their 
 - **Inherited county and town records.** The county and municipal records that came from Datawriter have not been checked against the election. Only their state-level blocks were refreshed.
 - **Officials are filed by place name, not by project.** The tracker's place is often a postal name. Where one name holds projects in different jurisdictions ("Midlothian" covers a site in Midlothian and one in Grand Prairie), the record follows the tracker's example project and its note says so. Read the note before writing.
 - **Tips are English only**, as in Datawriter.
-- **Portraits** for officials researched in November 2026.
+- **Portraits.** 4,344 of 14,799 people have one: 2,173 collected on 1 December 2026, the rest carried from Datawriter. At state level, 302 of 458. The rest sit on pages that draw images with scripts, refuse scripted reading, are PDFs, or do not tie an image to the name. Officials who take office in December and January are named on election pages, which carry no portraits.
 
 ## Gaps inherited from Datawriter (October 2026)
 

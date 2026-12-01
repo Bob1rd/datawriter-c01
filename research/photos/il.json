@@ -384,6 +384,13 @@
   "match": "last",
   "read": "2026-12-01"
  },
+ "il-kane-county-corinne-pierog": {
+  "name": "Corinne Pierog",
+  "page": "https://www.kanecountyil.gov/",
+  "image": "https://www.kanecountyil.gov/SiteCollectionImages/chair.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
  "il-lisle-christy-mcgovern": {
   "name": "Christy McGovern",
   "page": "https://www.villageoflisle.org/207/Board-of-Trustees",
@@ -417,13 +424,6 @@
   "page": "https://www.villageoflisle.org/207/Board-of-Trustees",
   "image": "https://www.villageoflisle.org/ImageRepository/Document?documentId=5979",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "il-lisle-michael-olson": {
-  "name": "Michael Olson",
-  "page": "https://www.villageoflisle.org/207/Board-of-Trustees",
-  "image": "https://www.villageoflisle.org/ImageRepository/Document?documentId=7262",
-  "match": "last",
   "read": "2026-12-01"
  },
  "il-lisle-thomas-duffy": {
@@ -491,8 +491,8 @@
  },
  "il-madison-county-dave-tanzyus": {
   "name": "Dave Tanzyus",
-  "page": "https://www.madisoncountyil.gov/government/county_board/administrator.php",
-  "image": "https://www.madisoncountyil.gov/globalimage/CountyBoardMembers/Dave%20Tanzyus.jpg",
+  "page": "https://www.madisoncountyil.gov/government/county_board/board_members.php",
+  "image": "https://www.madisoncountyil.gov/images/CountyBoardMembers/TanzyusDave2147Web%20-%20Copy.jpg?t=20250507155104953",
   "match": "alt",
   "read": "2026-12-01"
  },

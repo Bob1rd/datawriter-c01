@@ -20,6 +20,13 @@
   "match": "alt",
   "read": "2026-12-01"
  },
+ "nv-las-vegas-nancy-e-brune": {
+  "name": "Nancy E. Brune",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-6",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/images/Nancy_Brune%2025%20RGB.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
  "nv-las-vegas-olivia-diaz": {
   "name": "Olivia Díaz",
   "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-3",
@@ -81,13 +88,6 @@
   "page": "https://puc.nv.gov/about/commission/commissioners/",
   "image": "https://puc.nv.gov/uploadedImages/pucnvgov/Content/About/Commission/Cordova_Tammy_015-0984.jpg",
   "match": "alt",
-  "read": "2026-12-01"
- },
- "nv-state-tom-burns": {
-  "name": "Tom Burns",
-  "page": "https://goed.nv.gov/goed-team/",
-  "image": "https://goed.nv.gov/wp-content/uploads/2023/11/Thomas-Burns.jpg",
-  "match": "last",
   "read": "2026-12-01"
  },
  "nv-storey-county-clay-mitchell": {

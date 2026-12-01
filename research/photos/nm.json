@@ -62,13 +62,6 @@
   "match": "alt",
   "read": "2026-12-01"
  },
- "nm-lea-county-john-portulano": {
-  "name": "John Portulano",
-  "page": "https://www.leacounty.gov/298/Lea-County-Planning-and-Zoning-Board",
-  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=5181",
-  "match": "alt",
-  "read": "2026-12-01"
- },
  "nm-lea-county-pat-sims": {
   "name": "Pat Sims",
   "page": "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
@@ -171,6 +164,13 @@
   "name": "Howie Morales",
   "page": "https://www.governor.state.nm.us/our-leadership/",
   "image": "https://www.governor.state.nm.us/assets/www.governor.state.nm.us/wp-content/uploads/2019/08/lt-gov-howie-morales.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "nm-state-michelle-lujan-grisham": {
+  "name": "Michelle Lujan Grisham",
+  "page": "https://www.governor.state.nm.us/our-leadership/",
+  "image": "https://www.governor.state.nm.us/assets/www.governor.state.nm.us/wp-content/uploads/2018/12/Michelle-Lujan-Grisham.jpg",
   "match": "file",
   "read": "2026-12-01"
  },
