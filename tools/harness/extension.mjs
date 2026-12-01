@@ -55,7 +55,9 @@ try {
   await panel.waitForTimeout(2500);
   const title = await inDrawer('.hero h2').innerText();
   const text = await inDrawer('.body').innerText();
-  console.log(`ZIP ${zip}: nearest is "${title}"`);
+  const stage = await inDrawer('.hero [class*="chip ph-"]').first().innerText().catch(() => '');
+  const petition = await inDrawer('.actions a.btn.primary').count();
+  console.log(`ZIP ${zip}: nearest is "${title}"${stage ? ` (${stage})` : ''}${petition ? ', petition on file' : ''}`);
   expect(/FracTracker Alliance/.test(text), 'credit to the publisher');
   expect(/Local rules on data centers/i.test(text), 'local rules block');
   // Portraits and officials come from modules inside the extension.

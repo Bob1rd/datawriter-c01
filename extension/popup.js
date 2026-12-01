@@ -11,8 +11,9 @@ const input = document.getElementById('zip');
 const hint = document.getElementById('hint');
 const recentBox = document.getElementById('recent');
 const sugList = document.getElementById('sug');
-// Shown before the first search: a proposed project with a petition, one in Wisconsin, and a suspended one.
-const EXAMPLES = ['21703', '53144', '91755'];
+// Shown before the first search. Greensburg, Pine Island and Page each sit beside a proposed project with a
+// petition on file; Leesburg sits among operating ones, where the letter objects and asks for conditions.
+const EXAMPLES = ['47240', '55963', '86046', '20147'];
 
 function setBy() {
   document.getElementById('by').textContent = t('popup.by_version', { version: chrome.runtime.getManifest().version_name });
