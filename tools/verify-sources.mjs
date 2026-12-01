@@ -66,6 +66,8 @@ async function read(url) {
   const job = (async () => {
     try {
       const text = fold(plain(await getText(url)));
+      // A bot check answers with a short page of its own. That is a refusal, not a roster without the name.
+      if (text.length < 3000 && /captcha|think that you are a bot|access denied|request blocked|just a moment|verify you are human/.test(text)) return { ok: false, why: 'the site answered with a bot check' };
       return text.length < 400 ? { ok: false, why: 'page has no readable text (built by script?)' } : { ok: true, text };
     } catch (err) { return { ok: false, why: String(err && err.name === 'TimeoutError' ? 'timed out' : (err && err.cause && err.cause.code) || (err && err.stderr && String(err.stderr).trim()) || (err && err.message) || err).replace(/^curl: \(\d+\) /, '').slice(0, 80) }; }
   })();
