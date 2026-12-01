@@ -34,6 +34,16 @@
     </div>
     <div id="homehint" class="hint" data-i18n="popup_html.home_hint">Letters are then signed from your town and say "as your constituent" only to your own officials, whichever ZIP you search.</div>
   </form>
+  <details id="me" class="me">
+    <summary><span data-i18n="popup_html.me_summary">Your details for letters</span><span id="me-name" class="me-name"></span></summary>
+    <div class="me-form">
+      <input data-me="name" type="text" autocomplete="name" placeholder="Full name" data-i18n-placeholder="popup_html.me_name">
+      <input data-me="street" type="text" autocomplete="street-address" placeholder="Street address (optional)" data-i18n-placeholder="popup_html.me_street">
+      <input data-me="email" type="email" autocomplete="email" placeholder="Email (optional)" data-i18n-placeholder="popup_html.me_email">
+      <input data-me="phone" type="tel" autocomplete="tel" placeholder="Phone (optional)" data-i18n-placeholder="popup_html.me_phone">
+      <div class="hint" data-i18n="popup_html.me_note">Saved on this computer only. Letters are then signed for you.</div>
+    </div>
+  </details>
   <footer>
     <span data-i18n="popup_html.footer">Results open in a new tab: satellite view, size, cost, local action and the officials who decide. Project data: <b data-i18n-slot="site">FracTracker Alliance</b>.</span>
     <div class="kbd"><span data-i18n="popup_html.shortcut">Shortcut: <span data-i18n-slot="keys"><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd></span> · </span><a href="about.html" target="_blank" rel="noopener" data-i18n="popup_html.about_link">About Datawriter c.01</a></div>

@@ -100,8 +100,6 @@ const DCF = (() => {
     homeKw: 10791 / 8760, // EIA: the average U.S. home used 10,791 kWh in 2022
     fieldSqft: 57600, // American football field incl. end zones, 360 × 160 ft
     fieldAcres: 57600 / 43560,
-    centralParkAcres: 843, // NYC Parks
-    pentagonSqft: 6.5e6, // Pentagon gross floor area
     sqmiAcres: 640,
     cities: {
       // Con Edison Zone J (New York City) used 53,360 GWh in 2018 (NYC Planning environmental reviews).
@@ -225,11 +223,6 @@ const DCF = (() => {
   }
 
   // 1.19 -> "1.2×", 0.38 -> "38%"
-  function ratioText(r) {
-    if (r >= 0.995) return t('finder.times', { n: String(Number(r.toFixed(r >= 10 ? 0 : 1))) });
-    return t('finder.percent', { n: Math.max(1, Math.round(r * 100)) });
-  }
-
   function durationText(days) {
     const unit = (k, w) => t(`finder.unit_${w}${k === 1 ? '' : 's'}`, { n: k });
     if (days < 1) return unit(Math.max(1, Math.round(days * 24)), 'hour');
@@ -256,6 +249,8 @@ const DCF = (() => {
       homes: friendly((mw * 1000) / REF.homeKw),
       city,
       cityTime: durationText((mw * 365) / city.avgMw),
+      // One hour at full load, as the time an average home takes to use the same electricity.
+      hourAsHome: durationText(mw / (REF.homeKw / 1000) / 24),
       share: mw / city.avgMw,
     };
   }
@@ -264,16 +259,12 @@ const DCF = (() => {
     return {
       fields: friendly(acres / REF.fieldAcres),
       sqmi: acres >= REF.sqmiAcres / 2 ? String(Number((acres / REF.sqmiAcres).toFixed(1))) : '',
-      park: acres >= REF.centralParkAcres * 0.05 ? ratioText(acres / REF.centralParkAcres) : '',
-      parkShare: acres / REF.centralParkAcres,
     };
   }
 
   function floorCompare(sqft) {
     return {
       fields: friendly(sqft / REF.fieldSqft),
-      pentagon: sqft >= REF.pentagonSqft * 0.05 ? ratioText(sqft / REF.pentagonSqft) : '',
-      pentagonShare: sqft / REF.pentagonSqft,
     };
   }
 

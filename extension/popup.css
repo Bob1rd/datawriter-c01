@@ -66,3 +66,11 @@ button:hover { background: var(--accent-deep); }
 footer { padding: 10px 16px 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
 .kbd { margin-top: 6px; }
 kbd { padding: 1px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 2px; font: 11px/1.4 inherit; background: var(--soft); }
+
+/* Your details: one record for every letter */
+.me { padding: 0 16px 10px; }
+.me summary { cursor: pointer; padding: 4px 0; font-size: 13px; font-weight: 600; color: var(--muted); }
+.me .me-name { font-weight: 500; }
+.me-form { display: grid; gap: 6px; margin-top: 6px; }
+.me-form input { width: 100%; padding: 7px 10px; font-size: 14px; font-weight: 400; }
+.me-form .hint { min-height: 0; margin-top: 0; }

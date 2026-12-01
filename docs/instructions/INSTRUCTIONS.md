@@ -17,6 +17,7 @@ Datawriter c.01 is a free browser extension for Chrome and Edge, made by CU Amne
 1. Click the Datawriter icon, or press **Alt + Shift + F**.
 2. Type a ZIP code (`20147`) or a town and state (`Leesburg, VA`). Press **Find**.
 3. A new tab opens with the closest project. In that tab you can also type a project's name.
+4. Open **Your details**, in the popup or beside the search box, and type your name and address once. Every letter is then signed for you. They stay in your browser.
 
 The list at the bottom shows the six closest projects. Click one to switch. Suspended and cancelled projects are hidden. Tick **Include suspended & cancelled projects** to see them.
 
@@ -27,7 +28,8 @@ You can also open the tracker itself. A yellow **Nearest data center** button si
 - **Stage.** One color per stage, the same as on FracTracker's map. Amber means a decision is still ahead: letters count most. Green, clay and blue mean the project is approved, expanding or running. Grey and red mean suspended or cancelled.
 - **Site view.** A map that starts wide and zooms in on the project. Press **Region**, **Area** or **Site** to change the zoom, or **Replay zoom**. Drag to move. The dots are the tracker's other projects: press one to open it.
 - **Impact at a glance.** Power, carbon, land and cost in one row, each with one comparison.
-- **By the numbers.** Power, land, building size and cost, in everyday terms. Every figure has a source.
+- **By the numbers.** Power, land, building size and cost, in everyday terms. The comparisons count people: homes powered, students taught, households supplied. A comparison too small to mean anything is left out. Every figure has a source.
+- **Did you know?** First what the tracker records about this project, then what residents have already won, then facts on bills and water.
 - **Local action.** The petition, the community groups, and any moratorium, ban or zoning rule that covers the site. These come from FracTracker. The links open pages run by residents or the press. Datawriter signs nothing for you.
 - **Recorded as a victory.** Shown when FracTracker lists the project among its community victories.
 - **Who decides.** The town, the county and the state. A star marks the people whose vote matters most.
@@ -36,7 +38,7 @@ You can also open the tracker itself. A yellow **Nearest data center** button si
 ## 4. Write the letter
 
 1. Press the yellow bar under the project's title, or the envelope beside one official.
-2. Fill in your name and address. They stay in your browser.
+2. Fill in your name and address, if you have not done so beside the search box. They stay in your browser.
 3. Choose a tone and a length. The letter changes with the project's stage:
    - proposed: it asks for a no vote;
    - approved, being built or running: it objects, and asks for enforceable conditions;

@@ -40,6 +40,9 @@ try {
   await popup.waitForSelector('#zip');
   await popup.screenshot({ path: join(out, 'ext-popup.png') });
   expect(/Datawriter c\.01/.test(await popup.innerText('header')), 'popup brand');
+  // Personal details can be entered here, before the first search. They are kept for the letters.
+  await popup.click('#me summary');
+  await popup.fill('#me [data-me="name"]', 'Test Writer');
   const opened = context.waitForEvent('page', { timeout: 20000 });
   await popup.fill('#zip', zip);
   await popup.press('#zip', 'Enter');
@@ -75,11 +78,24 @@ try {
   console.log(`portraits shown: ${photos}`);
   await panel.screenshot({ path: join(out, 'ext-panel.png') });
 
+  // "Your details" beside the search shows the name typed in the popup, and takes the rest.
+  expect(/Test Writer/.test(await inDrawer('.me .me-name').innerText()), 'name from the popup beside the search');
+  await inDrawer('.me summary').click();
+  await inDrawer('.me [data-me="street"]').fill('12 Elm Street');
+  await inDrawer('.me summary').click();
+  const facts = await inDrawer('section.dyk p').innerText();
+  console.log(`did you know: ${facts.slice(0, 110)}…`);
+  const deck = await panel.evaluate(() => [...document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.alt li')].map((li) => li.textContent.trim()));
+  console.log(`comparisons: ${deck.slice(0, 4).join(' | ')}`);
+
   // The composer opens and the send link is a mail link the browser hands off, nothing more.
   const write = inDrawer('[data-act="write-top"]');
   if (await write.count()) {
     await write.click();
     await inDrawer('textarea.letter').waitFor();
+    const signed = await panel.evaluate(() => { const r = document.querySelector('#dcf-root').shadowRoot; return { name: r.querySelector('.composer [data-you="name"]').value, street: r.querySelector('.composer [data-you="street"]').value, letter: r.querySelector('textarea.letter').value }; });
+    expect(signed.name === 'Test Writer' && signed.street === '12 Elm Street', `details entered while searching reach the composer (${signed.name}, ${signed.street})`);
+    expect(/Test Writer/.test(signed.letter) && /12 Elm Street/.test(signed.letter), 'the letter is signed with them');
     const hrefs = await panel.evaluate(() => [...document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.composer a[href]')].map((a) => a.getAttribute('href').slice(0, 40)));
     expect(hrefs.some((h) => /^https:\/\/mail\.google\.com\/|^mailto:/.test(h)), 'mail hand-off links');
     // The composer docks beside the results; the site view must still fill its frame after the reflow.

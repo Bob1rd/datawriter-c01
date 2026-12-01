@@ -183,6 +183,24 @@ function showHome() {
   });
 }
 
+// Your details: the record the letter composer signs with (dcfYou), filled in here before the first search.
+// It is read once, changed field by field, and written back whole. Nothing leaves chrome.storage.local.
+const meBox = document.getElementById('me');
+const meName = document.getElementById('me-name');
+let you = {};
+chrome.storage.local.get('dcfYou').then(({ dcfYou }) => {
+  you = dcfYou && typeof dcfYou === 'object' ? dcfYou : {};
+  meBox.querySelectorAll('[data-me]').forEach((f) => { f.value = you[f.dataset.me] || ''; });
+  meName.textContent = you.name ? ` · ${you.name}` : '';
+});
+meBox.addEventListener('input', (e) => {
+  const key = e.target.dataset.me;
+  if (!key) return;
+  you[key] = e.target.value.trim();
+  chrome.storage.local.set({ dcfYou: you });
+  if (key === 'name') meName.textContent = you.name ? ` · ${you.name}` : '';
+});
+
 // Language select under the home form: writes the dcfLang override and re-applies every text.
 function addLanguageSelect() {
   const sel = document.createElement('select');

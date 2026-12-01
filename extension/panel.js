@@ -140,6 +140,8 @@
   const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg>';
   const RACK = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="7" rx="2" fill="#fff"/><rect x="5" y="12.5" width="22" height="7" rx="2" fill="#fff" opacity=".85"/><rect x="5" y="21" width="22" height="7" rx="2" fill="#fff" opacity=".7"/><circle cx="9.5" cy="7.5" r="1.4" fill="#025687"/><circle cx="9.5" cy="16" r="1.4" fill="#025687"/><circle cx="9.5" cy="24.5" r="1.4" fill="#025687"/></svg>';
 
+  const ICON_ME = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zm0 2c-4.4 0-8 2.3-8 5.2V21h16v-1.8c0-2.9-3.6-5.2-8-5.2z"/></svg>';
+
   const wrap = document.createElement('div');
   const $ = (sel) => root.querySelector(sel);
   let launch, drawer, form, input, hint, inactiveBox, body, goBtn, sugList, fullBtn, langSel;
@@ -161,6 +163,19 @@
         </div>
         <div class="hint" id="dcf-hint" aria-live="polite"></div>
         <label class="toggle"><input type="checkbox" class="inactive"> ${t('panel.include_inactive')}</label>
+        <details class="me">
+          <summary>${raw(ICON_ME)}<span class="me-t">${t('panel.me_summary')}</span><span class="me-name"></span></summary>
+          <div class="me-form">
+            <div class="me-h">${t('panel.your_details')}</div>
+            <input data-me="name" placeholder="${t('panel.ph_me_name')}" autocomplete="name">
+            <input data-me-home maxlength="5" inputmode="numeric" placeholder="${t('panel.ph_home_zip')}" autocomplete="postal-code">
+            <div class="me-homenote" aria-live="polite"></div>
+            <input data-me="street" placeholder="${t('panel.ph_street')}" autocomplete="street-address">
+            <input data-me="email" placeholder="${t('panel.ph_email')}" autocomplete="email">
+            <input data-me="phone" placeholder="${t('panel.ph_phone')}" autocomplete="tel">
+            <div class="me-note">${t('panel.me_note')}</div>
+          </div>
+        </details>
       </form>`;
 
   // The launch button, drawer header and search form. After the first build they are replaced in place
@@ -207,6 +222,11 @@
   }
 
   function wireShell() {
+    // "Your details" beside the search. Enter in one of its fields must not start a search.
+    const me = $('.me');
+    me.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('input')) e.preventDefault(); });
+    me.addEventListener('input', (e) => { onMeInput(e.target); });
+    Promise.resolve().then(fillMe); // after start-up has finished, so the saved record can be read
     launch.addEventListener('click', openDrawer);
     $('.x').addEventListener('click', closeDrawer);
     fullBtn.addEventListener('click', () => setFull(!isFull()));
@@ -742,6 +762,7 @@
       const atTop = upTo ? t('panel.at_top', { mw: DCF.count(top) }) : t('panel.it');
       cards.push(figure('power', t('panel.power_capacity'), DCF.range(mw.min, mw.max, DCF.count), t('panel.unit_mw'), [
         tx('panel.power_homes', { atTop }, { homes: html`<b>${p.homes}</b>` }),
+        tx('panel.power_hour', {}, { time: html`<b>${p.hourAsHome}</b>` }),
         tx('panel.power_city', { city: p.city.name }, { time: html`<b>${p.cityTime}</b>` }),
       ], html`${meter(p.share, `${upTo ? t('panel.up_to_cap') : ''}${shareText}`)}${altBlock('power')}`));
     } else missing.push(t('panel.missing_power'));
@@ -759,7 +780,6 @@
       const l = DCF.landCompare(top);
       const upTo = acres.max ? t('panel.up_to_cap') : '';
       const lines = [tx('panel.land_fields', { upTo }, { fields: html`<b>${l.fields}</b>` })];
-      if (l.park) lines.push(l.parkShare >= 0.95 && l.parkShare < 1.05 ? html`${t('panel.central_park_about')}` : l.parkShare >= 0.995 ? tx('panel.central_park_times', {}, { ratio: html`<b>${l.park}</b>` }) : tx('panel.central_park_share', {}, { ratio: html`<b>${l.park}</b>` }));
       cards.push(figure('land', t('panel.land'), DCF.range(acres.min, acres.max, DCF.count), l.sqmi ? t('panel.unit_acres_sqmi', { sqmi: l.sqmi }) : t('panel.unit_acres'), lines, altBlock('land')));
     } else missing.push(t('panel.missing_land'));
 
@@ -770,7 +790,6 @@
       if (sqft.min) {
         const f = DCF.floorCompare(sqft.min);
         lines.push(tx('panel.floor_fields', {}, { fields: html`<b>${f.fields}</b>` }));
-        if (f.pentagon) lines.push(f.pentagonShare >= 0.995 ? tx('panel.pentagon_times', {}, { ratio: html`<b>${f.pentagon}</b>` }) : tx('panel.pentagon_share', {}, { ratio: html`<b>${f.pentagon}</b>` }));
         if (bText) lines.push(tx('panel.spread_across', {}, { buildings: html`<b>${bText}</b>` }));
         cards.push(figure('building', t('panel.building_size'), DCF.count(sqft.min), t('panel.unit_sqft'), lines, altBlock('floor')));
       } else {
@@ -820,32 +839,36 @@
     </section>`;
   }
 
-  // "Did you know?": one short, sourced fact at a time, chosen by the project so it varies between
-  // projects. The jobs fact is computed from the tracker's own records.
-  const DYK = ['depreciation', 'jobs', 'power'];
-  // The medians scan every row, so they are worked out once per download rather than on every render.
-  let jobMedians = { ts: 0, perm: 0, build: 0 };
-  function dykFacts() {
-    if (dataCache && jobMedians.ts !== dataCache.ts) {
-      const median = (key) => { const v = dataCache.rows.map((r) => DCF.metric(r, key).min).filter((x) => x > 0).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : 0; };
-      jobMedians = { ts: dataCache.ts, perm: median('jobsLongTerm'), build: median('jobsConstruction') };
-    }
-    const { perm, build } = jobMedians;
-    return {
-      depreciation: t('panel.dyk_depreciation'),
-      jobs: perm && build ? t('panel.dyk_jobs', { perm: DCF.count(perm), build: DCF.count(build) }) : '',
-      power: t('panel.dyk_power'),
-    };
+  // "Did you know?": one short fact at a time, in this order: what the tracker records about this very
+  // project (a non-disclosure agreement, its own power plant, generators), then what residents have
+  // already won, then sourced facts about bills and water. People act on what is near and on what can
+  // still be changed, so those come before the national figures.
+  function dykFacts(rec) {
+    const rows = (dataCache && dataCache.rows) || [];
+    const count = (test) => rows.filter(test).length;
+    const phase = (r) => String(r.phase || '').toLowerCase();
+    const out = [];
+    if (rec.nda) out.push(t('panel.dyk_nda'));
+    if (String(rec.btmPower) === 'true') out.push(rec.btmPowerName && rec.btmPowerName.length ? t('panel.dyk_plant_named', { name: rec.btmPowerName[0] }) : t('panel.dyk_plant'));
+    const gens = rec.generatorsText || (rec.numberOfGenerators ? DCF.range(rec.numberOfGenerators, rec.numberOfGeneratorsMax, DCF.count) : '');
+    if (gens) out.push(t('panel.dyk_generators', { n: gens }));
+    const wins = ((dataCache && dataCache.wins) || []).length;
+    const cancelled = count((r) => phase(r) === 'cancelled');
+    const suspended = count((r) => phase(r) === 'suspended');
+    if (wins && cancelled && suspended) out.push(t('panel.dyk_stopped', { wins: DCF.count(wins), cancelled: DCF.count(cancelled), suspended: DCF.count(suspended) }));
+    const inState = count((r) => r.state === rec.state);
+    const open = count((r) => r.state === rec.state && (phase(r) === 'proposed' || phase(r) === 'preliminary'));
+    if (inState > 1 && open > 1) out.push(t('panel.dyk_state', { n: DCF.count(inState), open: DCF.count(open), state: rec.state }));
+    out.push(t('panel.dyk_bills'), t('panel.dyk_water'), t('panel.dyk_depreciation'), t('panel.dyk_power'));
+    return out;
   }
   function didYouKnow(rec) {
-    const facts = dykFacts();
-    const keys = DYK.filter((k) => facts[k]);
-    if (!keys.length) return '';
-    const i = ((state.dykOffset || 0) + idHash(rec.id)) % keys.length;
+    const facts = dykFacts(rec);
+    const i = (state.dykOffset || 0) % facts.length;
     return html`<section class="dyk" data-i="${i}">
       <h3>${t('panel.dyk_heading')}</h3>
-      <p>${facts[keys[i]]}</p>
-      ${keys.length > 1 ? html`<button type="button" class="shuffle" data-act="dyk-next">${t('panel.dyk_another')}</button>` : ''}
+      <p>${facts[i]}</p>
+      ${facts.length > 1 ? html`<button type="button" class="shuffle" data-act="dyk-next">${t('panel.dyk_another')}</button>` : ''}
     </section>`;
   }
 
@@ -1488,6 +1511,7 @@
     const town = (muni.towns || [])[0] || '';
     const gmaps = `https://www.google.com/maps/search/?api=1&query=${site.lat},${site.lon}`;
     const stage = DCF.stageInfo(rec.phase);
+    if (state.animatedFor !== rec.id) state.dykOffset = 0; // a new project starts from its first fact
     setHTML(body, html`
       ${coverageNote(hit)}
       <div class="hero" style="--stage: ${stage.color}; --stage-bg: ${stage.bg}; --stage-ink: ${stage.ink}">
@@ -1736,7 +1760,41 @@
     composer.scrollTop = 0;
     if (!comp.you.name) { const f = composer.querySelector('input[data-you="name"]'); if (f) f.focus(); }
   }
-  function closeComposer() { composer.hidden = true; drawer.classList.remove('composing'); comp.list = []; comp.i = 0; comp.done = false; }
+  function closeComposer() { composer.hidden = true; drawer.classList.remove('composing'); comp.list = []; comp.i = 0; comp.done = false; fillMe(); }
+
+  // ---------- "Your details" beside the search ----------
+  // The same record the composer keeps (name, street, email, phone, home ZIP), so a writer can fill it in
+  // while looking for a project and find every letter already signed. Saved on this computer only.
+  let meYou = {};
+  async function fillMe() {
+    const box = $('.me');
+    if (!box) return;
+    meYou = (await store.get(YOU_KEY)) || {};
+    box.querySelectorAll('[data-me]').forEach((f) => { if (root.activeElement !== f) f.value = meYou[f.dataset.me] || ''; });
+    const h = box.querySelector('[data-me-home]');
+    if (root.activeElement !== h) h.value = state.home ? state.home.zip : '';
+    box.querySelector('.me-name').textContent = meYou.name ? t('panel.me_name_sep', { name: meYou.name }) : '';
+    box.querySelector('.me-homenote').textContent = state.home ? t('panel.me_home_set', { label: state.home.label }) : '';
+  }
+  async function onMeInput(f) {
+    const box = $('.me');
+    if (f.matches('[data-me-home]')) {
+      f.value = f.value.replace(/\D/g, '').slice(0, 5);
+      if (f.value.length !== 0 && f.value.length !== 5) return;
+      // While the composer is open its own field does the work, so the letter on screen follows.
+      const twin = composer.hidden ? null : composer.querySelector('[data-home]');
+      if (twin) { twin.value = f.value; twin.dispatchEvent(new Event('input', { bubbles: true })); return; }
+      const home = await setHome(f.value);
+      if (home === undefined) return; // a later keystroke took over
+      box.querySelector('.me-homenote').textContent = home ? t('panel.me_home_set', { label: home.label }) : f.value ? t('panel.me_home_unknown') : '';
+      return;
+    }
+    const key = f.dataset.me;
+    if (!key) return;
+    const twin = composer.hidden ? null : composer.querySelector(`[data-you="${key}"]`);
+    if (twin) { twin.value = f.value; twin.dispatchEvent(new Event('input', { bubbles: true })); } else { meYou[key] = f.value.trim(); await store.set(YOU_KEY, meYou); }
+    if (key === 'name') box.querySelector('.me-name').textContent = f.value.trim() ? t('panel.me_name_sep', { name: f.value.trim() }) : '';
+  }
   const saveLetterPrefs = () => store.set(LETTER_PREFS_KEY, { tone: comp.tone, detail: comp.detail, mail: comp.mail, personal: comp.personal });
   const letterOpts = (lang = 'en') => ({ tone: comp.tone, detail: comp.detail, personal: comp.personal, lang });
   // The letter that is sent is always English. When the interface is in another language, a second copy
@@ -2273,6 +2331,7 @@
     const [prefs, sent, home] = await Promise.all([store.get(PREFS_KEY), store.get(SENT_KEY), store.get(HOME_KEY)]);
     sentAll = sent && typeof sent === 'object' ? sent : {};
     state.home = home && /^\d{5}$/.test(String(home.zip || '')) && Number.isFinite(home.lat) ? home : null;
+    fillMe();
     const p = prefs || {};
     if (p.zip) input.value = p.zip;
     inactiveBox.checked = !!p.includeInactive;
@@ -2306,6 +2365,7 @@
       const next = changes[HOME_KEY].newValue || null;
       if ((next && next.ts) === (state.home && state.home.ts)) return; // this tab's own setHome already applied it
       state.home = next && /^\d{5}$/.test(String(next.zip || '')) && Number.isFinite(next.lat) ? next : null;
+      fillMe();
       if (composer.hidden) return; // openComposer recomputes the town line
       if (comp.you.townAuto) comp.you.town = originTown();
       personalPrev = '';

@@ -15,7 +15,7 @@ A plain-language guide for people who will use it is in [docs/instructions/](doc
 ## What it does
 
 1. **Finds the nearest project.** A ZIP code, a town ("Leesburg, VA") or a project name. Distance, stage, and a site view that starts at your ZIP and zooms in on the project, down to satellite imagery, with the reported acreage drawn to scale. 1,733 projects in 48 states on 18 November 2026.
-2. **Puts the numbers in human terms.** A row of headline figures sits under the title; the cards below carry the comparisons. Megawatts become homes powered. Acres become football fields. Dollars become teachers and school lunches. Every comparison is sourced ([docs/sources.md](docs/sources.md)).
+2. **Puts the numbers in human terms.** A row of headline figures sits under the title; the cards below carry the comparisons. The comparisons count people, lead with what touches homes, water, schools and health, and are left out when the number is too small to mean anything ([how they are chosen](docs/sources.md#how-comparisons-are-chosen)). Megawatts become homes powered. Acres become football fields. Dollars become teachers and school lunches. Every comparison is sourced ([docs/sources.md](docs/sources.md)).
 3. **Shows local action.** The petition to sign, the community group to join, and any moratorium, ban or zoning restriction that covers the site. Victories recorded nearby are listed too.
 4. **Names who decides.** The municipality's council and boards, the county's, and the state's governor, utility regulators and permitting agencies. A "Start here" box picks the people whose vote matters most.
 5. **Writes the letter.** Three tones and three lengths. The voice follows the project's stage:
@@ -24,7 +24,8 @@ A plain-language guide for people who will use it is in [docs/instructions/](doc
    - suspended: welcomes the pause, and asks that the project not return on the same terms.
 
    The letter opens in Gmail, Outlook, Yahoo or the desktop mail app. Nothing is sent by the extension. The writer presses Send.
-6. **Reaches people without email.** A contact form, a 30-second call script, or a print-ready letter.
+6. **Takes your details once.** Name, address, email and phone can be typed in the popup or beside the search box while you look for a project. Every letter is then signed. They stay in the browser.
+7. **Reaches people without email.** A contact form, a 30-second call script, or a print-ready letter.
 
 Interface in English, Spanish and Simplified Chinese. Letters to officials are always English, with a translated copy shown underneath.
 

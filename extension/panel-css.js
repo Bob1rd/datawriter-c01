@@ -145,8 +145,30 @@ h3 { margin: 0; }
 .drawer.full .search input[type=text] { border-color: #fff; }
 .drawer.full .search .hint { min-height: 0; margin: 0; color: #d5e8f4; }
 .drawer.full .search .hint.err { color: #ffd0cc; }
-.drawer.full .search .toggle { margin: 0 0 0 auto; color: #d5e8f4; }
+.drawer.full .search .toggle { margin: 0 0 0 auto; color: #d5e8f4; order: 3; }
+.drawer.full .search .me { order: 1; }
+.drawer.full .search .hint { order: 2; }
 .drawer.full .search .toggle input { accent-color: var(--accent); }
+/* "Your details" beside the search: one record for every letter */
+.me { margin-top: 8px; border: 1px solid var(--line-strong); border-radius: 3px; background: var(--card); color: var(--ink); }
+.me summary { display: flex; align-items: center; gap: 7px; padding: 6px 10px; cursor: pointer; font-size: 13px; font-weight: 700; list-style: none; }
+.me summary::-webkit-details-marker { display: none; }
+.me summary svg { width: 16px; height: 16px; flex: none; }
+.me summary::after { content: '▾'; margin-left: auto; font-size: 11px; opacity: .8; }
+.me .me-name { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me-form { display: grid; gap: 6px; padding: 8px 10px 10px; border-top: 1px solid var(--line); }
+.me-h { font-size: 11px; font-weight: 750; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.me-form input { width: 100%; padding: 7px 9px; border: 1px solid var(--line-strong); border-radius: 2px; background: var(--card); color: var(--ink); font-size: 14px; }
+.me-form input:focus { outline: none; border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); }
+.me-note, .me-homenote { font-size: 12px; line-height: 1.4; color: var(--muted); }
+.me-homenote:empty { display: none; }
+.drawer.full .search .me { position: relative; margin: 0; background: var(--brand-deep); border-color: rgba(255, 255, 255, .5); color: #fff; max-width: 260px; }
+.drawer.full .search .me[open] { background: var(--brand-ink); }
+.drawer.full .search .me-form {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 6; width: 320px;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line-strong); border-top: 3px solid var(--accent); border-radius: 3px;
+  box-shadow: 0 8px 22px rgba(1, 43, 69, .28);
+}
 .sug {
   position: absolute; left: 0; right: 0; top: calc(100% + 2px); z-index: 6; margin: 0; padding: 2px; list-style: none;
   background: var(--card); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 3px; box-shadow: 0 6px 16px rgba(1, 43, 69, .2);

@@ -14,6 +14,8 @@ These are kept in the browser's local extension storage and never leave it:
 - Your preferences: language, letter tone and length, preferred mail service, and whether the panel opens full-screen.
 - A copy of the tracker's public project data, cached for 30 minutes so the panel opens quickly.
 
+Your name and contact details can be typed in the popup, beside the search box, or in the letter composer. It is one record, kept in one place.
+
 Remove the extension and all of it is deleted. You can also clear any field in the composer.
 
 ## What it connects to
