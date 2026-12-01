@@ -32,7 +32,7 @@
   "content_scripts": [
     {
       "matches": ["https://experience.arcgis.com/experience/5a4d072ad01449bba5698a80103fb909*"],
-      "js": ["i18n.js", "states.js", "finder.js", "tracker.js", "perspectives.js", "letter.js", "panel-css.js", "panel.js"],
+      "js": ["i18n.js", "states.js", "finder.js", "tracker.js", "perspectives.js", "letter.js", "sitemap.js", "panel-css.js", "panel.js"],
       "run_at": "document_idle"
     }
   ],

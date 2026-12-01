@@ -2,7 +2,6 @@
 // No DOM access here, so the same file can be loaded by the popup and the content script.
 const DCF = (() => {
   const EARTH_MILES = 3958.8;
-  const MERC_R = 6378137;
 
   // The tracker's seven statuses, under the stage keys tracker.js gives them.
   const PHASES = {
@@ -17,7 +16,9 @@ const DCF = (() => {
   // Left out of a search unless the writer asks for them: nothing is pending, so nothing is asked for.
   const INACTIVE_PHASES = new Set(['suspended', 'cancelled']);
 
-  // One color per stage, ordered by how much a letter can still change: red = decision pending.
+  // One color per stage: the marker colors of FracTracker's map (proposed amber, approved green, expanding
+  // clay, operating blue, suspended grey; cancelled is the red of the tracker's count). bg and ink are a pale
+  // and a dark tone of the same hue, for chips and text.
   // window: how effective public letters are at this stage (high / medium / low).
   // label/short/note resolve through t() on every read, so a language change needs no rebuild.
   const stage = (key, color, bg, ink, win) => ({
@@ -27,13 +28,13 @@ const DCF = (() => {
     color, bg, ink, window: win,
   });
   const STAGES = {
-    proposed: stage('proposed', '#c62828', '#ffe3e3', '#8e1a1a', 'high'),
-    preliminary: stage('preliminary', '#e08a00', '#fff1d6', '#7a4a00', 'high'),
-    approved: stage('approved', '#6d4c41', '#efe7e4', '#4e342e', 'medium'),
-    expansion: stage('expansion', '#ef6c00', '#ffe9d6', '#8a3300', 'medium'),
-    operational: stage('operational', '#2e7d32', '#e1f1e2', '#1b5e20', 'low'),
-    suspended: stage('suspended', '#8e24aa', '#f3e5f5', '#5a1470', 'medium'),
-    cancelled: stage('cancelled', '#607d8b', '#eceff1', '#37474f', 'low'),
+    proposed: stage('proposed', '#eba519', '#fdf2d3', '#6b4700', 'high'),
+    preliminary: stage('preliminary', '#f3cf6b', '#fdf7e0', '#6b5300', 'high'),
+    approved: stage('approved', '#2bd422', '#e2f8e0', '#176b12', 'medium'),
+    expansion: stage('expansion', '#db8869', '#fbe9e1', '#7c3a20', 'medium'),
+    operational: stage('operational', '#6993db', '#e4ecfa', '#264a8c', 'low'),
+    suspended: stage('suspended', '#77777a', '#ececee', '#3b3b3e', 'medium'),
+    cancelled: stage('cancelled', '#d0342c', '#fbe3e1', '#8a1c16', 'low'),
   };
   const STAGE_ORDER = ['proposed', 'preliminary', 'approved', 'expansion', 'operational', 'suspended', 'cancelled'];
   const WINDOW_LABEL = {
@@ -430,93 +431,6 @@ const DCF = (() => {
   // Tables hold catalog keys; an unknown key falls back to the humanised key itself.
   const label = (table, key) => (table[key] ? t(table[key]) : key ? String(key).replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase()) : '');
 
-  // ---------- imagery ----------
-
-  function toMerc(lon, lat) {
-    const x = MERC_R * rad(lon);
-    const y = MERC_R * Math.log(Math.tan(Math.PI / 4 + rad(lat) / 2));
-    return [x, y];
-  }
-
-  // Flatten any GeoJSON shape into a list of [lon, lat] rings.
-  function rings(g) {
-    if (!g || typeof g !== 'object') return [];
-    switch (g.type) {
-      case 'Feature': return rings(g.geometry);
-      case 'FeatureCollection': return (g.features || []).flatMap(rings);
-      case 'GeometryCollection': return (g.geometries || []).flatMap(rings);
-      case 'Polygon': return g.coordinates || [];
-      case 'MultiPolygon': return (g.coordinates || []).flat();
-      default: return [];
-    }
-  }
-
-  const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services';
-
-  function exportUrl(service, box, w, h) {
-    const bbox = [box.xmin, box.ymin, box.xmax, box.ymax].map((v) => v.toFixed(2)).join(',');
-    return `${ESRI}/${service}/MapServer/export?bbox=${bbox}&bboxSR=3857&imageSR=3857&size=${w * 2},${h * 2}&format=jpg&f=image`;
-  }
-
-  // Grow a box around its centre so it has the image's aspect ratio.
-  function fitBox(cx, cy, spanX, spanY, w, h) {
-    const aspect = w / h;
-    if (spanX / spanY < aspect) spanX = spanY * aspect;
-    else spanY = spanX / aspect;
-    return { xmin: cx - spanX / 2, xmax: cx + spanX / 2, ymin: cy - spanY / 2, ymax: cy + spanY / 2 };
-  }
-
-  function projector(box, w, h) {
-    return ([lon, lat]) => {
-      const [x, y] = toMerc(lon, lat);
-      return [((x - box.xmin) / (box.xmax - box.xmin)) * w, ((box.ymax - y) / (box.ymax - box.ymin)) * h];
-    };
-  }
-
-  // Ground metres -> Web Mercator units at a latitude.
-  const mercScale = (lat) => 1 / Math.cos(rad(lat));
-
-  // view: 'site' (tight satellite), 'area' (wider satellite), 'trip' (street map from the ZIP to the site)
-  function imageView(site, view, origin, w = 480, h = 300) {
-    const scale = mercScale(site.lat);
-    const [cx, cy] = toMerc(site.lon, site.lat);
-    const shapeRings = rings(site.geojson).filter((r) => Array.isArray(r) && r.length > 2);
-
-    if (view === 'trip' && origin) {
-      const [ox, oy] = toMerc(origin.lon, origin.lat);
-      const spanX = Math.max(Math.abs(cx - ox) * 1.5, 4000 * scale);
-      const spanY = Math.max(Math.abs(cy - oy) * 1.5, 4000 * scale);
-      const box = fitBox((cx + ox) / 2, (cy + oy) / 2, spanX, spanY, w, h);
-      const p = projector(box, w, h);
-      return { url: exportUrl('World_Street_Map', box, w, h), w, h, site: p([site.lon, site.lat]), origin: p([origin.lon, origin.lat]), rings: [] };
-    }
-
-    let box;
-    if (shapeRings.length) {
-      const pts = shapeRings.flat().map(([lon, lat]) => toMerc(lon, lat));
-      const xs = pts.map((p) => p[0]);
-      const ys = pts.map((p) => p[1]);
-      const minSpan = 450 * scale;
-      box = fitBox((Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2,
-        Math.max((Math.max(...xs) - Math.min(...xs)) * 1.3, minSpan), Math.max((Math.max(...ys) - Math.min(...ys)) * 1.3, minSpan), w, h);
-    } else {
-      const ground = { exact: 900, approximate: 2500, uncertain: 6000 }[site.locationConfidence] || 2500;
-      box = fitBox(cx, cy, ground * scale, ground * scale, w, h);
-    }
-    if (view === 'area') {
-      const zx = (box.xmax - box.xmin) * 2.5;
-      const zy = (box.ymax - box.ymin) * 2.5;
-      box = { xmin: cx - zx, xmax: cx + zx, ymin: cy - zy, ymax: cy + zy };
-    }
-    const p = projector(box, w, h);
-    return {
-      url: exportUrl('World_Imagery', box, w, h),
-      w, h,
-      site: p([site.lon, site.lat]),
-      rings: shapeRings.map((r) => r.map(p)),
-    };
-  }
-
   return {
     PHASES, INACTIVE_PHASES, ROLES, NICHES, POWER, COOLING_SOURCE, COOLING_TYPE, APPROVAL_TYPES, APPROVAL_STATUS, CONFIDENCE,
     COST_PER_MW, STATES, stateInfo, DC_AREA, COVERED_STATES, STATE_ABBR, REF, distanceMiles, compass, sitePoints, inCoverage, rankByDistance,
@@ -524,6 +438,6 @@ const DCF = (() => {
     STAGES, STAGE_ORDER, WINDOW_LABEL, WINDOW_SHORT, stageInfo,
     zipInfo, isZip, parsePlace, placeIndex, searchPlaces, US_STATES, stateCode: (name) => ABBR_OF[name] || (US_STATES[name] ? name : ''),
     stateName: (code) => US_STATES[String(code || '').toUpperCase()] || (ABBR_OF[code] ? code : ''),
-    fmtDate, placeLine, phaseLabel, label, imageView,
+    fmtDate, placeLine, phaseLabel, label,
   };
 })();

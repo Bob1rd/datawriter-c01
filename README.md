@@ -14,8 +14,8 @@ A plain-language guide for people who will use it is in [docs/instructions/](doc
 
 ## What it does
 
-1. **Finds the nearest project.** A ZIP code, a town ("Leesburg, VA") or a project name. Satellite view, distance and stage. 1,733 projects in 48 states on 18 November 2026.
-2. **Puts the numbers in human terms.** Megawatts become homes powered. Acres become football fields. Dollars become teachers and school lunches. Every comparison is sourced ([docs/sources.md](docs/sources.md)).
+1. **Finds the nearest project.** A ZIP code, a town ("Leesburg, VA") or a project name. Distance, stage, and a site view that starts at your ZIP and zooms in on the project, down to satellite imagery, with the reported acreage drawn to scale. 1,733 projects in 48 states on 18 November 2026.
+2. **Puts the numbers in human terms.** A row of headline figures sits under the title; the cards below carry the comparisons. Megawatts become homes powered. Acres become football fields. Dollars become teachers and school lunches. Every comparison is sourced ([docs/sources.md](docs/sources.md)).
 3. **Shows local action.** The petition to sign, the community group to join, and any moratorium, ban or zoning restriction that covers the site. Victories recorded nearby are listed too.
 4. **Names who decides.** The municipality's council and boards, the county's, and the state's governor, utility regulators and permitting agencies. A "Start here" box picks the people whose vote matters most.
 5. **Writes the letter.** Three tones and three lengths. The voice follows the project's stage:
@@ -27,6 +27,10 @@ A plain-language guide for people who will use it is in [docs/instructions/](doc
 6. **Reaches people without email.** A contact form, a 30-second call script, or a print-ready letter.
 
 Interface in English, Spanish and Simplified Chinese. Letters to officials are always English, with a translated copy shown underneath.
+
+## How it looks
+
+The panel uses the tracker's own colours: its navy and amber, and for each stage the marker colour of its map (amber proposed, green approved, clay expanding, blue operating, grey suspended, red cancelled). On a wide page the results sit in three columns: the site, the impacts, and who decides. The letter composer docks at the right, so the figures stay in view while you write. In the drawer on the tracker's page the same blocks stack in one column.
 
 ## Where it runs
 
@@ -68,8 +72,9 @@ extension/            the unpacked extension (load this folder in the browser)
   popup.*             toolbar popup: ZIP or town entry, home ZIP, language
   background.js       opens the panel page; looks up ZIPs missing from the bundled table
   tracker.js          the data source: reads FracTracker's layers and cleans their fields
+  sitemap.js          the site view: a tile map that flies in on the project
   panel.js, panel-css.js   the panel
-  finder.js           distance, ranking, stages, comparisons, cost estimate, imagery, formatting
+  finder.js           distance, ranking, stages, comparisons, cost estimate, formatting
   perspectives.js     "could instead" benchmarks
   letter.js           the letter and call-script builder
   states.js           generated registry of the 50 states (figures, who-decides text)
@@ -115,6 +120,8 @@ docs/
 
 ```
 node tools/test/tracker.test.mjs     # the tracker adapter, against the snapshot
+node tools/test/sitemap.test.mjs     # the site view's projection
+python3 tools/test/photos.test.py    # the portrait matching rules
 node tools/build-leaders.mjs         # validate research/ and rebuild the officials files
 node tools/build-states.mjs          # rebuild extension/states.js
 node tools/build-i18n.mjs            # rebuild extension/i18n.js; fails on a missing translation

@@ -88,6 +88,14 @@ async function newPage(viewport) {
   expect(/Approved or under construction/i.test(text), 'stage label');
   expect(text.includes('Cumberland County'), 'county tier');
   expect(/Start here/.test(text), 'Start here box');
+  // The redesign's fixtures: the headline strip, the zoom view with its ladder, and the three columns.
+  const parts = await page.evaluate(() => {
+    const r = document.querySelector('#dcf-root').shadowRoot;
+    return { kpis: r.querySelectorAll('.kpis .kpi').length, stops: r.querySelectorAll('.zm-ladder button[data-stop]').length, cols: r.querySelectorAll('.bench .col').length, site: !!r.querySelector('.zm-over .zm-site') };
+  });
+  expect(parts.kpis >= 2, `headline figures (${parts.kpis})`);
+  expect(parts.stops >= 3 && parts.site, `zoom view with its ladder (${parts.stops} stops)`);
+  expect(parts.cols === 3, 'three workbench columns');
   expect(/could instead/.test(text), 'comparison decks');
   expect(/Sign the petition/.test(text), 'petition button');
   expect(/Community pushback reported/.test(text), 'pushback chip');

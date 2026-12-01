@@ -24,7 +24,8 @@ const expect = (cond, what) => { if (!cond) problems.push(`missing: ${what}`); }
 const context = await chromium.launchPersistentContext(profile, {
   headless: false,
   args: ['--headless=new', `--disable-extensions-except=${ext}`, `--load-extension=${ext}`],
-  viewport: { width: 1280, height: 950 },
+  viewport: { width: 1440, height: 1000 },
+  deviceScaleFactor: Number(process.env.DCF_SCALE) || 1, // DCF_SCALE=2 for screenshots a person will look at
 });
 try {
   let [worker] = context.serviceWorkers();
@@ -52,7 +53,16 @@ try {
   const tour = inDrawer('.tour button');
   if (await tour.count()) await tour.click();
   await inDrawer('section.who .leaders li').first().waitFor({ timeout: 30000 }).catch(() => problems.push('missing: officials'));
+  // The site view flies in from the ZIP to the project and ends on satellite imagery.
+  const zoomed = await panel.waitForFunction(() => {
+    const z = document.querySelector('#dcf-root').shadowRoot.querySelector('.zm');
+    return z && !z.classList.contains('flying') && Number(z.dataset.zoom) >= 12 ? `${z.dataset.zoom} ${z.dataset.layer}` : false;
+  }, null, { timeout: 30000 }).then((h) => h.jsonValue(), () => '');
+  expect(zoomed, 'the site view zoomed in on the project');
   await panel.waitForTimeout(2500);
+  const tiles = await panel.evaluate(() => document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.zm-l img.in').length);
+  expect(tiles > 0, 'map tiles loaded');
+  console.log(`site view: zoom ${zoomed}, ${tiles} tiles`);
   const title = await inDrawer('.hero h2').innerText();
   const text = await inDrawer('.body').innerText();
   const stage = await inDrawer('.hero [class*="chip ph-"]').first().innerText().catch(() => '');

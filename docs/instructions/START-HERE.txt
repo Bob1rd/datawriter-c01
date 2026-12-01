@@ -14,7 +14,7 @@ TRY IT
 1. Click the Datawriter icon, or press Alt + Shift + F.
 2. Type a ZIP code or a town ("Leesburg, VA"), or click one of the examples.
 3. A tab opens with the nearest data center, local action, the officials who decide, and a letter.
-4. Press the green bar to write. Your own email opens with the letter. You press Send.
+4. Press the yellow bar to write. Your own email opens with the letter. You press Send.
    Datawriter never sends anything.
 
 GOOD TO KNOW
@@ -45,7 +45,7 @@ PROBAR
 2. Escriba un código postal o una ciudad ("Leesburg, VA"), o pulse uno de los ejemplos.
 3. Se abre una pestaña con el centro de datos más cercano, la acción local, los funcionarios
    que deciden y una carta.
-4. Pulse la barra verde para escribir. Su propio correo se abre con la carta. Usted pulsa Enviar.
+4. Pulse la barra amarilla para escribir. Su propio correo se abre con la carta. Usted pulsa Enviar.
    Datawriter nunca envía nada.
 
 CONVIENE SABER
@@ -72,7 +72,7 @@ CONVIENE SABER
 1. 点击 Datawriter 图标，或按 Alt + Shift + F。
 2. 输入邮政编码或城镇（“Leesburg, VA”），或点击一个示例。
 3. 新标签页会显示最近的数据中心、当地行动、有决定权的官员和一封信。
-4. 点击绿色按钮写信。信会在您自己的邮箱中打开。由您点击发送。
+4. 点击黄色按钮写信。信会在您自己的邮箱中打开。由您点击发送。
    Datawriter 从不代您发送任何内容。
 
 须知

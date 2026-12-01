@@ -20,11 +20,13 @@ Datawriter c.01 es una extensión gratuita para Chrome y Edge, creada por CU Amn
 
 La lista al final muestra los seis proyectos más cercanos. Haga clic en uno para cambiar. Los proyectos suspendidos y cancelados están ocultos. Marque **Incluir proyectos suspendidos y cancelados** para verlos.
 
-También puede abrir el rastreador. Un botón verde, **Centro de datos más cercano**, aparece abajo a la derecha en la página de FracTracker. Haga clic en un proyecto del mapa y el panel muestra el mismo.
+También puede abrir el rastreador. Un botón amarillo, **Centro de datos más cercano**, aparece abajo a la derecha en la página de FracTracker. Haga clic en un proyecto del mapa y el panel muestra el mismo.
 
 ## 3. Lea el panel
 
-- **Etapa.** Un color por etapa. Rojo: aún queda una decisión por delante y las cartas cuentan más. Marrón y verde: el proyecto está aprobado o en funcionamiento. Morado y gris: suspendido o cancelado.
+- **Etapa.** Un color por etapa, los mismos del mapa de FracTracker. Ámbar: aún queda una decisión por delante y las cartas cuentan más. Verde, arcilla y azul: el proyecto está aprobado, en expansión o en funcionamiento. Gris y rojo: suspendido o cancelado.
+- **Vista del sitio.** Un mapa que empieza de lejos y se acerca al proyecto. Pulse **Región**, **Zona** o **Sitio** para cambiar el zoom, o **Repetir el zoom**. Arrastre para moverlo. Los puntos son los otros proyectos del rastreador: pulse uno para abrirlo.
+- **El impacto de un vistazo.** Energía, carbono, terreno y costo en una fila, cada uno con una comparación.
 - **En cifras.** Energía, terreno, tamaño del edificio y costo, en términos cotidianos. Cada cifra tiene su fuente.
 - **Acción local.** La petición, los grupos comunitarios y cualquier moratoria, prohibición o norma de zonificación que cubra el sitio. Provienen de FracTracker. Los enlaces abren páginas de residentes o de la prensa. Datawriter no firma nada por usted.
 - **Registrado como una victoria.** Aparece cuando FracTracker incluye el proyecto entre sus victorias comunitarias.
@@ -33,7 +35,7 @@ También puede abrir el rastreador. Un botón verde, **Centro de datos más cerc
 
 ## 4. Escriba la carta
 
-1. Presione la barra verde bajo el título del proyecto, o el sobre junto a un funcionario.
+1. Presione la barra amarilla bajo el título del proyecto, o el sobre junto a un funcionario.
 2. Escriba su nombre y su dirección. Se quedan en su navegador.
 3. Elija un tono y una extensión. La carta cambia según la etapa del proyecto:
    - propuesto: pide un voto en contra;

@@ -20,11 +20,13 @@ Datawriter c.01 is a free browser extension for Chrome and Edge, made by CU Amne
 
 The list at the bottom shows the six closest projects. Click one to switch. Suspended and cancelled projects are hidden. Tick **Include suspended & cancelled projects** to see them.
 
-You can also open the tracker itself. A green **Nearest data center** button sits at the bottom right of FracTracker's page. Click a project on the tracker's map and the panel shows the same one.
+You can also open the tracker itself. A yellow **Nearest data center** button sits at the bottom right of FracTracker's page. Click a project on the tracker's map and the panel shows the same one.
 
 ## 3. Read the panel
 
-- **Stage.** One color per stage. Red means a decision is still ahead: letters count most. Brown and green mean the project is approved or running. Purple and grey mean suspended or cancelled.
+- **Stage.** One color per stage, the same as on FracTracker's map. Amber means a decision is still ahead: letters count most. Green, clay and blue mean the project is approved, expanding or running. Grey and red mean suspended or cancelled.
+- **Site view.** A map that starts wide and zooms in on the project. Press **Region**, **Area** or **Site** to change the zoom, or **Replay zoom**. Drag to move. The dots are the tracker's other projects: press one to open it.
+- **Impact at a glance.** Power, carbon, land and cost in one row, each with one comparison.
 - **By the numbers.** Power, land, building size and cost, in everyday terms. Every figure has a source.
 - **Local action.** The petition, the community groups, and any moratorium, ban or zoning rule that covers the site. These come from FracTracker. The links open pages run by residents or the press. Datawriter signs nothing for you.
 - **Recorded as a victory.** Shown when FracTracker lists the project among its community victories.
@@ -33,7 +35,7 @@ You can also open the tracker itself. A green **Nearest data center** button sit
 
 ## 4. Write the letter
 
-1. Press the green bar under the project's title, or the envelope beside one official.
+1. Press the yellow bar under the project's title, or the envelope beside one official.
 2. Fill in your name and address. They stay in your browser.
 3. Choose a tone and a length. The letter changes with the project's stage:
    - proposed: it asks for a no vote;

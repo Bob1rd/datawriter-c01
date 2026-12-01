@@ -19,7 +19,7 @@ Remove the extension and all of it is deleted. You can also clear any field in t
 ## What it connects to
 
 - **FracTracker Alliance's public data service** (services.arcgis.com): the project list, the victories list, and the moratoriums and restrictions that cover a project's site. For the last of these the service receives the project's coordinates, not your ZIP.
-- **Esri's public map services** (server.arcgisonline.com): satellite and street images of the project site. Esri receives the coordinates of the project, not your ZIP.
+- **Esri's public map services** (server.arcgisonline.com): the map and satellite tiles of the site view. Esri receives requests for the map squares on screen. After a ZIP search the view starts wide enough to hold the center of that ZIP code and the project, then zooms in, so those requests cover the area between the two. Esri does not receive the ZIP code itself, your name or anything you type.
 - **api.zippopotam.us**: a public ZIP-code lookup, used only for a ZIP code missing from the table bundled with the extension. It receives the five-digit ZIP and nothing else.
 
 When you choose to send a letter, your browser opens Gmail, Outlook, Yahoo Mail or your desktop mail program with the letter filled in. Those services receive the letter from you, not from Datawriter. The "Open in Google Maps" and "Add a reminder to your calendar" links open Google with the project's coordinates or a reminder title, only when you click them. The petition and community group links open pages run by residents or the press, only when you click them. "Show on FracTracker's map" opens the tracker's own page.

@@ -17,6 +17,12 @@ Datawriter c.01 is a fork of Datawriter. Its own history starts at c.01; Datawri
 
 ### c.01 demo · December 1, 2026
 
+- **New look.** The panel takes the tracker's palette: its navy and amber, and the marker colour of its map for each stage. Square corners, ruled panels with labelled header bars, tabular figures. On a wide page the results sit in three columns (site, impacts, who decides); the layout follows the width the panel has, so the drawer stays one column.
+- **Site view.** A map that starts wide enough to hold the searched ZIP and the project, then zooms in on the project: the tracker's topographic map first, satellite imagery close in. Stops for Your ZIP, Region, Area and Site, a replay button, drag to move, plus and minus. The reported acreage is drawn as a circle to scale, and the final zoom fits it. The tracker's other projects show as dots in their stage colours; pressing one opens it. It never zooms closer than the tracker's confidence in the location supports. No map library: `extension/sitemap.js` draws Esri's public tiles itself.
+- **Impact at a glance.** A row of headline figures under the title: power, carbon, land, floor space and cost, each with one comparison.
+- **Letter composer.** On a wide page it docks at the right and the results reflow beside it, so the figures stay in view while writing. Amber is kept for the act of writing: the bar under the title, "Write to everyone", the envelope buttons and Send.
+- Removed: the three still pictures (Satellite, Wider view, From your ZIP). The site view replaces them.
+- The tracker's deep link opens a project's popup but does not zoom its map, and its page ignores a later change of selection. So the zoom lives in the panel, and "Show on FracTracker's map" still opens the tracker in a new tab.
 - **Portraits.** `tools/build-photos.py` reads the page each official's record cites, takes the image that page ties to their name, requires that it show exactly one face, and shrinks it to 96 px. 2,173 portraits were collected this way; 4,344 of 14,799 people now have one. `research/photos/` records where each one came from.
 - **Demo package.** `sh tools/build-zip.sh --demo` writes `dist/datawriter-c01-demo.zip`: one folder to unzip and choose with "Load unpacked", with a `START-HERE.txt` in three languages and the guide. Its version reads "c.01 demo".
 - **Examples in the popup.** Before the first search, the popup offers four places to try.

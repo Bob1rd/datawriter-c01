@@ -138,7 +138,7 @@
   root.appendChild(style);
 
   const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg>';
-  const RACK = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="7" rx="2" fill="#fff"/><rect x="5" y="12.5" width="22" height="7" rx="2" fill="#fff" opacity=".85"/><rect x="5" y="21" width="22" height="7" rx="2" fill="#fff" opacity=".7"/><circle cx="9.5" cy="7.5" r="1.4" fill="#4b7a4e"/><circle cx="9.5" cy="16" r="1.4" fill="#4b7a4e"/><circle cx="9.5" cy="24.5" r="1.4" fill="#4b7a4e"/></svg>';
+  const RACK = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="7" rx="2" fill="#fff"/><rect x="5" y="12.5" width="22" height="7" rx="2" fill="#fff" opacity=".85"/><rect x="5" y="21" width="22" height="7" rx="2" fill="#fff" opacity=".7"/><circle cx="9.5" cy="7.5" r="1.4" fill="#025687"/><circle cx="9.5" cy="16" r="1.4" fill="#025687"/><circle cx="9.5" cy="24.5" r="1.4" fill="#025687"/></svg>';
 
   const wrap = document.createElement('div');
   const $ = (sel) => root.querySelector(sel);
@@ -405,7 +405,7 @@
 
   // ---------- search state ----------
 
-  const state = { origin: null, ranked: [], idx: 0, view: 'site', showAllSources: false, alt: null, altFor: null, animatedFor: null, pendingIdx: 0, noNavFor: null, topIdx: [], sites: { muni: '', county: '' }, nearMore: false, home: null, withInactive: false };
+  const state = { origin: null, ranked: [], idx: 0, zoomedFor: null, showAllSources: false, alt: null, altFor: null, animatedFor: null, pendingIdx: 0, noNavFor: null, topIdx: [], sites: { muni: '', county: '' }, nearMore: false, home: null, withInactive: false };
 
   // The box takes a ZIP code or "Town, ST". Town suggestions appear once four letters are typed.
   let suggestions = []; let sugActive = -1;
@@ -461,7 +461,6 @@
       // A withdrawn or rejected project is shown for this pick only; the checkbox and its saved preference stay as they are.
       state.withInactive = DCF.INACTIVE_PHASES.has(String(rec.phase || '').toLowerCase());
       if (state.withInactive && !inactiveBox.checked) toast(t('panel.inactive_toast', { name: rec.name, phase: DCF.phaseLabel(rec.phase).toLowerCase() }));
-      state.view = 'site';
       const ranked = DCF.rankByDistance(dataCache.rows, state.origin.lat, state.origin.lon, { includeInactive: inactiveBox.checked || state.withInactive });
       const idx = ranked.findIndex((h) => h.rec.id === rec.id);
       if (idx < 0) toast(t('panel.no_location_nearest', { project: rec.name }), true);
@@ -531,7 +530,6 @@
       hint.textContent = origin.label;
       await loadData(force);
       state.origin = origin;
-      state.view = 'site';
       state.withInactive = false;
       await savePrefs();
       await runRanking();
@@ -565,45 +563,59 @@
     return html`<span class="chip ph-${key.replace(/[^a-z]/g, '')}">${DCF.phaseLabel(phase)}</span>`;
   }
 
+  // The zoom view: a map that starts wide and flies in on the project (extension/sitemap.js). The frame
+  // is filled by mountMap() once the result is in the page.
   function picture(hit) {
-    const views = [['site', t('panel.view_satellite')], ['area', t('panel.view_area')], ...(state.origin && state.origin.zip ? [['trip', t('panel.view_trip')]] : [])];
-    const v = DCF.imageView(hit.site, state.view, state.origin);
     const conf = hit.site.locationConfidence || hit.rec.locationConfidence;
-    let overlay = '';
-    if (state.view === 'trip') {
-      const [ox, oy] = v.origin;
-      const [sx, sy] = v.site;
-      const badge = t('panel.pic_zip_badge', { zip: state.origin.zip });
-      const badgeWidth = [...badge].reduce((w, ch) => w + (ch.charCodeAt(0) > 255 ? 14 : 9), 4);
-      overlay = html`
-        <line x1="${ox}" y1="${oy}" x2="${sx}" y2="${sy}" stroke="#c62828" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round"/>
-        <circle cx="${ox}" cy="${oy}" r="8" fill="#1565c0" stroke="#fff" stroke-width="3"/>
-        <rect x="${ox + 12}" y="${oy - 13}" width="${badgeWidth}" height="24" rx="6" fill="#1565c0"/>
-        <text x="${ox + 20}" y="${oy + 4}" fill="#fff" font-size="13" font-weight="700" font-family="Roboto Flex, Arial, sans-serif">${badge}</text>
-        <g transform="translate(${sx - 16} ${sy - 40}) scale(1.35)"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="#c62828" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g>`;
-    } else if (v.rings.length) {
-      overlay = v.rings.map((ring) => html`<polygon points="${ring.map((p) => p.map((n) => n.toFixed(1)).join(',')).join(' ')}" fill="rgba(255,213,79,.18)" stroke="#ffd54f" stroke-width="2.5" stroke-linejoin="round"/>`);
-    } else {
-      const [sx, sy] = v.site;
-      const ring = conf === 'exact' ? '' : html`<circle cx="${sx}" cy="${sy}" r="${conf === 'uncertain' ? 90 : 60}" fill="rgba(255,213,79,.12)" stroke="#ffd54f" stroke-width="2" stroke-dasharray="7 5"/>`;
-      overlay = html`${ring}<g transform="translate(${sx - 16} ${sy - 40}) scale(1.35)"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="#c62828" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></g>`;
-    }
-    const outline = state.view === 'trip'
-      ? t('panel.straight_line', { miles: hit.miles.toFixed(1) })
-      : v.rings.length ? t('panel.outline_caption') : DCF.CONFIDENCE[conf] || t('panel.pin_caption');
-    const attribution = state.view === 'trip' ? t('panel.attribution_map') : t('panel.attribution_imagery');
+    const hasZip = !!(state.origin && state.origin.zip);
+    const acres = DCF.metric(hit.rec, 'sizeAcres', 'sizeAcresMax');
+    const topAcres = acres.max || acres.min;
     return html`
       <figure class="pic">
-        <div class="views" role="group" aria-label="${t('panel.picture_view_group')}">
-          ${views.map(([key, text]) => html`<button type="button" data-view="${key}" aria-pressed="${String(state.view === key)}">${text}</button>`)}
+        <div class="pic-h">
+          <h3>${t('panel.zoom_heading')}</h3>
+          <span class="coords">${Number(hit.site.lat).toFixed(4)}, ${Number(hit.site.lon).toFixed(4)}</span>
         </div>
-        <div class="frame">
-          <div class="loading">${t('panel.loading_imagery')}</div>
-          <img alt="${state.view === 'trip' ? t('panel.img_alt_trip', { zip: state.origin.zip, project: hit.rec.name }) : t('panel.img_alt_site', { project: hit.rec.name })}" src="${v.url}" referrerpolicy="no-referrer">
-          <svg viewBox="0 0 ${v.w} ${v.h}" preserveAspectRatio="xMidYMid slice">${overlay}</svg>
-        </div>
-        <figcaption class="cap">${t('panel.caption_join', { outline, attribution })}</figcaption>
+        <div class="frame"><div class="loading">${t('panel.loading_imagery')}</div></div>
+        <figcaption class="cap">
+          <span class="key"><i class="k-site" style="background: ${DCF.stageInfo(hit.rec.phase).color}"></i>${t('panel.zoom_key_site')}</span>
+          <span class="key"><i class="k-other"></i>${t('panel.zoom_key_other')}</span>
+          ${hasZip ? html`<span class="key"><i class="k-zip"></i>${t('panel.zoom_key_zip')}</span>` : ''}
+          ${topAcres ? html`<span class="key"><i class="k-area"></i>${t('panel.zoom_key_area', { acres: DCF.count(topAcres) })}</span>` : ''}
+          <span class="cap-line">${conf && DCF.CONFIDENCE[conf] ? html`${DCF.label(DCF.CONFIDENCE, conf)} · ` : ''}<span data-zm-attr>${t('panel.attribution_map')}</span></span>
+        </figcaption>
       </figure>`;
+  }
+
+  let siteMap = null;
+  function mountMap() {
+    if (siteMap) { siteMap.destroy(); siteMap = null; }
+    const frame = body.querySelector('.pic .frame');
+    const hit = state.ranked[state.idx];
+    if (!frame || !hit || typeof DCF_SITEMAP === 'undefined') return;
+    const { rec, site } = hit;
+    const o = state.origin;
+    const attr = body.querySelector('.pic [data-zm-attr]');
+    const acres = DCF.metric(rec, 'sizeAcres', 'sizeAcresMax');
+    const topAcres = acres.max || acres.min;
+    siteMap = DCF_SITEMAP.mount(frame, {
+      site: { lat: site.lat, lon: site.lon },
+      color: DCF.stageInfo(rec.phase).color,
+      confidence: site.locationConfidence || rec.locationConfidence,
+      origin: o && o.zip && Number.isFinite(o.lat) && Number.isFinite(o.lon) ? { lat: o.lat, lon: o.lon, label: t('panel.pic_zip_badge', { zip: o.zip }) } : null,
+      area: topAcres ? { m2: topAcres * 4046.8564, label: `${DCF.count(topAcres)} ${t('panel.unit_acres')}` } : null,
+      others: (dataCache ? dataCache.rows : []).filter((r) => r.id !== rec.id).map((r) => ({ id: r.id, lat: r.lat, lon: r.lon, name: r.name, color: DCF.stageInfo(r.phase).color })),
+      // The fly-in plays when a new project appears, not when the same one is drawn again.
+      animate: state.zoomedFor !== rec.id,
+      text: {
+        group: t('panel.zoom_group', { project: rec.name }), zoomIn: t('panel.zoom_in'), zoomOut: t('panel.zoom_out'), replay: t('panel.zoom_replay'),
+        map: t('panel.zoom_layer_map'), satellite: t('panel.view_satellite'), pick: t('panel.zoom_pick'),
+        stops: { trip: t('panel.zoom_key_zip'), region: t('panel.zoom_stop_region'), area: t('panel.zoom_stop_area'), site: t('panel.zoom_stop_site') },
+      },
+      onPick: (id) => { const r = dataCache && dataCache.rows.find((x) => x.id === id); if (r) pickProject(r); },
+      onMove: ({ layer }) => { if (attr) attr.textContent = layer === 'satellite' ? t('panel.attribution_imagery') : t('panel.attribution_map'); },
+    });
+    state.zoomedFor = rec.id;
   }
 
   function mediaBlock(rec) {
@@ -673,6 +685,34 @@
       <ul>${shown.map((item) => html`<li>${fillTemplate(item)}</li>`)}</ul>
       ${d.items.length > 2 ? html`<button type="button" class="shuffle" data-kind="${kind}">${t('panel.another_comparison')}</button>` : ''}
     </div>`;
+  }
+
+  // The headline figures in one row under the title: what the project draws, emits, covers and costs,
+  // each with one comparison. The cards below carry the rest.
+  function kpis(rec) {
+    const mw = DCF.metric(rec, 'capacityMw', 'capacityMaxMw');
+    const acres = DCF.metric(rec, 'sizeAcres', 'sizeAcresMax');
+    const cost = DCF.costInfo(rec);
+    const cell = (kind, labelText, big, unit, sub) => html`<div class="kpi ${kind}">
+        <div class="kk">${labelText}</div>
+        <div class="kv"><span class="num">${big}</span>${unit ? html`<span class="unit">${unit}</span>` : ''}</div>
+        <div class="ks">${sub}</div>
+      </div>`;
+    const cells = [];
+    if (mw.min) {
+      const top = mw.max || mw.min;
+      cells.push(cell('power', t('panel.power_capacity'), DCF.range(mw.min, mw.max, DCF.count), t('panel.unit_mw'), t('panel.kpi_homes', { n: DCF.powerCompare(top, rec.state).homes })));
+      const carbon = DCF.carbonCompare(top, rec);
+      if (carbon) cells.push(cell('carbon', t('panel.carbon'), carbon.tonsText, t('panel.carbon_unit'), t('panel.kpi_cars', { n: carbon.cars })));
+    }
+    if (acres.min) cells.push(cell('land', t('panel.land'), DCF.range(acres.min, acres.max, DCF.count), t('panel.unit_acres'), t('panel.kpi_fields', { n: DCF.landCompare(acres.max || acres.min).fields })));
+    const sqft = DCF.metric(rec, 'facilitySizeSqft');
+    if (sqft.min) cells.push(cell('building', t('panel.building_size'), DCF.count(sqft.min), t('panel.unit_sqft'), t('panel.kpi_floor', { n: DCF.floorCompare(sqft.min).fields })));
+    if (cost.kind !== 'none') {
+      cells.push(cell('cost', t('panel.project_cost'), cost.text, '', html`<span class="tag ${cost.kind === 'reported' ? 'rep' : 'est'}">${t(cost.kind === 'reported' ? 'panel.tag_reported' : 'panel.tag_estimate')}</span>`));
+    }
+    if (!cells.length) return '';
+    return html`<section class="kpis" aria-label="${t('panel.kpi_heading')}">${cells}</section>`;
   }
 
   function numbers(rec) {
@@ -1450,42 +1490,53 @@
     const stage = DCF.stageInfo(rec.phase);
     setHTML(body, html`
       ${coverageNote(hit)}
-      <div class="hero" style="--stage: ${stage.color}">
+      <div class="hero" style="--stage: ${stage.color}; --stage-bg: ${stage.bg}; --stage-ink: ${stage.ink}">
+        <div class="hmain">
+          <div class="chips">${phaseChip(rec.phase)}${(rec.niche || []).map((n) => html`<span class="chip">${DCF.label(DCF.NICHES, n)}</span>`)}${rec.type && rec.type !== 'Data Center' ? html`<span class="chip">${rec.type}</span>` : ''}</div>
+          <h2>${rec.name}</h2>
+          <div class="where">${DCF.placeLine(muni)}</div>
+        </div>
         ${!state.origin.zip && hit.miles < 0.05
           ? html`<div class="dist"><span>${t('panel.chosen_by_name', { place: DCF.placeLine(muni) || rec.state })}</span></div>`
           : html`<div class="dist"><strong class="dnum">${t('panel.miles_short', { miles: hit.miles.toFixed(1) })}</strong> <span>${t('panel.dir_of_origin', { dir: hit.dir, origin: originLabel(), place: state.origin.zip && state.origin.place ? t('panel.place_sep', { place: state.origin.place }) : '' })}</span></div>`}
-        <h2>${rec.name}</h2>
-        <div class="where">${DCF.placeLine(muni)}</div>
-        <div class="chips">${phaseChip(rec.phase)}${(rec.niche || []).map((n) => html`<span class="chip">${DCF.label(DCF.NICHES, n)}</span>`)}${rec.type && rec.type !== 'Data Center' ? html`<span class="chip">${rec.type}</span>` : ''}</div>
       </div>
       <div class="cta" hidden></div>
       ${victory(rec)}
-      ${stageBlock(rec.phase)}
-      ${picture(hit)}
-      ${mediaBlock(rec)}
-      ${numbers(rec)}
-      ${didYouKnow(rec)}
-      ${community(rec)}
-      ${rulesBlock(rec)}
-      ${leadership(L, rec.state, county, town)}
-      ${facts(rec, hit)}
-      ${companies(rec)}
-      ${approvals(rec)}
-      ${notes(rec)}
-      ${sources(rec)}
-      <div class="actions">
-        <a class="btn primary" data-map-link href="${DCF_TRACKER.mapLink(rec)}" target="_blank" rel="noopener">${t('panel.show_on_map')}</a>
-        <a class="btn" href="${gmaps}" target="_blank" rel="noopener">${t('panel.open_google_maps')}</a>
+      ${kpis(rec)}
+      <div class="bench">
+        <div class="col col-site">
+          ${picture(hit)}
+          ${mediaBlock(rec)}
+          ${stageBlock(rec.phase)}
+          ${facts(rec, hit)}
+          ${companies(rec)}
+          ${approvals(rec)}
+          ${notes(rec)}
+          ${sources(rec)}
+          <div class="actions maplinks">
+            <a class="btn primary" data-map-link href="${DCF_TRACKER.mapLink(rec)}" target="_blank" rel="noopener">${t('panel.show_on_map')}</a>
+            <a class="btn" href="${gmaps}" target="_blank" rel="noopener">${t('panel.open_google_maps')}</a>
+          </div>
+        </div>
+        <div class="col col-impact">
+          ${numbers(rec)}
+          ${didYouKnow(rec)}
+          ${community(rec)}
+          ${rulesBlock(rec)}
+          ${winsNear()}
+        </div>
+        <div class="col col-act">
+          ${leadership(L, rec.state, county, town)}
+          ${nearby()}
+        </div>
       </div>
-      ${nearby()}
-      ${winsNear()}
       <div class="foot">
         ${tx('panel.foot_data', { ago: minutesAgo(dataCache.ts) }, { tracker: html`<a href="${DCF_TRACKER.EXPERIENCE}" target="_blank" rel="noopener">${DCF_TRACKER.NAME}</a>`, publisher: html`<a href="${DCF_TRACKER.HOME}" target="_blank" rel="noopener">${DCF_TRACKER.PUBLISHER}</a>` })}<button type="button" data-act="refresh">${t('panel.refresh')}</button><br>
         ${t('panel.foot_zip')}<br>
         ${t('panel.foot_comparisons')}<br>
         ${t('panel.foot_credit')}${hasChrome && chrome.runtime && chrome.runtime.getURL ? html` · <a href="${chrome.runtime.getURL('about.html')}" target="_blank" rel="noopener">${t('panel.about_link')}</a>` : ''}
       </div>`);
-    wireImage();
+    mountMap();
     // Count the figures up only when a new project appears, not when the same one re-renders.
     body.dataset.win = stage.window; // red accents appear only while a decision is still ahead
     animateNumbers(body, state.animatedFor !== rec.id);
@@ -1501,14 +1552,6 @@
     setStatus('error', t('panel.render_error', { error: err && err.message ? err.message : '' }), html`<button class="retry" type="button">${t('panel.try_again')}</button>`);
   }
 
-  function wireImage() {
-    const img = body.querySelector('.frame img');
-    const loading = body.querySelector('.frame .loading');
-    if (!img) return;
-    img.addEventListener('load', () => loading && loading.remove());
-    img.addEventListener('error', () => { if (loading) loading.textContent = t('panel.imagery_unavailable'); });
-  }
-
   function replaceWith(el, frag) {
     const tmp = document.createElement('div');
     setHTML(tmp, frag);
@@ -1521,14 +1564,9 @@
   body.addEventListener('click', (e) => {
     const btn = e.target.closest('button');
     if (!btn || !body.contains(btn)) return;
-    const { view, pick, kind, act, write } = btn.dataset;
-    if (view) {
-      state.view = view;
-      replaceWith(body.querySelector('figure.pic'), picture(state.ranked[state.idx]));
-      wireImage();
-    } else if (pick != null) {
+    const { pick, kind, act, write } = btn.dataset;
+    if (pick != null) {
       state.idx = Number(pick);
-      state.view = 'site';
       state.showAllSources = false;
       renderResult().catch(showRenderError);
     } else if (btn.classList.contains('shuffle') && kind) {
@@ -1694,10 +1732,11 @@
     comp.personal = String(lp.personal || '');
     renderComposer();
     composer.hidden = false;
+    drawer.classList.add('composing');
     composer.scrollTop = 0;
     if (!comp.you.name) { const f = composer.querySelector('input[data-you="name"]'); if (f) f.focus(); }
   }
-  function closeComposer() { composer.hidden = true; comp.list = []; comp.i = 0; comp.done = false; }
+  function closeComposer() { composer.hidden = true; drawer.classList.remove('composing'); comp.list = []; comp.i = 0; comp.done = false; }
   const saveLetterPrefs = () => store.set(LETTER_PREFS_KEY, { tone: comp.tone, detail: comp.detail, mail: comp.mail, personal: comp.personal });
   const letterOpts = (lang = 'en') => ({ tone: comp.tone, detail: comp.detail, personal: comp.personal, lang });
   // The letter that is sent is always English. When the interface is in another language, a second copy
