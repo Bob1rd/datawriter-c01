@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (213)
+## No successor on file (209)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -71,9 +71,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | IN | White County | Commissioner, District 3 | Mike Smolek | not on file |
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
-| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 1 | Ryan Underhill | not on file |
-| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 3 | Jacob Gates | not on file |
-| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 5 | Andrew Scibbe | not on file |
 | 2027-01-01 | NJ | Atlantic County|Hammonton / Hamilton Township Committee | Committeeman | Eric Aiken | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
 | 2027-01-01 | OH | Hamilton County | President, Board of County Commissioners | Stephanie Summerow Dumas | not on file |
@@ -201,7 +198,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 1 | Alejandra Chávez | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 6 | Art Fierro | not on file |
 | 2027-01-05 | TX | El Paso County|El Paso / El Paso City Council | City Representative, District 8 | Chris Canales | not on file |
-| 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Vice Mayor | Curtis Nielson | not on file |
 | 2027-01-11 | IL | State | Lieutenant Governor | Juliana Stratton | not on file |
 | 2027-01-11 | KS | State | Governor | Laura Kelly | not on file |
 | 2027-01-11 | KS | State | Lieutenant Governor | David Toland | not on file |
@@ -224,7 +220,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (227)
+## Successor on file (231)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -324,6 +320,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | McDuffie County | Vice Chairman, District 1, Seat A | Sammie Wilson Sr. | Larry Adaway |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
+| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 1 | Ryan Underhill | Art Hill |
+| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 3 | Jacob Gates | Christian Brown |
+| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 5 | Andrew Scibbe | Mariah Raylynn Potter |
 | 2027-01-01 | MO | Callaway County | Presiding Commissioner | Gary Jungermann | Clay Chism |
 | 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | Tom Lynch |
 | 2027-01-01 | NM | State | Governor | Michelle Lujan Grisham | Deb Haaland |
@@ -431,6 +430,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | Hannah M. Pingree |
 | 2027-01-07 | NE | State | Commissioner, District 2, Nebraska Public Service Commission | Christian Mirch | Wendy DeBoer |
 | 2027-01-07 | NE | Buffalo County | Chairman, Commissioner, District 5 | Sherry Morrow | Mike Morgan |
+| 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Vice Mayor | Curtis Nielson | Ramon Sanchez |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Tina Conde | Natosha Edmonds |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |
 | 2027-01-11 | ID | Ada County | Commissioner, District 1 | Ryan Davidson | Kelceymarie Warner |

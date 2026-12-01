@@ -25,16 +25,32 @@ To research anything new: give a researcher `research/BATCH-BRIEF.md`, the state
 ### 2. Seats awaiting certified results
 
 `research/follow-up.md` lists every seat whose holder has an end date and no successor on file, soonest
-first. Dates to watch:
+first. A first pass on 1 December 2026 filled what could be read; `research/FOLLOW-UP-BRIEF.md` is the
+brief it followed. What that pass could not settle, and why:
 
-- **7 December 2026**: Cook and DuPage county boards (Illinois) and six Tulsa city councilors. Their
-  results sites refuse scripted reading. Until someone reads the certified results in a browser, the
-  panel lists no names for these from that day.
-- **3 December**: California counties certify. **4 December**: Illinois state board. **10 December**:
-  Oregon. **11 December**: California statewide. **January**: Texas canvass.
-- State seats still open: Michigan, New York, Ohio, Oklahoma, Kansas, Tennessee, California, Illinois
-  (lieutenant governor). Georgia's incoming governor needs an inauguration date read on an official site.
-  Wisconsin, Arizona, Nevada, Nebraska and Montana need a second look.
+- **Not official yet on 1 December.** California local seats (counties certify by 3 December;
+  statewide 11 December), Oregon (10 December), Illinois lieutenant governor (4 December), Kansas
+  (canvassed 1 December, not yet posted), Utah counties, DuPage and Logan counties (Illinois), Texas
+  counties that have posted only unofficial totals. Run the brief again on these after their dates.
+- **Sites that refuse scripted reading. These need a person with a browser.**
+  - State level: Michigan, New York, Ohio, Oklahoma, Tennessee, Wisconsin, Arizona, Nevada.
+  - Cook County Clerk (11 seats), the Virginia Department of Elections (28 town and city seats),
+    the Oklahoma State Election Board (18 seats), Los Angeles County (2), Brazoria, Reeves and Lubbock
+    counties in Texas, and four Ohio counties.
+- **No date exists yet.** Georgia's incoming governor: no official page gives an inauguration date, and
+  it may be set by resolution in January. Connecticut's governor's vote is reported to the General
+  Assembly in January. Tennessee's lieutenant governor and South Dakota's speaker are chosen in January.
+- **Runoffs and recounts.** El Paso (12 December), Shreveport (12 December), Bryan (12 December),
+  Phoenix (9 March 2027), Colleton County (recount).
+
+Dates when the panel stops listing names for a board until its result is added:
+
+- **7 December 2026**: Cook County (11 seats), DuPage (13), Logan (7), six Tulsa councilors, and ten
+  seats in Santa Clara, San Mateo and Los Angeles counties.
+- **1 to 12 January 2027**: most of the rest.
+
+Cook County's settled seats rest on Chicago's canvass, which covers the city only: a district was
+settled only where that canvass shows a single candidate. Check them against the county clerk's canvass.
 
 ### 3. Sites that refuse scripted reading
 
