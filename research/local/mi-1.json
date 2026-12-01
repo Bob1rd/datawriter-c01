@@ -103,10 +103,13 @@
       { "name": "Scott Wolfersberger", "title": "Mayor", "email": "SWolfersberger@cityofmarshall.com" },
       { "name": "Ryan Traver", "title": "Council Member, At-Large", "email": "RTraver@cityofmarshall.com" },
       { "name": "Ryan Underhill", "title": "Council Member, Ward 1", "email": "RUnderhill@cityofmarshall.com", "until": "2027-01-01" },
+      { "name": "Art Hill", "title": "Council Member, Ward 1", "url": "https://elections.calhouncountymi.gov/November2026/docs/StatementOfVotesCast_OFFICIAL_11.12.26.pdf", "from": "2027-01-01" },
       { "name": "James Hackworth", "title": "Council Member, Ward 2", "email": "jhackworth@cityofmarshall.com" },
       { "name": "Jacob Gates", "title": "Council Member, Ward 3", "email": "JGates@cityofmarshall.com", "until": "2027-01-01" },
+      { "name": "Christian Brown", "title": "Council Member, Ward 3", "url": "https://elections.calhouncountymi.gov/November2026/docs/StatementOfVotesCast_OFFICIAL_11.12.26.pdf", "from": "2027-01-01" },
       { "name": "Theresa Chaney Huggett", "title": "Council Member, Ward 4", "email": "tchaneyhuggett@cityofmarshall.com" },
-      { "name": "Andrew Scibbe", "title": "Council Member, Ward 5", "email": "AScibbe@cityofmarshall.com", "until": "2027-01-01" }
+      { "name": "Andrew Scibbe", "title": "Council Member, Ward 5", "email": "AScibbe@cityofmarshall.com", "until": "2027-01-01" },
+      { "name": "Mariah Raylynn Potter", "title": "Council Member, Ward 5", "url": "https://elections.calhouncountymi.gov/November2026/docs/StatementOfVotesCast_OFFICIAL_11.12.26.pdf", "from": "2027-01-01" }
      ]
     },
     {
@@ -156,8 +159,10 @@
     "label": "Marshall City Hall"
    },
    "confidence": "high",
-   "note": "The tracker's example (Alterra Development Corporation Data Center: Brooks Industrial Park; 42.239025, -84.955826) was checked with the U.S. Census Bureau geocoder: it is inside the City of Marshall, so the City Council decides rezonings and the Planning Commission reviews site plans and advises; the Zoning Board of Appeals decides variances. Mayor, council, emails, terms and board rosters read on the city's own pages. The mayor and the Ward 1, 3 and 5 seats (terms expiring 31 December 2026, per the city's council page) were on the 3 November 2026 ballot. Calhoun County's results page, which still carries a notice that the results are unofficial until the Board of Canvassers certifies them, shows Mayor Scott Wolfersberger re-elected (1,683 to Ryan Watson's 1,172), Art Hill unopposed in Ward 1, Christian Brown in Ward 3, and write-in Mariah Raylynn Potter leading in Ward 5. Because no certified result was read, the successors are not recorded; the three outgoing council members carry end dates at the close of their terms, and the mayor, the incumbent and apparent winner, carries none.",
+   "checked": "2026-12-01",
+   "note": "The tracker's example (Alterra Development Corporation Data Center: Brooks Industrial Park; 42.239025, -84.955826) was checked with the U.S. Census Bureau geocoder: it is inside the City of Marshall, so the City Council decides rezonings and the Planning Commission reviews site plans and advises; the Zoning Board of Appeals decides variances. Mayor, council, emails, terms and board rosters read on the city's own pages. The mayor and the Ward 1, 3 and 5 seats (terms expiring 31 December 2026, per the city's council page) were on the 3 November 2026 ballot. On 1 December 2026 Calhoun County's Statement of Votes Cast for the 3 November 2026 general election, headed 'OFFICIAL' (file 'StatementOfVotesCast_OFFICIAL_11.12.26.pdf', created 16 November 2026, linked from the county's results page; the results page itself still shows a pop-up saying results are unofficial until the Board of Canvassers certifies them) was read: Mayor - Scott Wolfersberger 1,683, Ryan Watson 1,172 (re-elected, so no dates); Ward 1 - Art Hill 1,976, unopposed; Ward 3 - Christian Brown 1,972, qualified write-in John Anthony La Pietra 43; Ward 5 - qualified write-in Mariah Raylynn Potter 185, qualified write-in Donna Marie Ricciardi 46. None of the three outgoing ward members was a candidate, so Art Hill, Christian Brown and Mariah Raylynn Potter are added from 1 January 2027, the day after the terms on the city's council page expire; the city's pages read do not state the swearing-in day, so that date follows the term-expiry date.",
    "sources": [
+    "https://elections.calhouncountymi.gov/November2026/docs/StatementOfVotesCast_OFFICIAL_11.12.26.pdf",
     "https://www.cityofmarshall.com/240/City-Council",
     "https://www.cityofmarshall.com/271/Planning-Commission",
     "https://www.cityofmarshall.com/272/Zoning-Board-of-Appeals",
