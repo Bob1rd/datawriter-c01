@@ -16,8 +16,7 @@
     {
      "name": "Sylvia Arenas",
      "title": "Vice President, Supervisor, District 1",
-     "url": "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors",
-     "until": "2027-01-04"
+     "url": "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors"
     },
     {
      "name": "Betty Duong",
@@ -27,8 +26,7 @@
     {
      "name": "Susan Ellenberg",
      "title": "Supervisor, District 4",
-     "url": "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors",
-     "until": "2027-01-04"
+     "url": "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors"
     },
     {
      "name": "Margaret Abe-Koga",
@@ -90,14 +88,15 @@
     "label": "the Clerk of the Board of Supervisors"
    },
    "confidence": "high",
-   "note": "The county's main website (santaclaracounty.gov) and its Registrar of Voters site (vote.santaclaracounty.gov) refused every scripted request (HTTP 403), so the roster was read on the county's official meeting portal (sccgov.iqm2.com) and on the cover of the Board's 17 November 2026 agenda, which gives each district. No supervisor email addresses were read; the Clerk of the Board's mailbox is given instead. The planning director was not read. ELECTION RESULT NOT READ, NO WINNER ADDED: the District 1 (Sylvia Arenas) and District 4 (Susan Ellenberg) seats were up in 2026 (primary 2 June, runoff 3 November only if nobody won a majority). The registrar's results could not be opened, so both holders carry 'until' as the rules require, although either may have been re-elected: check the registrar's certified results and remove the date for a re-elected incumbent. The date, 4 January 2027, is noon on the first Monday after 1 January, when a California supervisor's term begins (Government Code s. 24200); neither that statute nor the county charter could be opened this session (leginfo.legislature.ca.gov also refuses requests). What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals, and the Planning Commission acts on use permits. Nearly all data center sites in this county are inside cities (San Jose, Santa Clara, Sunnyvale, Gilroy), where the city council decides.",
+   "note": "The county's main website (santaclaracounty.gov) and its Registrar of Voters site (vote.santaclaracounty.gov) refused every scripted request (HTTP 403), so the roster was read on the county's official meeting portal (sccgov.iqm2.com) and on the cover of the Board's 17 November 2026 agenda, which gives each district. No supervisor email addresses were read; the Clerk of the Board's mailbox is given instead. The planning director was not read. ELECTION: BOTH INCUMBENTS RE-ELECTED, DATES REMOVED. The District 1 and District 4 seats were decided at the 2 June 2026 primary. The Board's legislative file 129949 (approved 11 August 2026; read 1 December 2026 on sccgov.iqm2.com), which receives the Registrar of Voters' Certificate of Election Results and Official Final Results, declares Sylvia Arenas (District 1) and Susan Ellenberg (District 4) elected, so neither carries a date. The Registrar's own site still refused requests on 1 December 2026. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals, and the Planning Commission acts on use permits. Nearly all data center sites in this county are inside cities (San Jose, Santa Clara, Sunnyvale, Gilroy), where the city council decides.",
    "sources": [
     "https://sccgov.iqm2.com/Citizens/Board",
     "https://sccgov.iqm2.com/Citizens/Board/1179-Board-of-Supervisors",
     "https://sccgov.iqm2.com/Citizens/Board/1366-Planning-Commission",
-    "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=16066&Inline=True&f=agenda.pdf"
+    "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=16066&Inline=True&f=agenda.pdf",
+    "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=129949"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "San Mateo County": {
    "seat": "Redwood City",
@@ -187,7 +186,7 @@
     "label": "the Clerk of the Board (County Executive's Office)"
    },
    "confidence": "high",
-   "note": "ELECTION: DISTRICT 5 CHANGES HANDS, RESULT NOT YET CERTIFIED, NO WINNER ADDED. Supervisor David Canepa was elected Assessor-County Clerk-Recorder on 2 June 2026 and filed an irrevocable resignation from the District 5 seat effective 4 January 2027 (Board file 26-612, adopted 7 July 2026), which is his 'until' date. The special election for the rest of the District 5 term (to January 2029) was on the 3 November 2026 ballot between Juslyn Cabrera Manalo and Mark Nagales; the county's results are 'Semi-Official' (23 November 2026 report, read 28 November: Manalo 19,718, Nagales 16,351) and the elections office says they will be certified on 3 December 2026. The winner must be added once certified. Districts 2 and 3 were decided at the 2 June 2026 primary, certified 30 June 2026: Noelia Corzo and Ray Mueller were both re-elected (official results), so they carry no dates; their new terms start in January 2027. No email is published on Supervisor Mueller's page (District 3 office: 500 County Center, 5th Floor). The Planning Commission roster page lists Matthew Burrows' partial term as ending 31 December 2026. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on permits and recommends on rezonings. Inside a city the city council decides.",
+   "note": "ELECTION: DISTRICT 5 CHANGES HANDS, RESULT NOT YET CERTIFIED, NO WINNER ADDED. Supervisor David Canepa was elected Assessor-County Clerk-Recorder on 2 June 2026 and filed an irrevocable resignation from the District 5 seat effective 4 January 2027 (Board file 26-612, adopted 7 July 2026), which is his 'until' date. The special election for the rest of the District 5 term (to January 2029) was on the 3 November 2026 ballot between Juslyn Cabrera Manalo and Mark Nagales; the county's results are 'Semi-Official' (23 November 2026 report, read 28 November: Manalo 19,718, Nagales 16,351) and the elections office says they will be certified on 3 December 2026. The winner must be added once certified. Districts 2 and 3 were decided at the 2 June 2026 primary, certified 30 June 2026: Noelia Corzo and Ray Mueller were both re-elected (official results), so they carry no dates; their new terms start in January 2027. No email is published on Supervisor Mueller's page (District 3 office: 500 County Center, 5th Floor). The Planning Commission roster page lists Matthew Burrows' partial term as ending 31 December 2026. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on permits and recommends on rezonings. Inside a city the city council decides. RE-CHECKED 1 DECEMBER 2026, STILL NOT CERTIFIED, NOTHING CHANGED: the county elections page now gives a 'Semi-Official Results - November 30, 2026 Report' with no ballots left to count, and still says 'Results will be certified December 3, 2026'.",
    "sources": [
     "https://www.smcgov.org/bos",
     "https://www.smcgov.org/district-1",
@@ -207,7 +206,7 @@
     "https://smcacre.gov/elections/june-2-2026-election-results",
     "https://smcacre.gov/system/files/2026-06/51_ElectionSummaryReportFINAL.pdf"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Kern County": {
    "seat": "Bakersfield",
@@ -342,7 +341,7 @@
     "label": "the Executive Office of the Board of Supervisors"
    },
    "confidence": "medium",
-   "note": "The county's sites sit behind a bot filter that let some requests through and refused others. Read on 23 November 2026: the Board's home page (names and district numbers), the First, Third and Fifth District sites (emails; the First District site calls Hilda L. Solis 'Board Chair') and the Regional Planning leadership page. Read on 26 November 2026: the county's legislative portal (lacounty.legistar.com office records for the Board: Solis, Chair; Mitchell, Chair Pro Tem), and the Second and Fourth District sites (emails). Re-read on 28 November 2026: the legislative portal's office records, unchanged; the Board's and Regional Planning's own sites refused that day. The Regional Planning Commission's roster page and the Chief Executive Officer's page could not be opened, so the commission is listed with the department's contact details and no members; confidence is medium for that reason. ELECTION RESULT NOT READ, NO WINNER ADDED: the First District (Solis, in office since 1 December 2014) and Third District (Horvath, since December 2022) four-year terms end in December 2026, so both seats were up in 2026 (primary 2 June, run-off 3 November if nobody won a majority). The Registrar-Recorder's sites (lavote.gov, results.lavote.gov) refused every request, so who ran and who won was not read, and both holders carry 'until'; remove the date for a re-elected incumbent. The date, 7 December 2026, is the first Monday in December, when Los Angeles County supervisors take office under the county charter; the charter could not be opened this session, and the office records show earlier terms starting in the first week of December. The Board also elects a new Chair each December. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Regional Planning Commission acts on conditional use permits. Inside a city (Pasadena, Vernon, El Segundo, Monterey Park) the city council decides.",
+   "note": "The county's sites sit behind a bot filter that let some requests through and refused others. Read on 23 November 2026: the Board's home page (names and district numbers), the First, Third and Fifth District sites (emails; the First District site calls Hilda L. Solis 'Board Chair') and the Regional Planning leadership page. Read on 26 November 2026: the county's legislative portal (lacounty.legistar.com office records for the Board: Solis, Chair; Mitchell, Chair Pro Tem), and the Second and Fourth District sites (emails). Re-read on 28 November 2026: the legislative portal's office records, unchanged; the Board's and Regional Planning's own sites refused that day. The Regional Planning Commission's roster page and the Chief Executive Officer's page could not be opened, so the commission is listed with the department's contact details and no members; confidence is medium for that reason. ELECTION RESULT NOT READ, NO WINNER ADDED: the First District (Solis, in office since 1 December 2014) and Third District (Horvath, since December 2022) four-year terms end in December 2026, so both seats were up in 2026 (primary 2 June, run-off 3 November if nobody won a majority). The Registrar-Recorder's sites (lavote.gov, results.lavote.gov) refused every request, so who ran and who won was not read, and both holders carry 'until'; remove the date for a re-elected incumbent. The date, 7 December 2026, is the first Monday in December, when Los Angeles County supervisors take office under the county charter; the charter could not be opened this session, and the office records show earlier terms starting in the first week of December. The Board also elects a new Chair each December. What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Regional Planning Commission acts on conditional use permits. Inside a city (Pasadena, Vernon, El Segundo, Monterey Park) the city council decides. RE-CHECKED 1 DECEMBER 2026, STILL NOT READ, NOTHING CHANGED: lavote.gov and results.lavote.gov still refuse scripted and browser requests (bot filter), and the Board's legislative portal (lacounty.legistar.com) carries no certified result or statement of votes for the 2 June or 3 November 2026 elections; the Board's 1 December 2026 agenda has no election item.",
    "sources": [
     "https://bos.lacounty.gov/",
     "https://lacounty.legistar.com/People.aspx",
@@ -353,9 +352,10 @@
     "https://hahn.lacounty.gov/",
     "https://kathrynbarger.lacounty.gov/",
     "https://planning.lacounty.gov/leadership/",
-    "https://planning.lacounty.gov/"
+    "https://planning.lacounty.gov/",
+    "https://lacounty.legistar1.com/lacounty/meetings/2026/12/13420_A_Board_of_Supervisors_26-12-01_Supplemental_Agenda.pdf"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Solano County": {
    "seat": "Fairfield",
@@ -451,7 +451,7 @@
     "label": "the Clerk of the Board"
    },
    "confidence": "high",
-   "note": "Chair and Vice Chair are from the cover of the Board's 10 November 2026 agenda (Monica Brown, Chair; Cassandra R. James, Vice Chair); Supervisor Mashburn's own page still describes him as Chair, which is out of date. Supervisor emails are from the county's legislative portal (solano.legistar.com). ELECTION: DISTRICT 4 CHANGES HANDS, RESULT NOT YET OFFICIAL, NO WINNER ADDED. District 3: Wanda Williams was re-elected outright at the 2 June 2026 primary with 52.25% (official results certified 30 June 2026), so she carries no date. District 4: John M. Vasquez was not a candidate; the 3 November 2026 run-off was between Michael 'Mike' Silva and John Carli. The Registrar's count is still headed 'Unofficial Results' (run 25 November 2026, still unofficial when re-read on 28 November: Silva 17,452, Carli 13,936), and the Registrar says the final official results will be posted on 1 December 2026; add the winner then with 'from' 2027-01-04. That date, the 'until' given to Vasquez, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors decides rezonings and general plan amendments on the Planning Commission's recommendation; the Planning Commission decides conditional use permits. Inside a city (Fairfield, Vallejo) the city council decides.",
+   "note": "Chair and Vice Chair are from the cover of the Board's 10 November 2026 agenda (Monica Brown, Chair; Cassandra R. James, Vice Chair); Supervisor Mashburn's own page still describes him as Chair, which is out of date. Supervisor emails are from the county's legislative portal (solano.legistar.com). ELECTION: DISTRICT 4 CHANGES HANDS, RESULT NOT YET OFFICIAL, NO WINNER ADDED. District 3: Wanda Williams was re-elected outright at the 2 June 2026 primary with 52.25% (official results certified 30 June 2026), so she carries no date. District 4: John M. Vasquez was not a candidate; the 3 November 2026 run-off was between Michael 'Mike' Silva and John Carli. The Registrar's count is still headed 'Unofficial Results' (run 25 November 2026, still unofficial when re-read on 28 November: Silva 17,452, Carli 13,936), and the Registrar says the final official results will be posted on 1 December 2026; add the winner then with 'from' 2027-01-04. That date, the 'until' given to Vasquez, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors decides rezonings and general plan amendments on the Planning Commission's recommendation; the Planning Commission decides conditional use permits. Inside a city (Fairfield, Vallejo) the city council decides. RE-CHECKED 1 DECEMBER 2026 (before the posting), STILL NOT OFFICIAL, NOTHING CHANGED: the Registrar's results page still reads 'Unofficial', last updated 25 November 2026, and says 'The Final Official Results will be posted on December 1st, 2026 around 10:00 AM'.",
    "sources": [
     "https://www.solanocounty.gov/government/board-supervisors",
     "https://www.solanocounty.gov/government/board-supervisors/board-members",
@@ -467,7 +467,7 @@
     "https://content.solanocounty.gov/sites/default/files/2026-09/HTML_Cumulative_Results-2026_November_General_Election-9-2-2026_13-15-29_PM.html",
     "https://content.solanocounty.gov/sites/default/files/2026-06/Summary_Results_Report_with_Certification-_SIGNED-6-30-2026_10-59-17_AM.pdf"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   }
  },
  "munis": {
@@ -607,7 +607,7 @@
     "label": "the City Clerk (letters are attached to the council item)"
    },
    "confidence": "high",
-   "note": "The example site (650 Harry Road) is inside the San José city limits on the US Census Bureau boundary file, so the City Council decides, after the Planning Commission (many permits are decided by the Planning Director or the Commission and reach the Council on appeal). The city's website (sanjoseca.gov) refused every scripted request (HTTP 403), so the council roster was read on the cover of the 17 November 2026 council agenda and the Planning Commission roster on the cover of its 18 November 2026 agenda, both on the city's legislative portal (sanjose.legistar.com). No individual email addresses were read; the City Clerk's mailbox is given. ELECTION: Districts 1, 3, 5, 7 and 9 were up in 2026 for terms beginning 1 January 2027 (City Clerk memorandum, file 26-041). At the 2 June 2026 primary, certified on 30 June, Rosemary Kamei (District 1) and Anthony Tordillos (District 3) were elected outright (City Clerk memorandum, file 26-812), so they carry no dates. Run-offs were on the 3 November 2026 ballot: District 5, Peter Ortiz and Nora Campos; District 7, Bien Doan and Van Le; District 9, Genny Altwer and Gordon Chester. RUN-OFF RESULTS NOT READ, NO WINNER ADDED: the Santa Clara County Registrar's site could not be opened, and California counties have until 3 December 2026 to certify. Pam Foley is not in the District 9 run-off, so that seat changes hands on 1 January 2027. Ortiz and Doan carry 'until' only because the result could not be read; remove the date for whichever is re-elected. The Vice Mayor title will also pass to another member.",
+   "note": "The example site (650 Harry Road) is inside the San José city limits on the US Census Bureau boundary file, so the City Council decides, after the Planning Commission (many permits are decided by the Planning Director or the Commission and reach the Council on appeal). The city's website (sanjoseca.gov) refused every scripted request (HTTP 403), so the council roster was read on the cover of the 17 November 2026 council agenda and the Planning Commission roster on the cover of its 18 November 2026 agenda, both on the city's legislative portal (sanjose.legistar.com). No individual email addresses were read; the City Clerk's mailbox is given. ELECTION: Districts 1, 3, 5, 7 and 9 were up in 2026 for terms beginning 1 January 2027 (City Clerk memorandum, file 26-041). At the 2 June 2026 primary, certified on 30 June, Rosemary Kamei (District 1) and Anthony Tordillos (District 3) were elected outright (City Clerk memorandum, file 26-812), so they carry no dates. Run-offs were on the 3 November 2026 ballot: District 5, Peter Ortiz and Nora Campos; District 7, Bien Doan and Van Le; District 9, Genny Altwer and Gordon Chester. RUN-OFF RESULTS NOT READ, NO WINNER ADDED: the Santa Clara County Registrar's site could not be opened, and California counties have until 3 December 2026 to certify. Pam Foley is not in the District 9 run-off, so that seat changes hands on 1 January 2027. Ortiz and Doan carry 'until' only because the result could not be read; remove the date for whichever is re-elected. The Vice Mayor title will also pass to another member. RE-CHECKED 1 DECEMBER 2026, STILL NOT READ AS OFFICIAL, NOTHING CHANGED: the Registrar's site (vote.santaclaracounty.gov) still blocks scripted and browser requests, and the county's meeting portal (sccgov.iqm2.com) has no certification of the 3 November 2026 results yet (the June primary's came to the Board as file 129949). The City Council agendas of 1 and 8 December 2026 on the city's legislative portal carry no item declaring the run-off results.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.807&y=37.21107&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://legistar.granicus.com/sanjose/meetings/2026/11/8124_A_City_Council_26-11-17_Amended_Agenda.pdf",
@@ -615,9 +615,11 @@
     "https://legistar.granicus.com/sanjose/attachments/d1aee530-b0a7-41d2-bacf-6d411411f0db.pdf",
     "https://legistar.granicus.com/sanjose/attachments/fc08da89-5cc8-40b1-b99b-260956f449b6.pdf",
     "https://webapi.legistar.com/v1/sanjose/Matters/16111",
-    "https://webapi.legistar.com/v1/sanjose/Matters/15429"
+    "https://webapi.legistar.com/v1/sanjose/Matters/15429",
+    "https://legistar.granicus.com/sanjose/meetings/2026/12/8126_A_City_Council_26-12-01_Amended_Agenda.pdf",
+    "https://legistar.granicus.com/sanjose/meetings/2026/12/8127_A_City_Council_26-12-08_Agenda.pdf"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Santa Clara County|Santa Clara": {
    "municipality": "City of Santa Clara",
@@ -725,7 +727,7 @@
     "label": "the City Clerk (emails are forwarded to the Council)"
    },
    "confidence": "high",
-   "note": "The example site (1101 Space Park Drive) is inside the City of Santa Clara limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The city's website (santaclaraca.gov) refused every scripted request (HTTP 403), so the rosters were read on the city's legislative portal (santaclara.legistar.com: the People page and the office records for the 'City Council and Authorities Concurrent' and 'Planning Commission' bodies), which gives titles and emails but not council districts; the two districts shown come from the council report calling the election. City manager and planning director were not read. ELECTION RESULT NOT READ, NO WINNER ADDED: the Mayor's seat and Council Districts 2 and 3 were on the 3 November 2026 ballot (Resolution calling the election, file 26-545, whose report says the terms of Mayor Lisa Gillmor, Councilmember Karen Hardy (District 3) and Councilmember Raj Chahal (District 2) 'will expire in November 2026'). The Santa Clara County Registrar's site could not be opened, so who ran and who won was not read; all three holders carry 'until'. The date, 6 December 2026, is the term end the city's own office records give for all three; the day the winners are sworn in is not yet on the council calendar. Remove the date for any incumbent the certified results show re-elected. The Vice Mayor is chosen by the council and may change.",
+   "note": "The example site (1101 Space Park Drive) is inside the City of Santa Clara limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The city's website (santaclaraca.gov) refused every scripted request (HTTP 403), so the rosters were read on the city's legislative portal (santaclara.legistar.com: the People page and the office records for the 'City Council and Authorities Concurrent' and 'Planning Commission' bodies), which gives titles and emails but not council districts; the two districts shown come from the council report calling the election. City manager and planning director were not read. ELECTION RESULT NOT READ, NO WINNER ADDED: the Mayor's seat and Council Districts 2 and 3 were on the 3 November 2026 ballot (Resolution calling the election, file 26-545, whose report says the terms of Mayor Lisa Gillmor, Councilmember Karen Hardy (District 3) and Councilmember Raj Chahal (District 2) 'will expire in November 2026'). The Santa Clara County Registrar's site could not be opened, so who ran and who won was not read; all three holders carry 'until'. The date, 6 December 2026, is the term end the city's own office records give for all three; the day the winners are sworn in is not yet on the council calendar. Remove the date for any incumbent the certified results show re-elected. The Vice Mayor is chosen by the council and may change. RE-CHECKED 1 DECEMBER 2026, STILL NOT READ AS OFFICIAL, NOTHING CHANGED: the Registrar's site (vote.santaclaracounty.gov) still blocks scripted and browser requests, and the county's meeting portal (sccgov.iqm2.com) has no certification of the 3 November 2026 results yet (the June primary's came to the Board as file 129949). The council's 1 December 2026 agenda on the city's legislative portal carries no item declaring the results or seating the winners, so the 6 December date stands as the city's recorded term end.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.953&y=37.37668&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://santaclara.legistar.com/People.aspx",
@@ -733,9 +735,10 @@
     "https://webapi.legistar.com/v1/santaclara/Bodies/182/OfficeRecords",
     "https://webapi.legistar.com/v1/santaclara/Matters/26410",
     "https://santaclara.legistar.com/Calendar.aspx",
-    "https://santaclara.legistar.com/View.ashx?M=A&ID=1349165&GUID=62E1BA78-08CF-45A2-BCCA-980C5DEACBBC&f=agenda.pdf"
+    "https://santaclara.legistar.com/View.ashx?M=A&ID=1349165&GUID=62E1BA78-08CF-45A2-BCCA-980C5DEACBBC&f=agenda.pdf",
+    "https://webapi.legistar.com/v1/santaclara/Events/5057/EventItems"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Santa Clara County|Gilroy": {
    "municipality": "City of Gilroy",
@@ -856,7 +859,7 @@
     "label": "the City Council"
    },
    "confidence": "high",
-   "note": "The example site (8050 Camino Arroyo Drive) is inside the Gilroy city limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission (the commission itself decides conditional use permits and variances). ELECTION RESULT NOT READ, NO WINNER ADDED: Gilroy held its first district elections on 3 November 2026, for Districts 4, 5 and 6; the three at-large seats whose terms 'expire December 2026' are those of Dion Bracco, Tom Cline and Carol Marques. The city's list of qualified candidates shows Tom Cline running in District 5 (against Joseph Garcia and Christina Tovar); Dion Bracco and Carol Marques are not candidates, so their seats change hands (District 4: Diana Sanchez Bentz, Fred Tovar; District 6: Rebeca Armendariz, Brad Starks, Elizabeth Bracco). The Santa Clara County Registrar's results could not be opened, so no winner is recorded and Cline also carries 'until'; remove his date if the certified result shows him elected. The date, 7 December 2026, is the council's first regular meeting in December (it meets on the first and third Mondays); the city does not publish the swearing-in date on the pages read, so the date is an estimate.",
+   "note": "The example site (8050 Camino Arroyo Drive) is inside the Gilroy city limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission (the commission itself decides conditional use permits and variances). ELECTION RESULT NOT READ, NO WINNER ADDED: Gilroy held its first district elections on 3 November 2026, for Districts 4, 5 and 6; the three at-large seats whose terms 'expire December 2026' are those of Dion Bracco, Tom Cline and Carol Marques. The city's list of qualified candidates shows Tom Cline running in District 5 (against Joseph Garcia and Christina Tovar); Dion Bracco and Carol Marques are not candidates, so their seats change hands (District 4: Diana Sanchez Bentz, Fred Tovar; District 6: Rebeca Armendariz, Brad Starks, Elizabeth Bracco). The Santa Clara County Registrar's results could not be opened, so no winner is recorded and Cline also carries 'until'; remove his date if the certified result shows him elected. The date, 7 December 2026, is the council's first regular meeting in December (it meets on the first and third Mondays); the city does not publish the swearing-in date on the pages read, so the date is an estimate. RE-CHECKED 1 DECEMBER 2026, STILL NOT READ AS OFFICIAL, NOTHING CHANGED: the Registrar's site (vote.santaclaracounty.gov) still blocks scripted and browser requests, and the county's meeting portal (sccgov.iqm2.com) has no certification of the 3 November 2026 results yet (the June primary's came to the Board as file 129949). The city's elections page (last updated 14 August 2026) gives no results and no swearing-in date, so the 7 December date remains an estimate.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.56053&y=37.018684&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.cityofgilroy.org/341/City-Council",
@@ -867,7 +870,7 @@
     "https://www.cityofgilroy.org/362/Elections-Voter-Information",
     "https://www.cityofgilroy.org/1069/District-Based-Elections"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Santa Clara County|Sunnyvale": {
    "municipality": "City of Sunnyvale",
@@ -964,16 +967,17 @@
     "label": "the City Council (mail goes through the City Clerk)"
    },
    "confidence": "high",
-   "note": "The example site (1237 E Arques Avenue) is inside the Sunnyvale city limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The city's website (sunnyvale.ca.gov) refused every scripted request (HTTP 403), so the rosters were read on the city's legislative portal (sunnyvaleca.legistar.com: the People page and the office records for the City Council and the Planning Commission), which gives titles and term dates but not council districts. The portal lists private email addresses for some members; only the city mailboxes are recorded here. City manager and planning director were not read. ELECTION RESULT NOT READ, NO WINNER ADDED: Council Districts 1, 3 and 5 were on the 3 November 2026 ballot (resolution calling the election, file 26-0191). The three members whose recorded terms end on 31 December 2026 are Richard Mehlinger, Murali Srinivasan and Linda Sell. The Santa Clara County Registrar's site could not be opened, so who ran and who won was not read, and all three carry 'until'. The date, 5 January 2027, is the first Tuesday in January, the day on which the office records show earlier terms beginning (3 January 2023, 7 January 2025); it is an estimate, not a published date. Remove the date for any incumbent the certified results show re-elected. The Vice Mayor is chosen by the council each year.",
+   "note": "The example site (1237 E Arques Avenue) is inside the Sunnyvale city limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The city's website (sunnyvale.ca.gov) refused every scripted request (HTTP 403), so the rosters were read on the city's legislative portal (sunnyvaleca.legistar.com: the People page and the office records for the City Council and the Planning Commission), which gives titles and term dates but not council districts. The portal lists private email addresses for some members; only the city mailboxes are recorded here. City manager and planning director were not read. ELECTION RESULT NOT READ, NO WINNER ADDED: Council Districts 1, 3 and 5 were on the 3 November 2026 ballot (resolution calling the election, file 26-0191). The three members whose recorded terms end on 31 December 2026 are Richard Mehlinger, Murali Srinivasan and Linda Sell. The Santa Clara County Registrar's site could not be opened, so who ran and who won was not read, and all three carry 'until'. The date, 5 January 2027, is the first Tuesday in January, the day on which the office records show earlier terms beginning (3 January 2023, 7 January 2025); it is an estimate, not a published date. Remove the date for any incumbent the certified results show re-elected. The Vice Mayor is chosen by the council each year. RE-CHECKED 1 DECEMBER 2026, STILL NOT READ AS OFFICIAL, NOTHING CHANGED: the Registrar's site (vote.santaclaracounty.gov) still blocks scripted and browser requests, and the county's meeting portal (sccgov.iqm2.com) has no certification of the 3 November 2026 results yet (the June primary's came to the Board as file 129949). The council's 1 December 2026 agenda carries only a ceremonial oath for board and commission members, not a declaration of results, so the 5 January date remains an estimate.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.993&y=37.38112&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://sunnyvaleca.legistar.com/People.aspx",
     "https://webapi.legistar.com/v1/sunnyvaleca/Bodies/138/OfficeRecords",
     "https://webapi.legistar.com/v1/sunnyvaleca/Bodies/169/OfficeRecords",
     "https://webapi.legistar.com/v1/sunnyvaleca/Matters/16568",
-    "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_A_City_Council_26-11-17_Notice_and_Agenda.pdf"
+    "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_A_City_Council_26-11-17_Notice_and_Agenda.pdf",
+    "https://legistar.granicus.com/Sunnyvale/meetings/2026/12/4530_A_City_Council_26-12-01_Notice_and_Agenda.pdf"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "San Mateo County|Brisbane": {
    "municipality": "City of Brisbane (site is unincorporated land the city proposes to annex)",
@@ -1055,7 +1059,7 @@
     "label": "the City Council and City Clerk"
    },
    "confidence": "high",
-   "note": "THE SITE IS OUTSIDE THE CITY LIMITS TODAY. The Guadalupe Quarry (near Quarry Road) is unincorporated San Mateo County land on the US Census Bureau boundary file, but the City of Brisbane is processing the project (now called the Quarry Innovation Center): a General Plan Amendment, pre-zoning, a design permit and annexation of about 104 acres into the city, with the city preparing the environmental impact report. So the Brisbane City Council votes on the land-use applications after its Planning Commission; the County of San Mateo must approve the mine closure and reclamation plan, and annexation also needs the San Mateo Local Agency Formation Commission. The city's project page describes a light fabrication building with a 49.9 megawatt substation, not a data center. ELECTION NOT CERTIFIED, NO WINNER ADDED: two council seats (the terms of Madison Davis and Terry O'Connell, 'Term End Date: December 2026') were on the 3 November 2026 ballot. O'Connell is not on the county's roster of candidates, so that seat changes hands; 'until' is 17 December 2026, the council's first regular meeting (1st and 3rd Thursdays) after the county's 3 December certification date. The city does not publish the swearing-in date, so this date is an estimate. Davis is a candidate and is second of five for two seats in the county's semi-official count of 23 November 2026 (Julie Sims 961, Madison Davis 893, Charles Spencer 456), so she carries no date. The council shares one mailbox; the page publishes personal phone numbers only. The staff directory lists both a Community Development Director (Julia Ayres) and an Interim Community Development Director (Kevin Gardiner), so neither is recorded.",
+   "note": "THE SITE IS OUTSIDE THE CITY LIMITS TODAY. The Guadalupe Quarry (near Quarry Road) is unincorporated San Mateo County land on the US Census Bureau boundary file, but the City of Brisbane is processing the project (now called the Quarry Innovation Center): a General Plan Amendment, pre-zoning, a design permit and annexation of about 104 acres into the city, with the city preparing the environmental impact report. So the Brisbane City Council votes on the land-use applications after its Planning Commission; the County of San Mateo must approve the mine closure and reclamation plan, and annexation also needs the San Mateo Local Agency Formation Commission. The city's project page describes a light fabrication building with a 49.9 megawatt substation, not a data center. ELECTION NOT CERTIFIED, NO WINNER ADDED: two council seats (the terms of Madison Davis and Terry O'Connell, 'Term End Date: December 2026') were on the 3 November 2026 ballot. O'Connell is not on the county's roster of candidates, so that seat changes hands; 'until' is 17 December 2026, the council's first regular meeting (1st and 3rd Thursdays) after the county's 3 December certification date. The city does not publish the swearing-in date, so this date is an estimate. Davis is a candidate and is second of five for two seats in the county's semi-official count of 23 November 2026 (Julie Sims 961, Madison Davis 893, Charles Spencer 456), so she carries no date. The council shares one mailbox; the page publishes personal phone numbers only. The staff directory lists both a Community Development Director (Julia Ayres) and an Interim Community Development Director (Kevin Gardiner), so neither is recorded. RE-CHECKED 1 DECEMBER 2026, STILL NOT CERTIFIED, NOTHING CHANGED: the county elections page now gives a 'Semi-Official Results - November 30, 2026 Report' with no ballots left to count, and still says 'Results will be certified December 3, 2026'.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.416&y=37.68586&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.brisbaneca.gov/Facilities/Facility/Details/Quarry-Innovation-Center-Project-29",
@@ -1066,9 +1070,10 @@
     "https://www.brisbaneca.gov/m/directory/department?did=10",
     "https://www.brisbaneca.gov/m/directory",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
-    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf"
+    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf",
+    "https://smcacre.gov/elections/november-3-2026-election-results"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "San Mateo County|Daly City": {
    "municipality": "City of Daly City",
@@ -1250,7 +1255,7 @@
     "label": "the City Council office"
    },
    "confidence": "high",
-   "note": "The example site (San Mateo County Event Center, 1346 Saratoga Drive) is inside the City of San Mateo limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The Event Center is county-owned fairground land run by the San Mateo County Exposition and Fair Association, so the county also has a say as landowner; that was not researched. ELECTION NOT CERTIFIED, NO WINNER ADDED: council Districts 1, 3 and 5 were on the 3 November 2026 ballot. County semi-official count of 23 November 2026 (certification due 3 December): District 1 - Lisa Diaz Nash (incumbent) 5,202, Taso Zografos 3,097, so she carries no date; District 3 - Seema Patel 4,297, Rob Newsom Jr. (incumbent) 2,414, so Newsom carries 'until'; District 5 - Adam Loraine (incumbent) 3,193, Dana Yates Sahae 3,045, Dave Johnson 1,663, too close to treat as settled, so Loraine carries 'until' and must be restored without a date if the certified result confirms him. The 'until' date, 7 December 2026, is the council's first regular meeting in December; the city does not publish the swearing-in date on the pages read, so the date is an estimate. The mayor is chosen by the council each year, so titles may change in December. The Planning Commission page lists two of five seats as vacant; the phone given for it is the Community Development Director's line.",
+   "note": "The example site (San Mateo County Event Center, 1346 Saratoga Drive) is inside the City of San Mateo limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The Event Center is county-owned fairground land run by the San Mateo County Exposition and Fair Association, so the county also has a say as landowner; that was not researched. ELECTION NOT CERTIFIED, NO WINNER ADDED: council Districts 1, 3 and 5 were on the 3 November 2026 ballot. County semi-official count of 23 November 2026 (certification due 3 December): District 1 - Lisa Diaz Nash (incumbent) 5,202, Taso Zografos 3,097, so she carries no date; District 3 - Seema Patel 4,297, Rob Newsom Jr. (incumbent) 2,414, so Newsom carries 'until'; District 5 - Adam Loraine (incumbent) 3,193, Dana Yates Sahae 3,045, Dave Johnson 1,663, too close to treat as settled, so Loraine carries 'until' and must be restored without a date if the certified result confirms him. The 'until' date, 7 December 2026, is the council's first regular meeting in December; the city does not publish the swearing-in date on the pages read, so the date is an estimate. The mayor is chosen by the council each year, so titles may change in December. The Planning Commission page lists two of five seats as vacant; the phone given for it is the Community Development Director's line. RE-CHECKED 1 DECEMBER 2026, STILL NOT CERTIFIED, NOTHING CHANGED: the county elections page now gives a 'Semi-Official Results - November 30, 2026 Report' with no ballots left to count, and still says 'Results will be certified December 3, 2026'.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.30192&y=37.545677&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.cityofsanmateo.org/166/Meet-Your-Council",
@@ -1259,9 +1264,10 @@
     "https://www.cityofsanmateo.org/Directory.aspx",
     "https://www.cityofsanmateo.org/4658/2026-Election",
     "https://smcacre.gov/system/files/2026-09/52_candidateroster0903.pdf",
-    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf"
+    "https://smcacre.gov/system/files/2026-11/52_ElectionSummaryReport_SF_11-23.pdf",
+    "https://smcacre.gov/elections/november-3-2026-election-results"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Kern County|Edwards": {
    "municipality": "Edwards Air Force Base (unincorporated Kern County, federal land)",
@@ -1530,14 +1536,14 @@
     "label": "the City Clerk (Karen L. Rees)"
    },
    "confidence": "medium",
-   "note": "The example site (between Vanden and Northgate Roads, 38.298, -121.942) is inside the Fairfield city limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The city's website (fairfield.ca.gov) refused every scripted request (HTTP 403), so the council roster, terms and the City Clerk's contact details were read on the Solano County Registrar of Voters' 'Elected and Appointed Officials' page instead; no mayor or council emails, planning commission roster, city manager or planning director were read, and confidence is medium for that reason. ELECTION RESULT NOT YET OFFICIAL, NO WINNER ADDED: Mayor and Council Districts 1, 3 and 5 were on the 3 November 2026 ballot (the Registrar lists those terms as expiring January 2027). The Registrar's count is headed 'Unofficial Results' (run 25 November 2026) and final official results are due on 1 December 2026. Mayor: Rick Vaccaro, appointed on 16 June 2026, was not a candidate, so the office changes hands; Pam Bertani 15,930, Scott Tonnesen 7,377, Nikila Walker Gibson 6,300, George Kennedy 5,373. Bertani (District 4) and Tonnesen (District 2) are sitting councilmembers, so the winner's council seat will fall vacant. District 1: K Patrice Williams (incumbent) 3,643, Nora Dizon 3,582, too close to treat as settled, so she carries 'until' and must be restored without a date if the official result confirms her. District 3: Robert Marin 2,647, Doug Carr (incumbent) 2,434, Susan M Bush 1,092, so Carr carries 'until'. District 5: Doriss Lopez Panduro (incumbent) 2,029, Lynda Davis Robinson 1,459, so she carries no date. The 'until' date, 5 January 2027, is the first Tuesday of the month in which the Registrar says the terms expire; the city's own swearing-in date was not read, so the day is an estimate.",
+   "note": "The example site (between Vanden and Northgate Roads, 38.298, -121.942) is inside the Fairfield city limits on the US Census Bureau boundary file, so the City Council decides after its Planning Commission. The city's website (fairfield.ca.gov) refused every scripted request (HTTP 403), so the council roster, terms and the City Clerk's contact details were read on the Solano County Registrar of Voters' 'Elected and Appointed Officials' page instead; no mayor or council emails, planning commission roster, city manager or planning director were read, and confidence is medium for that reason. ELECTION RESULT NOT YET OFFICIAL, NO WINNER ADDED: Mayor and Council Districts 1, 3 and 5 were on the 3 November 2026 ballot (the Registrar lists those terms as expiring January 2027). The Registrar's count is headed 'Unofficial Results' (run 25 November 2026) and final official results are due on 1 December 2026. Mayor: Rick Vaccaro, appointed on 16 June 2026, was not a candidate, so the office changes hands; Pam Bertani 15,930, Scott Tonnesen 7,377, Nikila Walker Gibson 6,300, George Kennedy 5,373. Bertani (District 4) and Tonnesen (District 2) are sitting councilmembers, so the winner's council seat will fall vacant. District 1: K Patrice Williams (incumbent) 3,643, Nora Dizon 3,582, too close to treat as settled, so she carries 'until' and must be restored without a date if the official result confirms her. District 3: Robert Marin 2,647, Doug Carr (incumbent) 2,434, Susan M Bush 1,092, so Carr carries 'until'. District 5: Doriss Lopez Panduro (incumbent) 2,029, Lynda Davis Robinson 1,459, so she carries no date. The 'until' date, 5 January 2027, is the first Tuesday of the month in which the Registrar says the terms expire; the city's own swearing-in date was not read, so the day is an estimate. RE-CHECKED 1 DECEMBER 2026 (before the posting), STILL NOT OFFICIAL, NOTHING CHANGED: the Registrar's results page still reads 'Unofficial', last updated 25 November 2026, and says 'The Final Official Results will be posted on December 1st, 2026 around 10:00 AM'.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-121.94208&y=38.29837&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.solanocounty.gov/government/registrar-voters/elected-appointed-officials",
     "https://www.solanocounty.gov/unofficial-election-results",
     "https://content.solanocounty.gov/sites/default/files/2026-09/HTML_Cumulative_Results-2026_November_General_Election-9-2-2026_13-15-29_PM.html"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "Solano County|Vallejo": {
    "municipality": "City of Vallejo",
@@ -1646,7 +1652,7 @@
     "label": "the City Manager's Office (handles mail and calls for the City Council)"
    },
    "confidence": "high",
-   "note": "The example site (Solano County Fairgrounds, 900 Fairgrounds Drive) is inside the Vallejo city limits on the US Census Bureau boundary file, so the City Council decides land use after its Planning Commission. The fairgrounds are county-owned land, so the Solano County Board of Supervisors also has a say as landowner; that was not researched. ELECTION RESULT NOT YET OFFICIAL, NO WINNER ADDED: Council Districts 2, 4 and 5 were on the 3 November 2026 ballot ('Term Expires January 2027' on the council page). The Registrar's count is headed 'Unofficial Results' (run 25 November 2026) and final official results are due on 1 December 2026. District 2: Diosdado 'J.R.' Matulac (incumbent) is the only candidate, so he carries no date. District 4: Brianna Rogers 2,677, Charles Palmares (incumbent) 1,589, Chris Platzer 557, so Palmares carries 'until'. District 5: Peter Bregenzer was not a candidate, so the seat changes hands; Rebekah Truemper 2,627, Tara Beasley Stansberry 2,072, Tanya Hall 1,041. Tara Beasley Stansberry is also a sitting Planning Commissioner. The 'until' date, 12 January 2027, is the council's first regular meeting in January (it meets on the second and fourth Tuesdays); the city publishes only the month, so the day is an estimate. The Vice Mayor title may also change. The city's elections page still says the Mayor's seat was on the 2026 ballot; the Registrar's ballot has no Vallejo mayoral contest and the council page gives the Mayor's term as expiring January 2029.",
+   "note": "The example site (Solano County Fairgrounds, 900 Fairgrounds Drive) is inside the Vallejo city limits on the US Census Bureau boundary file, so the City Council decides land use after its Planning Commission. The fairgrounds are county-owned land, so the Solano County Board of Supervisors also has a say as landowner; that was not researched. ELECTION RESULT NOT YET OFFICIAL, NO WINNER ADDED: Council Districts 2, 4 and 5 were on the 3 November 2026 ballot ('Term Expires January 2027' on the council page). The Registrar's count is headed 'Unofficial Results' (run 25 November 2026) and final official results are due on 1 December 2026. District 2: Diosdado 'J.R.' Matulac (incumbent) is the only candidate, so he carries no date. District 4: Brianna Rogers 2,677, Charles Palmares (incumbent) 1,589, Chris Platzer 557, so Palmares carries 'until'. District 5: Peter Bregenzer was not a candidate, so the seat changes hands; Rebekah Truemper 2,627, Tara Beasley Stansberry 2,072, Tanya Hall 1,041. Tara Beasley Stansberry is also a sitting Planning Commissioner. The 'until' date, 12 January 2027, is the council's first regular meeting in January (it meets on the second and fourth Tuesdays); the city publishes only the month, so the day is an estimate. The Vice Mayor title may also change. The city's elections page still says the Mayor's seat was on the 2026 ballot; the Registrar's ballot has no Vallejo mayoral contest and the council page gives the Mayor's term as expiring January 2029. RE-CHECKED 1 DECEMBER 2026 (before the posting), STILL NOT OFFICIAL, NOTHING CHANGED: the Registrar's results page still reads 'Unofficial', last updated 25 November 2026, and says 'The Final Official Results will be posted on December 1st, 2026 around 10:00 AM'.",
    "sources": [
     "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-122.22575&y=38.1394&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
     "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
@@ -1657,7 +1663,7 @@
     "https://www.solanocounty.gov/unofficial-election-results",
     "https://content.solanocounty.gov/sites/default/files/2026-09/HTML_Cumulative_Results-2026_November_General_Election-9-2-2026_13-15-29_PM.html"
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   }
  }
 }

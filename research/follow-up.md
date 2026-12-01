@@ -6,11 +6,10 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (265)
+## No successor on file (253)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
-| 2026-12-02 | NV | Clark County|Las Vegas / Las Vegas City Council | Councilwoman, Ward 2 (interim) | Kara Kelley | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Mayor | Lisa M. Gillmor | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Councilmember, District 2 | Raj Chahal | not on file |
 | 2026-12-06 | CA | Santa Clara County|Santa Clara / Santa Clara City Council | Councilmember, District 3 | Karen Hardy | not on file |
@@ -107,10 +106,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | CA | Santa Clara County|San Jose / San José City Council | Council Member, District 5 | Peter Ortiz | not on file |
 | 2027-01-01 | CA | Santa Clara County|San Jose / San José City Council | Council Member, District 7 | Bien Doan | not on file |
 | 2027-01-01 | DE | State | State Planning Director (State Planning Coordinator), Office of State Planning Coordinati… | David Edgell | not on file |
-| 2027-01-01 | GA | Floyd County | Chair, Post One | Rhonda Wallace | not on file |
-| 2027-01-01 | GA | Floyd County | Vice Chair, Post Five | Scotty Hancock | not on file |
-| 2027-01-01 | GA | Fayette County | Vice Chairman, Commissioner, District 3 | Edward G. Gibbons Jr. | not on file |
-| 2027-01-01 | GA | Columbia County | Vice Chair, Commissioner, District 4 | Alison Couch | not on file |
 | 2027-01-01 | IN | White County | Commissioner, District 3 | Mike Smolek | not on file |
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
@@ -201,16 +196,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | VA | Pittsylvania County|Gretna / Gretna Town Council | Council Member | Mike Burnette | not on file |
 | 2027-01-04 | CA | State | Governor | Gavin Newsom | not on file |
 | 2027-01-04 | CA | State | Lieutenant Governor | Eleni Kounalakis | not on file |
-| 2027-01-04 | CA | Santa Clara County | Vice President, Supervisor, District 1 | Sylvia Arenas | not on file |
-| 2027-01-04 | CA | Santa Clara County | Supervisor, District 4 | Susan Ellenberg | not on file |
 | 2027-01-04 | CA | San Mateo County | Supervisor, District 5 | David Canepa | not on file |
 | 2027-01-04 | CA | Solano County | Supervisor, District 4 | John M. Vasquez | not on file |
-| 2027-01-04 | CA | Imperial County | Supervisor, District 1 | Jesus Eduardo Escobar | not on file |
-| 2027-01-04 | CA | Imperial County | Supervisor, District 5 | John Hawk | not on file |
-| 2027-01-04 | CA | Ventura County | Chair, Supervisor, District 2 | Jeff Gorell | not on file |
-| 2027-01-04 | CA | Ventura County | Supervisor, District 4 | Janice S. Parvin | not on file |
 | 2027-01-04 | MN | Wright County / Wright County Planning Commission | County Board Representative | Jeanne Holland | not on file |
-| 2027-01-04 | NV | Storey County | Chairman, Commissioner, District 2 (Virginia City Highlands) | Jay Carmona | not on file |
 | 2027-01-04 | NV | Lyon County | Chair, Commissioner, District 2 | Scott Keller | not on file |
 | 2027-01-04 | NV | Lyon County | Commissioner, District 5 | Dave Hockaday | not on file |
 | 2027-01-04 | OK | Wagoner County | County Commissioner, District 1 | James Hanning | not on file |
@@ -276,7 +264,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (203)
+## Successor on file (213)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -285,6 +273,7 @@ change date, then a notice that the seat changed hands.
 | 2026-12-01 | AZ | Maricopa County|Phoenix / Buckeye City Council (decides the Tract site at S. Johnson Rd and W. Southern Ave) | Councilmember, District 5 | Craig Heustis | James P. Subjack |
 | 2026-12-01 | ND | State | House Majority Leader, North Dakota Legislative Assembly | Mike Lefor | Robin Weisz |
 | 2026-12-01 | NV | Clark County|Las Vegas / North Las Vegas City Council (decides the Apex Industrial Park sites) | Mayor | Pamela Goynes-Brown | Daniele Monroe-Moreno |
+| 2026-12-02 | NV | Clark County|Las Vegas / Las Vegas City Council | Councilwoman, Ward 2 (interim) | Kara Kelley | Shannon Nordstrom |
 | 2026-12-07 | AK | State | Governor of Alaska | Mike Dunleavy | Jonathan S. Kreiss-Tomkins |
 | 2026-12-07 | AK | State | Lieutenant Governor of Alaska | Nancy Dahlstrom | Zac Johnson |
 | 2026-12-07 | HI | State | Lieutenant Governor of Hawaii | Sylvia Luke | Derek S.K. Kawakami |
@@ -327,10 +316,14 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | Fulton County | Commissioner, District 3 | Dana Barrett | Jodi Merriday |
 | 2027-01-01 | GA | Fulton County | Commissioner, District 5 | Marvin S. Arrington, Jr. | Helen Zenobia Willis |
 | 2027-01-01 | GA | Douglas County | Commissioner, District 4 | Mark Alcarez | Gil McDougal |
+| 2027-01-01 | GA | Floyd County | Chair, Post One | Rhonda Wallace | Shane Cowan |
+| 2027-01-01 | GA | Floyd County | Vice Chair, Post Five | Scotty Hancock | Cleve Jackson |
 | 2027-01-01 | GA | Coweta County | Commissioner, District 3 | Bob Blackburn | Dakota Hand Caldwell |
 | 2027-01-01 | GA | Cobb County | Commissioner, District 3 | JoAnn K. Birrell | Kevin Redmon |
+| 2027-01-01 | GA | Fayette County | Vice Chairman, Commissioner, District 3 | Edward G. Gibbons Jr. | James W. Clifton |
 | 2027-01-01 | GA | Columbia County | Chairman | Doug Duncan | Alison Couch |
 | 2027-01-01 | GA | Columbia County | Commissioner, District 1 | Connie Melear | Alex Griffin |
+| 2027-01-01 | GA | Columbia County | Vice Chair, Commissioner, District 4 | Alison Couch | Samantha Rockwood |
 | 2027-01-01 | GA | Henry County | Commissioner, District 3 | Derrell "Dee" Anglyn, III | Keisha Buchanan |
 | 2027-01-01 | GA | Troup County | Chairman | Patrick Crews | April Loftin |
 | 2027-01-01 | GA | Whitfield County | Commissioner, District 1 | Barry Robbins | Philip King |
@@ -414,6 +407,8 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | WA | Grant County | Commissioner, District 3 | Cindy Carter | Kelly Raap |
 | 2027-01-03 | FL | Miami-Dade County | Commissioner, District 1 | Oliver Gilbert | Steve Gallon III |
 | 2027-01-04 | AZ | Maricopa County|Mesa / Mesa City Council | Councilmember, District 4 | Jennifer Duff | Nick Willis |
+| 2027-01-04 | CA | Imperial County | Supervisor, District 1 | Jesus Eduardo Escobar | Enrique "Kiki" Alvarado |
+| 2027-01-04 | CA | Imperial County | Supervisor, District 5 | John Hawk | Patricia "Patty" Lizarraga |
 | 2027-01-04 | CA | Amador County | Supervisor, District V | Brian Oneto | Jamie Lubenko |
 | 2027-01-04 | KY | Carroll County | County Judge/Executive | David Wilhoite | Mark Bates |
 | 2027-01-04 | KY | Carroll County | Magistrate, District 1 | Benjie Long | Lance Maiden |
@@ -429,7 +424,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-04 | MN | Dakota County|Farmington / Farmington City Council | Councilmember | Phil Windschitl | Veronica Marshall |
 | 2027-01-04 | MN | Wright County|Monticello / Monticello City Council | Councilmember | Tracy Hinz | Derek Armstrong |
 | 2027-01-04 | MN | Goodhue County|Pine Island / Pine Island City Council | Mayor | Brandi Veith Staloch | Mark E. Lang |
+| 2027-01-04 | MT | State | Commissioner, District 1, Montana Public Service Commission | Randy Pinocci | Jeff Pattison |
 | 2027-01-04 | NV | Clark County | Commissioner, District F | Justin Jones | Minja Yan |
+| 2027-01-04 | NV | Storey County | Chairman, Commissioner, District 2 (Virginia City Highlands) | Jay Carmona | DebeeAnn Formentini |
 | 2027-01-04 | NV | Washoe County | Commissioner, District 2 | Michael Clark | Marie Rodriguez |
 | 2027-01-04 | NV | Washoe County | Commissioner, District 5 | Jeanne Herman | Brian Wadsworth |
 | 2027-01-04 | OR | Washington County | Commissioner, District 2 | Pam Treece | Felicita Monteblanco |
@@ -458,6 +455,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | MN | Dakota County|Cannon Falls / Cannon Falls City Council | Council Member | Chad Johnson | Jim Hoffman |
 | 2027-01-05 | SD | State | Vice Chairperson, South Dakota Public Utilities Commission | Kristie Fiegen | Don Haggar |
 | 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | Hannah M. Pingree |
+| 2027-01-07 | NE | State | Commissioner, District 2, Nebraska Public Service Commission | Christian Mirch | Wendy DeBoer |
 | 2027-01-07 | NE | Buffalo County | Chairman, Commissioner, District 5 | Sherry Morrow | Mike Morgan |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Tina Conde | Natosha Edmonds |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |

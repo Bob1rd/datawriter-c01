@@ -1,6 +1,6 @@
 {
   "state": "MT",
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "STATE": {
     "leaders": [
       {
@@ -20,7 +20,16 @@
         "title": "Commissioner, District 1, Montana Public Service Commission",
         "url": "https://psc.mt.gov/About-Us/Commissioners/",
         "email": "pschelp@mt.gov",
-        "role": "Votes on electric utility rates, resource plans and large-customer service terms that determine how data centers are powered and who pays."
+        "role": "Votes on electric utility rates, resource plans and large-customer service terms that determine how data centers are powered and who pays.",
+        "until": "2027-01-04"
+      },
+      {
+        "name": "Jeff Pattison",
+        "title": "Commissioner, District 1, Montana Public Service Commission",
+        "url": "https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass(da3adaf606ca4192b8d335998841e8e5).pdf",
+        "email": "pschelp@mt.gov",
+        "role": "Votes on electric utility rates, resource plans and large-customer service terms that determine how data centers are powered and who pays.",
+        "from": "2027-01-04"
       },
       {
         "name": "Kirk Bushman",
@@ -64,7 +73,7 @@
         "role": "Leads the state's economic development agency, which recruits and supports large projects such as data centers."
       }
     ],
-    "note": "3 November 2026 election: the Secretary of State's results page states \"Results are unofficial until canvassed\" and the 2026 General canvass files (State, County, Legislative, Write-In) were not yet posted as read on 19 November 2026. The board of state canvassers meets within 27 days after the election (MCA 13-15-502). No winners are added and no end dates are set; re-check the Public Service Commission districts that were on the ballot once the state canvass is posted. The DEQ and Commerce directors are appointed. Public Service Commission roster is as listed on the PSC's own Commissioners page on the day read; that page lists Kirk Bushman for District 2, and the PSC home page carries an August 2026 news item about the Governor's suspension of Commissioner Brad Molnar from the PSC. psc.mt.gov serves an incomplete certificate chain; it was read after adding the missing public Sectigo intermediate certificate, with certificate verification left on. No separate state energy facility siting board was found; the agency pages read name DEQ's Air, Energy and Mining Division. Re-checked 28 November 2026: nothing changed. The Secretary of State's results page still lists the 2026 General canvass (State, County, Legislative, Write-In) without any file, and the results site (electionresults.mt.gov, last updated 20 November 2026) is not marked official, so no winner is added and no end date is set. The results site lists no contest for governor in 2026. The two Public Service Commission contests on it are District 1 (Jeff Pattison, Republican, 50,407 votes; Angeline Cheek, Democrat, 26,741; Commissioner Randy Pinocci is not a candidate, so that seat changes hands once the result is official) and District 5 (Commissioner Annie Bukacek, Republican, 51,561; Kevin Hamm, Democrat, 46,264). After the state canvass, give Pinocci an end date and add the District 1 winner with the start date from the Montana Code.",
+    "note": "Updated 1 December 2026: the state canvass is now posted. The Secretary of State's results page (sosmt.gov/elections/results/, headed 'Official Election Results') now links the '2026 General' State canvass, a PDF titled '2026 Statewide General Election Canvass' (Montana Secretary of State Christi Jacobsen; file created 24 November 2026). It gives Public Service Commissioner, District 1: Jeff Pattison (Republican) 50,407, Angeline Cheek (Democratic) 26,741; and District 5: Annie Bukacek (Republican) 51,561, Kevin Hamm (Democratic) 46,264. District 1 changes hands: Randy Pinocci, who was not a candidate, now carries until 2027-01-04 and Jeff Pattison is added from 2027-01-04, because MCA 69-1-105(1) says an elected commissioner 'shall take office on the first Monday of January after the election' (4 January 2027). Pattison has no PSC page yet; the commission's general mailbox is given. Commissioner Annie Bukacek (District 5) was re-elected and needs no dates. Montana elected no governor in 2026. Earlier notes follow. 3 November 2026 election: the Secretary of State's results page states \"Results are unofficial until canvassed\" and the 2026 General canvass files (State, County, Legislative, Write-In) were not yet posted as read on 19 November 2026. The board of state canvassers meets within 27 days after the election (MCA 13-15-502). No winners are added and no end dates are set; re-check the Public Service Commission districts that were on the ballot once the state canvass is posted. The DEQ and Commerce directors are appointed. Public Service Commission roster is as listed on the PSC's own Commissioners page on the day read; that page lists Kirk Bushman for District 2, and the PSC home page carries an August 2026 news item about the Governor's suspension of Commissioner Brad Molnar from the PSC. psc.mt.gov serves an incomplete certificate chain; it was read after adding the missing public Sectigo intermediate certificate, with certificate verification left on. No separate state energy facility siting board was found; the agency pages read name DEQ's Air, Energy and Mining Division. Re-checked 28 November 2026: nothing changed. The Secretary of State's results page still lists the 2026 General canvass (State, County, Legislative, Write-In) without any file, and the results site (electionresults.mt.gov, last updated 20 November 2026) is not marked official, so no winner is added and no end date is set. The results site lists no contest for governor in 2026. The two Public Service Commission contests on it are District 1 (Jeff Pattison, Republican, 50,407 votes; Angeline Cheek, Democrat, 26,741; Commissioner Randy Pinocci is not a candidate, so that seat changes hands once the result is official) and District 5 (Commissioner Annie Bukacek, Republican, 51,561; Kevin Hamm, Democrat, 46,264). After the state canvass, give Pinocci an end date and add the District 1 winner with the start date from the Montana Code.",
     "contact": {
       "form": "https://governor.mt.gov/Contact/ShareYourOpinion",
       "phone": "406-444-3111",
@@ -100,6 +109,8 @@
     "https://mca.legmt.gov/bills/mca/title_0070/chapter_0040/part_0220/section_0050/0070-0040-0220-0050.html",
     "https://mca.legmt.gov/bills/mca/title_0130/chapter_0010/part_0010/section_0040/0130-0010-0010-0040.html",
     "https://www.mtcounties.org/counties/",
-    "https://electionresults.mt.gov/resultsSW.aspx?type=PSC&map=DIST"
+    "https://electionresults.mt.gov/resultsSW.aspx?type=PSC&map=DIST",
+    "https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass(da3adaf606ca4192b8d335998841e8e5).pdf",
+    "https://archive.legmt.gov/bills/MCA/title_0690/chapter_0010/part_0010/section_0050/0690-0010-0010-0050.html"
   ]
 }

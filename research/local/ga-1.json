@@ -343,7 +343,8 @@
      "title": "Commissioner, Post One",
      "party": "R",
      "url": "https://results.sos.ga.gov/results/public/floyd-county-ga/elections/11032026GeneralAndSpecialElection",
-     "from": "2027-01-01"
+     "from": "2027-01-01",
+     "succeeds": "Rhonda Wallace"
     },
     {
      "name": "Mike Burnes",
@@ -372,7 +373,8 @@
      "title": "Commissioner, Post Five",
      "party": "R",
      "url": "https://results.sos.ga.gov/results/public/floyd-county-ga/elections/11032026GeneralAndSpecialElection",
-     "from": "2027-01-01"
+     "from": "2027-01-01",
+     "succeeds": "Scotty Hancock"
     }
    ],
    "bodies": [
@@ -410,7 +412,8 @@
     "label": "the County Clerk (Lauren Chumbler)"
    },
    "confidence": "high",
-   "note": "Seats on the 3 November 2026 ballot: Posts 1, 4 and 5. Official results: Post 1 - Shane Cowan (Rep) unopposed, 24,538; Post 4 - David Thornton (Rep, incumbent) unopposed, 24,903; Post 5 - Cleve Jackson (Rep) 21,003, Shonna N. Bailey (Dem) 11,061. The sitting Post 1 and Post 5 commissioners (Chair Rhonda Wallace and Vice Chair Scotty Hancock) were not on the general-election ballot, so both seats change hands; the board will choose a new chair and vice chair, so the incoming members are listed as commissioners only. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state the date and the county's local act was not read, so confirm before relying on the exact day. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes no email addresses for commissioners (only the shared phone 706-291-5110); use the county contact form or the County Clerk. Planning is joint with the City of Rome: the Rome-Floyd County Planning Commission hears rezonings and special uses and recommends to the County Board of Commissioners for land outside Rome, and the Board of Appeals and Adjustments decides variances. Neither board's member roster is published on the pages read, so no members are listed. Pages for this record were read on 22 November 2026.",
+   "checked": "2026-12-01",
+   "note": "Seats on the 3 November 2026 ballot: Posts 1, 4 and 5. Official results: Post 1 - Shane Cowan (Rep) unopposed, 24,538; Post 4 - David Thornton (Rep, incumbent) unopposed, 24,903; Post 5 - Cleve Jackson (Rep) 21,003, Shonna N. Bailey (Dem) 11,061. The sitting Post 1 and Post 5 commissioners (Chair Rhonda Wallace and Vice Chair Scotty Hancock) were not on the general-election ballot, so both seats change hands; the board will choose a new chair and vice chair, so the incoming members are listed as commissioners only. Start date: 1 January 2027 is the date given in the research brief for Georgia county commission terms; the county site read here does not state the date and the county's local act was not read, so confirm before relying on the exact day. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes no email addresses for commissioners (only the shared phone 706-291-5110); use the county contact form or the County Clerk. Planning is joint with the City of Rome: the Rome-Floyd County Planning Commission hears rezonings and special uses and recommends to the County Board of Commissioners for land outside Rome, and the Board of Appeals and Adjustments decides variances. Neither board's member roster is published on the pages read, so no members are listed. Pages for this record were read on 22 November 2026.  On 1 December 2026 the Secretary of State results page for the county was read again: still marked OFFICIAL RESULTS (last updated 20 November 2026) with the figures above; \"succeeds\" was added to pair each incoming commissioner with the outgoing holder whose title differs.",
    "sources": [
     "https://www.floydcountyga.gov/board_and_committees/board_of_commissioners/index.php",
     "https://www.floydcountyga.gov/how_do_i/staff_directory.php",
@@ -869,7 +872,8 @@
      "title": "Commissioner, District 3",
      "party": "R",
      "url": "https://results.sos.ga.gov/results/public/fayette-county-ga/elections/11032026GeneralAndSpecialElection",
-     "from": "2027-01-01"
+     "from": "2027-01-01",
+     "succeeds": "Edward G. Gibbons Jr."
     },
     {
      "name": "Eric Maxwell",
@@ -930,7 +934,8 @@
     "label": "the Board of Commissioners (phone: County Clerk Tameca P. Smith)"
    },
    "confidence": "high",
-   "note": "Seats on the 3 November 2026 ballot: Districts 3 and 4. Official results: District 3 - James W. Clifton (Rep) 9,019, Chandra C. Wright (Dem) 6,483; incumbent Vice Chairman Edward G. Gibbons Jr. was not on the general-election ballot, so District 3 changes hands. District 4 - Charles D. Rousseau (Dem, incumbent) unopposed, 12,572, re-elected. Start date: the county's Board of Commissioners page gives Commissioner Gibbons's term as expiring 12/31/2026 (and already shows Commissioner Rousseau's as 12/31/2030), so the new term starts 1 January 2027. Districts 1, 2 and 5 were not on the ballot. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The Planning Commission and Zoning Board of Appeals pages list meetings and agendas but no member rosters, so no members are given; both are reached through the Planning & Zoning office mailbox, which is also given for the director.",
+   "checked": "2026-12-01",
+   "note": "Seats on the 3 November 2026 ballot: Districts 3 and 4. Official results: District 3 - James W. Clifton (Rep) 9,019, Chandra C. Wright (Dem) 6,483; incumbent Vice Chairman Edward G. Gibbons Jr. was not on the general-election ballot, so District 3 changes hands. District 4 - Charles D. Rousseau (Dem, incumbent) unopposed, 12,572, re-elected. Start date: the county's Board of Commissioners page gives Commissioner Gibbons's term as expiring 12/31/2026 (and already shows Commissioner Rousseau's as 12/31/2030), so the new term starts 1 January 2027. Districts 1, 2 and 5 were not on the ballot. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The Planning Commission and Zoning Board of Appeals pages list meetings and agendas but no member rosters, so no members are given; both are reached through the Planning & Zoning office mailbox, which is also given for the director.  On 1 December 2026 the Secretary of State results page for the county was read again: still marked OFFICIAL RESULTS (last updated 20 November 2026) with the figures above; \"succeeds\" was added to pair each incoming commissioner with the outgoing holder whose title differs.",
    "sources": [
     "https://fayettecountyga.gov/government/board_of_commissioners/index.php",
     "https://fayettecountyga.gov/departments/planning_zoning/planning_commission.php",
@@ -1001,7 +1006,8 @@
      "title": "Commissioner, District 4",
      "party": "D",
      "url": "https://results.sos.ga.gov/results/public/columbia-county-ga/elections/11032026GeneralAndSpecialElection",
-     "from": "2027-01-01"
+     "from": "2027-01-01",
+     "succeeds": "Alison Couch"
     }
    ],
    "bodies": [
@@ -1062,7 +1068,8 @@
     "label": "the Board of Commissioners office"
    },
    "confidence": "high",
-   "note": "Seats on the 3 November 2026 ballot: Chairman, District 1 and District 4. Official results: Chairman - Alison Couch (Rep) 36,659, Cambrey Wood (Dem) 30,344; District 1 - Alex Griffin (Rep) 11,416, Michael A. Jordan (Dem) 6,627; District 4 - Samantha Rockwood (Dem) 7,737, Al Reeves (Rep) 7,395. All three seats change hands: Chairman Doug Duncan and District 1 Commissioner Connie Melear were not on the general-election ballot, and the sitting District 4 commissioner and Vice Chair, Alison Couch, was elected Chairman, so she appears twice (District 4 until the new term, Chairman from it). Start date: the county page gives the three expiring terms only as \"2023 - 2026\"; 1 January 2027 is the date given in the research brief for Georgia county commission terms and the county's local act was not read, so confirm the exact day. Districts 2 and 3 run to 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes one shared mailbox for all commissioners (each \"Email Commissioner\" link goes to commissioners@columbiacountyga.gov), which is given for each sitting member. Scott D. Johnson is the first person listed on the Office of the County Manager page; the page read does not give Scott Sterling's title, only that he is the Planning Services contact. No separate board of zoning appeals roster was found on the county pages read.",
+   "checked": "2026-12-01",
+   "note": "Seats on the 3 November 2026 ballot: Chairman, District 1 and District 4. Official results: Chairman - Alison Couch (Rep) 36,659, Cambrey Wood (Dem) 30,344; District 1 - Alex Griffin (Rep) 11,416, Michael A. Jordan (Dem) 6,627; District 4 - Samantha Rockwood (Dem) 7,737, Al Reeves (Rep) 7,395. All three seats change hands: Chairman Doug Duncan and District 1 Commissioner Connie Melear were not on the general-election ballot, and the sitting District 4 commissioner and Vice Chair, Alison Couch, was elected Chairman, so she appears twice (District 4 until the new term, Chairman from it). Start date: the county page gives the three expiring terms only as \"2023 - 2026\"; 1 January 2027 is the date given in the research brief for Georgia county commission terms and the county's local act was not read, so confirm the exact day. Districts 2 and 3 run to 2028. Election results were read from the Georgia Secretary of State results site (results.sos.ga.gov), which marks the 3 November 2026 county results as official (as of 20 November 2026); the figures come from the county's \"Total Votes\" spreadsheet published there. Party labels are the ones printed in the results. The county publishes one shared mailbox for all commissioners (each \"Email Commissioner\" link goes to commissioners@columbiacountyga.gov), which is given for each sitting member. Scott D. Johnson is the first person listed on the Office of the County Manager page; the page read does not give Scott Sterling's title, only that he is the Planning Services contact. No separate board of zoning appeals roster was found on the county pages read.  On 1 December 2026 the Secretary of State results page for the county was read again: still marked OFFICIAL RESULTS (last updated 20 November 2026) with the figures above; \"succeeds\" was added to pair each incoming commissioner with the outgoing holder whose title differs.",
    "sources": [
     "https://www.columbiacountyga.gov/304/Board-of-Commissioners",
     "https://www.columbiacountyga.gov/306/Planning-Commission",

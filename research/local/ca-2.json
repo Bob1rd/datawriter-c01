@@ -319,6 +319,12 @@
      "until": "2027-01-04"
     },
     {
+     "name": "Enrique \"Kiki\" Alvarado",
+     "title": "Supervisor, District 1",
+     "url": "https://elections.imperialcounty.org/wp-content/uploads/2026/11/2026.11.30.pdf",
+     "from": "2027-01-04"
+    },
+    {
      "name": "Martha Cardenas-Singh",
      "title": "Supervisor, District 2",
      "email": "marthasingh@co.imperial.ca.us",
@@ -336,6 +342,12 @@
      "email": "johnhawk@co.imperial.ca.us",
      "url": "https://board.imperialcounty.org/",
      "until": "2027-01-04"
+    },
+    {
+     "name": "Patricia \"Patty\" Lizarraga",
+     "title": "Supervisor, District 5",
+     "url": "https://elections.imperialcounty.org/wp-content/uploads/2026/11/2026.11.30.pdf",
+     "from": "2027-01-04"
     }
    ],
    "bodies": [
@@ -409,7 +421,7 @@
     "label": "the Clerk of the Board of Supervisors"
    },
    "confidence": "high",
-   "note": "Roster, emails and the Chairwoman read on the Board's own page. The County Executive Officer was not read. The Board's page links a 17 November 2026 staff report on a data center moratorium. ELECTION: DISTRICTS 1 AND 5 WERE IN RUN-OFFS, RESULTS STILL UNOFFICIAL, NO WINNER ADDED. Nobody won a majority in either district at the 2 June 2026 primary (Registrar's 'Official Final Results', 29 June 2026), so both went to the 3 November 2026 ballot: District 1, Enrique 'Kiki' Alvarado against Jesus Eduardo Escobar; District 5, Patricia 'Patty' Lizarraga against John Hawk. The Registrar's summary report of 18 November 2026 is headed 'UNOFFICIAL RESULTS' and shows both incumbents behind (District 1: Alvarado 5,010, Escobar 2,985; District 5: Lizarraga 3,958, Hawk 3,327). California counties have until 3 December 2026 to certify; add each winner once the results are official, with 'from' 2027-01-04, and remove the 'until' date for an incumbent who is elected. That date is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on conditional use permits. Inside a city the city council decides.",
+   "note": "Roster, emails and the Chairwoman read on the Board's own page. The County Executive Officer was not read. The Board's page links a 17 November 2026 staff report on a data center moratorium. ELECTION: DISTRICTS 1 AND 5 CHANGE HANDS ON 4 JANUARY 2027 (OFFICIAL RESULTS). Nobody won a majority in either district at the 2 June 2026 primary (Registrar's 'Official Final Results', 29 June 2026), so both went to the 3 November 2026 run-off. The Registrar's Election Summary Report of 30 November 2026, headed 'OFFICIAL FINAL RESULTS' (read 1 December 2026), gives District 1: Enrique \"Kiki\" Alvarado 5,018 (62.67%), Jesus Eduardo Escobar 2,989; District 5: Patricia \"Patty\" Lizarraga 3,958 (54.32%), John Hawk 3,329. The winners are recorded under their ballot names. The date, 4 January 2027, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). What the board can decide for a data center: on unincorporated land the Board of Supervisors adopts the general plan and zoning and hears appeals; the Planning Commission acts on conditional use permits. Inside a city the city council decides.",
    "sources": [
     "https://board.imperialcounty.org/",
     "https://board.imperialcounty.org/district-1/",
@@ -419,9 +431,10 @@
     "https://www.icpds.com/about/staff-directory",
     "https://elections.imperialcounty.org/",
     "https://elections.imperialcounty.org/wp-content/uploads/2026/11/2026.11.18.pdf",
-    "https://elections.imperialcounty.org/wp-content/uploads/2026/06/ElectionSummaryReportRPT-1.pdf"
+    "https://elections.imperialcounty.org/wp-content/uploads/2026/06/ElectionSummaryReportRPT-1.pdf",
+    "https://elections.imperialcounty.org/wp-content/uploads/2026/11/2026.11.30.pdf"
    ],
-   "checked": "2026-11-29"
+   "checked": "2026-12-01"
   },
   "Amador County": {
    "seat": "Jackson",
@@ -847,8 +860,7 @@
     {
      "name": "Jeff Gorell",
      "title": "Chair, Supervisor, District 2",
-     "url": "https://www.ventura.org/board-of-supervisors/",
-     "until": "2027-01-04"
+     "url": "https://www.ventura.org/board-of-supervisors/"
     },
     {
      "name": "Vianey Lopez",
@@ -868,8 +880,7 @@
     {
      "name": "Janice S. Parvin",
      "title": "Supervisor, District 4",
-     "url": "https://www.ventura.org/board-of-supervisors/",
-     "until": "2027-01-04"
+     "url": "https://www.ventura.org/board-of-supervisors/"
     }
    ],
    "bodies": [
@@ -924,15 +935,20 @@
     "label": "the County of Ventura switchboard (the Clerk of the Board's own line was not read)"
    },
    "confidence": "medium",
-   "note": "The Board's page (ventura.org/board-of-supervisors, which announces the county's move to venturacounty.gov) was read on 28 November 2026 and gave the five supervisors, their districts, the Chair and the Vice Chair; on 30 November both addresses rejected scripted requests, as did the supervisors' own pages and the county elections site (venturavote.org), so no supervisor emails, no Clerk of the Board contact and no election results were read. The contact shown is the county's general address and switchboard from the foot of the Board's page. The Planning Commission and the planning staff were read on the Resource Management Agency's site on 30 November. Confidence is medium because the roster could not be re-read and the election could not be checked. ELECTION RESULT NOT READ, NO WINNER ADDED: the District 2 (Jeff Gorell) and District 4 (Janice S. Parvin) seats are the two on the 2026 cycle (primary 2 June, run-off 3 November only if nobody won a majority); neither the ballot nor the result could be read on an official page this session, so both holders carry 'until' as the rules require, although either may have been re-elected. Check the certified results on venturavote.org and remove the date for a re-elected incumbent. The date, 4 January 2027, is noon on the first Monday after 1 January, when a supervisor's term begins in a general-law county (Government Code s. 24200; the statute could not be opened this session). The Board chooses its Chair again in January. What the board can decide for a data center: on unincorporated land the Board of Supervisors decides general plan amendments and zone changes and hears appeals; the Planning Commission acts on conditional use permits. Inside a city (Ventura, Oxnard, Camarillo) the city council decides.",
+   "note": "The Board's page (ventura.org/board-of-supervisors, which announces the county's move to venturacounty.gov) was read on 28 November 2026 and gave the five supervisors, their districts, the Chair and the Vice Chair; on 30 November both addresses rejected scripted requests, as did the supervisors' own pages and the county elections site (venturavote.org), so no supervisor emails, no Clerk of the Board contact and no election results were read. The contact shown is the county's general address and switchboard from the foot of the Board's page. The Planning Commission and the planning staff were read on the Resource Management Agency's site on 30 November. Confidence is medium because the roster could not be re-read. ELECTION: BOTH INCUMBENTS RE-ELECTED, DATES REMOVED. On 1 December 2026 the Clerk-Recorder and Registrar's site (clerkrecorder.venturacounty.gov) could be read in a browser. Its 2026 results page links the 2 June 2026 primary as 'Official Final Results' (the county's results site): Supervisor, 2nd District, Jeff Gorell 31,150 (52.59%), Ashley Orozco 23,849, Mark Perryman 4,235; Supervisor, 4th District, Janice S. Parvin 32,386 (68.67%), Ruth Luevanos 14,776. Both won a majority, so both were elected at the primary and carry no date. The 3 November 2026 general election, which the county certified on 25 November 2026, has no supervisor contest. The Board chooses its Chair again in January. What the board can decide for a data center: on unincorporated land the Board of Supervisors decides general plan amendments and zone changes and hears appeals; the Planning Commission acts on conditional use permits. Inside a city (Ventura, Oxnard, Camarillo) the city council decides.",
    "sources": [
     "https://www.ventura.org/board-of-supervisors/",
     "https://vcrma.org/en/planning-commission",
     "https://rma.venturacounty.gov/divisions/planning/planning-commissioners/",
     "https://rma.venturacounty.gov/divisions/operations/contact-us/",
-    "https://rma.venturacounty.gov/divisions/planning/"
+    "https://rma.venturacounty.gov/divisions/planning/",
+    "https://clerkrecorder.venturacounty.gov/elections/",
+    "https://clerkrecorder.venturacounty.gov/2026-election-results-and-voting-reports/",
+    "https://results.enr.clarityelections.com/CA/Ventura/126482/web.345435/#/summary",
+    "https://results.enr.clarityelections.com/CA/Ventura/126482/377237/json/en/summary.json",
+    "https://results.enr.clarityelections.com/CA/Ventura/127362/387479/json/en/summary.json"
    ],
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   }
  },
  "munis": {
