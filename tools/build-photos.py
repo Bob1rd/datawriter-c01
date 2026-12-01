@@ -6,14 +6,18 @@ that page ties to their name, checks that the image shows one face, crops to the
 96 px. It never searches elsewhere: a portrait comes from the cited page or not at all.
 
 An image is tied to a name in one of four ways, strongest first:
-  alt    the image's alt, title or label text holds the first and last name
+  alt    the image's alt, title or label text holds the first and last name, and little else
   file   the image's file name holds the first and last name
-  card   the smallest block around the image that has any text names this person and no other, and holds
-         no other image
-  last   the alt text or file name holds the last name, and nobody else on the page shares it
+  card   the smallest block around the image that has any text is short, names this person and no other,
+         and holds no other image
+  last   the alt text or file name holds the last name and nothing else that could be a name ("Smith.jpg",
+         "Mayor Smith headshot"), and nobody else on the page shares that last name
+
+A record's other source pages are read too, on government addresses only, and there only alt and file count.
 
 Then the image must decode, show exactly one face of a fair size, and not be shared by two different names
-(a shared image is a placeholder).
+(a shared image is a placeholder). An image whose file name says "LG" is not taken for anyone but a
+lieutenant governor, whatever its alt text says.
 
 Writes:
   extension/data/photos/<xx>.js   the portraits, added to those already there
@@ -71,7 +75,9 @@ clerk chair district county city town village council commission planning photo 
 PLAIN = set('''the of and for photo image picture portrait headshot head shot official commissioner mayor council
 councilmember councilman councilwoman member supervisor chair chairman chairwoman vice president judge county city
 district ward precinct place seat at large pro tem alderman alderwoman trustee governor lieutenant director web
-copy crop cropped resized small sm final new jpg jpeg png scaled min edit edited color square'''.split())
+copy crop cropped resized small sm final new jpg jpeg png scaled min edit edited color square comm cmsr hon
+bio web website thumb thumbnail large medium full size dr mr mrs ms lt gov rep sen wide updated profile
+staff board team'''.split())
 SKIP_IMG = re.compile(r'(logo|seal|icon|sprite|banner|spacer|blank|placeholder|no[-_ ]?photo|no[-_ ]?image|default[-_ ]?(user|avatar|profile)|avatar[-_ ]?default|silhouette|facebook|twitter|instagram|youtube|linkedin|nextdoor|badge|flag|map|arrow|button|bg[-_.]|background|header|footer|loading|pixel)', re.I)
 BOT = re.compile(r'(just a moment\.\.\.|cf-challenge|attention required|access denied|request unsuccessful|captcha|are you a robot|pardon our interruption)', re.I)
 
@@ -100,6 +106,23 @@ def name_keys(name):
     if not firsts or len(last) < 2:
         return None
     return firsts, last
+
+
+def only_last(text, keys, own):
+    """True when text holds the last name and no other word that could be a name."""
+    if keys[1] not in text.split():
+        return False
+    for w in text.split():
+        if w in own or w in PLAIN or w in SUFFIX or len(w) <= 2 or any(c.isdigit() for c in w):
+            continue
+        if any(len(f) >= 3 and (w.startswith(f[:3]) and (w.startswith(f) or f.startswith(w))) for f in keys[0]):
+            continue  # "Ken" for Kenneth, "Samuel" for Sam
+        return False
+    return True
+
+
+GOV_HOST = re.compile(r'(\.gov|\.mil|\.us)$')
+LG_FILE = re.compile(r'(^|[^a-z])(lg|ltgov|ltg|lieutenant)([^a-z]|$)')
 
 
 def names_full(text_words, text_squashed, keys):
@@ -221,7 +244,7 @@ def card_text(el, ancestors):
             return ''
         text = fold(node.get_text(' '))
         if len(text.replace(' ', '')) >= 5:
-            if len(text) > 700:
+            if len(text) > 400:
                 return ''
             return text if sum(1 for a in ancestors if id(node) in a) == 1 else ''
         node = node.parent
@@ -350,7 +373,7 @@ def work_host(pages, wanted_by_page, roster_by_page, found, stats):
                     claims[i][nm] = 3
                 elif cards[i] and k[1] in cw and k[0] & cw:
                     claims[i][nm] = 2
-                elif (k[1] in lw or k[1] in sw) and len(k[1]) >= 5 and k[1] not in COMMON and last_count[k[1]] == 1:
+                elif len(k[1]) >= 5 and k[1] not in COMMON and last_count[k[1]] == 1 and (only_last(label, k, set(nm.split())) or only_last(stem, k, set(nm.split()))):
                     claims[i][nm] = 1
         method = {4: 'alt', 3: 'file', 2: 'card', 1: 'last'}
         for p in wanted:
@@ -369,6 +392,12 @@ def work_host(pages, wanted_by_page, roster_by_page, found, stats):
                 # "Jane Doe" before "Jane Doe graduation".
                 text = images[i][2] if who[nm] == 4 else images[i][3] if who[nm] == 3 else ''
                 extra = sum(1 for w in text.split() if w not in own and w not in PLAIN and not w.isdigit())
+                if who[nm] == 4 and extra > 4:
+                    continue  # a caption, not a label: "Jane Doe presents the award to ..."
+                if who[nm] < 3 and page in p.get('more', []):
+                    continue  # on a record's other pages only a full-name match counts
+                if LG_FILE.search(images[i][3]) and 'lieutenant' not in fold(p.get('title', '')):
+                    continue
                 options.append((-who[nm], extra, i))
             for neg, _, i in sorted(options):
                 done = False
@@ -444,7 +473,9 @@ def main():
     for p in people:
         has = p['id'] in on_file[p['state']] or (p['photo'] and p['photo'] in on_file[p['state']])
         need += 0 if has else 1
-        for u in p['pages']:
+        more = [u for u in p.get('more', []) if GOV_HOST.search(urllib.parse.urlparse(u).netloc.lower())]
+        p['more'] = more
+        for u in p['pages'] + more:
             roster_by_page[u].append(p)
             if not has:
                 wanted_by_page[u].append(p)
