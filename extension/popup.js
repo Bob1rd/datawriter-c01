@@ -11,6 +11,8 @@ const input = document.getElementById('zip');
 const hint = document.getElementById('hint');
 const recentBox = document.getElementById('recent');
 const sugList = document.getElementById('sug');
+// Shown before the first search: a proposed project with a petition, one in Wisconsin, and a suspended one.
+const EXAMPLES = ['21703', '53144', '91755'];
 
 function setBy() {
   document.getElementById('by').textContent = t('popup.by_version', { version: chrome.runtime.getManifest().version_name });
@@ -137,10 +139,13 @@ function applyLanguage() {
     input.value = dcfPrefs.zip;
     input.select();
   }
-  if (dcfRecent.length) {
+  // Before the first search there is nothing recent, so the same row offers a few places to try.
+  const shown = dcfRecent.length ? dcfRecent : EXAMPLES;
+  if (!dcfRecent.length) recentBox.querySelector('.lbl').textContent = t('popup.examples');
+  if (shown.length) {
     recentBox.hidden = false;
     const chips = recentBox.querySelector('.chips');
-    for (const zip of dcfRecent) {
+    for (const zip of shown) {
       const b = document.createElement('button');
       b.type = 'button';
       b.textContent = zip;

@@ -18,7 +18,10 @@ them into `extension/data/leaders/<xx>.js`. This page is the brief every researc
    office's own mailbox, or its contact form. Never build an address from a pattern.
 5. **Party labels only where the official source states them.**
 6. **Every board needs at least a phone number and a mailing address**, in the board's or the record's `contact`.
-7. **Portraits are not collected here.** Leave `photo` out.
+7. **Portraits are not typed in.** Leave `photo` out. `tools/build-photos.py` collects them afterwards, and
+   only from the page a person's record cites: it takes the image that page ties to the person's name
+   (alt text, file name, or the block the image sits in), requires that it show exactly one face, and drops
+   any image two names share. `research/photos/<xx>.json` records the page and image address of each one.
 
 ## Who holds the seat, and when (the November 3, 2026 election)
 

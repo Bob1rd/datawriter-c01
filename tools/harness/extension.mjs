@@ -12,7 +12,8 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 
 const zip = /^\d{5}$/.test(process.argv[2] || '') ? process.argv[2] : '08360';
 const here = dirname(fileURLToPath(import.meta.url));
-const ext = join(here, '..', '..', 'extension');
+// DCF_EXT points the run at another copy of the extension, such as the unzipped demo.
+const ext = process.env.DCF_EXT || join(here, '..', '..', 'extension');
 const out = join(here, 'out');
 await mkdir(out, { recursive: true });
 const profile = await mkdtemp(join(tmpdir(), 'dcf-ext-'));

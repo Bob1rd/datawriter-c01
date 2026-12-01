@@ -5,11 +5,13 @@
 //   node tools/build-leaders.mjs --check    validate only
 //
 // A state's shipped file is the base. A research file replaces the STATE block, and replaces county and
-// municipality records key by key, so running this twice changes nothing. Portrait ids are carried over
-// for people whose name is unchanged. Only states with a research file are rewritten.
+// municipality records key by key, so running this twice changes nothing. Each person whose portrait is in
+// extension/data/photos/<xx>.js (collected by tools/build-photos.py) is given its id. States without a
+// research file are rewritten only when a portrait id changes.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { photoId } from './photo-id.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const checkOnly = process.argv.includes('--check');
@@ -171,7 +173,48 @@ if (checkOnly) { console.log(`ok: ${Object.keys(byState).length} states with res
 // ---------- merge and write ----------
 
 const leadersDir = join(root, 'extension', 'data', 'leaders');
+const photosDir = join(root, 'extension', 'data', 'photos');
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z]+/g, ' ').trim();
+const list = (x) => (Array.isArray(x) ? x : x ? [x] : []);
+
+// Gives each person the id of their portrait, if one is on file, and drops ids that point at nothing.
+function attachPhotos(abbr, STATE, COUNTIES, MUNIS) {
+  const file = join(photosDir, `${abbr.toLowerCase()}.js`);
+  const ids = new Set(existsSync(file) ? [...readFileSync(file, 'utf8').matchAll(/^"([^"]+)":"data:image\//gm)].map((m) => m[1]) : []);
+  let changed = 0;
+  const set = (p, scope) => {
+    if (!p || !p.name) return;
+    const id = photoId(abbr, scope, p.name);
+    const want = p.photo && ids.has(p.photo) ? p.photo : ids.has(id) ? id : '';
+    if ((p.photo || '') === want) return;
+    if (want) p.photo = want; else delete p.photo;
+    changed += 1;
+  };
+  for (const p of list(STATE.leaders)) set(p, 'state');
+  const walk = (rec, scope) => {
+    for (const p of list(rec.leaders)) set(p, scope);
+    for (const b of list(rec.bodies)) for (const p of list(b.members)) set(p, scope);
+    for (const p of list(rec.staff)) set(p, scope);
+  };
+  for (const [k, rec] of Object.entries(COUNTIES)) walk(rec, k);
+  for (const [k, rec] of Object.entries(MUNIS)) walk(rec, k.split('|').pop());
+  return changed;
+}
+
+function writeLeaders(file, asOf, STATE, COUNTIES, MUNIS) {
+  writeFileSync(file, [
+    '// Officials who shape data center decisions in one state. Built by tools/build-leaders.mjs from the',
+    '// research files in research/ (rules in research/README.md) over the file shipped before. Do not edit by',
+    '// hand. People may carry from/until dates; confidence below high means a name or title could not be',
+    '// confirmed. Photo values are ids into data/photos/<xx>.js.',
+    `export const AS_OF = ${JSON.stringify(asOf)};`,
+    `export const STATE = ${JSON.stringify(STATE)};`,
+    `export const COUNTIES = ${JSON.stringify(COUNTIES)};`,
+    `export const MUNIS = ${JSON.stringify(MUNIS)};`,
+    '',
+  ].join('\n'));
+}
+
 const summary = [];
 for (const abbr of Object.keys(byState).sort()) {
   const r = byState[abbr];
@@ -191,18 +234,17 @@ for (const abbr of Object.keys(byState).sort()) {
   for (const [k, v] of Object.entries(r.munis)) MUNIS[k] = prune(v);
   const d = r.checked && isDate(r.checked) ? new Date(`${r.checked}T12:00:00Z`) : new Date();
   const asOf = `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
-  const body = [
-    '// Officials who shape data center decisions in one state. Built by tools/build-leaders.mjs from the',
-    '// research files in research/ (rules in research/README.md) over the file shipped before. Do not edit by',
-    '// hand. People may carry from/until dates; confidence below high means a name or title could not be',
-    '// confirmed. Photo values are ids into data/photos/<xx>.js.',
-    `export const AS_OF = ${JSON.stringify(asOf)};`,
-    `export const STATE = ${JSON.stringify(STATE)};`,
-    `export const COUNTIES = ${JSON.stringify(COUNTIES)};`,
-    `export const MUNIS = ${JSON.stringify(MUNIS)};`,
-    '',
-  ].join('\n');
-  writeFileSync(file, body);
+  attachPhotos(abbr, STATE, COUNTIES, MUNIS);
+  writeLeaders(file, asOf, STATE, COUNTIES, MUNIS);
   summary.push(`${abbr}: ${STATE.leaders.length} state, ${Object.keys(COUNTIES).length} counties (${Object.keys(r.counties).length} from research), ${Object.keys(MUNIS).length} municipalities (${Object.keys(r.munis).length} from research)`);
+}
+// States with no research file keep their shipped records; only portrait ids are brought up to date.
+for (const f of readdirSync(leadersDir).filter((x) => /^[a-z]{2}\.js$/.test(x))) {
+  const abbr = f.slice(0, 2).toUpperCase();
+  if (byState[abbr]) continue;
+  const file = join(leadersDir, f);
+  const base = await import(`${pathToFileURL(file).href}?t=${Date.now()}`);
+  const [STATE, COUNTIES, MUNIS] = [base.STATE || { leaders: [] }, base.COUNTIES || {}, base.MUNIS || {}].map((x) => JSON.parse(JSON.stringify(x)));
+  if (attachPhotos(abbr, STATE, COUNTIES, MUNIS)) writeLeaders(file, base.AS_OF, STATE, COUNTIES, MUNIS);
 }
 console.log(`wrote ${summary.length} officials files:\n  ${summary.join('\n  ')}`);

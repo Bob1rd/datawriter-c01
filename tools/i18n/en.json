@@ -886,5 +886,6 @@
   "letter.tone_conditions_won_short": "Welcomes the pause and sets conditions for any restart",
   "letter.tone_oppose_past_short": "Asks them to oppose any revival",
   "panel.research_notes": "Research notes",
-  "panel.lapsed": "{title}: the term on file ended on {date}. The current holder is not on file yet."
+  "panel.lapsed": "{title}: the term on file ended on {date}. The current holder is not on file yet.",
+  "popup.examples": "Try an example"
 }

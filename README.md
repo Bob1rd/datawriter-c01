@@ -37,12 +37,14 @@ Interface in English, Spanish and Simplified Chinese. Letters to officials are a
 
 ## Install
 
-Load it as an unpacked extension:
+**The demo.** Download [`dist/datawriter-c01-demo.zip`](dist/datawriter-c01-demo.zip) and unzip it. It holds one folder, `datawriter-c01-demo`, with the extension, a `START-HERE.txt` and the guide.
 
-1. Download this repository. Keep the folder somewhere permanent.
+1. Keep the folder somewhere permanent.
 2. Open `chrome://extensions` (Edge: `edge://extensions`) and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the `extension` folder.
-4. Pin the icon. Click it, or press **Alt + Shift + F**, type a ZIP and press Enter.
+3. Click **Load unpacked** and choose the `datawriter-c01-demo` folder.
+4. Pin the icon. Click it, or press **Alt + Shift + F**. Type a ZIP and press Enter, or click an example.
+
+**From this repository.** Do the same, and choose the `extension` folder.
 
 ## The rules it keeps
 
@@ -80,6 +82,7 @@ research/
   worklists/          per state: the counties and places that hold tracker records
   state/, local/      research results, one JSON file per batch
   figures.json        per-state comparison figures with their sources
+  photos/             where each collected portrait came from: page, image address, how it matched
   follow-up.md        generated: seats awaiting certified results
   verify-report.json  generated: the last source check
   snapshot/           a dated copy of the tracker's rows, for tests and worklists
@@ -91,9 +94,11 @@ tools/
   check-i18n.mjs      finds strings the code names that the catalog lacks
   coverage.mjs        writes docs/coverage.md
   verify-sources.mjs  re-reads the page each researched official cites and checks the name is on it
+  build-photos.py     reads each official's cited page, finds their portrait, checks it shows one face, shrinks it
+  dump-people.mjs, photo-id.mjs   helpers for the portrait collector
   follow-up.mjs       writes research/follow-up.md: seats whose successor is not on file yet
   make-worklists.mjs  writes research/worklists/
-  build-zip.sh        packages extension/ into dist/
+  build-zip.sh        packages extension/ into dist/; with --demo, the folder to hand out for "Load unpacked"
   harness/run.mjs     renders both modes in headless Chromium against a stand-in for the tracker
   harness/live.mjs    the same page against the tracker's live service
   harness/extension.mjs  loads the unpacked extension itself: popup, background worker, panel page
@@ -120,10 +125,12 @@ node tools/follow-up.mjs             # list the seats that need a second look af
 node tools/harness/run.mjs           # render both modes headlessly; screenshots in tools/harness/out/
 node tools/harness/live.mjs 20147    # the same, against the tracker's live service
 node tools/harness/extension.mjs     # load the real extension and drive popup, worker and panel
+python3 tools/build-photos.py        # collect portraits from the cited pages, then run build-leaders
 sh tools/build-zip.sh                # write dist/datawriter-c01-<version>.zip
+sh tools/build-zip.sh --demo         # write dist/datawriter-c01-demo.zip
 ```
 
-The harness needs Playwright with Chromium.
+The harness needs Playwright with Chromium. The portrait collector needs Python 3 with Pillow, beautifulsoup4, lxml and opencv-python-headless, and a face model; its header says where to get it.
 
 ## Taking fixes from Datawriter
 

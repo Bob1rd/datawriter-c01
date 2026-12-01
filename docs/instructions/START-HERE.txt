@@ -1,0 +1,83 @@
+DATAWRITER c.01, BY CUAI: DEMO
+==============================
+
+This folder is a browser extension for Chrome and Edge. It is a demo. It is not released yet.
+
+INSTALL (one minute)
+1. Keep this folder somewhere permanent. If you delete it, the extension stops working.
+2. Open chrome://extensions (in Edge: edge://extensions).
+3. Turn on "Developer mode" (top right).
+4. Click "Load unpacked". Choose this folder, the one that holds manifest.json.
+5. Click the puzzle icon in the toolbar and pin "Datawriter c.01".
+
+TRY IT
+1. Click the Datawriter icon, or press Alt + Shift + F.
+2. Type a ZIP code or a town ("Leesburg, VA"), or click one of the examples.
+3. A tab opens with the nearest data center, local action, the officials who decide, and a letter.
+4. Press the green bar to write. Your own email opens with the letter. You press Send.
+   Datawriter never sends anything.
+
+GOOD TO KNOW
+- Officials change. Check the official website linked on each card before you rely on a name.
+- Some boards show "term on file ended". The November 2026 result for that seat is not on file yet.
+- Chrome may show a "Developer mode extensions" notice. That is normal for an unpacked extension.
+- To remove it: chrome://extensions, then "Remove".
+- The full guide is in the "guide" folder, in English, Spanish and Chinese.
+
+Project data: FracTracker Alliance, U.S. Data Centers Tracker.
+Datawriter c.01 is not affiliated with FracTracker Alliance.
+
+
+ESPAÑOL
+=======
+
+Esta carpeta es una extensión para Chrome y Edge. Es una demostración. Aún no se ha publicado.
+
+INSTALAR (un minuto)
+1. Guarde esta carpeta en un lugar permanente. Si la borra, la extensión deja de funcionar.
+2. Abra chrome://extensions (en Edge: edge://extensions).
+3. Active el "Modo de desarrollador" (arriba a la derecha).
+4. Pulse "Cargar descomprimida". Elija esta carpeta, la que contiene manifest.json.
+5. Pulse el icono del rompecabezas en la barra y fije "Datawriter c.01".
+
+PROBAR
+1. Pulse el icono de Datawriter, o Alt + Mayús + F.
+2. Escriba un código postal o una ciudad ("Leesburg, VA"), o pulse uno de los ejemplos.
+3. Se abre una pestaña con el centro de datos más cercano, la acción local, los funcionarios
+   que deciden y una carta.
+4. Pulse la barra verde para escribir. Su propio correo se abre con la carta. Usted pulsa Enviar.
+   Datawriter nunca envía nada.
+
+CONVIENE SABER
+- Los funcionarios cambian. Compruebe el sitio oficial enlazado en cada ficha.
+- Algunas juntas muestran que el mandato registrado terminó. Falta el resultado de noviembre de 2026.
+- Chrome puede mostrar un aviso sobre extensiones en modo de desarrollador. Es normal.
+- Para quitarla: chrome://extensions y "Quitar".
+- La guía completa está en la carpeta "guide".
+
+
+简体中文
+========
+
+这个文件夹是 Chrome 和 Edge 的浏览器扩展。这是演示版，尚未正式发布。
+
+安装（一分钟）
+1. 把这个文件夹放在固定的位置。删除文件夹，扩展就会失效。
+2. 打开 chrome://extensions（Edge：edge://extensions）。
+3. 打开右上角的“开发者模式”。
+4. 点击“加载已解压的扩展程序”，选择这个文件夹（里面有 manifest.json）。
+5. 点击工具栏的拼图图标，固定“Datawriter c.01”。
+
+试用
+1. 点击 Datawriter 图标，或按 Alt + Shift + F。
+2. 输入邮政编码或城镇（“Leesburg, VA”），或点击一个示例。
+3. 新标签页会显示最近的数据中心、当地行动、有决定权的官员和一封信。
+4. 点击绿色按钮写信。信会在您自己的邮箱中打开。由您点击发送。
+   Datawriter 从不代您发送任何内容。
+
+须知
+- 官员会变动。请先查看卡片上链接的官方网站。
+- 有些委员会显示记录中的任期已结束：2026 年 11 月的选举结果尚未收录。
+- Chrome 可能提示“开发者模式扩展程序”。这是正常的。
+- 卸载：打开 chrome://extensions，点击“移除”。
+- 完整指南在“guide”文件夹中。

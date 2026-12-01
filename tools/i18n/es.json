@@ -886,5 +886,6 @@
   "letter.tone_conditions_won_short": "Celebra la pausa y fija condiciones para cualquier reanudación",
   "letter.tone_oppose_past_short": "Les pide que se opongan a cualquier intento de reactivarlo",
   "panel.research_notes": "Notas de la investigación",
-  "panel.lapsed": "{title}: el mandato registrado terminó el {date}. El titular actual aún no está registrado."
+  "panel.lapsed": "{title}: el mandato registrado terminó el {date}. El titular actual aún no está registrado.",
+  "popup.examples": "Pruebe un ejemplo"
 }
