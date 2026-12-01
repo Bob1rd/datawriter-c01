@@ -88,6 +88,13 @@ try {
   const deck = await panel.evaluate(() => [...document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.alt li')].map((li) => li.textContent.trim()));
   console.log(`comparisons: ${deck.slice(0, 4).join(' | ')}`);
 
+  // The blocks worth celebrating: local action and the victories nearby.
+  for (const [sel, file] of [['section.wins', 'ext-wins.png'], ['section.action', 'ext-action.png']]) {
+    const block = inDrawer(sel);
+    if (await block.count()) await block.first().screenshot({ path: join(out, file) });
+  }
+  expect(Number((await inDrawer('.w-score .w-n').innerText().catch(() => '0')).replace(/\D/g, '')) > 0, 'count of victories');
+
   // The composer opens and the send link is a mail link the browser hands off, nothing more.
   const write = inDrawer('[data-act="write-top"]');
   if (await write.count()) {

@@ -31,7 +31,7 @@ You can also open the tracker itself. A yellow **Nearest data center** button si
 - **By the numbers.** Power, land, building size and cost, in everyday terms. The comparisons count people: homes powered, students taught, households supplied. A comparison too small to mean anything is left out. Every figure has a source.
 - **Did you know?** First what the tracker records about this project, then what residents have already won, then facts on bills and water.
 - **Local action.** The petition, the community groups, and any moratorium, ban or zoning rule that covers the site. These come from FracTracker. The links open pages run by residents or the press. Datawriter signs nothing for you.
-- **Recorded as a victory.** Shown when FracTracker lists the project among its community victories.
+- **Community victory.** A dark blue banner with a gold medal, shown when FracTracker lists the project among its community victories.
 - **Who decides.** The town, the county and the state. A star marks the people whose vote matters most.
 - **Victories near you.** The three nearest wins.
 

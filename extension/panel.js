@@ -1322,49 +1322,69 @@
 
   // The petition and the community groups the tracker records for this project. The links open pages
   // run by residents. The extension signs nothing and joins nothing.
+  const ICON_HORN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h2l1.5 5h2.3L8.6 15H10l7 4V5l-7 4H4a1 1 0 0 0-1 1zm16-1.5v7a4 4 0 0 0 0-7z"/></svg>';
+  const ICON_PEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 17.2V21h3.8L17.9 9.9l-3.8-3.8zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.8z"/></svg>';
+  const ICON_STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2l-6.1 3.4 1.4-6.8L2.2 9.1l6.9-.8z"/></svg>';
+  const ICON_SHIELD = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.5-4.5 1.4 1.4z"/></svg>';
+
+  // The petition and the community groups the tracker records for this project. The links open pages
+  // run by residents. The extension signs nothing and joins nothing. Where residents are already at
+  // work the block says so first and puts the petition up front: this is the part worth joining.
   function community(rec) {
     const c = rec.community;
     if (!c) return '';
     const status = c.resistance ? t(`panel.resistance_${c.resistance}`) : c.pushback ? t('panel.resistance_reported') : '';
     const groups = Array.isArray(c.groups) ? c.groups : [];
-    return html`<section class="blk action">
-      <h3>${t('panel.local_action')}</h3>
+    const live = !!(c.petition || groups.length || c.pushback || c.resistance === 'organized' || c.resistance === 'emerging');
+    return html`<section class="blk action${live ? ' live' : ''}">
+      <h3>${raw(ICON_HORN)}${t('panel.local_action')}</h3>
+      ${live ? html`<div class="a-lead">${t('panel.action_lead')}</div>` : ''}
       ${status ? html`<div class="chips"><span class="chip act">${status}</span></div>` : ''}
       ${c.advocacy ? html`<p class="summary">${c.advocacy}</p>` : ''}
       ${c.petition || groups.length ? html`<div class="actions">
-        ${c.petition ? html`<a class="btn primary" href="${safeHref(c.petition)}" target="_blank" rel="noopener">${t('panel.sign_petition')}</a>` : ''}
-        ${groups.map((g) => html`<a class="btn" href="${safeHref(g)}" target="_blank" rel="noopener">${t('panel.community_group', { site: hostName(g) })}</a>`)}
+        ${c.petition ? html`<a class="btn primary petition" href="${safeHref(c.petition)}" target="_blank" rel="noopener">${raw(ICON_PEN)}<span>${t('panel.sign_petition')}</span></a>` : ''}
+        ${groups.map((g) => html`<a class="btn group" href="${safeHref(g)}" target="_blank" rel="noopener">${raw(ICONS.jobs)}<span>${t('panel.community_group', { site: hostName(g) })}</span></a>`)}
       </div>` : ''}
       <div class="fine">${t('panel.local_action_note', { publisher: DCF_TRACKER.PUBLISHER })}</div>
     </section>`;
   }
 
-  // A victory the tracker has recorded for this project.
+  // A victory the tracker has recorded for this project: a banner with a medal, because it is one.
   function victory(rec) {
     const v = rec.victory;
     if (!v) return '';
     const links = Array.isArray(v.links) ? v.links : [];
     return html`<section class="victory">
-      <div class="vh">${t('panel.victory_heading')}</div>
-      ${v.kind ? html`<div class="vk">${v.kind}</div>` : ''}
-      ${v.narrative ? html`<p>${v.narrative}</p>` : ''}
-      ${links.length ? html`<div class="links">${links.map((u) => html`<a href="${safeHref(u)}" target="_blank" rel="noopener">${hostName(u)} ↗</a>`)}</div>` : ''}
-      <div class="fine">${t('panel.victory_note', { publisher: DCF_TRACKER.PUBLISHER })}</div>
+      <div class="v-badge" aria-hidden="true">${raw(ICON_STAR)}</div>
+      <div class="v-body">
+        <div class="v-eyebrow">${t('panel.victory_heading')}</div>
+        <div class="vh">${t('panel.victory_title')}</div>
+        ${v.kind ? html`<div class="vk">${v.kind}</div>` : ''}
+        ${v.narrative ? html`<p>${v.narrative}</p>` : ''}
+        ${links.length ? html`<div class="links">${links.map((u) => html`<a href="${safeHref(u)}" target="_blank" rel="noopener">${hostName(u)} ↗</a>`)}</div>` : ''}
+        <div class="fine">${t('panel.victory_note', { publisher: DCF_TRACKER.PUBLISHER })}</div>
+      </div>
     </section>`;
   }
 
-  // The three victories nearest the search, whatever stage their projects are in.
+  // The three victories nearest the search, whatever stage their projects are in, under the count of all
+  // the victories the tracker records.
   function winsNear() {
     const wins = (dataCache && dataCache.wins) || [];
     const o = state.origin;
     if (!wins.length || !o) return '';
     const list = wins.map((w) => ({ w, miles: DCF.distanceMiles(o.lat, o.lon, w.lat, w.lon) })).sort((a, b) => a.miles - b.miles).slice(0, 3);
-    return html`<section class="blk wins"><h3>${t('panel.wins_heading')}</h3><ol class="winlist">${list.map(({ w, miles }) => html`
-      <li><div class="win"><span class="mi">${t('panel.miles_short', { miles: miles.toFixed(0) })}</span>
-        <span class="nn"><div>${w.name}</div><div class="sub">${[w.city, w.state].filter(Boolean).join(', ')}${w.kind ? html` · ${w.kind}` : ''}</div>
+    return html`<section class="blk wins">
+      <h3>${raw(ICON_STAR)}${t('panel.wins_heading')}</h3>
+      <div class="w-score"><span class="w-n">${DCF.count(wins.length)}</span><span class="w-l">${t('panel.wins_score', { publisher: DCF_TRACKER.PUBLISHER })}</span></div>
+      <ol class="winlist">${list.map(({ w, miles }) => html`
+      <li><div class="win"><span class="medal" aria-hidden="true">${raw(ICON_STAR)}</span>
+        <span class="nn"><div class="w-name">${w.name}</div>
+        <div class="sub"><span class="mi">${t('panel.miles_short', { miles: miles.toFixed(0) })}</span> · ${[w.city, w.state].filter(Boolean).join(', ')}</div>
+        ${w.kind ? html`<div class="w-kind">${w.kind}</div>` : ''}
         ${w.narrative ? html`<div class="sub">${w.narrative}</div>` : ''}
         <div class="links">${w.recId ? html`<button type="button" class="more" data-act="pick-id" data-id="${w.recId}">${t('panel.wins_view')}</button>` : ''}${(w.links || []).slice(0, 2).map((u) => html`<a href="${safeHref(u)}" target="_blank" rel="noopener">${hostName(u)} ↗</a>`)}</div></span></div></li>`)}</ol>
-      <div class="fine">${t('panel.wins_note', { n: wins.length, publisher: DCF_TRACKER.PUBLISHER })}</div></section>`;
+      <div class="fine">${t('panel.wins_note')}</div></section>`;
   }
 
   // Moratoriums, bans and zoning restrictions whose area covers the site. They are read from the
@@ -1377,8 +1397,9 @@
     const kind = t(`panel.rule_kind_${RULE_KINDS.includes(r.category) ? r.category : 'other'}`);
     const status = RULE_STATUSES.includes(r.status) ? r.status : 'unknown';
     const dates = [r.from ? t('panel.rule_from', { date: DCF.fmtDate(r.from) }) : '', r.to ? t('panel.rule_to', { date: DCF.fmtDate(r.to) }) : ''].filter(Boolean).join(' ');
-    return html`<li class="rule">
-      <div><b>${r.name}</b> <span class="lvl">${t(`panel.rule_level_${RULE_LEVELS.includes(r.level) ? r.level : 'other'}`)}</span></div>
+    // A moratorium or ban in effect is a local win too: it carries a shield.
+    return html`<li class="rule rule-${status}">
+      <div>${status === 'active' ? html`<span class="shield" aria-hidden="true">${raw(ICON_SHIELD)}</span>` : ''}<b>${r.name}</b> <span class="lvl">${t(`panel.rule_level_${RULE_LEVELS.includes(r.level) ? r.level : 'other'}`)}</span></div>
       <div><span class="chip rs-${status}">${t(`panel.rule_status_${status}`)}</span> ${kind}${dates ? html` · ${dates}` : ''}</div>
       ${r.notes ? html`<div class="sub">${r.notes}</div>` : ''}
       ${r.sources.length ? html`<div class="links">${r.sources.slice(0, 3).map((src) => html`<a href="${safeHref(src.id)}" target="_blank" rel="noopener">${src.text} ↗</a>`)}</div>` : ''}

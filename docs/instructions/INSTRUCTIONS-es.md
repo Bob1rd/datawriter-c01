@@ -31,7 +31,7 @@ También puede abrir el rastreador. Un botón amarillo, **Centro de datos más c
 - **En cifras.** Energía, terreno, tamaño del edificio y costo, en términos cotidianos. Las comparaciones cuentan personas: hogares con electricidad, alumnos, familias. Una comparación demasiado pequeña para decir algo se omite. Cada cifra tiene su fuente.
 - **¿Sabía que?** Primero lo que el rastreador registra sobre este proyecto, luego lo que los vecinos ya han ganado, luego datos sobre facturas y agua.
 - **Acción local.** La petición, los grupos comunitarios y cualquier moratoria, prohibición o norma de zonificación que cubra el sitio. Provienen de FracTracker. Los enlaces abren páginas de residentes o de la prensa. Datawriter no firma nada por usted.
-- **Registrado como una victoria.** Aparece cuando FracTracker incluye el proyecto entre sus victorias comunitarias.
+- **Victoria comunitaria.** Una franja azul oscuro con una medalla dorada. Aparece cuando FracTracker incluye el proyecto entre sus victorias comunitarias.
 - **Quién decide.** La localidad, el condado y el estado. Una estrella marca a las personas cuyo voto pesa más.
 - **Victorias cerca de usted.** Las tres más cercanas.
 

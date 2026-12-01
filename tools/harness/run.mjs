@@ -146,7 +146,8 @@ async function newPage(viewport) {
   await page.waitForFunction(() => /Starwood/.test(document.querySelector('#dcf-root').shadowRoot.querySelector('.hero h2')?.textContent || ''), null, { timeout: 15000 });
   await page.waitForTimeout(800);
   const won = await inDrawer('.body').innerText();
-  expect(/Recorded as a victory/.test(won), 'victory block');
+  expect(/Recorded as a victory/i.test(won) && /Community victory/.test(won), 'victory banner');
+  expect(await page.evaluate(() => !!document.querySelector('#dcf-root').shadowRoot.querySelector('.victory .v-badge svg')), 'victory medal');
   expect(/Suspended/.test(won), 'suspended stage');
   await page.screenshot({ path: join(out, 'solo-victory.png') });
   const writeBtn = inDrawer('[data-act="write-top"]');

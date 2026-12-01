@@ -31,11 +31,13 @@ Interface in English, Spanish and Simplified Chinese. Letters to officials are a
 
 ## How it looks
 
-The panel uses the tracker's own colours: its navy and amber, and for each stage the marker colour of its map (amber proposed, green approved, clay expanding, blue operating, grey suspended, red cancelled). On a wide page the results sit in three columns: the site, the impacts, and who decides. The letter composer docks at the right, so the figures stay in view while you write. In the drawer on the tracker's page the same blocks stack in one column.
+The panel uses the tracker's own colours: its navy and amber, and for each stage the marker colour of its map (amber proposed, green approved, clay expanding, blue operating, grey suspended, red cancelled). On a wide page the results sit in three columns: the site, the impacts, and who decides. The letter composer docks at the right, so the figures stay in view while you write. Local action and victories are the one place the panel celebrates: gold on deep navy, a medal for each win, the petition as the largest button in its block. In the drawer on the tracker's page the same blocks stack in one column.
 
 ![The panel on a wide page: project header, headline figures, site view, comparisons and who decides](docs/screenshots/panel.png)
 
 ![The letter composer docked beside the results](docs/screenshots/composer.png)
+
+![A project recorded as a community victory](docs/screenshots/victory.png)
 
 ## Where it runs
 

@@ -788,7 +788,7 @@
   "panel.victory_note": "De la lista de victorias comunitarias de {publisher}.",
   "panel.wins_heading": "Victorias cerca de usted",
   "panel.wins_view": "Ver este proyecto",
-  "panel.wins_note": "{publisher} registra {n} victorias comunitarias en todo el país. Estas son las tres más cercanas.",
+  "panel.wins_note": "Estas son las tres más cercanas a su búsqueda.",
   "panel.rules_heading": "Normas locales sobre centros de datos",
   "panel.rules_loading": "Buscando moratorias, prohibiciones y restricciones de zonificación…",
   "panel.rules_failed": "No se pudieron cargar las normas locales. Busque de nuevo para reintentar.",
@@ -904,5 +904,8 @@
   "popup_html.me_street": "Dirección (opcional)",
   "popup_html.me_email": "Correo electrónico (opcional)",
   "popup_html.me_phone": "Teléfono (opcional)",
-  "popup_html.me_note": "Se guarda solo en esta computadora. Las cartas saldrán firmadas."
+  "popup_html.me_note": "Se guarda solo en esta computadora. Las cartas saldrán firmadas.",
+  "panel.action_lead": "Los vecinos de aquí ya se están organizando.",
+  "panel.victory_title": "Victoria comunitaria",
+  "panel.wins_score": "victorias comunitarias registradas por {publisher} en todo el país"
 }

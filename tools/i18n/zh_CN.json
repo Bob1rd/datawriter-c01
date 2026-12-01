@@ -788,7 +788,7 @@
   "panel.victory_note": "来自 {publisher} 的社区胜利清单。",
   "panel.wins_heading": "您附近的胜利",
   "panel.wins_view": "查看该项目",
-  "panel.wins_note": "{publisher} 记录了全国 {n} 次社区胜利。这是距离最近的三次。",
+  "panel.wins_note": "这是离您搜索位置最近的三次胜利。",
   "panel.rules_heading": "关于数据中心的地方规定",
   "panel.rules_loading": "正在查询暂停令、禁令和区划限制…",
   "panel.rules_failed": "无法加载地方规定。请重新搜索以重试。",
@@ -904,5 +904,8 @@
   "popup_html.me_street": "街道地址（可选）",
   "popup_html.me_email": "电子邮箱（可选）",
   "popup_html.me_phone": "电话（可选）",
-  "popup_html.me_note": "仅保存在这台电脑上。之后信件会自动署名。"
+  "popup_html.me_note": "仅保存在这台电脑上。之后信件会自动署名。",
+  "panel.action_lead": "这里的居民已经在组织行动。",
+  "panel.victory_title": "社区胜利",
+  "panel.wins_score": "次社区胜利，由 {publisher} 在全美记录"
 }

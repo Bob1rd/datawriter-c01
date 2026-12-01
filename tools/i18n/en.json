@@ -788,7 +788,7 @@
   "panel.victory_note": "From {publisher}’s list of community victories.",
   "panel.wins_heading": "Victories near you",
   "panel.wins_view": "View this project",
-  "panel.wins_note": "{publisher} records {n} community victories across the country. These are the three nearest.",
+  "panel.wins_note": "These are the three nearest your search.",
   "panel.rules_heading": "Local rules on data centers",
   "panel.rules_loading": "Checking for moratoriums, bans and zoning restrictions…",
   "panel.rules_failed": "Could not load the local rules. Search again to retry.",
@@ -904,5 +904,8 @@
   "popup_html.me_street": "Street address (optional)",
   "popup_html.me_email": "Email (optional)",
   "popup_html.me_phone": "Phone (optional)",
-  "popup_html.me_note": "Saved on this computer only. Letters are then signed for you."
+  "popup_html.me_note": "Saved on this computer only. Letters are then signed for you.",
+  "panel.action_lead": "Neighbors here are already organizing.",
+  "panel.victory_title": "Community victory",
+  "panel.wins_score": "community victories recorded by {publisher} across the country"
 }

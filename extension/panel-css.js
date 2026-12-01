@@ -561,34 +561,82 @@ ol.near .sub { font-size: 12.5px; color: var(--muted); }
 .body[data-win=high] .leaders li.star { border-color: #eba519; }
 :host(.dark) .body[data-win=high] .starbox { background: #33290f; color: var(--ink); }
 
-/* ---------- local action, local rules, victories ---------- */
-.action .actions { margin: 10px 0 0; }
+/* ---------- local action, local rules, victories: the parts worth celebrating ---------- */
+/* Gold on the tracker's deepest navy is kept for these three blocks and nothing else, so a win reads as a
+   win at a glance: a medal, a count, a banner. */
+section.action h3, section.wins h3 { display: flex; align-items: center; gap: 7px; }
+section.action h3 svg, section.wins h3 svg { width: 15px; height: 15px; flex: none; }
+section.action.live { border: 2px solid var(--accent-deep); }
+section.action.live h3 { margin: 0 -12px 12px; background: var(--accent); border-bottom-color: var(--accent-deep); box-shadow: none; color: var(--accent-ink); }
+.a-lead { margin-bottom: 8px; font-size: 18px; font-weight: 800; line-height: 1.2; letter-spacing: -.2px; }
+.action .chips { margin-bottom: 2px; }
 .action .summary { margin: 8px 0 0; }
-.chip.act { background: var(--note-bg); border-color: var(--note-line); color: var(--note-ink); }
-.chip.won, .wonmark { color: var(--ok); }
-.chip.won { background: var(--ok-bg); border-color: var(--ok); }
-.victory { padding: 10px 12px; border-left: 6px solid #21a81a; background: var(--ok-bg); color: #12391a; font-size: 14px; }
-.victory .vh { font-weight: 750; font-size: 15px; }
-.victory .vk { font-weight: 650; margin-top: 2px; }
-.victory p { margin: 6px 0 0; }
-.victory .fine { color: #2f5a33; }
-:host(.dark) .victory { color: #bfe6c1; }
-:host(.dark) .victory .fine { color: #9fd6a3; }
+.action .actions { margin: 12px 0 0; gap: 8px; }
+.action .btn svg { width: 18px; height: 18px; flex: none; }
+.action .btn.petition { flex: 1 1 100%; padding: 12px 14px; border: 2px solid var(--accent-ink); font-size: 16.5px; box-shadow: 0 3px 0 var(--accent-ink); }
+.action .btn.petition:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--accent-ink); }
+.action .btn.group { justify-content: flex-start; border-color: var(--line-strong); color: var(--ink); }
+.action .btn.group svg { color: var(--brand); }
+:host(.dark) .action .btn.group svg { color: var(--link); }
+.chip.act { background: var(--note-bg); border-color: var(--note-line); color: var(--note-ink); font-size: 12.5px; padding: 2px 9px; }
+.chip.won, .wonmark { color: var(--accent-deep); }
+.chip.won { background: #012b45; border-color: #012b45; color: var(--accent); }
+
+/* a victory on this project: the banner */
+.victory {
+  position: relative; display: flex; align-items: flex-start; gap: 16px; overflow: hidden;
+  padding: 16px 18px; border: 0; border-top: 5px solid var(--accent); background: #012b45; color: #fff;
+}
+.victory::before {
+  content: ''; position: absolute; left: -76px; top: -76px; width: 240px; height: 240px; border-radius: 50%; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 200, 87, .17) 0 9deg, transparent 9deg 18deg);
+}
+.v-badge {
+  position: relative; flex: none; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: #012b45; box-shadow: 0 0 0 3px #012b45, 0 0 0 6px var(--accent);
+  animation: v-pop .55s cubic-bezier(.2, 1.5, .4, 1) both;
+}
+.v-badge svg { width: 32px; height: 32px; }
+@keyframes v-pop { from { transform: scale(.3) rotate(-30deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.v-body { position: relative; flex: 1; min-width: 0; }
+.v-eyebrow { font-size: 11px; font-weight: 750; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }
+.victory .vh { margin-top: 2px; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.3px; }
+.victory .vk { display: inline-block; margin-top: 7px; padding: 2px 9px; border: 1px solid var(--accent); border-radius: 2px; color: var(--accent); font-size: 13px; font-weight: 700; }
+.victory p { margin: 9px 0 0; font-size: 14.5px; line-height: 1.45; }
+.victory .links a { color: #a9d8f8; font-weight: 650; }
+.victory .fine { color: #b9cfde; }
+
+/* victories near you: a count, then a medal for each */
+section.wins { border: 2px solid #012b45; }
+section.wins h3 { margin-bottom: 0; background: #012b45; border-bottom: 0; box-shadow: none; color: var(--accent); }
+.w-score { display: flex; align-items: center; gap: 12px; margin: 0 -12px 10px; padding: 4px 12px 12px; background: #012b45; color: #fff; }
+.w-n { font-size: 46px; font-weight: 800; line-height: 1; letter-spacing: -1px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.w-l { font-size: 14.5px; font-weight: 650; line-height: 1.3; }
+ol.winlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.wins .win { display: flex; align-items: flex-start; gap: 10px; padding: 9px 10px; border: 1px solid var(--line); border-left: 4px solid var(--accent-deep); border-radius: 2px; background: var(--card); }
+.medal { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #012b45; border: 2px solid #012b45; }
+.medal svg { width: 16px; height: 16px; }
+.wins .nn { flex: 1; min-width: 0; }
+.w-name { font-size: 15px; font-weight: 750; line-height: 1.25; }
+.wins .win .mi { font-weight: 750; font-variant-numeric: tabular-nums; color: var(--ink); }
+.wins .win .sub { margin-top: 2px; font-size: 13px; color: var(--muted); }
+.w-kind { display: inline-block; margin-top: 5px; padding: 1px 8px; border-radius: 2px; background: #012b45; color: var(--accent); font-size: 12px; font-weight: 700; }
+.wins .win .links { margin-top: 5px; align-items: center; }
+.wins .win .more { margin-top: 0; }
+
+/* local rules: a moratorium or ban in effect carries a shield */
 ul.rules { list-style: none; margin: 0; padding: 0; }
 .rule { padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
 .rule:first-child { border-top: 0; padding-top: 0; }
+.rule.rule-active { margin: 0 0 6px; padding: 9px 10px; border: 1px solid var(--line); border-left: 4px solid var(--accent-deep); border-radius: 2px; background: var(--soft); }
+.rule.rule-active + .rule { border-top: 0; }
+.rule .shield { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 6px; vertical-align: -5px; border-radius: 50%; background: #012b45; color: var(--accent); }
+.rule .shield svg { width: 14px; height: 14px; }
 .rule .lvl { font-size: 12.5px; color: var(--muted); }
 .rule .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
 .rule .links { margin-top: 4px; }
-.chip.rs-active { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.chip.rs-active { background: #012b45; border-color: #012b45; color: var(--accent); }
 .chip.rs-pending { background: var(--note-bg); border-color: var(--note-line); color: var(--note-ink); }
-ol.winlist { list-style: none; margin: 0; padding: 0; }
-.wins .win { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; border-top: 1px solid var(--line); }
-.wins .win:first-child { border-top: 0; padding-top: 0; }
-.wins .win .mi { flex: none; min-width: 52px; font-weight: 750; font-variant-numeric: tabular-nums; color: var(--ok); }
-.wins .win .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
-.wins .win .links { margin-top: 4px; align-items: center; }
-.wins .win .more { margin-top: 0; }
 
 /* ---------- the letter composer ---------- */
 .composer { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; background: var(--soft); }
@@ -667,5 +715,5 @@ textarea.letter {
 .drawer.solo { transform: none; transition: none; box-shadow: none; }
 .drawer.solo .top .x, .drawer.solo .top .full-btn { display: none; }
 
-@media (prefers-reduced-motion: reduce) { .drawer, .launch, .meter span, .zm-l img { transition: none; } .spinner { animation-duration: 2s; } .alt.fresh li { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .drawer, .launch, .meter span, .zm-l img { transition: none; } .spinner { animation-duration: 2s; } .alt.fresh li, .v-badge { animation: none; } }
 `;
