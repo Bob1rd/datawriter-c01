@@ -82,6 +82,10 @@ try {
     await inDrawer('textarea.letter').waitFor();
     const hrefs = await panel.evaluate(() => [...document.querySelector('#dcf-root').shadowRoot.querySelectorAll('.composer a[href]')].map((a) => a.getAttribute('href').slice(0, 40)));
     expect(hrefs.some((h) => /^https:\/\/mail\.google\.com\/|^mailto:/.test(h)), 'mail hand-off links');
+    // The composer docks beside the results; the site view must still fill its frame after the reflow.
+    await panel.waitForTimeout(1500);
+    const fit = await panel.evaluate(() => { const r = document.querySelector('#dcf-root').shadowRoot; return Math.abs(r.querySelector('.zm-view').clientWidth - r.querySelector('.pic .frame').clientWidth); });
+    expect(fit <= 1, `site view fills its frame beside the composer (off by ${fit}px)`);
     await panel.screenshot({ path: join(out, 'ext-composer.png') });
   } else problems.push('missing: write button');
 

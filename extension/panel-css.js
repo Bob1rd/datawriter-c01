@@ -307,7 +307,8 @@ section.numbers h3, section.dyk h3, section.blk h3, .pic-h {
 .coords { font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .frame { position: relative; min-height: 120px; background: #d9e2e6; }
 .frame .loading { position: absolute; inset: 0; display: grid; place-items: center; color: #3d4b56; font-size: 13px; }
-.zm-view { position: relative; aspect-ratio: 16 / 11; max-height: 440px; overflow: hidden; background: #d9e2e6; cursor: grab; touch-action: none; user-select: none; }
+/* Height follows the width (16:11) up to 440px. Padding does it, so a capped height never narrows the map. */
+.zm-view { position: relative; width: 100%; height: 0; padding-bottom: min(68.75%, 440px); overflow: hidden; background: #d9e2e6; cursor: grab; touch-action: none; user-select: none; }
 .zm-view.dragging { cursor: grabbing; }
 .zm-tiles { position: absolute; inset: 0; }
 .zm-l { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
