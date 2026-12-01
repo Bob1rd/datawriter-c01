@@ -50,7 +50,7 @@ async function getText(url) {
   // A PDF is read with pdftotext (from poppler) when it is installed; without it the PDF counts as unread.
   // Not every PDF link ends in .pdf, so the file itself is checked: one that starts with "%PDF" is read
   // with pdftotext.
-  const PDF = 'f=$(mktemp); trap "rm -f $f" EXIT; curl -sSL --fail -m 60 -A "$0" -o "$f" "$1" || exit 1; if head -c 5 "$f" | grep -q "%PDF"; then pdftotext "$f" -; else cat "$f"; fi';
+  const PDF = 'f=$(mktemp); trap "rm -f $f" EXIT; curl -sSL --compressed --fail -m 60 -A "$0" -o "$f" "$1" || exit 1; if head -c 5 "$f" | grep -q "%PDF"; then pdftotext "$f" -; else cat "$f"; fi';
   if (/\.pdf($|\?)/i.test(url) || process.env.HTTPS_PROXY || process.env.https_proxy) {
     const { stdout } = await run('sh', ['-c', PDF, AGENT, url], { maxBuffer: 64 * 1024 * 1024 });
     return stdout;
