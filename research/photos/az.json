@@ -1,0 +1,233 @@
+{
+ "az-maricopa-county-jen-pokorski": {
+  "name": "Jen Pokorski",
+  "page": "https://www.maricopa.gov/313/County-Manager",
+  "image": "https://www.maricopa.gov/ImageRepository/Document?documentId=82601",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "az-page-amanda-hammond": {
+  "name": "Amanda Hammond",
+  "page": "https://cityofpage.org/government/council-members/",
+  "image": "https://cityofpage.org/wp-content/uploads/2025/01/Amanda-Hammond-scaled.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-page-debi-roundtree": {
+  "name": "Debi Roundtree",
+  "page": "https://cityofpage.org/government/council-members/",
+  "image": "https://cityofpage.org/wp-content/uploads/2025/01/Debi-Roundtree-scaled.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-page-tom-preller": {
+  "name": "Tom Preller",
+  "page": "https://cityofpage.org/government/council-members/",
+  "image": "https://cityofpage.org/wp-content/uploads/2025/01/Tom-Preller-scaled.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-ann-o-brien": {
+  "name": "Ann O'Brien",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--6c378523-e761-454a-ba4e-b2ee10f12652/headshot-d1-o-brien-b--002.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-anna-hernandez": {
+  "name": "Anna Hernandez",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--8b79116a-8228-48b8-9948-756383056adb/d7-headshot-anna-hernandez.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-betty-guardado": {
+  "name": "Betty Guardado",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--bf55cf37-0f38-4687-befc-d90ee6439e67/headshot-d5-guardado-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-debra-stark": {
+  "name": "Debra Stark",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--6c8616bd-595b-498f-a426-d21d213af020/headshot-d3-stark-2022-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-jim-waring": {
+  "name": "Jim Waring",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--691f2826-58e7-4f79-80f2-3b1c8fb5c700/headshot-d2-waring-2022-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-kate-gallego": {
+  "name": "Kate Gallego",
+  "page": "https://www.phoenix.gov/administration/mayor/contact.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--a12f7778-4540-42e9-9d03-46fb81519fb1/28-photo-orpheum-reimagined-020425-0044.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-kesha-hodge-washington": {
+  "name": "Kesha Hodge Washington",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--0c50dd0b-db6b-4a8a-ad8d-d5aa3e83c13e/headshot-d8-councilwoman-hodge-washington-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-kevin-robinson": {
+  "name": "Kevin Robinson",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--8617d5f9-149f-4378-ac23-78be507c9d46/headshot-d6-councilman-kevin-robinson-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-phoenix-laura-pastor": {
+  "name": "Laura Pastor",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--e54a8904-e1ab-472d-b314-c0298273c938/headshot-pastor--2000-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-ann-o-brien": {
+  "name": "Ann O'Brien",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--6c378523-e761-454a-ba4e-b2ee10f12652/headshot-d1-o-brien-b--002.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-anna-hernandez": {
+  "name": "Anna Hernandez",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--8b79116a-8228-48b8-9948-756383056adb/d7-headshot-anna-hernandez.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-betty-guardado": {
+  "name": "Betty Guardado",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--bf55cf37-0f38-4687-befc-d90ee6439e67/headshot-d5-guardado-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-debra-stark": {
+  "name": "Debra Stark",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--6c8616bd-595b-498f-a426-d21d213af020/headshot-d3-stark-2022-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-jim-waring": {
+  "name": "Jim Waring",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--691f2826-58e7-4f79-80f2-3b1c8fb5c700/headshot-d2-waring-2022-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-kate-gallego": {
+  "name": "Kate Gallego",
+  "page": "https://www.phoenix.gov/administration/mayor/contact.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--a12f7778-4540-42e9-9d03-46fb81519fb1/28-photo-orpheum-reimagined-020425-0044.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-kesha-hodge-washington": {
+  "name": "Kesha Hodge Washington",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--0c50dd0b-db6b-4a8a-ad8d-d5aa3e83c13e/headshot-d8-councilwoman-hodge-washington-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-kevin-robinson": {
+  "name": "Kevin Robinson",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--8617d5f9-149f-4378-ac23-78be507c9d46/headshot-d6-councilman-kevin-robinson-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-phoeniz-laura-pastor": {
+  "name": "Laura Pastor",
+  "page": "https://www.phoenix.gov/administration/mayorcouncil.html",
+  "image": "https://www.phoenix.gov/adobe/dynamicmedia/deliver/dm-aid--e54a8904-e1ab-472d-b314-c0298273c938/headshot-pastor--2000-high-res.jpg?width=1600&quality=85&preferwebp=true",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-pima-county-andres-cano": {
+  "name": "Andrés Cano",
+  "page": "https://www.pima.gov/board-of-supervisors",
+  "image": "https://content.civicplus.com/api/assets/az-pimacounty/4125afd9-63f9-497d-9126-d7a61d254c99?cache=1800&width=530&mode=min",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "az-pima-county-jennifer-allen": {
+  "name": "Jennifer Allen",
+  "page": "https://www.pima.gov/board-of-supervisors",
+  "image": "https://content.civicplus.com/api/assets/az-pimacounty/b02dafd9-8ceb-40f0-b734-3b59820750bf?cache=1800",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-pima-county-matt-heinz": {
+  "name": "Matt Heinz",
+  "page": "https://www.pima.gov/board-of-supervisors",
+  "image": "https://content.civicplus.com/api/assets/az-pimacounty/77f8cf13-627b-4524-ac2f-d13b4bdffc77?cache=1800",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "az-pima-county-rex-scott": {
+  "name": "Rex Scott",
+  "page": "https://www.pima.gov/board-of-supervisors",
+  "image": "https://content.civicplus.com/api/assets/az-pimacounty/2aa1d923-aee8-451d-a8a6-5aa66abf415b?cache=1800&width=733&mode=min",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "az-pima-county-steve-christy": {
+  "name": "Steve Christy",
+  "page": "https://www.pima.gov/board-of-supervisors",
+  "image": "https://content.civicplus.com/api/assets/az-pimacounty/e339a87c-b5d3-4b81-85b8-a1125116fc34?cache=1800",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "az-state-katie-hobbs": {
+  "name": "Katie Hobbs",
+  "page": "https://azgovernor.gov/governor/meet-governor-katie-hobbs",
+  "image": "https://azgovernor.gov/sites/default/files/styles/panopoly_image_original/public/governor-katie-hobbs_0.jpg?itok=r6glxMjv",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "az-state-kevin-thompson": {
+  "name": "Kevin Thompson",
+  "page": "https://www.azcc.gov/",
+  "image": "https://www.azcc.gov/images/default-source/commissioners/2025-kevin-thompson-small.jpg?sfvrsn=9d08db6c_1",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-state-lea-marquez-peterson": {
+  "name": "Lea Márquez Peterson",
+  "page": "https://www.azcc.gov/",
+  "image": "https://www.azcc.gov/images/default-source/commissioners/peterson-square.jpg?sfvrsn=e06a6d10_1",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "az-state-nick-myers": {
+  "name": "Nick Myers",
+  "page": "https://www.azcc.gov/",
+  "image": "https://www.azcc.gov/images/default-source/commissioners/2025-nick-myers-small.jpg?sfvrsn=2fe24afb_1",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-state-rachel-walden": {
+  "name": "Rachel Walden",
+  "page": "https://www.azcc.gov/",
+  "image": "https://www.azcc.gov/images/default-source/commissioners/2025-rachel-walden-small.jpg?sfvrsn=473289c5_1",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "az-state-rene-lopez": {
+  "name": "René Lopez",
+  "page": "https://www.azcc.gov/",
+  "image": "https://www.azcc.gov/images/default-source/commissioners/lopez-square.jpg?sfvrsn=79a6000_2",
+  "match": "card",
+  "read": "2026-12-01"
+ }
+}

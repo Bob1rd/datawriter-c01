@@ -1,0 +1,128 @@
+{
+ "id-ada-county-rod-beck": {
+  "name": "Rod Beck",
+  "page": "https://adacounty.id.gov/commissioners/rod-beck-district-2/",
+  "image": "https://adacounty.id.gov/commissioners/wp-content/uploads/sites/35/beck-251203.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-ada-county-ryan-davidson": {
+  "name": "Ryan Davidson",
+  "page": "https://adacounty.id.gov/commissioners/ryan-davidson-district-1/",
+  "image": "https://adacounty.id.gov/commissioners/wp-content/uploads/sites/35/davidson-251203.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-ada-county-tom-dayley": {
+  "name": "Tom Dayley",
+  "page": "https://adacounty.id.gov/commissioners/tom-dayley-district-3/",
+  "image": "https://adacounty.id.gov/commissioners/wp-content/uploads/sites/35/dayley-251203.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-bonneville-county-jonathan-d-walker": {
+  "name": "Jonathan D. Walker",
+  "page": "https://www.bonnevillecountyidaho.gov/administration/commissioners",
+  "image": "https://cdn.prod.website-files.com/5fb98ad868f67b09c4348c5e/6a1dc9be84f63e27dc3151fb_JonathanWalker2026v2_500px.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "id-bonneville-county-karl-t-casperson": {
+  "name": "Karl T. Casperson",
+  "page": "https://www.bonnevillecountyidaho.gov/administration/commissioners",
+  "image": "https://cdn.prod.website-files.com/5fb98ad868f67b09c4348c5e/6808022f6b8397da20fb59ef_KarlCasperson_150px.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "id-bonneville-county-michelle-mallard": {
+  "name": "Michelle Mallard",
+  "page": "https://www.bonnevillecountyidaho.gov/administration/commissioners",
+  "image": "https://cdn.prod.website-files.com/5fb98ad868f67b09c4348c5e/680801a25ef2a40da264de30_MichelleRMallard_resize%20150px.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-jim-francis": {
+  "name": "Jim Francis",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=53",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=7101",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-jim-freeman": {
+  "name": "Jim Freeman",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=53",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=7102",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-john-radford": {
+  "name": "John Radford",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=53",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=11125",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-kirk-larsen": {
+  "name": "Kirk Larsen",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=53",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=16686",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-lisa-burtenshaw": {
+  "name": "Lisa Burtenshaw",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=53",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=19680",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-michelle-ziel-dingman": {
+  "name": "Michelle Ziel-Dingman",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=53",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=11124",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-idaho-falls-wade-sanner": {
+  "name": "Wade Sanner",
+  "page": "https://www.idahofallsidaho.gov/Directory.aspx?did=24",
+  "image": "https://www.idahofallsidaho.gov/ImageRepository/Document?documentID=15753",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-kuna-chris-bruce": {
+  "name": "Chris Bruce",
+  "page": "https://www.kunacity.id.gov/209/City-Council",
+  "image": "https://www.kunacity.id.gov/ImageRepository/Document?documentID=10869",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-kuna-greg-mcpherson": {
+  "name": "Greg McPherson",
+  "page": "https://www.kunacity.id.gov/209/City-Council",
+  "image": "https://www.kunacity.id.gov/ImageRepository/Document?documentID=10868",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-kuna-joe-stear": {
+  "name": "Joe Stear",
+  "page": "https://www.kunacity.id.gov/620/Office-of-the-Mayor",
+  "image": "https://www.kunacity.id.gov/ImageRepository/Document?documentID=10867",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-kuna-matt-biggs": {
+  "name": "Matt Biggs",
+  "page": "https://www.kunacity.id.gov/209/City-Council",
+  "image": "https://www.kunacity.id.gov/ImageRepository/Document?documentID=10870",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "id-kuna-michael-rocco": {
+  "name": "Michael Rocco",
+  "page": "https://www.kunacity.id.gov/209/City-Council",
+  "image": "https://www.kunacity.id.gov/ImageRepository/Document?documentID=10871",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

@@ -43,12 +43,15 @@ import sys
 import threading
 import unicodedata
 import urllib.parse
+import warnings
 from collections import Counter, defaultdict
 
 import cv2
 import numpy as np
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 from PIL import Image, ImageDraw, ImageOps
+
+warnings.filterwarnings('ignore', category=XMLParsedAsHTMLWarning)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 CACHE = os.path.join(ROOT, '.cache')
@@ -64,6 +67,11 @@ brooks stone hill hills lake ford bell cook mayor judge board staff house power 
 english french long short little rich strong sharp bright day knight page lane street church mills miller baker carter
 cooper fisher hunter mason porter potter smith taylor turner walker ward weaver wright school center office member
 clerk chair district county city town village council commission planning photo image portrait head shot profile'''.split())
+# Words in a label that say nothing against an image being the person's portrait.
+PLAIN = set('''the of and for photo image picture portrait headshot head shot official commissioner mayor council
+councilmember councilman councilwoman member supervisor chair chairman chairwoman vice president judge county city
+district ward precinct place seat at large pro tem alderman alderwoman trustee governor lieutenant director web
+copy crop cropped resized small sm final new jpg jpeg png scaled min edit edited color square'''.split())
 SKIP_IMG = re.compile(r'(logo|seal|icon|sprite|banner|spacer|blank|placeholder|no[-_ ]?photo|no[-_ ]?image|default[-_ ]?(user|avatar|profile)|avatar[-_ ]?default|silhouette|facebook|twitter|instagram|youtube|linkedin|nextdoor|badge|flag|map|arrow|button|bg[-_.]|background|header|footer|loading|pixel)', re.I)
 BOT = re.compile(r'(just a moment\.\.\.|cf-challenge|attention required|access denied|request unsuccessful|captcha|are you a robot|pardon our interruption)', re.I)
 
@@ -349,6 +357,7 @@ def work_host(pages, wanted_by_page, roster_by_page, found, stats):
             nm = fold(p['name'])
             if nm not in roster:
                 continue
+            own = set(nm.split())
             options = []
             for i, who in claims.items():
                 if nm not in who:
@@ -356,8 +365,12 @@ def work_host(pages, wanted_by_page, roster_by_page, found, stats):
                 top = max(who.values())
                 if who[nm] < top or sum(1 for v in who.values() if v == top) > 1:
                     continue  # someone else has an equal or better claim on this image
-                options.append((-who[nm], i))
-            for neg, i in sorted(options):
+                # Of several images with the same claim, take the one whose label says least beyond the name:
+                # "Jane Doe" before "Jane Doe graduation".
+                text = images[i][2] if who[nm] == 4 else images[i][3] if who[nm] == 3 else ''
+                extra = sum(1 for w in text.split() if w not in own and w not in PLAIN and not w.isdigit())
+                options.append((-who[nm], extra, i))
+            for neg, _, i in sorted(options):
                 done = False
                 for u in images[i][1][:3]:
                     data = fetch(u, 'img')

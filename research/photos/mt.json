@@ -1,0 +1,65 @@
+{
+ "mt-cascade-county-eric-hinebauch": {
+  "name": "Eric Hinebauch",
+  "page": "https://www.cascadecountymt.gov/470/Commissioners",
+  "image": "https://www.cascadecountymt.gov/ImageRepository/Document?documentId=6179",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "mt-cascade-county-james-l-larson": {
+  "name": "James L. Larson",
+  "page": "https://www.cascadecountymt.gov/470/Commissioners",
+  "image": "https://www.cascadecountymt.gov/ImageRepository/Document?documentId=1308",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "mt-cascade-county-joe-briggs": {
+  "name": "Joe Briggs",
+  "page": "https://www.cascadecountymt.gov/470/Commissioners",
+  "image": "https://www.cascadecountymt.gov/ImageRepository/Document?documentId=1237",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mt-state-greg-gianforte": {
+  "name": "Greg Gianforte",
+  "page": "https://governor.mt.gov/",
+  "image": "https://governor.mt.gov/_images/portrait_gianforte.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mt-state-kristen-juras": {
+  "name": "Kristen Juras",
+  "page": "https://governor.mt.gov/About/LieutenantGovernor",
+  "image": "https://governor.mt.gov/_images/portrait_juras.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mt-state-marta-bertoglio": {
+  "name": "Marta Bertoglio",
+  "page": "https://commerce.mt.gov/About/Leadership",
+  "image": "https://commerce.mt.gov/_images/About/Leadership/Marta-Bertoglio.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mt-yellowstone-county-chris-white": {
+  "name": "Chris White",
+  "page": "https://www.yellowstonecountymt.gov/commissioners/",
+  "image": "https://www.yellowstonecountymt.gov/assets/img/commissioners/chris-white-2025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mt-yellowstone-county-mark-morse": {
+  "name": "Mark Morse",
+  "page": "https://www.yellowstonecountymt.gov/commissioners/",
+  "image": "https://www.yellowstonecountymt.gov/assets/img/commissioners/Mark-Morse-2025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mt-yellowstone-county-mike-waters": {
+  "name": "Mike Waters",
+  "page": "https://www.yellowstonecountymt.gov/commissioners/",
+  "image": "https://www.yellowstonecountymt.gov/assets/img/commissioners/Mike-Waters-2025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

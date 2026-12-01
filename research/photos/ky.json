@@ -1,0 +1,170 @@
+{
+ "ky-carroll-county-benjie-long": {
+  "name": "Benjie Long",
+  "page": "https://carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/f76c386f-3d46-4b9e-ba63-a599d36ca443/Bengi+Long+Magistrate.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ky-carroll-county-clay-cable": {
+  "name": "Clay Cable",
+  "page": "https://carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/974be4c7-40db-40d5-9e18-25c9c2daa8c5/Clay+Cable+Magistrate.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-carroll-county-david-wilhoite": {
+  "name": "David Wilhoite",
+  "page": "https://carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/038e8ef0-a82f-42b0-bd5a-59a8f08db863/David+Wilhoite+Judge+Exe.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-carroll-county-scott-nab": {
+  "name": "Scott Nab",
+  "page": "https://carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/a3697490-d541-4554-8048-73b7a0ab52e2/Scott+Nab+Magistrate.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-carrollton-county-benjie-long": {
+  "name": "Benjie Long",
+  "page": "https://www.carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/f76c386f-3d46-4b9e-ba63-a599d36ca443/Bengi+Long+Magistrate.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ky-carrollton-county-clay-cable": {
+  "name": "Clay Cable",
+  "page": "https://www.carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/974be4c7-40db-40d5-9e18-25c9c2daa8c5/Clay+Cable+Magistrate.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-carrollton-county-david-wilhoite": {
+  "name": "David Wilhoite",
+  "page": "https://www.carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/038e8ef0-a82f-42b0-bd5a-59a8f08db863/David+Wilhoite+Judge+Exe.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-carrollton-county-scott-nab": {
+  "name": "Scott Nab",
+  "page": "https://www.carrollcountygov.us/directory",
+  "image": "https://images.squarespace-cdn.com/content/v1/669c200b9868417a7cfc1aa5/a3697490-d541-4554-8048-73b7a0ab52e2/Scott+Nab+Magistrate.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-carrollton-robb-adams": {
+  "name": "Robb Adams",
+  "page": "https://www.carrolltonky.net/city-directory/mayor",
+  "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdGrEH8P_rE0w_sKC8VdE1mrEiCPWNk7EDtgdXhNbslfxAB0zWsYAG2BjiP5gc_IrHAkGZAsIgDExQfFO9lfqHAuZZgb1G7YtUOYaB2e3F1-blKEGnAvejvP44MqP6od0jofT0pPbkwq4NZToWo8y-koystKNGnlSwm7ypG9tCrYlCKA0AMoMvGtqwUci6S27ZGT_-6cTdiTK-vrOUcS_J_KvFOCXK0aFxPdXBI=w1280",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-clark-county-christopher-davis": {
+  "name": "Christopher Davis",
+  "page": "https://www.clarkcoky.com/1231/5th-District",
+  "image": "https://www.clarkcoky.com/ImageRepository/Document?documentID=198",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ky-clark-county-daniel-konstantopoulos": {
+  "name": "Daniel Konstantopoulos",
+  "page": "https://www.clarkcoky.com/1227/1st-District",
+  "image": "https://www.clarkcoky.com/ImageRepository/Document?documentID=194",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ky-clark-county-ernest-pasley": {
+  "name": "Ernest Pasley",
+  "page": "https://www.clarkcoky.com/1228/2nd-District",
+  "image": "https://www.clarkcoky.com/ImageRepository/Document?documentID=195",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-clark-county-mark-miller": {
+  "name": "Mark Miller",
+  "page": "https://www.clarkcoky.com/1230/4th-District",
+  "image": "https://www.clarkcoky.com/ImageRepository/Document?documentID=197",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-clark-county-robert-blanton": {
+  "name": "Robert Blanton",
+  "page": "https://www.clarkcoky.com/1232/6th-District",
+  "image": "https://www.clarkcoky.com/ImageRepository/Document?documentID=199",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-clark-county-steve-craycraft": {
+  "name": "Steve Craycraft",
+  "page": "https://www.clarkcoky.com/1229/3rd-District",
+  "image": "https://www.clarkcoky.com/ImageRepository/Document?documentID=196",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-mason-county-chris-o-hearn": {
+  "name": "Chris O'Hearn",
+  "page": "https://masoncountykentucky.us/fiscal_court/district_commissioners.php",
+  "image": "https://masoncountykentucky.us/bus-directory/District%20Commissioners/Chris%20Ohearn%20-%20Copy.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-mason-county-joe-mckay": {
+  "name": "Joe McKay",
+  "page": "https://masoncountykentucky.us/fiscal_court/district_commissioners.php",
+  "image": "https://masoncountykentucky.us/bus-directory/District%20Commissioners/joe-mckay-1-180x180.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-mason-county-peggy-frame": {
+  "name": "Peggy Frame",
+  "page": "https://masoncountykentucky.us/fiscal_court/district_commissioners.php",
+  "image": "https://masoncountykentucky.us/bus-directory/District%20Commissioners/Peggy%20Frame%20-%20Copy.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-meade-county-troy-kok": {
+  "name": "Troy Kok",
+  "page": "https://www.meadeky.gov/m/directory/employee?eid=62",
+  "image": "https://www.meadeky.gov/ImageRepository/Document?documentID=202",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-oldham-county-stephanie-hawkins": {
+  "name": "Stephanie Hawkins",
+  "page": "https://www.oldhamcountyky.gov/magistrates",
+  "image": "https://irp.cdn-website.com/fd0fc3bd/dms3rep/multi/opt/hawkins-640w.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ky-state-andrew-w-wood": {
+  "name": "Andrew W. Wood",
+  "page": "https://psc.ky.gov/Home/Commissioners",
+  "image": "https://psc.ky.gov/Content/images/commissioners/wood.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-state-barry-l-mayfield": {
+  "name": "Barry L. Mayfield",
+  "page": "https://psc.ky.gov/Home/Commissioners",
+  "image": "https://psc.ky.gov/Content/images/commissioners/Mayfield.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ky-state-jeff-noel": {
+  "name": "Jeff Noel",
+  "page": "https://newkentuckyhome.ky.gov/Home/Staff",
+  "image": "https://cedky.com/cdn/1727_JeffNoel2.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ky-state-mary-pat-regan": {
+  "name": "Mary Pat Regan",
+  "page": "https://psc.ky.gov/Home/Commissioners",
+  "image": "https://psc.ky.gov/Content/images/commissioners/Regan.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

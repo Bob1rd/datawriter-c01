@@ -1,0 +1,352 @@
+{
+ "wa-benton-county-jerome-delvin": {
+  "name": "Jerome Delvin",
+  "page": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php",
+  "image": "https://www.bentoncountywa.gov/Images/Government/Elected%20Officials/Commissioners/Jerome%20_Head%20Shot_CROP2026%20-%20Copy.jpg?t=202611041756010",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wa-benton-county-michael-alvarez": {
+  "name": "Michael Alvarez",
+  "page": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php",
+  "image": "https://www.bentoncountywa.gov/Images/Government/Elected%20Officials/Commissioners/Board%20Members/Michael%20Alvarez%20-%20Copy.jpg?t=202606031712130",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-benton-county-will-mckay": {
+  "name": "Will McKay",
+  "page": "https://www.bentoncountywa.gov/government/elected_officials/commissioners/board_members/index.php",
+  "image": "https://www.bentoncountywa.gov/Images/Government/Elected%20Officials/Commissioners/Board%20Members/Will%20McKay%20-%20Copy.png?t=202606031714350",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-grant-county-cindy-carter": {
+  "name": "Cindy Carter",
+  "page": "https://www.grantcountywa.gov/317/County-Commissioners",
+  "image": "https://www.grantcountywa.gov/ImageRepository/Document?documentId=10204",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-grant-county-kevin-r-burgess": {
+  "name": "Kevin R. Burgess",
+  "page": "https://www.grantcountywa.gov/317/County-Commissioners",
+  "image": "https://www.grantcountywa.gov/ImageRepository/Document?documentId=12010",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wa-grant-county-rob-jones": {
+  "name": "Rob Jones",
+  "page": "https://www.grantcountywa.gov/317/County-Commissioners",
+  "image": "https://www.grantcountywa.gov/ImageRepository/Document?documentId=920",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-claudia-balducci": {
+  "name": "Claudia Balducci",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/claudia-balducci/images/2025/councilmember-claudia-balducci_600x600.jpg?w=250&rev=47a9a77e102f41ee92a2641e10c34344&hash=5A9479E22EB669BC96BDCFA4DFFE0058",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-jorge-l-baron": {
+  "name": "Jorge L. Barón",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/jorge-baron/images/2024/councilmember-jorge-l-baron24_600x600.jpg?h=250&w=250&rev=d3e20b9c2d864c1a9ea18e263d25c94b&hash=6F6C29F35B7BD8DE5663B58D5B127E31",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-pete-von-reichbauer": {
+  "name": "Pete von Reichbauer",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/vonreichbauer/councilmember-pete-vonreichbauer_600x600.jpg?h=250&w=250&rev=47ced67083934a4e9080324f41f635cf&hash=18D0128FD0C7B634D7F1F5E036E64A48",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-reagan-dunn": {
+  "name": "Reagan Dunn",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/reagan-dunn/councilmember-reagan-dunn_600x600.jpg?h=250&w=250&rev=436845c652ce484d93d0dbb9e4b72449&hash=1AE96CD342DEEAB4FEAFA95743FFD9DA",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-rod-dembowski": {
+  "name": "Rod Dembowski",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/rod-dembowski/councilmember-rod-dembowski_600x600.jpg?h=250&w=250&rev=f1dcab1726e445c489062d76307f3b9e&hash=0DF3907CE33E5803AA66ABC42806F4D4",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-sarah-perry": {
+  "name": "Sarah Perry",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/sarah-perry/images/2025/councilmember-sarah-perry_600x600.jpg?h=250&w=250&rev=1fb29741dd994c868e5086bef245691e&hash=949B04DB9E24914A53F99B3E08C1D31B",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-steffanie-fain": {
+  "name": "Steffanie Fain",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/steffanie-fain/2026/councilmember-steffanie-fain_600x600.jpg?rev=18bf2a9477e84157a6ca8f11755a20c9&hash=642FDF7F3FD2B0E0CCB18A15204767F4",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-king-county-teresa-mosqueda": {
+  "name": "Teresa Mosqueda",
+  "page": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts",
+  "image": "https://cdn.kingcounty.gov/-/media/king-county/depts/council/teresa-mosqueda/councilmember-teresa-mosequeda_600x600.jpg?h=250&w=250&rev=339f66b7c0df4fa39d1a7ef5ab3b546b&hash=B42925823B35C785690E6C8DD55282D4",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-kittitas-county-brett-wachsmith": {
+  "name": "Brett Wachsmith",
+  "page": "https://www.co.kittitas.wa.us/boc/default.aspx",
+  "image": "https://www.co.kittitas.wa.us/images/boc/brett-wachsmith.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-kittitas-county-jeff-leichleiter": {
+  "name": "Jeff Leichleiter",
+  "page": "https://www.co.kittitas.wa.us/boc/default.aspx",
+  "image": "https://www.co.kittitas.wa.us/images/boc/Jeff-Leichleiter.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-kittitas-county-laura-osiadacz": {
+  "name": "Laura Osiadacz",
+  "page": "https://www.co.kittitas.wa.us/boc/default.aspx",
+  "image": "https://www.co.kittitas.wa.us/images/boc/Laura-Osiadacz.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-moses-lake-david-skaug": {
+  "name": "David Skaug",
+  "page": "https://www.cityofml.com/288/Council-Contact-Info",
+  "image": "https://www.cityofml.com/ImageRepository/Document?documentID=10566",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-moses-lake-don-myers": {
+  "name": "Don Myers",
+  "page": "https://www.cityofml.com/288/Council-Contact-Info",
+  "image": "https://www.cityofml.com/ImageRepository/Document?documentID=9816",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-moses-lake-dustin-swartz": {
+  "name": "Dustin Swartz",
+  "page": "https://www.cityofml.com/288/Council-Contact-Info",
+  "image": "https://www.cityofml.com/ImageRepository/Document?documentID=10558",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-moses-lake-joel-graves": {
+  "name": "Joel Graves",
+  "page": "https://www.cityofml.com/288/Council-Contact-Info",
+  "image": "https://www.cityofml.com/ImageRepository/Document?documentID=13122",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-moses-lake-mark-fancher": {
+  "name": "Mark Fancher",
+  "page": "https://www.cityofml.com/288/Council-Contact-Info",
+  "image": "https://www.cityofml.com/ImageRepository/Document?documentID=10553",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-moses-lake-rob-karlinsey": {
+  "name": "Rob Karlinsey",
+  "page": "https://www.cityofml.com/239/City-Manager",
+  "image": "https://www.cityofml.com/ImageRepository/Document?documentID=12468",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-alexis-mercedes-rinck": {
+  "name": "Alexis Mercedes Rinck",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/SquareHeadshots/rinck_300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-amir-ehsaei": {
+  "name": "Amir Ehsaei",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Ehsaei_Portrait_2026.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-cecelia-black": {
+  "name": "Cecelia Black",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Cecelia-Black-portrait-2024.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-dan-strauss": {
+  "name": "Dan Strauss",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/Strauss/Struass-2022-headshot_square.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-dionne-foster": {
+  "name": "Dionne Foster",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/Foster/foster_300x300%20.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-dylan-glosecki": {
+  "name": "Dylan Glosecki",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Dylan-Glosecki-portrait-2024.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-dylan-stevenson": {
+  "name": "Dylan Stevenson",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/dylan-stevenson-portrait-small-2024.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-eddie-lin": {
+  "name": "Eddie Lin",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/Lin/lin_300x300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-hailey-karcher": {
+  "name": "Hailey Karcher",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Karcher_portrait_2026_crop.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-joy-hollingsworth": {
+  "name": "Joy Hollingsworth",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/SquareHeadshots/hollingsworth_300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-katie-b-wilson": {
+  "name": "Katie B. Wilson",
+  "page": "https://www.seattle.gov/mayor",
+  "image": "https://www.seattle.gov/images/MayorWilson/Katie-Wilson-Headshot-250x250.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-kelabe-tewolde": {
+  "name": "Kelabe Tewolde",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/KelabeTewolde_2022.jpeg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-maritza-rivera": {
+  "name": "Maritza Rivera",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/SquareHeadshots/rivera_300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-mccaela-daffern": {
+  "name": "McCaela Daffern",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/McCaela%20Daffern_higher_res.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-nicholas-whipple": {
+  "name": "Nicholas Whipple",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Nicholas-Whipple-portrait-2023.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-nilu-jenks": {
+  "name": "Nilu Jenks",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/SquareHeadshots/jenks_300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-rebecca-brunn": {
+  "name": "Rebecca Brunn",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Rebecca-Brunn-portrait-small-2025.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-rob-saka": {
+  "name": "Rob Saka",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/SquareHeadshots/saka_300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-robert-kettle": {
+  "name": "Robert Kettle",
+  "page": "https://www.seattle.gov/council/members",
+  "image": "https://www.seattle.gov/images/images/Council/Members/SquareHeadshots/kettle_300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-t-j-stutman": {
+  "name": "T.J. Stutman",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Stutman_portrait_2026.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "wa-seattle-xio-alvarez": {
+  "name": "Xio Alvarez",
+  "page": "https://www.seattle.gov/seattle-planning-commission/who-we-are",
+  "image": "https://www.seattle.gov/images/images/SeattlePlanningCommission/Commissioners/Xio-Alvarez-portrait_small.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wa-state-ann-rendahl": {
+  "name": "Ann Rendahl",
+  "page": "https://www.utc.wa.gov/about-us/commissioners",
+  "image": "https://www.utc.wa.gov/sites/default/files/styles/medium/public/2026-03/Web%20Bio%20Photos.png?itok=_uOycPab",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-state-bob-ferguson": {
+  "name": "Bob Ferguson",
+  "page": "https://governor.wa.gov/",
+  "image": "https://governor.wa.gov/sites/default/files/styles/image_style_md/public/2025-01/Bob%20Bio%20Headshot%20original%20cropped.JPG?h=651263e5&itok=ABhTrKxj",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wa-state-brian-rybarik": {
+  "name": "Brian Rybarik",
+  "page": "https://www.utc.wa.gov/about-us/commissioners",
+  "image": "https://www.utc.wa.gov/sites/default/files/styles/medium/public/2025-03/Brian%20Rybarik%20-%20Exec%20-%20Web%20Photo.png?itok=z-OMkR1r",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-state-casey-sixkiller": {
+  "name": "Casey Sixkiller",
+  "page": "https://ecology.wa.gov/about-us/who-we-are/meet-our-director",
+  "image": "https://ecology.wa.gov/getmedia/63703e40-81b1-4e67-bf3c-4d6d06758681/260127-DirectorSixkiller-web.jpg?height=auto&width=395",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-state-milt-doumit": {
+  "name": "Milt Doumit",
+  "page": "https://www.utc.wa.gov/about-us/commissioners",
+  "image": "https://www.utc.wa.gov/sites/default/files/styles/medium/public/2023-02/Milt_Final.jpg?itok=l7kh5J0B",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wa-state-sarah-clifthorne": {
+  "name": "Sarah Clifthorne",
+  "page": "https://www.commerce.wa.gov/about/leadership/",
+  "image": "https://www.commerce.wa.gov/wp-content/uploads/2025/09/Sarah-Clifthorne-2025-scaled.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ }
+}

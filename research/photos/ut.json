@@ -1,0 +1,261 @@
+{
+ "ut-iron-county-mike-bleak": {
+  "name": "Mike Bleak",
+  "page": "https://ironcountyut.gov/commission",
+  "image": "https://ironcountyut.gov/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmike-bleak.0ef75b63.jpg&w=3840&q=75",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-iron-county-paul-cozzens": {
+  "name": "Paul Cozzens",
+  "page": "https://ironcountyut.gov/commission",
+  "image": "https://ironcountyut.gov/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpaul-cozzens.98ec8575.jpg&w=3840&q=75",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-millard-county-bill-wright": {
+  "name": "Bill Wright",
+  "page": "https://millardcounty.gov/your-government/elected-officials/commission/",
+  "image": "https://millardcounty.gov/wp-content/uploads/2021/01/20210105_134632-e1673383349762.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-millard-county-trevor-johnson": {
+  "name": "Trevor Johnson",
+  "page": "https://millardcounty.gov/your-government/elected-officials/commission/",
+  "image": "https://millardcounty.gov/wp-content/uploads/2023/01/IMG_2737-scaled-e1673383429726.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-millard-county-vicki-lyman": {
+  "name": "Vicki Lyman",
+  "page": "https://millardcounty.gov/your-government/elected-officials/commission/",
+  "image": "https://millardcounty.gov/wp-content/uploads/2023/01/IMG_2741-scaled-e1673383471614.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-salt-lake-county-jenny-wilson": {
+  "name": "Jenny Wilson",
+  "page": "https://www.saltlakecounty.gov/mayor/",
+  "image": "https://www.saltlakecounty.gov/globalassets/1-site-files/mayor/home/mayor-jenny-wilson.jpg?&quality=90&rxy=0.34%2c0.19&width=488&height=350",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-salt-lake-county-jiro-johnson": {
+  "name": "Jiro Johnson",
+  "page": "https://www.saltlakecounty.gov/council/",
+  "image": "https://www.saltlakecounty.gov/globalassets/1-site-files/council/home/jiro-johnson.jpg?&quality=90&rxy=0.54%2c0.36&width=136&height=136",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-salt-lake-county-sheldon-stewart": {
+  "name": "Sheldon Stewart",
+  "page": "https://www.saltlakecounty.gov/council/",
+  "image": "https://www.saltlakecounty.gov/globalassets/1-site-files/council/home/sheldon-stewart-web---square-3.jpg?&quality=90&rxy=0.5,0.5&width=136&height=136",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-art-adcock": {
+  "name": "Art Adcock",
+  "page": "https://www.santaquin.gov/1202/Mayor-City-Council",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentID=983",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-brian-del-rosario": {
+  "name": "Brian Del Rosario",
+  "page": "https://www.santaquin.gov/1202/Mayor-City-Council",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentID=1032",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-dan-olson": {
+  "name": "Dan Olson",
+  "page": "https://www.santaquin.gov/1202/Mayor-City-Council",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentID=964",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-j-travis-keel": {
+  "name": "J. Travis Keel",
+  "page": "https://www.santaquin.gov/1202/Mayor-City-Council",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentID=985",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-jeff-siddoway": {
+  "name": "Jeff Siddoway",
+  "page": "https://www.santaquin.gov/1202/Mayor-City-Council",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentID=984",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-lynn-mecham": {
+  "name": "Lynn Mecham",
+  "page": "https://www.santaquin.gov/1202/Mayor-City-Council",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentID=982",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-santaquin-norm-beagley": {
+  "name": "Norm Beagley",
+  "page": "https://www.santaquin.gov/1289/City-Managers-Office",
+  "image": "https://www.santaquin.gov/ImageRepository/Document?documentId=2253",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-state-david-clark": {
+  "name": "David Clark",
+  "page": "https://psc.utah.gov/commissioners/",
+  "image": "https://psc.utah.gov/wp-content/uploads/2023/08/David-Clark-Photography-8-24-2023-scaled-1.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-state-deidre-m-henderson": {
+  "name": "Deidre M. Henderson",
+  "page": "https://ltgovernor.utah.gov/about-lt-governor-deidre-henderson/",
+  "image": "https://ltgovernor.utah.gov/wp-content/uploads/Official-portrait-2-728x1024-1.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ut-state-jefferson-moss": {
+  "name": "Jefferson Moss",
+  "page": "https://business.utah.gov/team/",
+  "image": "https://business.utah.gov/wp-content/uploads/Jefferson-Moss-2.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-state-jerry-fenn": {
+  "name": "Jerry Fenn",
+  "page": "https://psc.utah.gov/commissioners/",
+  "image": "https://psc.utah.gov/wp-content/uploads/2024/07/Jerry-Fenn-Photography-7-11-2024-scaled-1.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-state-john-s-harvey": {
+  "name": "John S. Harvey",
+  "page": "https://psc.utah.gov/commissioners/",
+  "image": "https://psc.utah.gov/wp-content/uploads/2023/08/John-Harvey-Photography-8-24-2023-scaled-1.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-state-tim-davis": {
+  "name": "Tim Davis",
+  "page": "https://deq.utah.gov/general/leadership",
+  "image": "https://deq.utah.gov/wp-content/uploads/Tim-Davis-1.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-tooele-county-erik-stromberg": {
+  "name": "Erik Stromberg",
+  "page": "https://tooeleco.gov/council/council_members.php",
+  "image": "https://tooeleco.gov/revize_photo_gallery/Council/Erik-Stromberg-291x221.jpg?t=202404081047270",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-tooele-county-jared-hamner": {
+  "name": "Jared Hamner",
+  "page": "https://tooeleco.gov/council/council_members.php",
+  "image": "https://tooeleco.gov/revize_photo_gallery/Council/Jared-Hamner-291x221.jpg?t=202404081047280",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-tooele-county-kendal-thomas": {
+  "name": "Kendal Thomas",
+  "page": "https://tooeleco.gov/council/council_members.php",
+  "image": "https://tooeleco.gov/revize_photo_gallery/Council/Kendall-Thomas-291x221.jpg?t=202404081047290",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ut-tooele-county-rachelle-custer": {
+  "name": "Rachelle Custer",
+  "page": "https://tooeleco.gov/departments/elected_officials/departments/developmentdepartments/departments/development/index.php",
+  "image": "https://tooeleco.gov/revize_photo_gallery/Departments/Development/Rachelle-Custer_291.jpg?t=202603111557340",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-tooele-county-scott-wardle": {
+  "name": "Scott Wardle",
+  "page": "https://tooeleco.gov/council/council_members.php",
+  "image": "https://tooeleco.gov/revize_photo_gallery/Council/Scott-Wardle-291x221.jpg?t=202404081047390",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-tooele-county-tye-hoffmann": {
+  "name": "Tye Hoffmann",
+  "page": "https://tooeleco.gov/council/council_members.php",
+  "image": "https://tooeleco.gov/revize_photo_gallery/Council/Tye-Hoffmann-291x221.jpg?t=202404081047410",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-utah-county-brandon-gordon": {
+  "name": "Brandon Gordon",
+  "page": "https://www.utahcounty.gov/portfolio/brandon-gordon",
+  "image": "https://www.utahcounty.gov/_next/image?url=%2Fimgs%2FelectedOfficials%2FBrandonGordon.webp&w=3840&q=75",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-utah-county-skyler-beltran": {
+  "name": "Skyler Beltran",
+  "page": "https://www.utahcounty.gov/portfolio/skyler-beltran",
+  "image": "https://www.utahcounty.gov/_next/image?url=%2Fimgs%2FelectedOfficials%2FBeltran.webp&w=3840&q=75",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-annette-harris": {
+  "name": "Annette Harris",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/AnnetteHarris2026_8x10.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-bob-bedore": {
+  "name": "Bob Bedore",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/BobBedore2026_8x10.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-chad-lamb": {
+  "name": "Chad Lamb",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/ChadLamb2026_8x10.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-dirk-burton": {
+  "name": "Dirk Burton",
+  "page": "https://www.westjordan.utah.gov/mayor/",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2024/02/DirkBurton-2024.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-jessica-wignall": {
+  "name": "Jessica Wignall",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/JessicaWignall2026_8x10.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-kayleen-whitelock": {
+  "name": "Kayleen Whitelock",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/KayleenWhitelock_8x10a-1638x2048.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-kent-shelton": {
+  "name": "Kent Shelton",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/KentShelton_8x10.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ut-west-jordan-zach-jacob": {
+  "name": "Zach Jacob",
+  "page": "https://www.westjordan.utah.gov/citycouncil/councilmembers",
+  "image": "https://www.westjordan.utah.gov/wp-content/uploads/2025/04/ZachJacob2026_8x10-1638x2048.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ }
+}

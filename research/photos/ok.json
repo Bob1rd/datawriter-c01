@@ -1,0 +1,317 @@
+{
+ "ok-canadian-county-lacey-dawson": {
+  "name": "Lacey Dawson",
+  "page": "https://www.canadiancounty.org/869/Commissioners",
+  "image": "https://www.canadiancounty.org/ImageRepository/Document?documentID=8581",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-canadian-county-tomas-manske": {
+  "name": "Tomas Manske",
+  "page": "https://www.canadiancounty.org/917/Commissioner-District-1-Tomas-Manske",
+  "image": "https://www.canadiancounty.org/ImageRepository/Document?documentID=8373",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-canadian-county-tracey-rider": {
+  "name": "Tracey Rider",
+  "page": "https://www.canadiancounty.org/949/Commissioner-District-3-Tracey-Rider",
+  "image": "https://www.canadiancounty.org/ImageRepository/Document?documentID=8372",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-anthony-archie": {
+  "name": "Anthony Archie",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_80468d97e1754ab19f19972baac1656c~mv2.jpg/v1/fill/w_296,h_370,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D2-Anthony-Archie-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-carol-bush": {
+  "name": "Carol Bush",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_e1d7094469634d099cd436ae220fe5b0~mv2.jpg/v1/crop/x_0,y_0,w_1778,h_2221/fill/w_297,h_371,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D9-Carol-Bush-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-christian-bengel": {
+  "name": "Christian Bengel",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_5c22cc0f93994c4a851f7b1df81dd0c6~mv2.jpg/v1/crop/x_0,y_1,w_1867,h_2332/fill/w_297,h_371,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D6-Christian-Bengel-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-jackie-dutton": {
+  "name": "Jackie Dutton",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_9d6ba120cd804b6f921ed6fdd61f09b0~mv2.jpg/v1/fill/w_296,h_370,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D3-Jackie-Dutton-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-karen-gilbert": {
+  "name": "Karen Gilbert",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_3966ed1032574ff4bdb2d6f19b11e822~mv2.jpg/v1/crop/x_0,y_1,w_1957,h_2445/fill/w_293,h_366,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D5-Karen-Gilbert-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-laura-bellis": {
+  "name": "Laura Bellis",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_a8b27dfbc03f457387317c65c0fd6814~mv2.jpg/v1/crop/x_0,y_2,w_3503,h_4376/fill/w_293,h_366,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D4-Laura-Bellis-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-lori-decter-wright": {
+  "name": "Lori Decter Wright",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_c682761a43f64402ae6728df84c46776~mv2.jpg/v1/crop/x_0,y_1,w_1899,h_2372/fill/w_297,h_371,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D7-Lori-Decter-Wright-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-phil-lakin-jr": {
+  "name": "Phil Lakin, Jr.",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_f027b16fec9d47ecbbaf44ce24a9d360~mv2.jpg/v1/crop/x_0,y_2,w_3190,h_3985/fill/w_297,h_371,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D8-Phil-Lakin-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-cartoosa-vanessa-hall-harper": {
+  "name": "Vanessa Hall-Harper",
+  "page": "https://www.tulsacouncil.org/councilors",
+  "image": "https://static.wixstatic.com/media/555e67_07fb1cb78d4945fa8c8e2302de4d8049~mv2.jpg/v1/fill/w_296,h_370,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D1-Vanessa-Hall-Harper-2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-mayes-county-alva-martin": {
+  "name": "Alva Martin",
+  "page": "https://mayes.okcounties.org/offices/commissioner-district-1",
+  "image": "https://mayes.okcounties.org/cache/media/thumb/alva_martin2_816.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-mayes-county-dana-thompson": {
+  "name": "Dana Thompson",
+  "page": "https://mayes.okcounties.org/offices/commissioners-executive-assistant",
+  "image": "https://mayes.okcounties.org/cache/media/thumb/dana_626.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-mayes-county-randy-pierce": {
+  "name": "Randy Pierce",
+  "page": "https://mayes.okcounties.org/offices/commissioner-district-3",
+  "image": "https://mayes.okcounties.org/cache/media/thumb/randy_pierce2_818.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-mayes-county-steve-grossman": {
+  "name": "Steve Grossman",
+  "page": "https://mayes.okcounties.org/offices/commissioner-district-2",
+  "image": "https://mayes.okcounties.org/cache/media/thumb/steve_grossman_840.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-oklahoma-county-brian-maughan": {
+  "name": "Brian Maughan",
+  "page": "https://www.oklahomacounty.org/Elected-Offices/Commissioners",
+  "image": "https://www.oklahomacounty.org/portals/0/BrianMaughan_thumbnail.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-oklahoma-county-jason-lowe": {
+  "name": "Jason Lowe",
+  "page": "https://www.oklahomacounty.org/Elected-Offices/Commissioners/District-1",
+  "image": "https://www.oklahomacounty.org/Portals/0/DNNGalleryPro/uploads/2025/6/16/commissionerD1_JasonLowe_1.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ok-oklahoma-county-jennifer-mayo": {
+  "name": "Jennifer Mayo",
+  "page": "https://www.oklahomacounty.org/Elected-Offices/Commissioners",
+  "image": "https://www.oklahomacounty.org/portals/0/d3-commissioner_jenniferMayo_thumbnail.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-osage-county-anthony-hudson": {
+  "name": "Anthony Hudson",
+  "page": "https://osage.okcounties.org/offices/commissioner-district-1",
+  "image": "https://osage.okcounties.org/cache/media/thumb/anthony_1277.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-osage-county-chad-ray": {
+  "name": "Chad Ray",
+  "page": "https://osage.okcounties.org/offices/commissioner-district-3",
+  "image": "https://osage.okcounties.org/cache/media/thumb/resized_20221009_104928.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-osage-county-steve-talburt": {
+  "name": "Steve Talburt",
+  "page": "https://osage.okcounties.org/offices/commissioner-district-2",
+  "image": "https://osage.okcounties.org/cache/media/thumb/steve_talburt_2_1321.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-byron-schlomach": {
+  "name": "Byron Schlomach",
+  "page": "https://www.piedmont-ok.gov/180/City-Council",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=674",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-jonathan-hisey": {
+  "name": "Jonathan Hisey",
+  "page": "https://www.piedmont-ok.gov/180/City-Council",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=655",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-joshua-williams": {
+  "name": "Joshua Williams",
+  "page": "https://www.piedmont-ok.gov/directory.aspx",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=652",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-julie-steele": {
+  "name": "Julie Steele",
+  "page": "https://www.piedmont-ok.gov/directory.aspx",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=764",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-kurt-mayabb": {
+  "name": "Kurt Mayabb",
+  "page": "https://www.piedmont-ok.gov/180/City-Council",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=451",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-matthew-myers": {
+  "name": "Matthew Myers",
+  "page": "https://www.piedmont-ok.gov/180/City-Council",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=824",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-rob-jones": {
+  "name": "Rob Jones",
+  "page": "https://www.piedmont-ok.gov/180/City-Council",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=675",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-piedmont-ron-cardwell": {
+  "name": "Ron Cardwell",
+  "page": "https://www.piedmont-ok.gov/180/City-Council",
+  "image": "https://www.piedmont-ok.gov/ImageRepository/Document?documentID=656",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-beau-wilson": {
+  "name": "Beau Wilson",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=4547",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-brian-jackson": {
+  "name": "Brian Jackson",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=4544",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-cody-worrell": {
+  "name": "Cody Worrell",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=4548",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-erik-stuckey": {
+  "name": "Erik Stuckey",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=5777",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-jim-spoon": {
+  "name": "Jim Spoon",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=6212",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-matt-barnett": {
+  "name": "Matt Barnett",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=4542",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-mike-burdge": {
+  "name": "Mike Burdge",
+  "page": "https://www.sandspringsok.gov/234/Council-Members",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=4543",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ok-sand-springs-mike-carter": {
+  "name": "Mike Carter",
+  "page": "https://www.sandspringsok.gov/114/City-Manager",
+  "image": "https://www.sandspringsok.gov/ImageRepository/Document?documentID=4277",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-state-brian-bingman": {
+  "name": "Brian Bingman",
+  "page": "https://oklahoma.gov/occ/about/commissioners.html",
+  "image": "https://oklahoma.gov/occ/about/commissioners/_jcr_content/responsivegrid/image_copy.coreimg.jpeg/1737048404929/commissioner-brian-bingman-crop.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-state-john-budd": {
+  "name": "John Budd",
+  "page": "https://www.okcommerce.gov/about-us/",
+  "image": "https://i0.wp.com/www.okcommerce.gov/wp-content/uploads/John-Budd.jpg?fit=360%2C420&quality=80&ssl=1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-state-kim-david": {
+  "name": "Kim David",
+  "page": "https://oklahoma.gov/occ/about/commissioners.html",
+  "image": "https://oklahoma.gov/occ/about/commissioners/_jcr_content/responsivegrid/image_copy_copy_738095580.coreimg.jpeg/1680725241676/commissioner-kim-david.jpeg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ok-state-todd-hiett": {
+  "name": "Todd Hiett",
+  "page": "https://oklahoma.gov/occ/about/commissioners.html",
+  "image": "https://oklahoma.gov/occ/about/commissioners/_jcr_content/responsivegrid/image_copy_copy.coreimg.jpeg/1685482388899/hiett-portrait-for-homepage.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-tulsa-county-kelly-dunkerley": {
+  "name": "Kelly Dunkerley",
+  "page": "https://www2.tulsacounty.org/government/elected-officials/kelly-dunkerley/",
+  "image": "https://www2.tulsacounty.org/media/fvxj0uzj/dunkerley-heashot-pdf.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ok-wagoner-county-james-hanning": {
+  "name": "James Hanning",
+  "page": "https://www.wagonercounty.ok.gov/289/District-One---Commissioner-James-Hannin",
+  "image": "https://www.wagonercounty.ok.gov/ImageRepository/Document?documentID=4799",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ok-wagoner-county-tim-kelley": {
+  "name": "Tim Kelley",
+  "page": "https://www.wagonercounty.ok.gov/334/Board-of-County-Commissioners",
+  "image": "https://www.wagonercounty.ok.gov/ImageRepository/Document?documentID=2658",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

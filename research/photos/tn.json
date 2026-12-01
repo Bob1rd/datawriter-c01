@@ -1,0 +1,100 @@
+{
+ "tn-coffee-county-amanda-levieux": {
+  "name": "Amanda LeVieux",
+  "page": "https://www.coffeecountytn.gov/Directory.aspx",
+  "image": "https://www.coffeecountytn.gov/ImageRepository/Document?documentID=7393",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-coffee-county-dowe-jones": {
+  "name": "Dowe Jones",
+  "page": "https://www.coffeecountytn.gov/Directory.aspx",
+  "image": "https://www.coffeecountytn.gov/ImageRepository/Document?documentID=7227",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-coffee-county-jeff-perry": {
+  "name": "Jeff Perry",
+  "page": "https://www.coffeecountytn.gov/Directory.aspx",
+  "image": "https://www.coffeecountytn.gov/ImageRepository/Document?documentID=7246",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-coffee-county-mark-brothers": {
+  "name": "Mark Brothers",
+  "page": "https://www.coffeecountytn.gov/Directory.aspx",
+  "image": "https://www.coffeecountytn.gov/ImageRepository/Document?documentID=7247",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-coffee-county-rose-ann-carden-smith": {
+  "name": "Rose Ann Carden Smith",
+  "page": "https://www.coffeecountytn.gov/Directory.aspx",
+  "image": "https://www.coffeecountytn.gov/ImageRepository/Document?documentID=6247",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tn-hamilton-county-joshua-wichman": {
+  "name": "Joshua Wichman",
+  "page": "https://www.hamiltontn.gov/Directory.aspx#representatives",
+  "image": "https://www.hamiltontn.gov/images/Portraits/CommissionerWichman.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tn-hamilton-county-katherlyn-geter": {
+  "name": "Katherlyn Geter",
+  "page": "https://www.hamiltontn.gov/Directory.aspx#representatives",
+  "image": "https://www.hamiltontn.gov/images/Portraits/CommissionerGeter.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tn-lawrence-county-david-morgan": {
+  "name": "David Morgan",
+  "page": "https://lawrencecountytn.gov/government/county-executive/",
+  "image": "https://lawrencecountytn.gov/wp-content/uploads/2025/08/IMG_9921-2.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tn-manchester-donny-parsley": {
+  "name": "Donny Parsley",
+  "page": "https://www.cityofmanchestertn.gov/government/boards.php",
+  "image": "https://www.cityofmanchestertn.gov/Donny%20-%20Copy.jpg?t=202606290924460",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tn-manchester-james-threet": {
+  "name": "James Threet",
+  "page": "https://www.cityofmanchestertn.gov/government/boards.php",
+  "image": "https://www.cityofmanchestertn.gov/James%20-%20Copy.jpg?t=202606290926520",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tn-manchester-joey-hobbs": {
+  "name": "Joey Hobbs",
+  "page": "https://www.cityofmanchestertn.gov/government/boards.php",
+  "image": "https://www.cityofmanchestertn.gov/Images/Government/Board%20of%20Mayor%20and%20Aldermen/Mayor%20Joey%20Hobbs.jpeg?t=202606261607050",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tn-manchester-paul-thornton": {
+  "name": "Paul Thornton",
+  "page": "https://www.cityofmanchestertn.gov/government/boards.php",
+  "image": "https://www.cityofmanchestertn.gov/Paul%20Thornton.jpg?t=202609021248090",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tn-manchester-ryan-french": {
+  "name": "Ryan French",
+  "page": "https://www.cityofmanchestertn.gov/government/boards.php",
+  "image": "https://www.cityofmanchestertn.gov/Ryan%20-%20Copy.jpg?t=202606290925190",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tn-mcminnville-ryle-chastain": {
+  "name": "Ryle Chastain",
+  "page": "https://www.mcminnvilletn.gov/city_government/board_of_mayor_and_aldermen/alderman_ryle_chastain.php",
+  "image": "https://www.mcminnvilletn.gov/McMinnvilleAlderman-4132%20Chastain-min.jpg?t=201812061547100",
+  "match": "last",
+  "read": "2026-12-01"
+ }
+}

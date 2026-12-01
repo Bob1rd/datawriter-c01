@@ -1,0 +1,184 @@
+{
+ "mo-callaway-county-curt-warfield": {
+  "name": "Curt Warfield",
+  "page": "https://callawaycounty.org/commission/",
+  "image": "https://callawaycounty.org/wp-content/uploads/2024/11/Curtis-Warfield-Jr.-Image.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "mo-jefferson-county-billy-crow-jr": {
+  "name": "Billy Crow Jr.",
+  "page": "https://www.jeffcomo.gov/404/District-2---Billy-Crow",
+  "image": "https://www.jeffcomo.gov/ImageRepository/Document?documentId=15615",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-nodaway-county-chris-burns": {
+  "name": "Chris Burns",
+  "page": "https://nodawaycountymo.us/county-offices/north-district-commissioner/",
+  "image": "https://nodawaycountymo.us/wp-content/uploads/2024/01/Screenshot-2024-01-22-at-8.47.26 AM.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mo-smithville-damien-boley": {
+  "name": "Damien Boley",
+  "page": "https://www.smithvillemo.org/government/aldermen/index.php",
+  "image": "https://www.smithvillemo.org/bus-directory/Government/Aldermen/Damien%20Boley%20-%20Copy.jpg?t=202505080842030",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-smithville-dan-hartman": {
+  "name": "Dan Hartman",
+  "page": "https://www.smithvillemo.org/government/aldermen/index.php",
+  "image": "https://www.smithvillemo.org/bus-directory/Government/Aldermen/Dan%20Hartman%20-%20Copy.jpg?t=202508191614250",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-smithville-kelly-kobylski": {
+  "name": "Kelly Kobylski",
+  "page": "https://www.smithvillemo.org/government/aldermen/index.php",
+  "image": "https://www.smithvillemo.org/bus-directory/Government/Aldermen/Kelly%20Kobylski%20-%20Copy.jpg?t=202505080842040",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-smithville-marvin-atkins": {
+  "name": "Marvin Atkins",
+  "page": "https://www.smithvillemo.org/government/aldermen/index.php",
+  "image": "https://www.smithvillemo.org/bus-directory/Government/Aldermen/Marvin%20Atkins%20-%20Copy.jpg?t=202505080842050",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-smithville-melissa-wilson": {
+  "name": "Melissa Wilson",
+  "page": "https://www.smithvillemo.org/government/aldermen/index.php",
+  "image": "https://www.smithvillemo.org/bus-directory/Government/Aldermen/Melissa%20Wilson%20-%20Copy.jpg?t=202505080842050",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-smithville-robert-hedgecorth": {
+  "name": "Robert Hedgecorth",
+  "page": "https://www.smithvillemo.org/government/aldermen/index.php",
+  "image": "https://www.smithvillemo.org/bus-directory/Robert%20Hedgecorth%202.png?t=202610211332540",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-alisha-sonnier": {
+  "name": "Alisha Sonnier",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1561",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Sonnier%20headshot%202025.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-anne-schweitzer": {
+  "name": "Anne Schweitzer",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1543",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Schweitzer-ward-13.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-bret-narayan": {
+  "name": "Bret Narayan",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1532",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Narayan_Bret_2136.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-daniela-velazquez": {
+  "name": "Daniela Velazquez",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1560",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Jharderphotography01.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-jami-cox-antwi": {
+  "name": "Jami Cox Antwi",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1567",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Ald.%20Antwi.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-laura-keys": {
+  "name": "Laura Keys",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1556",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Keys_Laura_4733.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-matt-devoti": {
+  "name": "Matt Devoti",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1566",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Devoti1.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-michael-browning": {
+  "name": "Michael Browning",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1558",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Browning3.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-pamela-boyd": {
+  "name": "Pamela Boyd",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1518",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/boyd-pamela-ward-27-profile-250px.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-rasheen-aldridge": {
+  "name": "Rasheen Aldridge",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1559",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/image_50408961.JPG",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-shameem-clark-hubbard": {
+  "name": "Shameem Clark Hubbard",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1533",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/10th%20Ward%20Photo1.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-shane-cohn": {
+  "name": "Shane Cohn",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1324",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Cohn_Shane_6619.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-sharon-tyus": {
+  "name": "Sharon Tyus",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1300",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Tyus_Sharon_8491.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-st-louis-thomas-oldenburg": {
+  "name": "Thomas Oldenburg",
+  "page": "https://www.stlouis-mo.gov/government/departments/aldermen/representation/profile.cfm?id=1516",
+  "image": "https://www.stlouis-mo.gov/government/elected-officials/upload/profile/Oldenburg_Thomas_9448.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mo-state-glen-kolkmeyer": {
+  "name": "Glen Kolkmeyer",
+  "page": "https://psc.mo.gov/Commissioners",
+  "image": "https://psc.mo.gov/CMSInternetData/images/Commissioners/Glen%20Kolkmeyer%202024.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mo-state-john-p-mitchell": {
+  "name": "John P. Mitchell",
+  "page": "https://psc.mo.gov/Commissioners",
+  "image": "https://psc.mo.gov/CMSInternetData/images/Commissioners/John%20Mitchell.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mo-state-maida-j-coleman": {
+  "name": "Maida J. Coleman",
+  "page": "https://psc.mo.gov/Commissioners",
+  "image": "https://psc.mo.gov/CMSInternetData/images/Commissioners/Maida%20Coleman%202024.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

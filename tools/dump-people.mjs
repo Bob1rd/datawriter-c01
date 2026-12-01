@@ -2,7 +2,7 @@
 // pages their portrait may be read from. Used by tools/build-photos.py.
 //
 //   node tools/dump-people.mjs > people.json
-import { readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { photoId } from './photo-id.mjs';
@@ -21,12 +21,17 @@ for (const f of readdirSync(dir).filter((x) => /^[a-z]{2}\.js$/.test(x)).sort())
       pages: [...new Set(pages.filter((u) => /^https?:\/\//.test(u || '')))],
     });
   };
-  for (const p of (m.STATE && m.STATE.leaders) || []) add(p, 'state', 'STATE', '', [p.url]);
+  // After a person's own page come the other official pages read for the same record. A portrait is taken
+  // only from an image the page ties to the person's name, so a page about someone else yields nothing.
+  const stateFile = join(root, 'research', 'state', `${st}.json`);
+  const stateSources = existsSync(stateFile) ? JSON.parse(readFileSync(stateFile, 'utf8')).sources || [] : [];
+  for (const p of (m.STATE && m.STATE.leaders) || []) add(p, 'state', 'STATE', '', [p.url, ...stateSources]);
   const walk = (key, rec, scope) => {
     const list = (x) => (Array.isArray(x) ? x : x ? [x] : []);
-    for (const p of list(rec.leaders)) add(p, scope, key, rec.governmentType || '', [p.url, rec.leadershipPage]);
-    for (const b of list(rec.bodies)) for (const p of list(b.members)) add(p, scope, key, b.name || '', [p.url, b.url, b.role === 'governing' ? rec.leadershipPage : '']);
-    for (const p of list(rec.staff)) add(p, scope, key, 'staff', [p.url]);
+    const more = list(rec.sources).slice(0, 12);
+    for (const p of list(rec.leaders)) add(p, scope, key, rec.governmentType || '', [p.url, rec.leadershipPage, ...more]);
+    for (const b of list(rec.bodies)) for (const p of list(b.members)) add(p, scope, key, b.name || '', [p.url, b.url, b.role === 'governing' ? rec.leadershipPage : '', ...more]);
+    for (const p of list(rec.staff)) add(p, scope, key, 'staff', [p.url, ...more]);
   };
   for (const [k, rec] of Object.entries(m.COUNTIES || {})) walk(k, rec, k);
   for (const [k, rec] of Object.entries(m.MUNIS || {})) walk(k, rec, k.split('|').pop());

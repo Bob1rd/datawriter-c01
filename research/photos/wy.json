@@ -1,0 +1,37 @@
+{
+ "wy-state-chris-boswell": {
+  "name": "Chris Boswell",
+  "page": "https://psc.wyo.gov/about-us/commissioners",
+  "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQckdhFND4CnWVAnfX1-Mf_qzLhUSquCn1bIjSyBwRMizCtSHRY8i5U6Txh7e8eW1FWitxtD88mJGCCUwasopThLxYDdupNW3ne6teTHS0yFq6sorab5OkTj0jKVm76uO1pAKs-yZIVSQRRiuh-pCur3wq6dJYtgjO4OvA-MdfzFLDRyOVCK_oA0_xE1mmOH5MbrSIn-OfAMH6d-ra9k49zvuKm18oJihLkN4_yz6a4=w1280",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wy-state-chris-petrie": {
+  "name": "Chris Petrie",
+  "page": "https://psc.wyo.gov/about-us/commissioners",
+  "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQf8xrLwGBxZYzdg87abBqD6fPMZwRof3X_Ybqo6vHgCIrzUSOYPsLAbk7dLCI4_t2PbvtbelDy2w2NmCBzttVNH6tLnAUH75lHbPoA6k75b3r-Er7X6moZrMkwoou7TW6eZAkwAetlT-4JvvxH4EWzj1QcGMxBAHvF8AWSGmKNZIhdBoJ_9rgBFSONP1GIFI1tLQjV55A7MFgFCkJ89nSowMkIulH1Br2NxKSx_mEc=w1280",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wy-state-josh-dorrell": {
+  "name": "Josh Dorrell",
+  "page": "https://wyomingbusiness.org/about/team/",
+  "image": "https://wyomingbusiness.org/wp-content/uploads/2021/11/josh-dorrell.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wy-state-mike-robinson": {
+  "name": "Mike Robinson",
+  "page": "https://psc.wyo.gov/about-us/commissioners",
+  "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQc7_I0Udk7LsDPp4eqs2xx602m7BqtB7PzaXGgdHm5s3k1Jw01VTJXpG-f3GttTQPUn9ItQLV7bd2-baJLpccmHieNYkiWxhJD291ExKl_ZbF6TLq5CMKCNHcpY7Fx6iHWHanccbJhIkx4xNpvanN2pVsZ7UwgUYdPS2zVIXDRp4YnE1u_0dLkx2WqkReyJxtdwyUJktUtg237MCn5Wqp-BP_XVgsZ10tENjIWkjn8=w1280",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wy-state-nancy-vehr": {
+  "name": "Nancy Vehr",
+  "page": "https://deq.wyoming.gov/about/meet-the-director/",
+  "image": "http://deq.wyoming.gov/wp-content/uploads/2021/08/2016_vehr_nancy_6248e2.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ }
+}

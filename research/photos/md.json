@@ -1,0 +1,317 @@
+{
+ "md-allegany-county-david-j-caporale": {
+  "name": "David J. Caporale",
+  "page": "https://alleganygov.org/377/Board-of-County-Commissioners",
+  "image": "https://alleganygov.org/ImageRepository/Document?documentID=7125",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-allegany-county-william-r-atkinson": {
+  "name": "William R. Atkinson",
+  "page": "https://alleganygov.org/377/Board-of-County-Commissioners",
+  "image": "https://alleganygov.org/ImageRepository/Document?documentID=7124",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-baltimore-city-brandon-m-scott": {
+  "name": "Brandon M. Scott",
+  "page": "https://mayor.baltimorecity.gov/",
+  "image": "https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/styles/block_with_image_2x/public/2025-10/mayor_scott_2025_v2.png.webp?h=45681e9d&itok=8ZIdpGPu",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-baltimore-county-michael-p-mike-ertel": {
+  "name": "Michael P. (Mike) Ertel",
+  "page": "https://countycouncil.baltimorecountymd.gov/",
+  "image": "https://countycouncil.baltimorecountymd.gov/wp-content/uploads/2024/02/mike-ertel.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-catherine-m-grasso": {
+  "name": "Catherine M. Grasso",
+  "page": "https://www.calvertcountymd.gov/3557/Grasso-Catherine",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41188",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-chris-gadway": {
+  "name": "Chris Gadway",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=205",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=37403",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-dale-weems": {
+  "name": "Dale Weems",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=205",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=47491",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-earl-f-buddy-hance": {
+  "name": "Earl F. \"Buddy\" Hance",
+  "page": "https://www.calvertcountymd.gov/1697/Hance-Earl-Buddy",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41193",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-gregory-kernan": {
+  "name": "Gregory Kernan",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=205",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41530",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-james-s-mcqueen-sr": {
+  "name": "James S. McQueen Sr.",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=205",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=45580",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-jerry-clark": {
+  "name": "Jerry Clark",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=206",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=45759",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-john-toohey": {
+  "name": "John Toohey",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=205",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41528",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-mark-c-cox-sr": {
+  "name": "Mark C. Cox, Sr.",
+  "page": "https://www.calvertcountymd.gov/3559/Cox-Mark",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41189",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-mike-hart": {
+  "name": "Mike Hart",
+  "page": "https://www.calvertcountymd.gov/142/Hart-Mike",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41192",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-robert-carpenter": {
+  "name": "Robert Carpenter",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=206",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41754",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-ronald-scott": {
+  "name": "Ronald Scott",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=206",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=50959",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-thomas-ireland": {
+  "name": "Thomas Ireland",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=206",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41756",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-calvert-county-wilson-freeland": {
+  "name": "Wilson Freeland",
+  "page": "https://www.calvertcountymd.gov/m/directory/department?did=205",
+  "image": "https://www.calvertcountymd.gov/ImageRepository/Document?documentID=41532",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-cecil-county-alfred-g-al-miller": {
+  "name": "Alfred G. (Al) Miller",
+  "page": "https://www.cecilcountymd.gov/Directory.aspx?DID=86",
+  "image": "https://www.cecilcountymd.gov/ImageRepository/Document?documentID=3481",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-cecil-county-d-robert-bob-meffley": {
+  "name": "D. Robert (Bob) Meffley",
+  "page": "https://www.cecilcountymd.gov/Directory.aspx?DID=86",
+  "image": "https://www.cecilcountymd.gov/ImageRepository/Document?documentID=3497",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-cecil-county-dawn-k-branch": {
+  "name": "Dawn K. Branch",
+  "page": "https://www.cecilcountymd.gov/Directory.aspx?DID=86",
+  "image": "https://www.cecilcountymd.gov/ImageRepository/Document?documentID=3493",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-cecil-county-donna-r-culberson": {
+  "name": "Donna R. Culberson",
+  "page": "https://www.cecilcountymd.gov/Directory.aspx?DID=86",
+  "image": "https://www.cecilcountymd.gov/ImageRepository/Document?documentID=3503",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-cecil-county-rebecca-hamilton": {
+  "name": "Rebecca Hamilton",
+  "page": "https://www.cecilcountymd.gov/Directory.aspx?DID=86",
+  "image": "https://www.cecilcountymd.gov/ImageRepository/Document?documentID=3498",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-frederick-county-kavonte-duckett": {
+  "name": "Kavonte Duckett",
+  "page": "https://frederickcountymd.gov/8437/Vice-President-Kavont-Duckett---District",
+  "image": "https://frederickcountymd.gov/ImageRepository/Document?documentID=341629",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-howard-county-christiana-rigby": {
+  "name": "Christiana Rigby",
+  "page": "https://cc.howardcountymd.gov/",
+  "image": "https://cc.howardcountymd.gov/sites/default/files/styles/medium/public/2023-03/Christiana%20Rigby.png?itok=Fwbh2DrC",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-howard-county-david-yungmann": {
+  "name": "David Yungmann",
+  "page": "https://cc.howardcountymd.gov/",
+  "image": "https://cc.howardcountymd.gov/sites/default/files/styles/medium/public/2023-03/David_Yungmann_400x313.png?itok=D74mSsoP",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-howard-county-deb-jung": {
+  "name": "Deb Jung",
+  "page": "https://cc.howardcountymd.gov/",
+  "image": "https://cc.howardcountymd.gov/sites/default/files/styles/medium/public/2023-03/Deb%20Jung.png?itok=zv_EnVId",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-howard-county-liz-walsh": {
+  "name": "Liz Walsh",
+  "page": "https://cc.howardcountymd.gov/",
+  "image": "https://cc.howardcountymd.gov/sites/default/files/styles/medium/public/2023-03/Liz%20Walsh.png?itok=rkCr8IEm",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-howard-county-opel-jones": {
+  "name": "Opel Jones",
+  "page": "https://cc.howardcountymd.gov/",
+  "image": "https://cc.howardcountymd.gov/sites/default/files/styles/medium/public/2023-03/Opel%20Jones.png?itok=0wwa3cio",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-montgomery-county-artie-harris": {
+  "name": "Artie Harris",
+  "page": "https://montgomeryplanningboard.org/meet-the-board/",
+  "image": "https://montgomeryplanningboard.org/wp-content/uploads/2026/06/Harris_Artie_Planning-Board_AV_251113_135427-490x490.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-montgomery-county-james-hedrick": {
+  "name": "James Hedrick",
+  "page": "https://montgomeryplanningboard.org/meet-the-board/",
+  "image": "https://montgomeryplanningboard.org/wp-content/uploads/2026/06/Hedrick_James_Planning-Board_AV_251113_135289-490x490.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-montgomery-county-josh-linden": {
+  "name": "Josh Linden",
+  "page": "https://montgomeryplanningboard.org/meet-the-board/",
+  "image": "https://montgomeryplanningboard.org/wp-content/uploads/2026/06/Linden_Josh_Planning-Board_AV_251113_135359-490x490.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-montgomery-county-mitra-pedoeem": {
+  "name": "Mitra Pedoeem",
+  "page": "https://montgomeryplanningboard.org/meet-the-board/",
+  "image": "https://montgomeryplanningboard.org/wp-content/uploads/2025/12/Pedoeem_Mitra_Planning-Board_AV_251113_135447-490x490.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-montgomery-county-shawn-bartley": {
+  "name": "Shawn Bartley",
+  "page": "https://montgomeryplanningboard.org/meet-the-board/",
+  "image": "https://montgomeryplanningboard.org/wp-content/uploads/2025/12/Bartley_Shawn_Planning-Board_AV_251113_135379-1-490x490.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "md-prince-george-s-county-aisha-n-braveboy": {
+  "name": "Aisha N. Braveboy",
+  "page": "https://www.princegeorgescountymd.gov/767",
+  "image": "https://www.princegeorgescountymd.gov/sites/default/files/styles/coh_x_large/public/media-image/aBraveboy_headshot.jpg.webp?itok=bRtN9IAb",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-state-bonnie-a-suchman": {
+  "name": "Bonnie A. Suchman",
+  "page": "https://psc.maryland.gov/about/commissioners/",
+  "image": "https://psc.maryland.gov/wp-content/uploads/2025/11/Bonnie-A-Suchman-681x1024-1-399x600.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-state-frederick-h-hoover": {
+  "name": "Frederick H. Hoover",
+  "page": "https://psc.maryland.gov/about/commissioners/",
+  "image": "https://psc.maryland.gov/wp-content/uploads/2025/11/Frederick-H-Hoover-768x1011-1.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-state-odogwu-obi-linton": {
+  "name": "Odogwu Obi Linton",
+  "page": "https://psc.maryland.gov/about/commissioners/",
+  "image": "https://psc.maryland.gov/wp-content/uploads/2025/11/Commissioner-Obi-Linton-400x600.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-state-ryan-c-mclean": {
+  "name": "Ryan C. McLean",
+  "page": "https://psc.maryland.gov/about/commissioners/",
+  "image": "https://psc.maryland.gov/wp-content/uploads/2025/11/Commissioner-Ryan-C.-McLean-768x1024-1-450x600.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-wicomico-county-a-david-ennis": {
+  "name": "A. David Ennis",
+  "page": "https://www.wicomicocounty.org/185/County-Council",
+  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=15430",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-wicomico-county-james-m-winn": {
+  "name": "James M. Winn",
+  "page": "https://www.wicomicocounty.org/185/County-Council",
+  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12436",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-wicomico-county-jeffrey-e-merritt": {
+  "name": "Jeffrey E. Merritt",
+  "page": "https://www.wicomicocounty.org/185/County-Council",
+  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12437",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "md-wicomico-county-john-t-cannon": {
+  "name": "John T. Cannon",
+  "page": "https://www.wicomicocounty.org/185/County-Council",
+  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12439",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "md-wicomico-county-joseph-holloway": {
+  "name": "Joseph Holloway",
+  "page": "https://www.wicomicocounty.org/185/County-Council",
+  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12438",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "md-wicomico-county-joshua-a-hastings": {
+  "name": "Joshua A. Hastings",
+  "page": "https://www.wicomicocounty.org/185/County-Council",
+  "image": "https://www.wicomicocounty.org/ImageRepository/Document?documentId=12440",
+  "match": "last",
+  "read": "2026-12-01"
+ }
+}

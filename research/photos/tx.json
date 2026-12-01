@@ -1,0 +1,1962 @@
+{
+ "tx-angelina-county-keith-wright": {
+  "name": "Keith Wright",
+  "page": "https://www.angelinacounty.net/cojudge/",
+  "image": "https://www.angelinacounty.net/wp-content/uploads/2022/03/kwright.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-austin-county-tim-lapham": {
+  "name": "Tim Lapham",
+  "page": "https://www.austincounty.com/page/austin.County.Judge",
+  "image": "https://www.austincounty.com/upload/page/0083/Judge%202023.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-bastrop-county-butch-carmack": {
+  "name": "Butch Carmack",
+  "page": "https://www.bastropcounty.gov/page/com.pct_1",
+  "image": "https://www.bastropcounty.gov/upload/page/0124/widgets/image/005625/Butchcarmack.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-bastrop-county-clara-beckett": {
+  "name": "Clara Beckett",
+  "page": "https://www.bastropcounty.gov/page/com.pct_2",
+  "image": "https://www.bastropcounty.gov/upload/page/0125/widgets/image/005628/Beckett2.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-bastrop-county-david-glass": {
+  "name": "David Glass",
+  "page": "https://www.bastropcounty.gov/page/com.pct_4",
+  "image": "https://www.bastropcounty.gov/upload/page/0127/widgets/image/005634/DavidGlass.jpeg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-bastrop-county-mark-meuth": {
+  "name": "Mark Meuth",
+  "page": "https://www.bastropcounty.gov/page/com.pct_3",
+  "image": "https://www.bastropcounty.gov/upload/page/0126/widgets/image/005624/Meuth1.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-bell-county-david-blackburn": {
+  "name": "David Blackburn",
+  "page": "https://www.bellcountytx.com/county_government/commissioners_court/county_judge.php",
+  "image": "https://www.bellcountytx.com/county_government/commissioners_court/images/Blackburn_2019.jpg?t=201906251700550",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-bell-county-greg-reynolds": {
+  "name": "Greg Reynolds",
+  "page": "https://www.bellcountytx.com/county_government/commissioners_court/precinct_3.php",
+  "image": "https://www.bellcountytx.com/county_government/commissioners_court/images/Reynolds_2.jpg?t=202501021141260",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-bell-county-russell-schneider": {
+  "name": "Russell Schneider",
+  "page": "https://www.bellcountytx.com/county_government/commissioners_court/precinct_1.php",
+  "image": "https://www.bellcountytx.com/county_government/commissioners_court/images/Russell%20Schneider_1.jpg?t=201902151731520",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bexar-county-peter-sakai": {
+  "name": "Peter Sakai",
+  "page": "https://www.bexar.org/1127/Bexar-County-Judge-Peter-Sakai",
+  "image": "https://www.bexar.org/ImageRepository/Document?documentId=35930",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bexar-county-tommy-calvert": {
+  "name": "Tommy Calvert",
+  "page": "https://www.bexar.org/719/Precinct-4-Commissioner-Tommy-Calvert",
+  "image": "https://www.bexar.org/ImageRepository/Document?documentID=2348",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bosque-county-larry-shotgun-philipp": {
+  "name": "Larry \"Shotgun\" Philipp",
+  "page": "https://www.bosquecounty.gov/174/County-Commissioners",
+  "image": "https://www.bosquecounty.gov/ImageRepository/Document?documentID=2089",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bosque-county-terry-townley": {
+  "name": "Terry Townley",
+  "page": "https://www.bosquecounty.gov/174/County-Commissioners",
+  "image": "https://www.bosquecounty.gov/ImageRepository/Document?documentID=2086",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bowie-county-james-strain": {
+  "name": "James Strain",
+  "page": "https://www.bowiecounty.org/1194/Commissioners",
+  "image": "https://www.bowiecounty.org/ImageRepository/Document?documentID=607",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bowie-county-mike-carter": {
+  "name": "Mike Carter",
+  "page": "https://www.bowiecounty.org/1194/Commissioners",
+  "image": "https://www.bowiecounty.org/ImageRepository/Document?documentID=608",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bowie-county-sammy-stone": {
+  "name": "Sammy Stone",
+  "page": "https://www.bowiecounty.org/1194/Commissioners",
+  "image": "https://www.bowiecounty.org/ImageRepository/Document?documentID=605",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bowie-county-tom-whitten": {
+  "name": "Tom Whitten",
+  "page": "https://www.bowiecounty.org/1194/Commissioners",
+  "image": "https://www.bowiecounty.org/ImageRepository/Document?documentID=606",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brazoria-county-david-linder": {
+  "name": "David Linder",
+  "page": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_4/index.php",
+  "image": "https://www.brazoriacountytx.gov/website_assets/David%20Linder%20webpage.png?t=202608121630060",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brazoria-county-jay-burridge": {
+  "name": "Jay Burridge",
+  "page": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_1/index.php",
+  "image": "https://www.brazoriacountytx.gov/Images/Government/Commissioners%20Court/Commissioner%20Precinct%201/Jay%20Burridge.jpg?t=202606090704480",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brazoria-county-stacy-adams": {
+  "name": "Stacy Adams",
+  "page": "https://www.brazoriacountytx.gov/government/commissioners_court/commissioner_precinct_3/index.php",
+  "image": "https://www.brazoriacountytx.gov/Images/Government/Commissioners%20Court/Commissioner%20Precinct%203/Stacy%20Adams.jpg?t=202606090819170",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-adonna-saunders": {
+  "name": "Adonna Saunders",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/adonna-saunders-8a0a2984-400x400.jpg?t=202406030338490",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-albert-wright": {
+  "name": "Albert Wright",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/albert-wright-idea-9449-400x400.jpeg?t=202601271509410",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-atwood-c-kenjura": {
+  "name": "Atwood C. Kenjura",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/atwood-kenjura-idea-cx6a5561-400x400.jpeg?t=202405131029020",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-clint-kolby": {
+  "name": "Clint Kolby",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/400x400-headshots-25-ckolby.jpg?t=202509301033460",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-leah-cook": {
+  "name": "Leah Cook",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/400x400-headshots-15-leah-cook.jpg?t=202502211212360",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-megan-mainer": {
+  "name": "Megan Mainer",
+  "page": "https://www.cityofbrenham.org/city_government/administration/index.php",
+  "image": "https://www.cityofbrenham.org/images/400x400-headshots-23-mmainer.jpeg?t=202604081004010",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-paul-f-laroche-iii": {
+  "name": "Paul F. LaRoche, III",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/idea-CX6A5433-paul-laroche-400x400.jpeg?t=202511061401020",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-stephanie-doland": {
+  "name": "Stephanie Doland",
+  "page": "https://www.cityofbrenham.org/departments/development_services/index.php",
+  "image": "https://www.cityofbrenham.org/images/staff/165x165-contact-image-4-sdoland.jpg?t=202407221222090",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-brenham-steve-soman": {
+  "name": "Steve Soman",
+  "page": "https://www.cityofbrenham.org/city_government/mayor_and_council/index.php",
+  "image": "https://www.cityofbrenham.org/revize_photo_gallery/Administration/400x400-headshots-22-ssoman.jpeg?t=202603091132050",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-bobby-gutierrez": {
+  "name": "Bobby Gutierrez",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/kulmodab/mayorbobbygutierrez.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-james-edge": {
+  "name": "James Edge",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/cw3hjbxs/jamesedge.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-jared-salvato": {
+  "name": "Jared Salvato",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/sctl3100/jaredsalvato.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-kevin-boriskie": {
+  "name": "Kevin Boriskie",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/b0xd1knd/kevinboriskie.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-marca-ewers-shurtleff": {
+  "name": "Marca Ewers-Shurtleff",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/zk0jzkcw/marcaewers-shurtleff.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-paul-torres": {
+  "name": "Paul Torres",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/wrwdtd2r/paultorres.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-bryan-ray-arrington": {
+  "name": "Ray Arrington",
+  "page": "https://www.bryantx.gov/mayor-city-council/",
+  "image": "https://www.bryantx.gov/media/d52hf4gy/rayarrington.jpg?width=450&height=600&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-cameron-county-david-a-garza": {
+  "name": "David A. Garza",
+  "page": "https://www.cameroncountytx.gov/county-commissioners/",
+  "image": "https://www.cameroncountytx.gov/wp-content/uploads/2023/02/cccp3-1.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-cameron-county-eddie-trevino-jr": {
+  "name": "Eddie Treviño, Jr.",
+  "page": "https://cameroncountytx.gov/county-judge-eddie-trevino-jr/",
+  "image": "https://www.cameroncountytx.gov/wp-content/uploads/2022/12/Judge-Trevino-scaled-500x800.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-cameron-county-gus-ruiz": {
+  "name": "Gus Ruiz",
+  "page": "https://www.cameroncountytx.gov/county-commissioners/",
+  "image": "https://www.cameroncountytx.gov/wp-content/uploads/2023/02/cccp4.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-cameron-county-joey-lopez": {
+  "name": "Joey Lopez",
+  "page": "https://www.cameroncountytx.gov/county-commissioners/",
+  "image": "https://www.cameroncountytx.gov/wp-content/uploads/2023/02/cccp2.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-cameron-county-sofia-c-benavides": {
+  "name": "Sofia C. Benavides",
+  "page": "https://cameroncountytx.gov/commissioner-pct-1-sofia-benavides/",
+  "image": "https://www.cameroncountytx.gov/wp-content/uploads/2022/07/PCT1_Sofia_Benavides.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-castroville-bruce-alexander": {
+  "name": "Bruce Alexander",
+  "page": "https://www.castrovilletx.gov/2151/City-Council",
+  "image": "https://www.castrovilletx.gov/ImageRepository/Document?documentID=4518",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-castroville-houston-marchman": {
+  "name": "Houston Marchman",
+  "page": "https://www.castrovilletx.gov/2151/City-Council",
+  "image": "https://www.castrovilletx.gov/ImageRepository/Document?documentID=4514",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-castroville-nicol-schriner": {
+  "name": "Nicol Schriner",
+  "page": "https://www.castrovilletx.gov/2151/City-Council",
+  "image": "https://www.castrovilletx.gov/ImageRepository/Document?documentID=4771",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-castroville-sheena-martinez": {
+  "name": "Sheena Martinez",
+  "page": "https://www.castrovilletx.gov/2151/City-Council",
+  "image": "https://www.castrovilletx.gov/ImageRepository/Document?documentID=4769",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-castroville-tobin-shipp": {
+  "name": "Tobin Shipp",
+  "page": "https://www.castrovilletx.gov/2151/City-Council",
+  "image": "https://www.castrovilletx.gov/ImageRepository/Document?documentID=4773",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-castroville-valarie-solis": {
+  "name": "Valarie Solis",
+  "page": "https://www.castrovilletx.gov/2151/City-Council",
+  "image": "https://www.castrovilletx.gov/ImageRepository/Document?documentID=4744",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-collin-county-cheryl-williams": {
+  "name": "Cheryl Williams",
+  "page": "https://www.collincountytx.gov/government/commissioners-court/precinct-2",
+  "image": "https://www.collincountytx.gov/images/default-source/default-album/officials/commissioner-precinct2.tmb-ccstand.jpg?Culture=en&sfvrsn=5afd7367_2",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-collin-county-chris-hill": {
+  "name": "Chris Hill",
+  "page": "https://www.collincountytx.gov/government/commissioners-court/county-judge",
+  "image": "https://www.collincountytx.gov/images/default-source/default-album/officials/county-judge.tmb-ccstand.jpg?Culture=en&sfvrsn=377c4629_2",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-collin-county-darrell-hale": {
+  "name": "Darrell Hale",
+  "page": "https://www.collincountytx.gov/government/commissioners-court/precinct-3",
+  "image": "https://www.collincountytx.gov/images/default-source/default-album/officials/commissioner-precinct3.tmb-ccstand.jpg?Culture=en&sfvrsn=400052a8_2",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-collin-county-duncan-webb": {
+  "name": "Duncan Webb",
+  "page": "https://www.collincountytx.gov/government/commissioners-court/precinct-4",
+  "image": "https://www.collincountytx.gov/images/default-source/default-album/officials/commissioner-precinct4.tmb-ccstand.jpg?Culture=en&sfvrsn=742173e1_2",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-collin-county-susan-fletcher": {
+  "name": "Susan Fletcher",
+  "page": "https://www.collincountytx.gov/government/commissioners-court/precinct-1",
+  "image": "https://www.collincountytx.gov/images/default-source/default-album/officials/commissioner-precinct1.tmb-ccstand.jpg?Culture=en&sfvrsn=9eb832c9_2",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-carolyn-vaughn": {
+  "name": "Carolyn Vaughn",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/zsnbm43g/vaughan-c-43-7x8-c.jpg?width=1200&height=1600&v=1db660c6e27bba0&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-eric-cantu": {
+  "name": "Eric Cantu",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/tqzi0go0/cantu-eric-04-7x8-c.jpg?width=1200&height=1600&v=1db65f5181fed20&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-everett-roy": {
+  "name": "Everett Roy",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/o5ip1hsx/roy-everett-40-7x8-c.jpg?width=1200&height=1600&v=1db65f5d82cd010&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-gil-hernandez": {
+  "name": "Gil Hernandez",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/shcha2a1/hernandez-gill-21-7x8-c.jpg?width=1200&height=1600&v=1db65f997fb9130&format=webp",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-kaylynn-paxson": {
+  "name": "Kaylynn Paxson",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/jk3hkdmp/paxson-kaylynn-15-7x8-c.jpg?width=1200&height=1600&v=1db660cb3e71c30&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-mark-scott": {
+  "name": "Mark Scott",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/brwjonxr/scott-mark-24-7x8-c.jpg?width=1200&height=1600&v=1db6609aafbd050&format=webp",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-paulette-m-guajardo": {
+  "name": "Paulette M. Guajardo",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/mayor-s-office/",
+  "image": "https://www.corpuschristitx.gov/media/simnanb4/mayor-paulette-m-guajardo-2025.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-roland-barrera": {
+  "name": "Roland Barrera",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/r3ph5orx/roland-barrera1.jpg?rxy=0.510431117975028",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-corpus-christi-sylvia-campos": {
+  "name": "Sylvia Campos",
+  "page": "https://www.corpuschristitx.gov/our-government/mayor-and-council/council-members/",
+  "image": "https://www.corpuschristitx.gov/media/tyvhioso/campos-sylvia-21-7x8-c.jpg?width=1200&height=1600&v=1db65f966e9ebf0&format=webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-adam-bazaldua": {
+  "name": "Adam Bazaldua",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Adam-Bazaldua.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-cara-mendelsohn": {
+  "name": "Cara Mendelsohn",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Cara-Mendelsohn.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-chad-west": {
+  "name": "Chad West",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Chad-West.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-county-clay-jenkins": {
+  "name": "Clay Jenkins",
+  "page": "https://www.dallascounty.org/government/comcrt/jenkins/",
+  "image": "https://www.dallascounty.org/Assets/uploads/images/judge-jenkins/Jenkins-Headshot-2022-sm.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-county-john-wiley-price": {
+  "name": "John Wiley Price",
+  "page": "https://www.dallascounty.org/government/comcrt/district3/",
+  "image": "https://www.dallascounty.org/Assets/uploads/images/comm-district-3/JWP-Picture-sm.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-gay-donnell-willis": {
+  "name": "Gay Donnell Willis",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/gaydonnellwillis.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-jaime-resendez": {
+  "name": "Jaime Resendez",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Jaime-Resendez.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-jesse-moreno": {
+  "name": "Jesse Moreno",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/jessemoreno.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-kathy-stewart": {
+  "name": "Kathy Stewart",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Kathy-Stewart.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-laura-cadena": {
+  "name": "Laura Cadena",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Laura-Cadena.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-lorie-blair": {
+  "name": "Lorie Blair",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Lorie-Blair.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-maxie-johnson": {
+  "name": "Maxie Johnson",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Maxie-Johnson.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-paul-e-ridley": {
+  "name": "Paul E. Ridley",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/pauleridley.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-paula-blackmon": {
+  "name": "Paula Blackmon",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Paula-Blackmon-thumb.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-william-roth": {
+  "name": "William Roth",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Bill-Roth.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-dallas-zarin-d-gracey": {
+  "name": "Zarin D. Gracey",
+  "page": "https://dallascityhall.com/government/Pages/city-council.aspx",
+  "image": "https://dallascityhall.com/government/PublishingImages/Zarin-Gracey.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-denton-county-andy-eads": {
+  "name": "Andy Eads",
+  "page": "https://www.dentoncounty.gov/167/Biography",
+  "image": "https://www.dentoncounty.gov/ImageRepository/Document?documentID=102",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-denton-county-bobbie-j-mitchell": {
+  "name": "Bobbie J. Mitchell",
+  "page": "https://www.dentoncounty.gov/165/Commissioners-Court",
+  "image": "https://www.dentoncounty.gov/ImageRepository/Document?documentId=503",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-denton-county-dianne-edmondson": {
+  "name": "Dianne Edmondson",
+  "page": "https://www.dentoncounty.gov/165/Commissioners-Court",
+  "image": "https://www.dentoncounty.gov/ImageRepository/Document?documentId=520",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-denton-county-kevin-falconer": {
+  "name": "Kevin Falconer",
+  "page": "https://www.dentoncounty.gov/165/Commissioners-Court",
+  "image": "https://www.dentoncounty.gov/ImageRepository/Document?documentId=8043",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-denton-county-ryan-williams": {
+  "name": "Ryan Williams",
+  "page": "https://www.dentoncounty.gov/165/Commissioners-Court",
+  "image": "https://www.dentoncounty.gov/ImageRepository/Document?documentId=4040",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-ector-county-dustin-fawcett": {
+  "name": "Dustin Fawcett",
+  "page": "https://www.ectorcountytx.gov/directory.aspx?did=16",
+  "image": "https://www.ectorcountytx.gov/ImageRepository/Document?documentID=189",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-ector-county-greg-simmons": {
+  "name": "Greg Simmons",
+  "page": "https://www.ectorcountytx.gov/directory.aspx?did=16",
+  "image": "https://www.ectorcountytx.gov/ImageRepository/Document?documentID=186",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-alejandra-chavez": {
+  "name": "Alejandra Chávez",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/Alejandra-Chavez.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-art-fierro": {
+  "name": "Art Fierro",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/Art-Fierro-thumb.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-chris-canales": {
+  "name": "Chris Canales",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/Chris-Canales-thumb.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-county-david-stout": {
+  "name": "David Stout",
+  "page": "https://www.epcounty.com/195/Commissioner-Precinct-2",
+  "image": "https://www.epcounty.com/ImageRepository/Document?documentID=2353",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-county-iliana-holguin": {
+  "name": "Iliana Holguin",
+  "page": "https://www.epcounty.com/196/Commissioner-Precinct-3",
+  "image": "https://www.epcounty.com/ImageRepository/Document?documentID=2356",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-county-jackie-butler": {
+  "name": "Jackie Butler",
+  "page": "https://www.epcounty.com/194/Commissioner-Precinct-1",
+  "image": "https://www.epcounty.com/ImageRepository/Document?documentID=2345",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-county-ricardo-a-samaniego": {
+  "name": "Ricardo A. Samaniego",
+  "page": "https://www.epcounty.com/206/County-Judge",
+  "image": "https://www.epcounty.com/ImageRepository/Document?documentID=1691",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-county-sergio-coronado": {
+  "name": "Sergio Coronado",
+  "page": "https://www.epcounty.com/197/Commissioner-Precinct-4",
+  "image": "https://www.epcounty.com/ImageRepository/Document?documentID=2358",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-cynthia-boyar-trejo": {
+  "name": "Cynthia Boyar Trejo",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/D4-Cynthia-Boyar-Trejo.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-deanna-maldonado-rocha": {
+  "name": "Deanna Maldonado-Rocha",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/Deanna-Maldonado-Rocha.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-dr-josh-acevedo": {
+  "name": "Dr. Josh Acevedo",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/Josh-Acevedo-thumb.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-ivan-nino": {
+  "name": "Ivan Niño",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/D5-Ivan-Nino.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-lily-limon": {
+  "name": "Lily Limón",
+  "page": "https://www.elpasotexas.gov/government",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Government/D7-Lily-Limon.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-el-paso-renard-u-johnson": {
+  "name": "Renard U. Johnson",
+  "page": "https://www.elpasotexas.gov/government/mayor",
+  "image": "https://www.elpasotexas.gov/assets/Images/CoEP/Mayor/renard-johnson.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-ellis-county-john-wray": {
+  "name": "John Wray",
+  "page": "https://www.elliscountytx.gov/128/County-Judge",
+  "image": "https://www.elliscountytx.gov/ImageRepository/Document?documentId=20346",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-ellis-county-kyle-butler": {
+  "name": "Kyle Butler",
+  "page": "https://www.elliscountytx.gov/127/Precinct-Four",
+  "image": "https://www.elliscountytx.gov/ImageRepository/Document?documentId=20528",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-ellis-county-louis-ponder": {
+  "name": "Louis Ponder",
+  "page": "https://www.elliscountytx.gov/126/Precinct-Three",
+  "image": "https://www.elliscountytx.gov/ImageRepository/Document?documentId=20121",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-ellis-county-randy-stinson": {
+  "name": "Randy Stinson",
+  "page": "https://www.elliscountytx.gov/124/Precinct-One",
+  "image": "https://www.elliscountytx.gov/ImageRepository/Document?documentID=10160",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-garland-carissa-dutton": {
+  "name": "Carissa Dutton",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=22420",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-chris-ott": {
+  "name": "Chris Ott",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=14202",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-christina-segoviano": {
+  "name": "Christina Segoviano",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=24045",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-dylan-hedrick": {
+  "name": "Dylan Hedrick",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=21953",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-ed-moore": {
+  "name": "Ed Moore",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=22425",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-jimmy-tran": {
+  "name": "Jimmy Tran",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=24034",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-joe-thomas-jr": {
+  "name": "Joe Thomas Jr.",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=24730",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-justin-caraway": {
+  "name": "Justin Caraway",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=24035",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-garland-margaret-lucht": {
+  "name": "Margaret Lucht",
+  "page": "https://www.garlandtx.gov/758/City-Council",
+  "image": "https://www.garlandtx.gov/ImageRepository/Document?documentId=22424",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-georgetown-josh-schroeder": {
+  "name": "Josh Schroeder",
+  "page": "https://georgetowntexas.gov/government/mayor/index.php",
+  "image": "https://georgetowntexas.gov/Images/Government/Mayor/Josh%20Schroeder%20outside%202.jpg?t=202602171809470",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-grimes-county-chad-mallett": {
+  "name": "Chad Mallett",
+  "page": "https://grimescountytexas.gov/judge-precincts",
+  "image": "https://grimescountytexas.gov/vertical/Sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/chad-mallett_Web.JPG",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-grimes-county-david-tullos": {
+  "name": "David Tullos",
+  "page": "https://grimescountytexas.gov/judge-precincts",
+  "image": "https://grimescountytexas.gov/vertical/Sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/tullos_Web.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-grimes-county-joe-fauth-iii": {
+  "name": "Joe Fauth III",
+  "page": "https://grimescountytexas.gov/judge-precincts",
+  "image": "https://grimescountytexas.gov/vertical/Sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/Fauth-Joe_Web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-grimes-county-michael-raska": {
+  "name": "Michael Raska",
+  "page": "https://grimescountytexas.gov/judge-precincts",
+  "image": "https://grimescountytexas.gov/vertical/Sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/Raska_Comm_PCT_3_Web.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-grimes-county-phillip-cox": {
+  "name": "Phillip Cox",
+  "page": "https://grimescountytexas.gov/judge-precincts",
+  "image": "https://grimescountytexas.gov/vertical/Sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/phillip-cox_Web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-guadalupe-county-drew-engelke": {
+  "name": "Drew Engelke",
+  "page": "https://www.guadalupetx.gov/page/commcourt.home",
+  "image": "https://www.guadalupetx.gov/upload/page/0096/widgets/image/001071/Engelke%20_2027.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-guadalupe-county-jacqueline-jackie-ott": {
+  "name": "Jacqueline \"Jackie\" Ott",
+  "page": "https://www.guadalupetx.gov/page/commcourt.home",
+  "image": "https://www.guadalupetx.gov/upload/page/0096/widgets/image/001070/Jacqueline%20Ott%20_web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-guadalupe-county-jim-wolverton": {
+  "name": "Jim Wolverton",
+  "page": "https://www.guadalupetx.gov/page/commcourt.home",
+  "image": "https://www.guadalupetx.gov/upload/page/0096/widgets/image/001077/Wolverton%20_2027.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-guadalupe-county-kyle-kutscher": {
+  "name": "Kyle Kutscher",
+  "page": "https://www.guadalupetx.gov/page/commcourt.home",
+  "image": "https://www.guadalupetx.gov/upload/page/0096/widgets/image/001065/Kyle%20Kutscher%20_web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-guadalupe-county-stephen-germann": {
+  "name": "Stephen Germann",
+  "page": "https://www.guadalupetx.gov/page/commcourt.home",
+  "image": "https://www.guadalupetx.gov/upload/page/0096/widgets/image/001078/Germann%20_2027.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-hale-county-benny-cantwell": {
+  "name": "Benny Cantwell",
+  "page": "https://www.halecounty.org/commissioners/commissioner_pct_4.php",
+  "image": "https://www.halecounty.org/commissioners/images/Commisioner_PCT_4.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-hale-county-david-mull": {
+  "name": "David Mull",
+  "page": "https://www.halecounty.org/judges_for_hale_county/new_page.php",
+  "image": "https://www.halecounty.org/David%20Mull.jpg?t=202104281649310",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-harlingen-daniel-nemecio-lopez": {
+  "name": "Daniel Nemecio Lopez",
+  "page": "https://www.harlingentx.gov/government/mayor___city_commission/index.php",
+  "image": "https://www.harlingentx.gov/bus-directory/Government/Mayor%20&%20City%20Commissioners/Daniel_Lopez_Small%20-%20Copy.jpg?t=202401151513500",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-harlingen-michael-mezmar": {
+  "name": "Michael Mezmar",
+  "page": "https://www.harlingentx.gov/government/mayor___city_commission/index.php",
+  "image": "https://www.harlingentx.gov/bus-directory/Government/Mayor%20&%20City%20Commissioners/Commissioner%20Michael%20Mezmarwebpage2%20-%20Copy.jpg?t=202402081327260",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-harlingen-rene-perez": {
+  "name": "Rene Perez",
+  "page": "https://www.harlingentx.gov/government/mayor___city_commission/index.php",
+  "image": "https://www.harlingentx.gov/bus-directory/Government/Mayor%20&%20City%20Commissioners/RenePerez%20-%20Copy.jpg?t=202402081328110",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-harris-county-adrian-garcia": {
+  "name": "Adrian Garcia",
+  "page": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+  "image": "https://www.harriscountytx.gov/Portals/49/Images/AG-Headshot.jpg?ver=On8UoI7MWECQOenWn0PH-g%3d%3d",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-harris-county-lesley-briones": {
+  "name": "Lesley Briones",
+  "page": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+  "image": "https://www.harriscountytx.gov/Portals/49/Images/Comm4Briones.jpg?ver=exYyPJJRshH-Jy8SzrXcdw%3d%3d",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-harris-county-lina-hidalgo": {
+  "name": "Lina Hidalgo",
+  "page": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+  "image": "https://www.harriscountytx.gov/Portals/49/Images/Hidalgo_pose1.jpg?ver=xqx_jlPplUhs1Lky2Kr7_w%3d%3d",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-harris-county-rodney-ellis": {
+  "name": "Rodney Ellis",
+  "page": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+  "image": "https://www.harriscountytx.gov/Portals/49/Images/rodney-ellis.jpg?ver=9j01XEzKgiTghnHnirhiBA%3d%3d",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-harris-county-tom-s-ramsey": {
+  "name": "Tom S. Ramsey",
+  "page": "https://www.harriscountytx.gov/Government/County-Judge-and-Commissioners",
+  "image": "https://www.harriscountytx.gov/Portals/49/Images/CommissionerTomRamsey.jpg?ver=0UWfzaB74fQmxtyOgc7L8Q%3d%3d",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-hill-county-martin-lake": {
+  "name": "Martin Lake",
+  "page": "https://www.co.hill.tx.us/page/hill.Commissioner.Pct4",
+  "image": "https://www.co.hill.tx.us/upload/page/7594/images/Commissioner%20Lakepic.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-hill-county-megan-henderson": {
+  "name": "Megan Henderson",
+  "page": "https://www.hillsborotx.org/departments/administration/city_manager.php",
+  "image": "https://www.hillsborotx.org/Images/Staff/Henderson,%20Megan_0470%208x10%20-%20Copy.jpg?t=202605121604040",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-hill-county-shane-brassell": {
+  "name": "Shane Brassell",
+  "page": "https://www.co.hill.tx.us/page/hill.County.Judge",
+  "image": "https://www.co.hill.tx.us/upload/page/7606/images/ShaneBrassell.JPG",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-hood-county-dave-eagle": {
+  "name": "Dave Eagle",
+  "page": "https://www.hoodcounty.texas.gov/government/county_commissioners/commissioner_and_precinct_information.php",
+  "image": "https://www.hoodcounty.texas.gov/images/Government/County%20Commissioners/Precinct%20Four%20Commissioner/Dave%20Eagle.jpg?t=202407010916040",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-hood-county-jack-wilson": {
+  "name": "Jack Wilson",
+  "page": "https://www.hoodcounty.texas.gov/government/county_commissioners/commissioner_and_precinct_information.php",
+  "image": "https://www.hoodcounty.texas.gov/images/Government/County%20Commissioners/Precinct%20Three%20Commissioner/Jack%20Wilson%20-%20Copy.jpg?t=202407010915250",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-hood-county-nannette-samuelson": {
+  "name": "Nannette Samuelson",
+  "page": "https://www.hoodcounty.texas.gov/government/county_commissioners/commissioner_and_precinct_information.php",
+  "image": "https://www.hoodcounty.texas.gov/images/Government/County%20Commissioners/Precinct%20Two%20Commissioner/Nannette%20Samuelson.jpg?t=202407010909010",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-hopkins-county-greg-anglin": {
+  "name": "Greg Anglin",
+  "page": "https://www.hopkinscountytx.org/page/hopkins.Comm2",
+  "image": "https://www.hopkinscountytx.org/upload/page/2996/widgets/image/044121/PCT%202%20COMMISSIONER%20GREG%20ANGLIN%20hopkins.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-hopkins-county-joe-price": {
+  "name": "Joe Price",
+  "page": "https://www.hopkinscountytx.org/page/hopkins.Comm4",
+  "image": "https://www.hopkinscountytx.org/upload/page/2998/widgets/image/044125/PCT%204%20COMMISSIONER%20JOE%20PRICE.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-hopkins-county-robert-newsom": {
+  "name": "Robert Newsom",
+  "page": "https://www.hopkinscountytx.org/page/hopkins.County.Judge",
+  "image": "https://www.hopkinscountytx.org/upload/page/3014/images/Judge2014.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-hopkins-county-travis-thompson": {
+  "name": "Travis Thompson",
+  "page": "https://www.hopkinscountytx.org/page/hopkins.Comm3",
+  "image": "https://www.hopkinscountytx.org/upload/page/2997/widgets/image/148565/commissioner__pct_3_travis_thompson.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-hopkins-county-wesley-miller": {
+  "name": "Wesley Miller",
+  "page": "https://www.hopkinscountytx.org/page/hopkins.Comm1",
+  "image": "https://www.hopkinscountytx.org/upload/page/2995/website_photo__wesley_miller.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-houston-alejandra-salinas": {
+  "name": "Alejandra Salinas",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/salinas500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-amy-peck": {
+  "name": "Amy Peck",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/peck500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-carolyn-evans-shabazz": {
+  "name": "Carolyn Evans-Shabazz",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/evansshabazz500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-edward-pollard": {
+  "name": "Edward Pollard",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/pollard500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-fred-flickinger": {
+  "name": "Fred Flickinger",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/flickinger500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-joaquin-martinez": {
+  "name": "Joaquin Martinez",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/martinez500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-joe-panzarella": {
+  "name": "Joe Panzarella",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/panzarella500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-john-whitmire": {
+  "name": "John Whitmire",
+  "page": "https://www.houstontx.gov/mayor/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/mayor/images/whitmire250.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-julian-ramirez": {
+  "name": "Julian Ramirez",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/ramirez500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-mario-castillo": {
+  "name": "Mario Castillo",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/castillo500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-martha-castex-tatum": {
+  "name": "Martha Castex-Tatum",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/castextatum500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-mary-nan-huffman": {
+  "name": "Mary Nan Huffman",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/huffman500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-sallie-alcorn": {
+  "name": "Sallie Alcorn",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/alcorn500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-tarsha-jackson": {
+  "name": "Tarsha Jackson",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/jackson500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-tiffany-d-thomas": {
+  "name": "Tiffany D. Thomas",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/thomas500.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-houston-twila-carter": {
+  "name": "Twila Carter",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/carter500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-houston-willie-davis": {
+  "name": "Willie Davis",
+  "page": "https://www.houstontx.gov/council/",
+  "image": "https://www.houstontx.gov/sites/default/files/migrated/council/cmgallery/daviswillie500.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-hunt-county-bobby-w-stovall": {
+  "name": "Bobby W. Stovall",
+  "page": "https://www.huntcounty.net/page/countyjudge",
+  "image": "https://www.huntcounty.net/upload/page/0073/widgets/image/001851/Judge%20Bobby%20Stovall.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-kaufman-county-jakie-allen": {
+  "name": "Jakie Allen",
+  "page": "https://www.kaufmancounty.net/531/County-Judge-Jakie-Allen",
+  "image": "https://www.kaufmancounty.net/ImageRepository/Document?documentId=3185",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-kaufman-county-kelly-lane": {
+  "name": "Kelly Lane",
+  "page": "https://www.kaufmancounty.net/159/Commissioners-Court",
+  "image": "https://www.kaufmancounty.net/ImageRepository/Document?documentId=8465",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-kaufman-county-skeet-phillips": {
+  "name": "Skeet Phillips",
+  "page": "https://www.kaufmancounty.net/159/Commissioners-Court",
+  "image": "https://www.kaufmancounty.net/ImageRepository/Document?documentID=153",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-kaufman-county-terry-crow": {
+  "name": "Terry Crow",
+  "page": "https://www.kaufmancounty.net/159/Commissioners-Court",
+  "image": "https://www.kaufmancounty.net/ImageRepository/Document?documentId=8467",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-kaufman-county-tommy-moore": {
+  "name": "Tommy Moore",
+  "page": "https://www.kaufmancounty.net/159/Commissioners-Court",
+  "image": "https://www.kaufmancounty.net/ImageRepository/Document?documentId=3822",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-keller-kim-greaves": {
+  "name": "Kim Greaves",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6258",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-keller-michael-yackira": {
+  "name": "Michael Yackira",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6261",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-keller-t-j-duane": {
+  "name": "T.J. Duane",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6260",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-keller-tammy-reeves": {
+  "name": "Tammy Reeves",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6259",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-keller-todd-gautier": {
+  "name": "Todd Gautier",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6265",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-lancaster-clyde-c-hairston": {
+  "name": "Clyde C. Hairston",
+  "page": "https://www.lancaster-tx.com/141/Members",
+  "image": "https://www.lancaster-tx.com/ImageRepository/Document?documentID=18277",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-lancaster-derrick-robinson": {
+  "name": "Derrick Robinson",
+  "page": "https://www.lancaster-tx.com/141/Members",
+  "image": "https://www.lancaster-tx.com/ImageRepository/Document?documentID=18281",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-lancaster-marco-mejia": {
+  "name": "Marco Mejia",
+  "page": "https://www.lancaster-tx.com/141/Members",
+  "image": "https://www.lancaster-tx.com/ImageRepository/Document?documentID=18280",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-lancaster-stanley-jaglowski": {
+  "name": "Stanley Jaglowski",
+  "page": "https://www.lancaster-tx.com/141/Members",
+  "image": "https://www.lancaster-tx.com/ImageRepository/Document?documentID=18279",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-lubbock-county-cary-shaw": {
+  "name": "Cary Shaw",
+  "page": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+  "image": "https://www.lubbockcounty.gov/egov/images/1735336311_91461_o.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-lubbock-county-curtis-parrish": {
+  "name": "Curtis Parrish",
+  "page": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+  "image": "https://www.lubbockcounty.gov/egov/images/1640886545_52824_m.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-lubbock-county-jordan-rackler": {
+  "name": "Jordan Rackler",
+  "page": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+  "image": "https://www.lubbockcounty.gov/egov/images/1706134784_91075_o.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-lubbock-county-mike-dalby": {
+  "name": "Mike Dalby",
+  "page": "https://www.lubbockcounty.gov/department/index.php?structureid=7",
+  "image": "https://www.lubbockcounty.gov/egov/images/1735336170_87205_o.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-medina-county-keith-lutz": {
+  "name": "Keith Lutz",
+  "page": "https://www.medinatx.gov/page/medina.Commissioners.Court",
+  "image": "https://www.medinatx.gov/upload/page/0071/Judge%20Lutz.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-midland-county-charles-hall": {
+  "name": "Charles Hall",
+  "page": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+  "image": "https://www.co.midland.tx.us/ImageRepository/Document?documentId=10886",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midland-county-dianne-anderson": {
+  "name": "Dianne Anderson",
+  "page": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+  "image": "https://www.co.midland.tx.us/ImageRepository/Document?documentId=5888",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midland-county-jeff-somers": {
+  "name": "Jeff Somers",
+  "page": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+  "image": "https://www.co.midland.tx.us/ImageRepository/Document?documentId=5887",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midland-county-steven-villela": {
+  "name": "Steven Villela",
+  "page": "https://www.co.midland.tx.us/948/Members-of-the-Court",
+  "image": "https://www.co.midland.tx.us/ImageRepository/Document?documentId=8664",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midlothian-anna-hammonds": {
+  "name": "Anna Hammonds",
+  "page": "https://www.midlothian.tx.us/536/City-Council",
+  "image": "https://www.midlothian.tx.us/ImageRepository/Document?documentId=20741",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midlothian-clark-wickliffe": {
+  "name": "Clark Wickliffe",
+  "page": "https://www.midlothian.tx.us/536/City-Council",
+  "image": "https://www.midlothian.tx.us/ImageRepository/Document?documentId=20742",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midlothian-justin-coffman": {
+  "name": "Justin Coffman",
+  "page": "https://www.midlothian.tx.us/57/Mayor",
+  "image": "https://www.midlothian.tx.us/ImageRepository/Document?documentId=20744",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midlothian-kasey-cheshier": {
+  "name": "Kasey Cheshier",
+  "page": "https://www.midlothian.tx.us/536/City-Council",
+  "image": "https://www.midlothian.tx.us/ImageRepository/Document?documentId=20745",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midlothian-richard-reno": {
+  "name": "Richard Reno",
+  "page": "https://www.midlothian.tx.us/536/City-Council",
+  "image": "https://www.midlothian.tx.us/ImageRepository/Document?documentId=20746",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-midlothian-ross-weaver": {
+  "name": "Ross Weaver",
+  "page": "https://www.midlothian.tx.us/536/City-Council",
+  "image": "https://www.midlothian.tx.us/ImageRepository/Document?documentId=20747",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-montgomery-county-mark-j-keough": {
+  "name": "Mark J. Keough",
+  "page": "https://www.mctx.org/departments/departments_a_-_c/county_judge/index.php",
+  "image": "https://www.mctx.org/CountyJudgeMarkKeough.jpg?t=20240726155106578",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-cal-hendrick": {
+  "name": "Cal Hendrick",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=16632",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-chris-hanie": {
+  "name": "Chris Hanie",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=22233",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-craig-stoker": {
+  "name": "Craig Stoker",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=16620",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-dallas-kennedy": {
+  "name": "Dallas Kennedy",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=22231",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-eddie-mitchell": {
+  "name": "Eddie Mitchell",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=16619",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-richard-pierce": {
+  "name": "Richard Pierce",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=22232",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-odessa-steven-p-thompson": {
+  "name": "Steven P. Thompson",
+  "page": "https://www.odessa-tx.gov/670/City-Council",
+  "image": "https://www.odessa-tx.gov/ImageRepository/Document?documentId=16621",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-paris-gary-savage": {
+  "name": "Gary Savage",
+  "page": "https://www.paristexas.gov/92/Council-Members",
+  "image": "https://www.paristexas.gov/ImageRepository/Document?documentId=5711",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-paris-mihir-mark-pankaj": {
+  "name": "Mihir \"Mark\" Pankaj",
+  "page": "https://www.paristexas.gov/92/Council-Members",
+  "image": "https://www.paristexas.gov/ImageRepository/Document?documentId=5717",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-paris-rebecca-norment": {
+  "name": "Rebecca Norment",
+  "page": "https://www.paristexas.gov/92/Council-Members",
+  "image": "https://www.paristexas.gov/ImageRepository/Document?documentId=6101",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-paris-stacy-ladell": {
+  "name": "Stacy Ladell",
+  "page": "https://www.paristexas.gov/92/Council-Members",
+  "image": "https://www.paristexas.gov/ImageRepository/Document?documentId=11602",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-paris-tim-dewitt": {
+  "name": "Tim DeWitt",
+  "page": "https://www.paristexas.gov/92/Council-Members",
+  "image": "https://www.paristexas.gov/ImageRepository/Document?documentId=11801",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-paris-tracy-attebury": {
+  "name": "Tracy Attebury",
+  "page": "https://www.paristexas.gov/92/Council-Members",
+  "image": "https://www.paristexas.gov/ImageRepository/Document?documentId=10773",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-red-oak-ricardo-miller": {
+  "name": "Ricardo Miller",
+  "page": "https://www.redoaktx.org/142/City-Council-Place-3",
+  "image": "https://www.redoaktx.org/ImageRepository/Document?documentId=7808",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-red-oak-sean-flannery": {
+  "name": "Sean Flannery",
+  "page": "https://www.redoaktx.org/141/City-Council-Place-2",
+  "image": "https://www.redoaktx.org/ImageRepository/Document?documentId=10068",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-red-oak-tim-lightfoot": {
+  "name": "Tim Lightfoot",
+  "page": "https://www.redoaktx.org/143/City-Council-Place-4",
+  "image": "https://www.redoaktx.org/ImageRepository/Document?documentID=6423",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-red-oak-willie-g-franklin-jr": {
+  "name": "Willie G. Franklin Jr.",
+  "page": "https://www.redoaktx.org/140/City-Council-Place-1",
+  "image": "https://www.redoaktx.org/ImageRepository/Document?documentId=5322",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-riesel-bobby-dieterich": {
+  "name": "Bobby Dieterich",
+  "page": "https://www.cityofriesel.org/government",
+  "image": "https://static.wixstatic.com/media/ec4de1_e9a06cf25d1e4b639db2ce7afb3504a0~mv2.png/v1/crop/x_60,y_74,w_856,h_855/fill/w_344,h_344,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled%20design.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-riesel-debbie-kilgore": {
+  "name": "Debbie Kilgore",
+  "page": "https://www.cityofriesel.org/government",
+  "image": "https://static.wixstatic.com/media/ec4de1_19d387b395fa4d07874b278fd33f3097~mv2.jpg/v1/fill/w_344,h_344,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Resized_1708462866395_1708468141279-Edit.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-riesel-paul-winkler": {
+  "name": "Paul Winkler",
+  "page": "https://www.cityofriesel.org/government",
+  "image": "https://static.wixstatic.com/media/ec4de1_7cb5a8a4b981432c9b4d2eff390cab88~mv2.png/v1/crop/x_0,y_0,w_906,h_906/fill/w_344,h_344,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Paul.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-adolfo-lopez": {
+  "name": "Adolfo Lopez",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2023/12/ADOLFO-LOPEZ-8X10-002.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-j-c-carrion": {
+  "name": "J.C. Carrion",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2026/01/thumbnail_1S2A0375_pp.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-john-a-ramon": {
+  "name": "John A. Ramon",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2026/01/thumbnail_1S2A0401_pp.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-lorraine-morales": {
+  "name": "Lorraine Morales",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2026/01/place6-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-mary-ann-y-saenz": {
+  "name": "Mary Ann Y. Saenz",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2026/01/thumbnail_1S2A0394_pp.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-rene-paredez": {
+  "name": "Rene Paredez",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2026/01/thumbnail_1S2A0386_pp.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-robstown-victor-moreno": {
+  "name": "Victor Moreno",
+  "page": "https://cityofrobstown.com/city-council/",
+  "image": "https://cityofrobstown.com/wp-content/uploads/2026/01/thumbnail_1S2A0371_pp.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-craig-morgan": {
+  "name": "Craig Morgan",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2024/07/4x5Morgan_Craig_420-3547-Retouched-retouched.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-frank-ortega": {
+  "name": "Frank Ortega",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2021/02/Web-Frank_Ortega-5578-Edit.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-hilda-montgomery": {
+  "name": "Hilda Montgomery",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2018/02/Web-Hilda_Montgomery-0026-Edit2.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-kristin-stevens": {
+  "name": "Kristin Stevens",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2021/07/Kristin_Stevens-6671-Edit.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-melissa-fleming": {
+  "name": "Melissa Fleming",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2024/07/4x5Fleming_Melissa_435-3578-Retouched-retouched.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-michelle-ly": {
+  "name": "Michelle Ly",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2021/01/HiRes-Michelle_Ly-5194-Edit-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-round-rock-rene-flores": {
+  "name": "Rene Flores",
+  "page": "https://www.roundrocktexas.gov/city-about-round-rock/city-council/city-council-members/",
+  "image": "https://www.roundrocktexas.gov/wp-content/uploads/2024/07/4x5Flores_Rene_456-3254-Retouched-retouched.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-socorro-alejandro-garcia": {
+  "name": "Alejandro Garcia",
+  "page": "https://costx.us/city-manager-city-council/",
+  "image": "https://costx.us/wp-content/uploads/2026/04/Alejandro-V1.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-socorro-cesar-nevarez": {
+  "name": "Cesar Nevarez",
+  "page": "https://costx.us/city-manager-city-council/",
+  "image": "https://costx.us/wp-content/uploads/2026/04/Nevarez-V1.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-socorro-ruben-reyes": {
+  "name": "Ruben Reyes",
+  "page": "https://costx.us/city-manager-city-council/",
+  "image": "https://costx.us/wp-content/uploads/2026/04/Ruben-V1.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-socorro-rudy-cruz-jr": {
+  "name": "Rudy Cruz Jr",
+  "page": "https://costx.us/city-manager-city-council/",
+  "image": "https://costx.us/wp-content/uploads/2024/11/rudy-cruz-Website-Photo-300x300.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "tx-state-brooke-t-paup": {
+  "name": "Brooke T. Paup",
+  "page": "https://www.tceq.texas.gov/agency/organization/commissioner.html",
+  "image": "https://www.tceq.texas.gov/downloads/agency/images/chairwoman-paup-public-website-1.jpg?v=image",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-state-courtney-k-hjaltman": {
+  "name": "Courtney K. Hjaltman",
+  "page": "https://www.puc.texas.gov/agency/about/commissioners/",
+  "image": "https://www.puc.texas.gov/agency/about/commissioners/hjaltman/images/hjaltman.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-state-dan-patrick": {
+  "name": "Dan Patrick",
+  "page": "https://www.ltgov.texas.gov/",
+  "image": "https://www.ltgov.state.tx.us/wp-content/uploads/2026/08/DanPatrick2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-state-greg-abbott": {
+  "name": "Greg Abbott",
+  "page": "https://gov.texas.gov/",
+  "image": "https://gov.texas.gov/uploads/images/general/governor2024.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-state-kathleen-jackson": {
+  "name": "Kathleen Jackson",
+  "page": "https://www.puc.texas.gov/agency/about/commissioners/",
+  "image": "https://www.puc.texas.gov/agency/about/commissioners/gleeson/images/thomasgleeson.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-state-morgan-johnson": {
+  "name": "Morgan Johnson",
+  "page": "https://www.puc.texas.gov/agency/about/commissioners/",
+  "image": "https://www.puc.texas.gov/agency/about/commissioners/johnson/images/johnson.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-state-patrick-rhode": {
+  "name": "Patrick Rhode",
+  "page": "https://www.puc.texas.gov/agency/about/commissioners/",
+  "image": "https://www.puc.texas.gov/agency/about/commissioners/rhode/images/rhode.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-sulphur-springs-craig-johnson": {
+  "name": "Craig Johnson",
+  "page": "https://www.sulphurspringstx.org/city_council_members/index.php",
+  "image": "https://www.sulphurspringstx.org/Cjohnson%20Headshot.jpg?t=2026111312163483",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-sulphur-springs-gary-spraggins": {
+  "name": "Gary Spraggins",
+  "page": "https://www.sulphurspringstx.org/city_council_members/index.php",
+  "image": "https://www.sulphurspringstx.org/Gary-Spraggins-1-750x1000.jpg?t=20211227160255139",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-sulphur-springs-jay-w-julian": {
+  "name": "Jay W. Julian",
+  "page": "https://www.sulphurspringstx.org/city_council_members/index.php",
+  "image": "https://www.sulphurspringstx.org/IMG_2897.jpg?t=20210316113049806",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-sulphur-springs-tiffany-gebel": {
+  "name": "Tiffany Gebel",
+  "page": "https://www.sulphurspringstx.org/city_council_members/index.php",
+  "image": "https://www.sulphurspringstx.org/TG%20Headshot%202026.jpeg?t=20260609114316549",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-sulphur-springs-tommy-harrison": {
+  "name": "Tommy Harrison",
+  "page": "https://www.sulphurspringstx.org/city_council_members/index.php",
+  "image": "https://www.sulphurspringstx.org/Tommy%20Harrison.jpg?t=20220628123824611",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tarrant-county-alisa-simmons": {
+  "name": "Alisa Simmons",
+  "page": "https://www.tarrantcountytx.gov/en/commissioner-2.html",
+  "image": "https://www.tarrantcountytx.gov/content/main/en/commissioner-2/_jcr_content/par/texttitleimage/image.img.png/1722010488260.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tarrant-county-manny-ramirez": {
+  "name": "Manny Ramirez",
+  "page": "https://www.tarrantcountytx.gov/en/commissioner-4.html",
+  "image": "https://www.tarrantcountytx.gov/content/main/en/commissioner-4/_jcr_content/par/texttitleimage/image.img.jpg/1691600483490.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tarrant-county-matt-krause": {
+  "name": "Matt Krause",
+  "page": "https://www.tarrantcountytx.gov/en/commissioners-court.html",
+  "image": "https://www.tarrantcountytx.gov/content/dam/main/home/commissioners/Krause2024.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tarrant-county-roderick-miles-jr": {
+  "name": "Roderick Miles Jr.",
+  "page": "https://www.tarrantcountytx.gov/en/commissioners-court.html",
+  "image": "https://www.tarrantcountytx.gov/content/dam/main/home/commissioners/Miles2024.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tarrant-county-tim-o-hare": {
+  "name": "Tim O'Hare",
+  "page": "https://www.tarrantcountytx.gov/en/county-judge.html",
+  "image": "https://www.tarrantcountytx.gov/content/main/en/county-judge/_jcr_content/par/texttitleimage/image.img.png/1723674011203.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tom-green-county-chad-decker": {
+  "name": "Chad Decker",
+  "page": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome",
+  "image": "https://www.tomgreencountytx.gov/upload/page/0115/widgets/image/001263/chad.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tom-green-county-lane-carter": {
+  "name": "Lane Carter",
+  "page": "https://www.tomgreencountytx.gov/page/co.judge",
+  "image": "https://www.tomgreencountytx.gov/upload/page/0072/widgets/image/000966/JudgeCarterHeadshot2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tom-green-county-ralph-hoelscher": {
+  "name": "Ralph Hoelscher",
+  "page": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome",
+  "image": "https://www.tomgreencountytx.gov/upload/page/0115/widgets/image/001261/Hoelscher.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tom-green-county-rick-bacon": {
+  "name": "Rick Bacon",
+  "page": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome",
+  "image": "https://www.tomgreencountytx.gov/upload/page/0115/widgets/image/001265/bacon.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-tom-green-county-shawn-nanny": {
+  "name": "Shawn Nanny",
+  "page": "https://www.tomgreencountytx.gov/page/cc.CommissionersHome",
+  "image": "https://www.tomgreencountytx.gov/upload/page/0115/widgets/image/001267/Nanny4.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-travis-county-andy-brown": {
+  "name": "Andy Brown",
+  "page": "https://www.traviscountytx.gov/commissioners-court/county-judge",
+  "image": "https://www.traviscountytx.gov/images/commissioners_court/judge/JudgeBrown-headshot.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-travis-county-ann-howard": {
+  "name": "Ann Howard",
+  "page": "https://www.traviscountytx.gov/commissioners-court/precinct-three",
+  "image": "https://www.traviscountytx.gov/images/Commissioner_Ann_Howard.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-travis-county-brigid-shea": {
+  "name": "Brigid Shea",
+  "page": "https://www.traviscountytx.gov/commissioners-court/precinct-two",
+  "image": "https://www.traviscountytx.gov/images/commissioners_court/Commissioner_Brigid_Shea.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-travis-county-jeff-travillion": {
+  "name": "Jeff Travillion",
+  "page": "https://www.traviscountytx.gov/commissioners-court/precinct-one",
+  "image": "https://www.traviscountytx.gov/images/commissioners_court/travillion.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-venus-alejandro-galaviz": {
+  "name": "Alejandro Galaviz",
+  "page": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+  "image": "https://www.cityofvenus.org/ImageRepository/Document?documentId=384",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-venus-alicia-rosales": {
+  "name": "Alicia Rosales",
+  "page": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+  "image": "https://www.cityofvenus.org/ImageRepository/Document?documentId=583",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-venus-michelle-hamm": {
+  "name": "Michelle Hamm",
+  "page": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+  "image": "https://www.cityofvenus.org/ImageRepository/Document?documentId=388",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-venus-raymond-jackman": {
+  "name": "Raymond Jackman",
+  "page": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+  "image": "https://www.cityofvenus.org/ImageRepository/Document?documentId=584",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-venus-teresa-hoffman": {
+  "name": "Teresa Hoffman",
+  "page": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+  "image": "https://www.cityofvenus.org/ImageRepository/Document?documentId=385",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-venus-tony-bovinich": {
+  "name": "Tony Bovinich",
+  "page": "https://www.cityofvenus.org/1195/Mayor-Council-Office",
+  "image": "https://www.cityofvenus.org/ImageRepository/Document?documentId=386",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-victoria-county-ben-zeller": {
+  "name": "Ben Zeller",
+  "page": "https://www.vctx.org/m/directory/employee?eid=11",
+  "image": "https://www.vctx.org/ImageRepository/Document?documentID=300",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-victoria-county-danny-garcia": {
+  "name": "Danny Garcia",
+  "page": "https://www.vctx.org/page/cc.CommissionersCourt",
+  "image": "https://www.vctx.org/ImageRepository/Document?documentID=297",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-victoria-county-jason-ohrt": {
+  "name": "Jason Ohrt",
+  "page": "https://www.vctx.org/page/cc.CommissionersCourt",
+  "image": "https://www.vctx.org/ImageRepository/Document?documentID=298",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-victoria-county-kenneth-sexton": {
+  "name": "Kenneth Sexton",
+  "page": "https://www.vctx.org/page/cc.CommissionersCourt",
+  "image": "https://www.vctx.org/ImageRepository/Document?documentID=2721",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "tx-victoria-county-shannon-martin": {
+  "name": "Shannon Martin",
+  "page": "https://www.vctx.org/page/cc.CommissionersCourt",
+  "image": "https://www.vctx.org/ImageRepository/Document?documentID=299",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-westlake-kim-greaves": {
+  "name": "Kim Greaves",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6258",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-westlake-michael-yackira": {
+  "name": "Michael Yackira",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6261",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-westlake-t-j-duane": {
+  "name": "T.J. Duane",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6260",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-westlake-tammy-reeves": {
+  "name": "Tammy Reeves",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6259",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-westlake-todd-gautier": {
+  "name": "Todd Gautier",
+  "page": "https://www.westlake-tx.org/148/Town-Council",
+  "image": "https://www.westlake-tx.org/ImageRepository/Document?documentId=6265",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "tx-wharton-county-bud-graves": {
+  "name": "Bud Graves",
+  "page": "https://www.co.wharton.tx.us/page/wharton.Comm2",
+  "image": "https://www.co.wharton.tx.us/upload/page/6983/images/Bud%20Graves%202021.JPG",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-wharton-county-phillip-spenrath": {
+  "name": "Phillip Spenrath",
+  "page": "https://www.co.wharton.tx.us/page/wharton.County.Judge",
+  "image": "https://www.co.wharton.tx.us/upload/page/6993/widgets/image/050149/CojudgePS.JPG",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-willis-ashley-nixon": {
+  "name": "Ashley Nixon",
+  "page": "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+  "image": "https://www.ci.willis.tx.us/ImageRepository/Document?documentID=1319",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-willis-barney-stone": {
+  "name": "Barney Stone",
+  "page": "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+  "image": "https://www.ci.willis.tx.us/ImageRepository/Document?documentID=1716",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-willis-kaye-maglitto": {
+  "name": "Kaye Maglitto",
+  "page": "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+  "image": "https://www.ci.willis.tx.us/ImageRepository/Document?documentID=1712",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-willis-thomas-belinoski": {
+  "name": "Thomas Belinoski",
+  "page": "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+  "image": "https://www.ci.willis.tx.us/ImageRepository/Document?documentID=1705",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-willis-thomas-luster": {
+  "name": "Thomas Luster",
+  "page": "https://www.ci.willis.tx.us/221/Mayor-City-Council",
+  "image": "https://www.ci.willis.tx.us/ImageRepository/Document?documentID=1711",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-willis-william-brown": {
+  "name": "William Brown",
+  "page": "https://www.ci.willis.tx.us/directory.aspx",
+  "image": "https://www.ci.willis.tx.us/ImageRepository/Document?documentID=1713",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "tx-young-county-jimmy-wiley": {
+  "name": "Jimmy Wiley",
+  "page": "https://www.co.young.tx.us/page/young.CommCourt",
+  "image": "https://www.co.young.tx.us/upload/page/2056/Wiley%20Jimmy.jpeg",
+  "match": "file",
+  "read": "2026-12-01"
+ }
+}

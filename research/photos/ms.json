@@ -1,0 +1,226 @@
+{
+ "ms-clinton-amanda-m-jones": {
+  "name": "Amanda M. Jones",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2025/04/Untitled-design-20.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-beverly-oliver": {
+  "name": "Beverly Oliver",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2023/05/BOliver_Crop.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-chip-wilbanks": {
+  "name": "Chip Wilbanks",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2023/05/wilbanksheadshot.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-james-lott": {
+  "name": "James Lott",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2023/05/james-lott-1.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-karen-godfrey": {
+  "name": "Karen Godfrey",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2023/05/karen.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-robert-chapman": {
+  "name": "Robert Chapman",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2023/05/robert-chapman.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-tj-mcsparrin": {
+  "name": "TJ McSparrin",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2023/05/TJ-McSparrin.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ms-clinton-will-purdie": {
+  "name": "Will Purdie",
+  "page": "https://clintonms.org/people/",
+  "image": "https://clintonms.org/wp-content/uploads/2025/07/willpurdie.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-brian-ramsey": {
+  "name": "Brian Ramsey",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2021/09/092517_0011-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-chuck-gautier": {
+  "name": "Chuck Gautier",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2021/09/092517_0012-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-gene-f-mcgee": {
+  "name": "Gene F. McGee",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2022/09/Mayor-Head-Shot-2021-819x1024.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-ken-heard": {
+  "name": "Ken Heard",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2021/09/092517_0008-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-kevin-holder": {
+  "name": "Kevin Holder",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2021/09/092517_0014-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-wesley-hamlin": {
+  "name": "Wesley Hamlin",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2021/09/092517_0010-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-ridgeland-william-bill-lee": {
+  "name": "William \"Bill\" Lee",
+  "page": "https://www.ridgelandms.org/city-officials/",
+  "image": "https://www.ridgelandms.org/wp-content/uploads/2021/09/092517_0015-scaled.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-southaven-charlie-hoots": {
+  "name": "Charlie Hoots",
+  "page": "https://southaven.org/directory.aspx?EID=85",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=12448",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ms-southaven-joel-gallagher": {
+  "name": "Joel Gallagher",
+  "page": "https://southaven.org/directory.aspx?EID=90",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=19249",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-southaven-judy-jenkins": {
+  "name": "Judy Jenkins",
+  "page": "https://southaven.org/directory.aspx?EID=87",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=19251",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-southaven-william-jerome": {
+  "name": "William Jerome",
+  "page": "https://southaven.org/directory.aspx?EID=89",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=19257",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ms-southhaven-charlie-hoots": {
+  "name": "Charlie Hoots",
+  "page": "https://southaven.org/directory.aspx?EID=85",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=12448",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ms-southhaven-joel-gallagher": {
+  "name": "Joel Gallagher",
+  "page": "https://southaven.org/directory.aspx?EID=90",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=19249",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-southhaven-judy-jenkins": {
+  "name": "Judy Jenkins",
+  "page": "https://southaven.org/directory.aspx?EID=87",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=19251",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ms-southhaven-william-jerome": {
+  "name": "William Jerome",
+  "page": "https://southaven.org/directory.aspx?EID=89",
+  "image": "https://southaven.org/ImageRepository/Document?documentId=19257",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-henry-n-vaughn-sr": {
+  "name": "Henry N. Vaughn, Sr.",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=8",
+  "image": "https://www.cityofstarkville.org/images/CityDirectory/4/vaughn.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-kim-moreland": {
+  "name": "Kim Moreland",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=130",
+  "image": "https://www.cityofstarkville.org/ImageRepository/Document?documentID=4620",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-kyle-skinner": {
+  "name": "Kyle Skinner",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=133",
+  "image": "https://www.cityofstarkville.org/ImageRepository/Document?documentID=4860",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-mike-brooks": {
+  "name": "Mike Brooks",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=108",
+  "image": "https://www.cityofstarkville.org/ImageRepository/Document?documentID=4016",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-roy-a-perkins": {
+  "name": "Roy A. Perkins",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=7",
+  "image": "https://www.cityofstarkville.org/ImageRepository/Document?documentID=4553",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-sandra-c-sistrunk": {
+  "name": "Sandra C. Sistrunk",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=3",
+  "image": "https://www.cityofstarkville.org/images/CityDirectory/4/Sistrunk__Sandra.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-starkville-william-pochop": {
+  "name": "William Pochop",
+  "page": "https://www.cityofstarkville.org/Directory.aspx?EID=132",
+  "image": "https://www.cityofstarkville.org/ImageRepository/Document?documentID=5011",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ms-state-chris-wells": {
+  "name": "Chris Wells",
+  "page": "https://www.mdeq.ms.gov/about-mdeq/executive-director/",
+  "image": "https://www.mdeq.ms.gov/wp-content/uploads/2020/10/Chris-Wells-scaled.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ms-vicksburg-willis-thompson": {
+  "name": "Willis Thompson",
+  "page": "https://www.vicksburg.org/directory-listing/willis-thompson",
+  "image": "https://www.vicksburg.org/sites/default/files/styles/full_node_primary/public/imageattachments/directory/7481/willis_thompson.jpg?itok=SFOwTeiP",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

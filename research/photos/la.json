@@ -1,0 +1,520 @@
+{
+ "la-ascension-parish-blaine-petite": {
+  "name": "Blaine Petite",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d56967ad8d2d9da68ba914_67afb789ac2cd18c50860329_Blaine-Petite-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-brett-arceneaux": {
+  "name": "Brett Arceneaux",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d569685e8d8d41e54e318c_67afb7b02815d5d71f6d0bc9_Brett-Arceneaux-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-brian-hillensbeck": {
+  "name": "Brian Hillensbeck",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d5696900d2675e711e05cf_67afb7922e729ed9009ad079_Brian-Hillensbeck-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-chase-melancon": {
+  "name": "Chase Melancon",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d56969f4c0c2397d0f9519_67afb79b5aa2c7918f9045bc_Chase-Melancon-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-cinnamon-mckey": {
+  "name": "Cinnamon McKey",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d5696a2da5f5d06d46225a_6878165ed92d78ab9be9c2da_McKey_Cinnamon_Parish%2520Secretary.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-clint-cointment": {
+  "name": "Clint Cointment",
+  "page": "https://www.ascensionparish.net/departments/administration",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d5696aa4781211adf1b0e8_683f59ef0845e65a13f862a2_ascension_016.webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-dennis-cullen": {
+  "name": "Dennis Cullen",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d5696bdafe0d46d4c39c6f_67afb9598bdd71cbd05079e7_Dennis-Cullen-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-eric-m-poche": {
+  "name": "Eric M. Poché",
+  "page": "https://www.ascensionparish.net/departments/planning-zoning",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/6adf7dde30437ab0f6a79104_6adf7d2b766ba2cc035592e9_Poche_Eric_Planning-Zoning-Director_800.webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-jenn-defrances": {
+  "name": "Jenn DeFrances",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/6a4287d90037cbf76ea4a64a_dist11small_Jenn.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-joel-robert": {
+  "name": "Joel Robert",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d56970a4ad37d7995b5e35_67afb7e939bc6aa0f65f4b3e_Joel-Robert-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-oliver-joseph": {
+  "name": "Oliver Joseph",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d569748cd1af2603bedad1_6801383b3f909defa3e7ad1f_Oliver-Joseph-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-pam-alonso": {
+  "name": "Pam Alonso",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d569747851c290f43b12ab_67afb6dacf839b0956a7b389_Pam-Alonso-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-ricky-compton": {
+  "name": "Ricky Compton",
+  "page": "https://www.ascensionparish.net/departments/administration",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/6adf7de030437ab0f6a79145_6adf7d2d8d2d213372fb4f22_Compton_Ricky_CAO_800.webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-todd-varnado": {
+  "name": "Todd Varnado",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d5697709495853f00c9410_67afb7a6d8083793c4f17ce8_Todd-Varnado-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-ascension-parish-travis-turner": {
+  "name": "Travis Turner",
+  "page": "https://www.ascensionparish.net/citizen-resources/governing-bodies",
+  "image": "https://cdn.prod.website-files.com/675b4de85b0ddbece422b6ee/68d5697819bc05f7aae7362c_67afb7d9cf04327d71edd36a_Travis-Turner-768x960.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-andy-modica": {
+  "name": "Andy Modica",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-andy-modica.jpg?sfvrsn=1edf9a8c_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-ashley-ezell": {
+  "name": "Ashley Ezell",
+  "page": "https://www.bossierparishla.gov/police-jury/divisions/administration",
+  "image": "https://www.bossierparishla.gov/images/default-source/default-album/2nd-ashley-ezell-2026.jpg?sfvrsn=a4cc1218_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-bryan-kauffer": {
+  "name": "Bryan Kauffer",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-bryan-kauffer.jpg?sfvrsn=8d75a369_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-chris-marsiglia": {
+  "name": "Chris Marsiglia",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-6",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/23609marsigliachris_135mc-small.jpg?Status=Master&sfvrsn=7c87c145_5",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-doug-rimmer": {
+  "name": "Doug Rimmer",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-8",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/doug-rimmer-for-web.jpg?Status=Master&sfvrsn=161c4642_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-eric-hudson": {
+  "name": "Eric Hudson",
+  "page": "https://www.bossierparishla.gov/police-jury/divisions/engineering-department",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/staff/eric-hudson.jpg?Status=Master&sfvrsn=7e7b18b2_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-glenn-benton": {
+  "name": "Glenn Benton",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-2",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/glenn-benton-new-for-web.jpg?Status=Master&sfvrsn=523d02df_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-jerry-nuckolls": {
+  "name": "Jerry Nuckolls",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/jerry-nuckolls.jpg?sfvrsn=a66fb7f9_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-jimmy-cochran": {
+  "name": "Jimmy Cochran",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-7",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/23616cochrinjimmy_270mc-small.jpg?Status=Master&sfvrsn=9ec40c58_5",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-julian-darby": {
+  "name": "Julian Darby",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-10",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/julian-darbyb12ff39f-1a98-44f0-b51f-6ab4355dc90d.png?sfvrsn=452a8f25_1",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-keith-sutton": {
+  "name": "Keith Sutton",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-12",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/keith-sutton.jpg?sfvrsn=94f90daa_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-lynn-beaty": {
+  "name": "Lynn Beaty",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-1",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/lynn-beaty-headshota3c84d49-ac7e-4484-8b2c-57ec7dcffb1e.jpeg?sfvrsn=e289b5c5_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-martha-peace-reyenga": {
+  "name": "Martha Peace Reyenga",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-martha-reyenga.jpg?sfvrsn=7b470520_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-michael-acurio": {
+  "name": "Michael Acurio",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-michael-acurio.jpg?sfvrsn=b4de801c_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-mike-smith": {
+  "name": "Mike Smith",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-michael-smith.jpg?sfvrsn=7c1b7875_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-pam-glorioso": {
+  "name": "Pam Glorioso",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-9",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/pam-glorioso.jpg?sfvrsn=fe4c03b5_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-philip-rodgers": {
+  "name": "Philip Rodgers",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-3",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/23613rogersphilip_206mc-small.jpg?Status=Master&sfvrsn=14027f6b_5",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-sage-easter": {
+  "name": "Sage Easter",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-sage-easter.jpg?sfvrsn=793602df_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-scott-lawson": {
+  "name": "Scott Lawson",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/scottlawson-square.jpg?sfvrsn=d5d99e9d_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-steve-vercher": {
+  "name": "Steve Vercher",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/people/lr-steve-vercher.jpg?sfvrsn=c9638d8e_3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-stormy-foster": {
+  "name": "Stormy Foster",
+  "page": "https://www.bossierparishla.gov/benton-parish-metropolitan-planning-commission-(mpc)/members",
+  "image": "https://www.bossierparishla.gov/images/default-source/benton-mpc/stormyfoster1-square.jpg?sfvrsn=3125db4e_1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-bossier-parish-tom-salzer": {
+  "name": "Tom Salzer",
+  "page": "https://www.bossierparishla.gov/police-jury/police-jurors/district-11",
+  "image": "https://www.bossierparishla.gov/images/default-source/police-jury-images/people-photos/police-jurors/23605salzertom_051mc-small.jpg?Status=Master&sfvrsn=deff1a2d_5",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-calvin-presley": {
+  "name": "Calvin Presley",
+  "page": "https://caddo.gov/parish-planning-zoning-commission/",
+  "image": "https://www.shreveportcaddompc.com/home/showpublishedimage/1423/638677072188070000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-chris-kracman": {
+  "name": "Chris Kracman",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2024/01/Kracman-Photo.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-ed-lazarus": {
+  "name": "Ed Lazarus",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2022/03/2020-Lazarus-Pic-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-erica-bryant": {
+  "name": "Erica Bryant",
+  "page": "https://caddo.gov/administration/",
+  "image": "https://caddo.gov/wp-content/uploads/2023/05/bryant-erica.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-jake-brown": {
+  "name": "Jake Brown",
+  "page": "https://caddo.gov/parish-planning-zoning-commission/",
+  "image": "https://caddo.gov/wp-content/uploads/2025/02/638031515616470000.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-jeff-everson": {
+  "name": "Jeff Everson",
+  "page": "https://caddo.gov/commission-clerks-office/",
+  "image": "https://caddo.gov/wp-content/uploads/2022/12/jeff-everson.jpeg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-john-dansby": {
+  "name": "John Dansby",
+  "page": "https://caddo.gov/parish-planning-zoning-commission/",
+  "image": "https://www.shreveportcaddompc.com/home/showpublishedimage/1634/639154010173200000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-john-e-atkins": {
+  "name": "John E. Atkins",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2022/03/District-9-Atkins-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-kenneth-r-epperson-sr": {
+  "name": "Kenneth R. Epperson, Sr.",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2022/03/2020-Epperson-Pic-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-lauren-marchive-iii": {
+  "name": "Lauren Marchive, III",
+  "page": "https://caddo.gov/parish-planning-zoning-commission/",
+  "image": "https://www.shreveportcaddompc.com/home/showpublishedimage/745/637957370867570000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-ronald-l-cothran": {
+  "name": "Ronald L. Cothran",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2024/01/Ron-Cothran-2023-headshot.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-roy-burrell": {
+  "name": "Roy Burrell",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2022/03/2020-Burrell-Pic.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-steffon-jones": {
+  "name": "Steffon Jones",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2024/04/2021-Steffon-Jones-scaled.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-caddo-parish-stormy-gage-watts": {
+  "name": "Stormy Gage-Watts",
+  "page": "https://caddo.gov/commissioners/",
+  "image": "https://caddo.gov/wp-content/uploads/2024/05/S.-Gage-Watts-Photo-2024.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-chrissie-o-quin": {
+  "name": "Chrissie O’Quin",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2023/12/Chrissie-1-240x300.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-dexter-armstead": {
+  "name": "Dexter Armstead",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2023/12/Dexter-3-263x300.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-jason-mccray": {
+  "name": "Jason McCray",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2023/12/Jason-2-255x300.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-kyle-fleniken": {
+  "name": "Kyle Fleniken",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2023/12/Kyle-Fleniken-Headshot-240x300.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-louis-kent": {
+  "name": "Louis Kent",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2021/07/IMG_1678-240x300.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-michael-cheatham": {
+  "name": "Michael Cheatham",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2023/12/Michael-240x300.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-east-feliciana-parish-richard-oliveaux": {
+  "name": "Richard Oliveaux",
+  "page": "https://efparish.org/parish-council/",
+  "image": "https://efparish.org/wp-content/uploads/2023/12/Richard-1-240x300.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-shreveport-tom-arceneaux": {
+  "name": "Tom Arceneaux",
+  "page": "https://www.shreveportla.gov/3487/Office-of-the-Mayor",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=24667",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-shreveport-tom-dark": {
+  "name": "Tom Dark",
+  "page": "https://www.shreveportla.gov/218/Chief-Administrative-Office",
+  "image": "https://www.shreveportla.gov/ImageRepository/Document?documentID=24996",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-state-courtney-j-burdette": {
+  "name": "Courtney J. Burdette",
+  "page": "https://www.deq.louisiana.gov/directory/office/office-of-the-secretary",
+  "image": "https://www.deq.louisiana.gov/assets/docs/Communications/CB-Face1-2026.JPG",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-state-davante-lewis": {
+  "name": "Davante Lewis",
+  "page": "https://www.lpsc.louisiana.gov/District3",
+  "image": "https://www.lpsc.louisiana.gov/images/commissioners/DavanteLewis.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-state-eric-skrmetta": {
+  "name": "Eric Skrmetta",
+  "page": "https://www.lpsc.louisiana.gov/District1",
+  "image": "https://www.lpsc.louisiana.gov/images/commissioners/EricSkrmetta.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-state-foster-l-campbell": {
+  "name": "Foster L. Campbell",
+  "page": "https://www.lpsc.louisiana.gov/District5",
+  "image": "https://www.lpsc.louisiana.gov/images/commissioners/FosterCampbell.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-state-jean-paul-p-coussan": {
+  "name": "Jean-Paul P. Coussan",
+  "page": "https://www.lpsc.louisiana.gov/District2",
+  "image": "https://www.lpsc.louisiana.gov/images/commissioners/JeanPaulPCoussan.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-state-jeff-landry": {
+  "name": "Jeff Landry",
+  "page": "https://gov.louisiana.gov/",
+  "image": "https://gov.louisiana.gov/build/img/homepage/hero-profile@2x.webp",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-state-mike-francis": {
+  "name": "Mike Francis",
+  "page": "https://www.lpsc.louisiana.gov/District4",
+  "image": "https://www.lpsc.louisiana.gov/images/commissioners/MikeFrancis.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-state-susan-bourgeois": {
+  "name": "Susan Bourgeois",
+  "page": "https://www.opportunitylouisiana.gov/about-led/leadership-staff",
+  "image": "https://www.opportunitylouisiana.gov/wp-content/uploads/2024/01/SSB-8.26-15_a.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-west-feliciana-parish-gerald-w-tanner-sr": {
+  "name": "Gerald W. Tanner, Sr.",
+  "page": "https://www.wfparish.org/parish-council",
+  "image": "https://static.wixstatic.com/media/e57801_c8fb1e20179b4f9d925fd330b47f7fbe~mv2.jpg/v1/crop/x_0,y_273,w_2083,h_2083/fill/w_224,h_225,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/District%20E_Gerald%20W_edited.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-west-feliciana-parish-john-m-thompson": {
+  "name": "John M. Thompson",
+  "page": "https://www.wfparish.org/parish-council",
+  "image": "https://static.wixstatic.com/media/e57801_b5b9caef11fb42f18c5817277636484b~mv2.jpg/v1/crop/x_0,y_504,w_3024,h_3024/fill/w_224,h_225,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/District%20C_John%20M_%20Thompson.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-west-feliciana-parish-justin-metz": {
+  "name": "Justin Metz",
+  "page": "https://www.wfparish.org/parish-council",
+  "image": "https://static.wixstatic.com/media/e57801_65dea044987f40f7bbe1de1cd3eb62eb~mv2.jpg/v1/crop/x_0,y_145,w_2040,h_2040/fill/w_234,h_225,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/District%20D_Justin%20Metz_edited.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-west-feliciana-parish-kenneth-kenny-havard": {
+  "name": "Kenneth \"Kenny\" Havard",
+  "page": "https://www.wfparish.org/parish-president",
+  "image": "https://static.wixstatic.com/media/e57801_1e65cd17c13e4ce7a5de8f8a63f7e60e~mv2.jpg/v1/crop/x_0,y_212,w_1572,h_1572/fill/w_459,h_459,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Kenny%20Photo_edited_edited.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "la-west-feliciana-parish-tab-ballard": {
+  "name": "Tab Ballard",
+  "page": "https://www.wfparish.org/parish-council",
+  "image": "https://static.wixstatic.com/media/e57801_59cb1be6f0a745dfa3200fe641e0a0e5~mv2.jpg/v1/crop/x_0,y_504,w_3024,h_3024/fill/w_224,h_225,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/District%20B_Tab%20Ballard.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "la-west-feliciana-parish-thomas-pate": {
+  "name": "Thomas Pate",
+  "page": "https://www.wfparish.org/parish-council",
+  "image": "https://static.wixstatic.com/media/e57801_b2ef55e0636e4e56aa008810d92e8250~mv2.jpg/v1/crop/x_0,y_504,w_3024,h_3024/fill/w_224,h_225,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/e57801_b2ef55e0636e4e56aa008810d92e8250~mv2.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ }
+}

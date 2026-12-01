@@ -1,0 +1,331 @@
+{
+ "ks-desoto-brad-weisenburger": {
+  "name": "Brad Weisenburger",
+  "page": "https://www.desotoks.us/directory.aspx?did=7",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=564",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-desoto-danny-lane": {
+  "name": "Danny Lane",
+  "page": "https://www.desotoks.us/186/Mayor-City-Council",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=2730",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-desoto-lindsay-mccracken": {
+  "name": "Lindsay McCracken",
+  "page": "https://www.desotoks.us/186/Mayor-City-Council",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=3687",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-desoto-mike-brungardt": {
+  "name": "Mike Brungardt",
+  "page": "https://www.desotoks.us/directory.aspx?did=5",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=2735",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-desoto-rhonda-patterson": {
+  "name": "Rhonda Patterson",
+  "page": "https://www.desotoks.us/186/Mayor-City-Council",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=3306",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-desoto-rick-walker": {
+  "name": "Rick Walker",
+  "page": "https://www.desotoks.us/186/Mayor-City-Council",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=3334",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-desoto-zack-bradley": {
+  "name": "Zack Bradley",
+  "page": "https://www.desotoks.us/186/Mayor-City-Council",
+  "image": "https://www.desotoks.us/ImageRepository/Document?documentID=3518",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-edgerton-bill-malloy": {
+  "name": "Bill Malloy",
+  "page": "https://edgertonks.org/city-council-profiles/",
+  "image": "https://edgertonks.org/wp-content/uploads/Bill-Malloy-2023.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ks-edgerton-clay-longanecker": {
+  "name": "Clay Longanecker",
+  "page": "https://edgertonks.org/city-council-profiles/",
+  "image": "https://edgertonks.org/wp-content/uploads/Clay-Longanecker-2019.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ks-edgerton-deb-lebakken": {
+  "name": "Deb Lebakken",
+  "page": "https://edgertonks.org/city-council-profiles/",
+  "image": "https://edgertonks.org/wp-content/uploads/Deb-Lebakken-2022.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-edgerton-donald-roberts": {
+  "name": "Donald Roberts",
+  "page": "https://edgertonks.org/city-council-profiles/",
+  "image": "https://edgertonks.org/wp-content/uploads/Donald-Roberts-2019-1-238x300.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ks-edgerton-josh-lewis": {
+  "name": "Josh Lewis",
+  "page": "https://edgertonks.org/city-council-profiles/",
+  "image": "https://edgertonks.org/wp-content/uploads/Josh-Lewis-2019-e1564505727832.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ks-edgerton-ron-conus": {
+  "name": "Ron Conus",
+  "page": "https://edgertonks.org/city-council-profiles/",
+  "image": "https://edgertonks.org/wp-content/uploads/Ron-Conus-2019.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-becky-smith": {
+  "name": "Becky Smith",
+  "page": "https://www.emporiaks.gov/1310/City-Commission",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=8610",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-erren-harter": {
+  "name": "Erren Harter",
+  "page": "https://www.emporiaks.gov/1310/City-Commission",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=8611",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-justin-givens": {
+  "name": "Justin Givens",
+  "page": "https://www.emporiaks.gov/1203/Planning-Zoning",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=8826",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-kurt-steinkuhler": {
+  "name": "Kurt Steinkuhler",
+  "page": "https://www.emporiaks.gov/1310/City-Commission",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=8612",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-monica-duncan": {
+  "name": "Monica Duncan",
+  "page": "https://www.emporiaks.gov/1310/City-Commission",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=8613",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-tammi-ogle": {
+  "name": "Tammi Ogle",
+  "page": "https://www.emporiaks.gov/1310/City-Commission",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=8614",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-emporia-trey-cocking": {
+  "name": "Trey Cocking",
+  "page": "https://www.emporiaks.gov/1386/City-Manager",
+  "image": "https://www.emporiaks.gov/ImageRepository/Document?documentID=6842",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-becky-fast": {
+  "name": "Becky Fast",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/1st-district-commissioner",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Commissioner%20Fast%202025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-janee-hanzlick": {
+  "name": "Janeé Hanzlick",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/4th-district-commissioner",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Commissioner%20Hanzlick%202025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-jeff-meyers": {
+  "name": "Jeff Meyers",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/2nd-district-commissioner",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Commissioner%20Meyers%202025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-julie-brewer": {
+  "name": "Julie Brewer",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/3rd-district-commissioner",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Commissioner%20Brewer%202025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-michael-ashcraft": {
+  "name": "Michael Ashcraft",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/5th-district-commissioner",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Commissioner%20Ashcraft%202025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-mike-kelly": {
+  "name": "Mike Kelly",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/board-chairman",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Chairman%20Kelly.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-johnson-county-shirley-allenbrand": {
+  "name": "Shirley Allenbrand",
+  "page": "https://www.jocogov.org/department/board-county-commissioners/commissioners/6th-district-commissioner",
+  "image": "https://www.jocogov.org/sites/default/files/images/2025-02/Commissioner%20Allenbrand%202025.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-labette-county-terry-weidert": {
+  "name": "Terry Weidert",
+  "page": "https://www.labettecounty.com/commissioners",
+  "image": "https://labettecounty.com/images/images_mi/mi_260_Weidert1__002__1352902479_2317.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-labette-county-tom-barrett": {
+  "name": "Tom Barrett",
+  "page": "https://www.labettecounty.com/commissioners",
+  "image": "https://labettecounty.com/images/images_mi/mi_260_Barrett_photo_1352902479_5575.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ks-labette-county-vince-schibi": {
+  "name": "Vince Schibi",
+  "page": "https://www.labettecounty.com/commissioners",
+  "image": "https://labettecounty.com/images/images_mi/mi_260_Schibi_1352902479_5136.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-leavenworth-county-jeff-culbertson": {
+  "name": "Jeff Culbertson",
+  "page": "https://www.leavenworthcounty.gov/government/county_commission/commissioners/jeff_culbertson.php",
+  "image": "https://www.leavenworthcounty.gov/Department/Commission/Commissioners/jeffc_150.jpg?t=202508201644470",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-leavenworth-county-mark-loughry": {
+  "name": "Mark Loughry",
+  "page": "https://www.leavenworthcounty.gov/departments/administration/index.php",
+  "image": "https://www.leavenworthcounty.gov/Department/Administration/Loughry,%20M.jpg?t=202103151311330",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-leavenworth-county-mike-smith": {
+  "name": "Mike Smith",
+  "page": "https://www.leavenworthcounty.gov/government/county_commission/commissioners/index.php",
+  "image": "https://www.leavenworthcounty.gov/Department/Commission/Commissioners/msmith.png?t=202101151418400",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-leavenworth-county-mike-stieben": {
+  "name": "Mike Stieben",
+  "page": "https://www.leavenworthcounty.gov/government/county_commission/commissioners/index.php",
+  "image": "https://www.leavenworthcounty.gov/Department/Commission/Commissioners/comm5.png?t=202508201651210",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-leavenworth-county-vanessa-reid": {
+  "name": "Vanessa Reid",
+  "page": "https://www.leavenworthcounty.gov/government/county_commission/commissioners/index.php",
+  "image": "https://www.leavenworthcounty.gov/Department/Commission/Commissioners/reid_138.jpg?t=202502190935140",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-leavenworth-county-willie-dove": {
+  "name": "Willie Dove",
+  "page": "https://www.leavenworthcounty.gov/government/county_commission/commissioners/index.php",
+  "image": "https://www.leavenworthcounty.gov/Department/Commission/Commissioners/dove_138.jpg?t=202503051549020",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-lyon-county-chris-bartel": {
+  "name": "Chris Bartel",
+  "page": "https://www.lyoncountyks.gov/206/Commissioners",
+  "image": "https://www.lyoncountyks.gov/ImageRepository/Document?documentID=1148",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-lyon-county-doug-peck": {
+  "name": "Doug Peck",
+  "page": "https://www.lyoncountyks.gov/206/Commissioners",
+  "image": "https://www.lyoncountyks.gov/ImageRepository/Document?documentID=1149",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-lyon-county-ken-duft": {
+  "name": "Ken Duft",
+  "page": "https://www.lyoncountyks.gov/206/Commissioners",
+  "image": "https://www.lyoncountyks.gov/ImageRepository/Document?documentID=1676",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-miami-county-george-pretz": {
+  "name": "George Pretz",
+  "page": "https://www.miamicountyks.gov/297/Commission-District-3",
+  "image": "https://www.miamicountyks.gov/ImageRepository/Document?documentID=652",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-miami-county-paul-scruggs": {
+  "name": "Paul Scruggs",
+  "page": "https://www.miamicountyks.gov/296/Commission-District-2",
+  "image": "https://www.miamicountyks.org/ImageRepository/Document?documentId=14041",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-osawatomie-nick-hampson": {
+  "name": "Nick Hampson",
+  "page": "https://www.osawatomieks.org/270/Mayor-City-Council",
+  "image": "https://www.osawatomieks.org/ImageRepository/Document?documentID=2405",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-state-andrew-j-french": {
+  "name": "Andrew J. French",
+  "page": "https://www.kcc.ks.gov/about-us/meet-the-commissioners",
+  "image": "https://www.kcc.ks.gov/images/commissioners/AndrewFrench_web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-state-annie-kuether": {
+  "name": "Annie Kuether",
+  "page": "https://www.kcc.ks.gov/about-us/meet-the-commissioners",
+  "image": "https://www.kcc.ks.gov/images/commissioners/kuether.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-state-david-toland": {
+  "name": "David Toland",
+  "page": "https://www.kansascommerce.gov/",
+  "image": "https://www.kansascommerce.gov/wp-content/uploads/2026/11/jobfairnov19.png",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ks-state-dwight-d-keen": {
+  "name": "Dwight D. Keen",
+  "page": "https://www.kcc.ks.gov/about-us/meet-the-commissioners",
+  "image": "https://www.kcc.ks.gov/images/commissioners/Keen_web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ks-state-laura-kelly": {
+  "name": "Laura Kelly",
+  "page": "https://portal.kansas.gov/",
+  "image": "https://portal.kansas.gov/wp-content/uploads/2020/07/Hp-GovLauraKelly-m.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ }
+}

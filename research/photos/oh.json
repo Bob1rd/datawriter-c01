@@ -1,0 +1,226 @@
+{
+ "oh-akron-shammas-malik": {
+  "name": "Shammas Malik",
+  "page": "https://akronohio.gov/government/mayor_s_office/index.php",
+  "image": "https://akronohio.gov/bus-directory/headshots/Mayor%20Malik%202024%20-%20Copy.jpg?t=202401011007290",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-american-township-paul-m-basinger": {
+  "name": "Paul M. Basinger",
+  "page": "https://www.amertwp.us/contact",
+  "image": "https://static.wixstatic.com/media/64b7b9_b4754c3cc14f41d8bb7ced61049d4f51~mv2.jpg/v1/fill/w_147,h_201,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Paul%20Basinger.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-american-township-ross-harmon": {
+  "name": "Ross Harmon",
+  "page": "https://www.amertwp.us/contact",
+  "image": "https://static.wixstatic.com/media/64b7b9_51e50941228445dfbf4080647a780088~mv2.jpg/v1/crop/x_38,y_0,w_2949,h_4032/fill/w_147,h_201,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Ross%20Harmon.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-clark-county-charles-patterson": {
+  "name": "Charles Patterson",
+  "page": "https://www.clarkcountyohio.gov/m/directory/department?did=30",
+  "image": "https://www.clarkcountyohio.gov/ImageRepository/Document?documentID=9457",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-clark-county-greg-r-kaffenbarger": {
+  "name": "Greg R. Kaffenbarger",
+  "page": "https://www.clarkcountyohio.gov/m/directory/department?did=30",
+  "image": "https://www.clarkcountyohio.gov/ImageRepository/Document?documentID=9459",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-clark-county-sasha-rittenhouse": {
+  "name": "Sasha Rittenhouse",
+  "page": "https://www.clarkcountyohio.gov/m/directory/department?did=30",
+  "image": "https://www.clarkcountyohio.gov/ImageRepository/Document?documentID=9319",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-erie-county-patrick-j-shenigo": {
+  "name": "Patrick J. Shenigo",
+  "page": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx",
+  "image": "https://www.eriecounty.oh.gov/WindowImages/2017111492452974_image.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-erie-county-stephen-l-shoffner": {
+  "name": "Stephen L. Shoffner",
+  "page": "https://www.eriecounty.oh.gov/BoardofCommissioners.aspx",
+  "image": "https://www.eriecounty.oh.gov/WindowImages/2019117115550384_image.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-galena-seth-everitt": {
+  "name": "Seth Everitt",
+  "page": "https://galenaohio.gov/planning-zoning/",
+  "image": "https://galenaohio.gov/wp-content/uploads/2025/06/image001-2.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-hamilton-county-alicia-reece": {
+  "name": "Alicia Reece",
+  "page": "https://www.hamiltoncountyohio.gov/government/county_commissioners/index.php",
+  "image": "https://www.hamiltoncountyohio.gov/Images/Government/County%20Commissioners/Boards%20and%20Commissions/reece.png?t=202502261002410",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-hamilton-county-denise-driehaus": {
+  "name": "Denise Driehaus",
+  "page": "https://www.hamiltoncountyohio.gov/government/county_commissioners/index.php",
+  "image": "https://www.hamiltoncountyohio.gov/Images/Government/County%20Commissioners/Boards%20and%20Commissions/driehaus.png?t=202502261002310",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-hamilton-county-jeff-aluotto": {
+  "name": "Jeff Aluotto",
+  "page": "https://www.hamiltoncountyohio.gov/government/departments/administrator/index.php",
+  "image": "https://www.hamiltoncountyohio.gov/Images/Government/Departments/Administrator/j_aluotto2021%20-%20Copy.jpg?t=202502261002380",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-hamilton-county-stephanie-summerow-dumas": {
+  "name": "Stephanie Summerow Dumas",
+  "page": "https://www.hamiltoncountyohio.gov/government/county_commissioners/index.php",
+  "image": "https://www.hamiltoncountyohio.gov/Images/Government/County%20Commissioners/Boards%20and%20Commissions/dumas.png?t=202502261002310",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-hebron-andrea-chapman": {
+  "name": "Andrea Chapman",
+  "page": "https://www.hebronvillage.org/village-council-2",
+  "image": "https://images.squarespace-cdn.com/content/v1/5dfa4c988de0375131b9cf35/1770914141702-IJTZG74FBPDQ8N8REH03/Chapman.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-hebron-f-joe-giovannelli": {
+  "name": "F. Joe Giovannelli",
+  "page": "https://www.hebronvillage.org/village-council-2",
+  "image": "https://images.squarespace-cdn.com/content/v1/5dfa4c988de0375131b9cf35/1770915141576-BMUZBGE4N7WRXQQNQIIG/J.+Giovannelli.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-hebron-jerry-carpenter": {
+  "name": "Jerry Carpenter",
+  "page": "https://www.hebronvillage.org/village-council-2",
+  "image": "https://images.squarespace-cdn.com/content/v1/5dfa4c988de0375131b9cf35/1770914070744-50YDHK9LHUR3HGJE7EX9/J.%2BCarpenter.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-hebron-kristin-hoskinson": {
+  "name": "Kristin Hoskinson",
+  "page": "https://www.hebronvillage.org/village-council-2",
+  "image": "https://images.squarespace-cdn.com/content/v1/5dfa4c988de0375131b9cf35/1770915253129-OZZQ9FHH73E0XEI6GNT0/K.+Hoskinson.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-hebron-randy-wolf": {
+  "name": "Randy Wolf",
+  "page": "https://www.hebronvillage.org/village-council-2",
+  "image": "https://images.squarespace-cdn.com/content/v1/5dfa4c988de0375131b9cf35/1770913989677-X1RO1SKZQJ2E4HT7RU45/RW1.1.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-hebron-tom-marietta": {
+  "name": "Tom Marietta",
+  "page": "https://www.hebronvillage.org/village-council-2",
+  "image": "https://images.squarespace-cdn.com/content/v1/5dfa4c988de0375131b9cf35/1770915321580-SEV33FW4ILM5Y5YEDEWF/T.+Marietta.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-lancaster-jeffrey-porter": {
+  "name": "Jeffrey Porter",
+  "page": "https://www.lancasterohio.gov/Directory.aspx?EID=60",
+  "image": "https://www.lancasterohio.gov/ImageRepository/Document?documentID=7282",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-lockbourne-christie-ward": {
+  "name": "Christie Ward",
+  "page": "https://www.lockbourneohio.us/government/village-administration/",
+  "image": "https://www.lockbourneohio.us/wp-content/uploads/2025/12/Christie-Ward_JPG.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "oh-mantua-frank-r-ruehr-jr": {
+  "name": "Frank R. Ruehr, Jr.",
+  "page": "https://www.shalersvilletwp.com/township-officials",
+  "image": "https://static.wixstatic.com/media/c8a414_ffd3c618cece40ee8b6a0f0f0500588a~mv2.jpg/v1/crop/x_172,y_210,w_1221,h_1651/fill/w_157,h_214,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Frank%20R_%20Ruehr%20Jr.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-mantua-jack-bias": {
+  "name": "Jack Bias",
+  "page": "https://www.shalersvilletwp.com/township-officials",
+  "image": "https://static.wixstatic.com/media/1faa27_a7fd59a9cf804c1697d799d8f68b352c~mv2.jpg/v1/crop/x_448,y_361,w_1552,h_2096/fill/w_157,h_214,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1000013913_0ac3f7de-9cdd-4371-92f6-efe9f4f15dff.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-mantua-kristine-vanauken": {
+  "name": "Kristine VanAuken",
+  "page": "https://www.shalersvilletwp.com/township-officials",
+  "image": "https://static.wixstatic.com/media/db9e63_f4af38e5b23f46fcad6ed6ce776dc55d~mv2.jpg/v1/crop/x_0,y_791,w_2000,h_2699/fill/w_157,h_214,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Kris-picture_6451ad88-1dff-458a-9b09-f7fcf19ea402.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-mantua-ron-kotkowski": {
+  "name": "Ron Kotkowski",
+  "page": "https://www.shalersvilletwp.com/township-officials",
+  "image": "https://static.wixstatic.com/media/c8a414_a7580e82315e4dd4bc13976513c2efd5~mv2.jpg/v1/crop/x_0,y_586,w_1800,h_2431/fill/w_157,h_214,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Ronald%20Kotkowski.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "oh-sandusky-jim-ommert": {
+  "name": "Jim Ommert",
+  "page": "https://perkinstownship.com/elected-officials/",
+  "image": "https://perkinstownship.com/wp-content/uploads/2024/10/Ommert-150x150.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "oh-stark-county-alan-harold": {
+  "name": "Alan Harold",
+  "page": "https://starkcountyohio.gov/government/offices/commissioners/meet_the_commissioners.php",
+  "image": "https://starkcountyohio.gov/County%20Images/Commissioners/Resized.SCC%20Harold.jpg?t=202605050734100",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "oh-stark-county-richard-regula": {
+  "name": "Richard Regula",
+  "page": "https://starkcountyohio.gov/government/offices/commissioners/meet_the_commissioners.php",
+  "image": "https://starkcountyohio.gov/County%20Images/Commissioners/Resized.SCC%20Regula.jpg?t=202605050730250",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "oh-state-daniel-r-conway": {
+  "name": "Daniel R. Conway",
+  "page": "https://puco.ohio.gov/about-us/commissioner-bios/daniel-r-conway",
+  "image": "https://puco.ohio.gov/wps/wcm/connect/gov/82b9d758-3fce-49d2-ab48-13e8631f7d17/img-bios_DanConway.jpg?MOD=AJPERES&CACHEID=ROOTWORKSPACE.Z18_79GCH8013HMOA06A2E16IV2082-82b9d758-3fce-49d2-ab48-13e8631f7d17-pRUNTJG",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-state-dennis-p-deters": {
+  "name": "Dennis P. Deters",
+  "page": "https://puco.ohio.gov/about-us/commissioner-bios/dennis-p-deters",
+  "image": "https://puco.ohio.gov/wps/wcm/connect/gov/2e7ded3c-7348-430e-837e-786495cfe675/img-bios_DeterDennis.jpg?MOD=AJPERES&CACHEID=ROOTWORKSPACE.Z18_79GCH8013HMOA06A2E16IV2082-2e7ded3c-7348-430e-837e-786495cfe675-pY4N9IA",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-state-john-d-williams": {
+  "name": "John D. Williams",
+  "page": "https://puco.ohio.gov/about-us/commissioner-bios/john-d-williams",
+  "image": "https://puco.ohio.gov/wps/wcm/connect/gov/e74bed01-9f19-45a9-bea9-83fd8480db6a/Williams%2C+John.JPG?MOD=AJPERES&CACHEID=ROOTWORKSPACE.Z18_K9I401S01H7F40QBNJU3SO1F56-e74bed01-9f19-45a9-bea9-83fd8480db6a-pNsBGPO",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "oh-state-lawrence-k-friedeman": {
+  "name": "Lawrence K. Friedeman",
+  "page": "https://puco.ohio.gov/about-us/commissioner-bios/lawrence-k-friedeman",
+  "image": "https://puco.ohio.gov/wps/wcm/connect/gov/d6e4394e-c034-4e53-810e-65fbb510cb18/img-bios_LarryLawrence.jpg?MOD=AJPERES&CACHEID=ROOTWORKSPACE.Z18_79GCH8013HMOA06A2E16IV2082-d6e4394e-c034-4e53-810e-65fbb510cb18-pRUIciO",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "wv-huntington-patrick-farrell": {
+  "name": "Patrick Farrell",
+  "page": "https://www.cityofhuntington.com/city-government/mayor/",
+  "image": "https://www.cityofhuntington.com/assets/images/Mayor_Patrick_Farrell.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wv-monongalia-county-sean-p-sikora": {
+  "name": "Sean P. Sikora",
+  "page": "https://www.monongaliacounty.gov/commission/commissioner___staff/sean_sikora/index.php",
+  "image": "https://www.monongaliacounty.gov/commission/commissioner___staff/sean_sikora/../../sean_sikora.jpg?t=202603051028020",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-danielle-trumble": {
+  "name": "Danielle Trumble",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=6270",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-gail-taylor": {
+  "name": "Gail Taylor",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=6826",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-jennifer-selin": {
+  "name": "Jennifer Selin",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=4235",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-jodi-hollingshead": {
+  "name": "Jodi Hollingshead",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=6224",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-joe-abu-ghannam": {
+  "name": "Joe Abu-Ghannam",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=5464",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-louise-michael": {
+  "name": "Louise Michael",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=6176",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-morgantown-mark-downs": {
+  "name": "Mark Downs",
+  "page": "https://www.morgantownwv.gov/directory.aspx",
+  "image": "https://www.morgantownwv.gov/ImageRepository/Document?documentID=6158",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wv-state-randy-e-smith": {
+  "name": "Randy E. Smith",
+  "page": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith",
+  "image": "https://www.wvlegislature.gov/images/members/2025/senate/smith_randy.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wv-tucker-county-fred-davis": {
+  "name": "Fred Davis",
+  "page": "https://tuckercountycommission.com/county-commission",
+  "image": "https://images.squarespace-cdn.com/content/v1/67ca5598f4dc47691a3b1877/37178af6-67f7-45d2-a71e-3e538939c46b/FullSizeRender_VSCO+%281%29+%281%29.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wv-tucker-county-michael-rosenau": {
+  "name": "Michael Rosenau",
+  "page": "https://tuckercountycommission.com/county-commission",
+  "image": "https://images.squarespace-cdn.com/content/v1/67ca5598f4dc47691a3b1877/50ba900f-d350-4e61-a482-550ff799ebd7/FullSizeRender_VSCO+%282%29.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wv-tucker-county-tim-knotts": {
+  "name": "Tim Knotts",
+  "page": "https://tuckercountycommission.com/county-commission",
+  "image": "https://images.squarespace-cdn.com/content/v1/67ca5598f4dc47691a3b1877/3ddd41af-7477-472e-9a7a-f1157c847abf/FullSizeRender_VSCO+%283%29.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "mn-chisago-craig-meyer": {
+  "name": "Craig Meyer",
+  "page": "https://www.ci.chisago.mn.us/mayorcouncil",
+  "image": "https://www.ci.chisago.mn.us/vertical/Sites/%7B4CF416A7-935D-4E3F-82DF-F3E06B5985B0%7D/uploads/CraigMeyer2_Web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-chisago-jeremy-dresel": {
+  "name": "Jeremy Dresel",
+  "page": "https://www.ci.chisago.mn.us/mayorcouncil",
+  "image": "https://www.ci.chisago.mn.us/vertical/Sites/%7B4CF416A7-935D-4E3F-82DF-F3E06B5985B0%7D/uploads/Jeremy_Dresel(1)_Web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-chisago-marie-rivers": {
+  "name": "Marie Rivers",
+  "page": "https://www.ci.chisago.mn.us/mayorcouncil",
+  "image": "https://www.ci.chisago.mn.us/vertical/Sites/%7B4CF416A7-935D-4E3F-82DF-F3E06B5985B0%7D/uploads/Marie_Rivers_Web.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-chisago-mark-anderson": {
+  "name": "Mark Anderson",
+  "page": "https://www.ci.chisago.mn.us/mayorcouncil",
+  "image": "https://www.ci.chisago.mn.us/vertical/Sites/%7B4CF416A7-935D-4E3F-82DF-F3E06B5985B0%7D/uploads/mark_anderson_Crop.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-chisago-nikki-battles": {
+  "name": "Nikki Battles",
+  "page": "https://www.ci.chisago.mn.us/mayorcouncil",
+  "image": "https://www.ci.chisago.mn.us/vertical/Sites/%7B4CF416A7-935D-4E3F-82DF-F3E06B5985B0%7D/uploads/Niki_Battles_Crop.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-joe-atkins": {
+  "name": "Joe Atkins",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district2",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district2/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777598178578/atkins.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-laurie-halverson": {
+  "name": "Laurie Halverson",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district3",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district3/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777643672974/halverson.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-liz-workman": {
+  "name": "Liz Workman",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district5",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district5/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777644177934/workman.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-mary-hamann-roland": {
+  "name": "Mary Hamann-Roland",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district7",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district7/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777644791544/hamann-roland.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-mary-liz-holberg": {
+  "name": "Mary Liz Holberg",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district6",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district6/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777644450840/holberg.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-mike-slavik": {
+  "name": "Mike Slavik",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district1",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district1/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777597637337/slavik.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-dakota-county-william-droste": {
+  "name": "William Droste",
+  "page": "https://dakotacountymn.gov/government/board-of-commissioners/district4",
+  "image": "https://dakotacountymn.gov/content/mndakotacountywebsite/us/en/main/government/board-of-commissioners/district4/_jcr_content/root/container/containedwidthcontainer/twocolumn/right/columnlayoutvariatio/col2/image.coreimg.jpeg/1777643939683/droste.jpeg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "mn-goodhue-county-brad-anderson": {
+  "name": "Brad Anderson",
+  "page": "https://goodhuecountymn.gov/commissioners/",
+  "image": "https://goodhuecountymn.gov/images/staff/brad_anderson_90042.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-goodhue-county-jason-majerus": {
+  "name": "Jason Majerus",
+  "page": "https://goodhuecountymn.gov/commissioners/",
+  "image": "https://goodhuecountymn.gov/images/staff/jason_majerus_93407.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-goodhue-county-linda-flanders": {
+  "name": "Linda Flanders",
+  "page": "https://goodhuecountymn.gov/commissioners/members/1/",
+  "image": "https://goodhuecountymn.gov/images/staff/linda_flanders_46406.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "mn-goodhue-county-susan-betcher": {
+  "name": "Susan Betcher",
+  "page": "https://goodhuecountymn.gov/commissioners/",
+  "image": "https://goodhuecountymn.gov/images/staff/susan_betcher_48556.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-goodhue-county-todd-greseth": {
+  "name": "Todd Greseth",
+  "page": "https://goodhuecountymn.gov/commissioners/",
+  "image": "https://goodhuecountymn.gov/images/staff/todd_greseth_34633.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-angela-conley": {
+  "name": "Angela Conley",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-4/angela-conley-620x465.jpg?h=465&iar=0&w=620&rev=65f3aeaeafdd44f3b317434036b7a440&hash=6EBA958CEB5A674905E2D52D1F861BFC",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-debbie-goettel": {
+  "name": "Debbie Goettel",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-5/debbie-goettel-620x465.jpg?h=465&iar=0&w=620&rev=29c56780490143b8a6d24f428f18ce69&hash=7C006321B8E65DC41A3ED8BFC6EE3768",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-heather-edelson": {
+  "name": "Heather Edelson",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-6/heather-edelson-620x465.jpg?h=465&iar=0&w=620&rev=6025e3a714c5497f9f5fe13a24e0506b&hash=31DCB0FF14897A77E3CB7A424C590E43",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-irene-fernando": {
+  "name": "Irene Fernando",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-2/irene-fernando-620x465.jpg?h=465&iar=0&w=620&rev=ce4fe51711f94700b4d8f312f091aaa5&hash=5827A6CD1083E2BBC0BDB258003274EA",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-jeffrey-lunde": {
+  "name": "Jeffrey Lunde",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners/district-1",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-1/jeffrey-lunde-620x465.jpg?h=465&iar=0&w=620&rev=09803a9727594518b0c207020ce99f8b&hash=177FAD9291FB5581A1DC56F71DF32F40",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-kevin-anderson": {
+  "name": "Kevin Anderson",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-7/kevin-anderson-620x465.jpg?h=465&iar=0&w=620&rev=8b4965bd4d5d4a8dbf10f0f38bf654e4&hash=FD3427C8217649D56ECB6EC1626D964E",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-hennepin-county-marion-greene": {
+  "name": "Marion Greene",
+  "page": "https://www.hennepincounty.gov/government/leadership/board-of-commissioners",
+  "image": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/government/leadership/board/dist-3/marion-greene-620x465.jpg?h=465&iar=0&w=620&rev=e86bec422f794a7fb9676de7cb0e1c59&hash=36B4F058AB034DCD790B7EA5CD82EAE7",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-aisha-chughtai": {
+  "name": "Aisha Chughtai",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-10-Aisha-Chughtai.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-aurin-chowdhury": {
+  "name": "Aurin Chowdhury",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-12-Aurin-Chowdhury.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-elizabeth-shaffer": {
+  "name": "Elizabeth Shaffer",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-7-Elizabeth-Shaffer.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-elliott-payne": {
+  "name": "Elliott Payne",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-1-Elliott-Payne.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-jacob-frey": {
+  "name": "Jacob Frey",
+  "page": "https://www.minneapolismn.gov/government/mayor/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Mayor-Jacob-Frey-th.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-jamal-osman": {
+  "name": "Jamal Osman",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-6-Jamal-Osman.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-jamison-whiting": {
+  "name": "Jamison Whiting",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-11-Jamison-Whiting.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-jason-chavez": {
+  "name": "Jason Chavez",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-9-Jason-Chavez.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-latrisha-vetaw": {
+  "name": "LaTrisha Vetaw",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-4-LaTrisha-Vetaw.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-linea-palmisano": {
+  "name": "Linea Palmisano",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-13-Linea-Palmisano.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-michael-rainville": {
+  "name": "Michael Rainville",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-3-Michael-Rainville.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-pearll-warren": {
+  "name": "Pearll Warren",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-5-Pearll-Warren.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-robin-wonsley": {
+  "name": "Robin Wonsley",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-2-Robin-Wonsley.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-minneapolis-soren-stevenson": {
+  "name": "Soren Stevenson",
+  "page": "https://www.minneapolismn.gov/government/city-council/members/",
+  "image": "https://www.minneapolismn.gov/media/-www-content-assets/images/headshots/Ward-8-Soren-Stevenson.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-audrey-partridge": {
+  "name": "Audrey Partridge",
+  "page": "https://mn.gov/puc/about-us/commissioner/copy-of-index.jsp",
+  "image": "https://mn.gov/puc/assets/Partridge-ROUND_tcm14-669099.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-hwikwon-ham": {
+  "name": "Hwikwon Ham",
+  "page": "https://mn.gov/puc/about-us/commissioner/copy-of-index.jsp",
+  "image": "https://mn.gov/puc/assets/Ham-ROUND_tcm14-610167.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-john-tuma": {
+  "name": "John Tuma",
+  "page": "https://mn.gov/puc/about-us/commissioner/copy-of-index.jsp",
+  "image": "https://mn.gov/puc/assets/Tuma-ROUND_tcm14-610168.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-joseph-k-sullivan": {
+  "name": "Joseph K. Sullivan",
+  "page": "https://mn.gov/puc/about-us/commissioner/copy-of-index.jsp",
+  "image": "https://mn.gov/puc/assets/Sullivan-ROUND_tcm14-610170.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-katie-sieben": {
+  "name": "Katie Sieben",
+  "page": "https://mn.gov/puc/about-us/commissioner/copy-of-index.jsp",
+  "image": "https://mn.gov/puc/assets/Sieben-ROUND_tcm14-610169.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-katrina-kessler": {
+  "name": "Katrina Kessler",
+  "page": "https://mn.gov/governor/about-gov/governors-cabinet/",
+  "image": "https://mn.gov/governor/assets/Kessler-404_tcm1055-623810.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-state-matt-varilek": {
+  "name": "Matt Varilek",
+  "page": "https://mn.gov/governor/about-gov/governors-cabinet/",
+  "image": "https://mn.gov/governor/assets/Varilek-404_tcm1055-623753.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-wright-county-darek-vetsch": {
+  "name": "Darek Vetsch",
+  "page": "https://www.wrightcountymn.gov/1566/Commissioner-Districts-Contact-Informati",
+  "image": "https://www.wrightcountymn.gov/ImageRepository/Document?documentId=27610",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-wright-county-greg-kryzer": {
+  "name": "Greg Kryzer",
+  "page": "https://www.wrightcountymn.gov/131/Administration",
+  "image": "https://www.wrightcountymn.gov/ImageRepository/Document?documentID=32375",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-wright-county-jeanne-holland": {
+  "name": "Jeanne Holland",
+  "page": "https://www.wrightcountymn.gov/1566/Commissioner-Districts-Contact-Informati",
+  "image": "https://www.wrightcountymn.gov/ImageRepository/Document?documentId=27611",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-wright-county-kirby-moynagh": {
+  "name": "Kirby Moynagh",
+  "page": "https://www.wrightcountymn.gov/1566/Commissioner-Districts-Contact-Informati",
+  "image": "https://www.wrightcountymn.gov/ImageRepository/Document?documentId=38208",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "mn-wright-county-nadine-schoen": {
+  "name": "Nadine Schoen",
+  "page": "https://www.wrightcountymn.gov/1566/Commissioner-Districts-Contact-Informati",
+  "image": "https://www.wrightcountymn.gov/ImageRepository/Document?documentId=37430",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "mn-wright-county-tina-diedrick": {
+  "name": "Tina Diedrick",
+  "page": "https://www.wrightcountymn.gov/1566/Commissioner-Districts-Contact-Informati",
+  "image": "https://www.wrightcountymn.gov/ImageRepository/Document?documentId=27609",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

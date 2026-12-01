@@ -1,0 +1,156 @@
+{
+ "nv-las-vegas-brian-knudsen": {
+  "name": "Brian Knudsen",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-1",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/images/Knudsen-Headshot.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nv-las-vegas-francis-allen-palenske": {
+  "name": "Francis Allen-Palenske",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-4",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/council/Ward_4_2019/Francis_Allen-Palenske_Dec-2022-600x800.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "nv-las-vegas-kara-kelley": {
+  "name": "Kara Kelley",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-2",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/images/Kara_Kelley-Sept-2025-600x800.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-las-vegas-olivia-diaz": {
+  "name": "Olivia Díaz",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-3",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/images/Olivia_Diaz_Portrait-600x400.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-las-vegas-shelley-berkley": {
+  "name": "Shelley Berkley",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Mayor",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/council/Mayor/Las_Vegas_Mayor_Shelley_Berkley_app_June-23-2025-600x800.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-las-vegas-shondra-summers-armstrong": {
+  "name": "Shondra Summers-Armstrong",
+  "page": "https://www.lasvegasnevada.gov/Government/Mayor-City-Council/Ward-5",
+  "image": "https://sawebfilesprod001.blob.core.windows.net/images/Shondra_Summers-Armstrong-2024-600x800.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-state-hayley-williamson": {
+  "name": "Hayley Williamson",
+  "page": "https://puc.nv.gov/about/commission/commissioners/",
+  "image": "https://puc.nv.gov/uploadedImages/pucnvgov/Content/About/Commission/WilliamsonCommissionerWeb.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-state-jennifer-carr": {
+  "name": "Jennifer Carr",
+  "page": "https://dcnr.nv.gov/about-us/dcnr-leadership/",
+  "image": "https://dcnr.nv.gov/uploads/images/images/Jennifer_Carr_4.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "nv-state-joe-lombardo": {
+  "name": "Joe Lombardo",
+  "page": "https://gov.nv.gov/about/governor-joe-lombardo/",
+  "image": "https://gov.nv.gov/uploadedImages/gov2022nvgov/content/AboutUs/Governor%20Joe%20Lombardo_Official%20Photo_600px.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-state-randy-j-brown": {
+  "name": "Randy J. Brown",
+  "page": "https://puc.nv.gov/about/commission/commissioners/",
+  "image": "https://puc.nv.gov/uploadedImages/pucnvgov/Content/About/Commission/BrownRandyWeb.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-state-stavros-anthony": {
+  "name": "Stavros Anthony",
+  "page": "https://ltgov.nv.gov/",
+  "image": "https://ltgov.nv.gov/link/46c879a951d447a4823a240dc5cc37e4.aspx",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "nv-state-tammy-cordova": {
+  "name": "Tammy Cordova",
+  "page": "https://puc.nv.gov/about/commission/commissioners/",
+  "image": "https://puc.nv.gov/uploadedImages/pucnvgov/Content/About/Commission/Cordova_Tammy_015-0984.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-state-tom-burns": {
+  "name": "Tom Burns",
+  "page": "https://goed.nv.gov/goed-team/",
+  "image": "https://goed.nv.gov/wp-content/uploads/2023/11/Thomas-Burns.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nv-storey-county-clay-mitchell": {
+  "name": "Clay Mitchell",
+  "page": "https://www.storeycounty.org/directory.aspx?EID=170",
+  "image": "https://www.storeycounty.org/ImageRepository/Document?documentID=22017",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-storey-county-donald-gilman": {
+  "name": "Donald Gilman",
+  "page": "https://www.storeycounty.org/directory.aspx?EID=71",
+  "image": "https://www.storeycounty.org/ImageRepository/Document?documentID=22015",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-storey-county-jay-carmona": {
+  "name": "Jay Carmona",
+  "page": "https://www.storeycounty.org/directory.aspx?EID=141",
+  "image": "https://www.storeycounty.org/ImageRepository/Document?documentID=22016",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-washoe-county-alexis-hill": {
+  "name": "Alexis Hill",
+  "page": "https://www.washoecounty.gov/bcc/index.php",
+  "image": "https://www.washoecounty.gov/bcc/files/images/commissioner-photos_0002_DOW_31903-alexis-bigger-crop-.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-washoe-county-clara-andriola": {
+  "name": "Clara Andriola",
+  "page": "https://www.washoecounty.gov/bcc/index.php",
+  "image": "https://www.washoecounty.gov/bcc/files/images/clara-andriola1.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-washoe-county-jeanne-herman": {
+  "name": "Jeanne Herman",
+  "page": "https://www.washoecounty.gov/bcc/index.php",
+  "image": "https://www.washoecounty.gov/bcc/files/images/herman_jeanne.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-washoe-county-kate-thomas": {
+  "name": "Kate Thomas",
+  "page": "https://www.washoecounty.gov/mgrsoff/index.php",
+  "image": "https://www.washoecounty.gov/mgrsoff/files/images/mgr/Kate-thomas-small.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-washoe-county-mariluz-garcia": {
+  "name": "Mariluz Garcia",
+  "page": "https://www.washoecounty.gov/bcc/index.php",
+  "image": "https://www.washoecounty.gov/bcc/files/images/commissioner-photos_0004_Mariluz-Garcia-3198_High-Res1.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nv-washoe-county-michael-clark": {
+  "name": "Michael Clark",
+  "page": "https://www.washoecounty.gov/bcc/index.php",
+  "image": "https://www.washoecounty.gov/bcc/files/images/commissioner-photos_0000_Mike-Clark_High-Res.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

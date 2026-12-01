@@ -1,0 +1,9 @@
+{
+ "sd-state-hunter-roberts": {
+  "name": "Hunter Roberts",
+  "page": "https://danr.sd.gov/AboutDANR/default.aspx",
+  "image": "https://danr.sd.gov/images/staffphotos/roberts.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

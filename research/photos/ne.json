@@ -1,0 +1,114 @@
+{
+ "ne-kearney-jonathan-nikkila": {
+  "name": "Jonathan Nikkila",
+  "page": "https://www.cityofkearney.org/706/City-Council-Members",
+  "image": "https://www.cityofkearney.org/ImageRepository/Document?documentId=29290",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ne-kearney-kurt-schmidt": {
+  "name": "Kurt Schmidt",
+  "page": "https://www.cityofkearney.org/706/City-Council-Members",
+  "image": "https://www.cityofkearney.org/ImageRepository/Document?documentId=40679",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-kearney-randy-buschkoetter": {
+  "name": "Randy Buschkoetter",
+  "page": "https://www.cityofkearney.org/706/City-Council-Members",
+  "image": "https://www.cityofkearney.org/ImageRepository/Document?documentID=29293",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-kearney-tami-james-moore": {
+  "name": "Tami James Moore",
+  "page": "https://www.cityofkearney.org/706/City-Council-Members",
+  "image": "https://www.cityofkearney.org/ImageRepository/Document?documentID=32787",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-bennie-shobe": {
+  "name": "Bennie Shobe",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/2/city-council/profile-images/shobe480.jpg?dimension=userprofile&w=150&h=150",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-brodey-weber": {
+  "name": "Brodey Weber",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/2/city-council/profile-images/brodey-weber.jpg?dimension=userprofile&w=150&h=150",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-james-michael-bowers": {
+  "name": "James Michael Bowers",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/2/city-council/profile-images/bowers480.jpg?dimension=userprofile&w=150&h=150",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-justin-p-carlson": {
+  "name": "Justin P. Carlson",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/3/city-council/profile-images/justin-carlson.jpg?dimension=userprofile&w=150&h=150",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-leirion-gaylor-baird": {
+  "name": "Leirion Gaylor Baird",
+  "page": "https://lincoln.ne.gov/City/Mayor",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/1/mayors-office/mayor-headshot.jpg?dimension=pageimage&w=480",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-sandra-washington": {
+  "name": "Sändra Washington",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/2/city-council/profile-images/washington480.jpg?dimension=userprofile&w=150&h=150",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-tom-beckius": {
+  "name": "Tom Beckius",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/2/city-council/profile-images/beckius480.jpg?dimension=userprofile&w=150&h=150",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ne-lincoln-tom-duden": {
+  "name": "Tom Duden",
+  "page": "https://lincoln.ne.gov/City/City-Council/Council-Members",
+  "image": "https://lincoln.ne.gov/files/sharedassets/public/v/2/city-council/profile-images/tom-duden.jpg?dimension=userprofile&w=150&h=150",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ne-state-jesse-bradley": {
+  "name": "Jesse Bradley",
+  "page": "https://governor.nebraska.gov/cabinet",
+  "image": "https://governor.nebraska.gov/sites/default/files/img/Jesse-Bradley.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-state-jim-pillen": {
+  "name": "Jim Pillen",
+  "page": "https://governor.nebraska.gov/",
+  "image": "https://governor.nebraska.gov/sites/default/files/img/560420864_792879260299203_2728515926430573229_n.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-state-joe-kelly": {
+  "name": "Joe Kelly",
+  "page": "https://ltgov.nebraska.gov/",
+  "image": "https://ltgov.nebraska.gov/sites/default/files/img/Lt%20Governor%20Kelly-1.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ne-state-maureen-larsen": {
+  "name": "Maureen Larsen",
+  "page": "https://governor.nebraska.gov/cabinet",
+  "image": "https://governor.nebraska.gov/sites/default/files/img/maureen-small.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

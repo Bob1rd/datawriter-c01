@@ -1,0 +1,394 @@
+{
+ "pa-adams-county-mark-clowney": {
+  "name": "Mark Clowney",
+  "page": "https://www.adamscountypa.gov/departments/commissioners/meetcommissionersstaff",
+  "image": "https://www.adamscountypa.gov/getmedia/475cb428-a17d-441a-8f4c-30e1b13def67/Mark-clowney-Commissioner-Photo.jpg?width=4284&height=5712&ext=.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-adams-county-randy-phiel": {
+  "name": "Randy Phiel",
+  "page": "https://www.adamscountypa.gov/departments/commissioners/meetcommissionersstaff",
+  "image": "https://www.adamscountypa.gov/getmedia/b747f9a6-0b64-4a1a-9238-03e96e55afc0/rphiel.jpg?width=200&height=267&ext=.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-carolyn-rodino": {
+  "name": "Carolyn Rodino",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/a45aa7ab-362a-49fb-a698-4fa5b18877b1/Carolyn-Rodino.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-dave-mattes": {
+  "name": "Dave Mattes",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/0b40d28b-4a28-459b-aadb-acd97c612ab5/Dave-Mattes-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-gavin-milligan": {
+  "name": "Gavin Milligan",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/1984f302-59c1-4025-8598-1a120c41b390/Gavin-Milligan-2.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-glenn-r-knoblauch": {
+  "name": "Glenn R. Knoblauch",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/c134cb0f-fe9f-4545-b455-77b46b0d1b5d/Glenn-Knoblauch-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-jodi-l-gauker": {
+  "name": "Jodi L. Gauker",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/eac3a0f4-f050-4537-901f-68efc392df0e/Jodi-Gauker-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-kevin-lerch": {
+  "name": "Kevin Lerch",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/e7bf1f2f-1376-4143-a280-c57607e5efbd/Kevin-Lerch-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-lee-c-olsen": {
+  "name": "Lee C. Olsen",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/3e40b782-fea3-445b-baa9-48842d4daebf/Lee-Olsen-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-sarah-phillips": {
+  "name": "Sarah Phillips",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/04bcee1c-8a57-4150-a2ec-bc23bb24066a/Sarah-Phillips-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-berks-county-thomas-c-mckeon": {
+  "name": "Thomas C. McKeon",
+  "page": "https://www.berkspa.gov/departments/planning-commission/about-us/bcpc-board-members",
+  "image": "https://www.berkspa.gov/getmedia/2da44f67-0db6-445e-98ea-2041b042157e/Thomas-mcKeon-25.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-centre-county-amber-concepcion": {
+  "name": "Amber Concepcion",
+  "page": "https://centrecountypa.gov/163/Board-of-Commissioners",
+  "image": "https://centrecountypa.gov/ImageRepository/Document?documentId=23999",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "pa-centre-county-mark-higgins": {
+  "name": "Mark Higgins",
+  "page": "https://centrecountypa.gov/163/Board-of-Commissioners",
+  "image": "https://centrecountypa.gov/ImageRepository/Document?documentId=30144",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-centre-county-steven-g-dershem": {
+  "name": "Steven G. Dershem",
+  "page": "https://centrecountypa.gov/163/Board-of-Commissioners",
+  "image": "https://centrecountypa.gov/ImageRepository/Document?documentId=6334",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-andy-wright-aicp-pp-ptp": {
+  "name": "Andy Wright, AICP, PP, PTP",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardWright.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-douglas-fasick": {
+  "name": "Douglas Fasick",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardFasick.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-frank-furman": {
+  "name": "Frank Furman",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardFurman.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-matthew-hammond-p-e": {
+  "name": "Matthew Hammond, P.E.",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardHammond.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-michael-heaberg": {
+  "name": "Michael Heaberg",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardHeaberg.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-molly-morrison": {
+  "name": "Molly Morrison",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardMorrison.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-nathan-cline-p-e": {
+  "name": "Nathan Cline, P.E.",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardCline.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-roberta-cosentino": {
+  "name": "Roberta Cosentino",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardCosentino.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-chester-county-stephanie-duncan": {
+  "name": "Stephanie Duncan",
+  "page": "https://www.chescoplanning.org/AboutUs/BoardMembers.cfm",
+  "image": "https://www.chescoplanning.org/AboutUs/Images/BoardDuncan.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-crawford-county-christopher-r-seeley": {
+  "name": "Christopher R. Seeley",
+  "page": "https://crawfordcountypa.net/government/commissioners/",
+  "image": "https://crawfordcountypa.net/wp-content/uploads/2026/02/Christopher_Homepage.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-crawford-county-eric-henry": {
+  "name": "Eric Henry",
+  "page": "https://crawfordcountypa.net/government/commissioners/",
+  "image": "https://crawfordcountypa.net/wp-content/uploads/2026/02/Henry_Homepage-1.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-crawford-county-scott-t-schell": {
+  "name": "Scott T. Schell",
+  "page": "https://crawfordcountypa.net/government/commissioners/",
+  "image": "https://crawfordcountypa.net/wp-content/uploads/2026/02/Schell_Homepage-1.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-fayette-county-scott-dunn": {
+  "name": "Scott Dunn",
+  "page": "https://www.fayettecountypa.org/562/County-Commissioners",
+  "image": "https://www.fayettecountypa.org/ImageRepository/Document?documentID=2488",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-fayette-county-vince-vicites": {
+  "name": "Vince Vicites",
+  "page": "https://www.fayettecountypa.org/562/County-Commissioners",
+  "image": "https://www.fayettecountypa.org/ImageRepository/Document?documentID=7125",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-forest-county-mark-s-kingston": {
+  "name": "Mark S. Kingston",
+  "page": "https://www.co.forest.pa.us/government/county_commissioners.php",
+  "image": "https://www.co.forest.pa.us/government/images/mark%20kingston.jpg?t=202001231138250",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-forest-county-patrick-f-kline": {
+  "name": "Patrick F. Kline",
+  "page": "https://www.co.forest.pa.us/government/county_commissioners.php",
+  "image": "https://www.co.forest.pa.us/government/images/IMG_2532.jpeg?t=202401041354560",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "pa-forest-county-robert-j-snyder-jr": {
+  "name": "Robert J. Snyder, Jr.",
+  "page": "https://www.co.forest.pa.us/government/county_commissioners.php",
+  "image": "https://www.co.forest.pa.us/government/images/Robert%20J.%20Snyder,Jr..jpg?t=202301060752200",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-franklin-county-dean-horst": {
+  "name": "Dean Horst",
+  "page": "https://franklincountypa.gov/meet-the-commissioners/",
+  "image": "https://www.franklincountypa.gov/wp-content/uploads/2024/10/horst-dean-2-600.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-franklin-county-john-flannery": {
+  "name": "John Flannery",
+  "page": "https://franklincountypa.gov/meet-the-commissioners/",
+  "image": "https://www.franklincountypa.gov/wp-content/uploads/2024/10/flannery-john-1-600.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-franklin-county-robert-ziobrowski": {
+  "name": "Robert Ziobrowski",
+  "page": "https://franklincountypa.gov/meet-the-commissioners/",
+  "image": "https://www.franklincountypa.gov/wp-content/uploads/2024/10/ziobrowski-robert-600.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-bruce-zero-esq": {
+  "name": "Bruce Zero, Esq.",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Bruce%20Zero.jpeg?t=202504111004070",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-chet-merli": {
+  "name": "Chet Merli",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Chet%20Merli.jpeg?t=202504111003430",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-cindy-campbell": {
+  "name": "Cindy Campbell",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Cindy%20Campbell%202.jpeg?t=202504111001100",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-germaine-carey": {
+  "name": "Germaine Carey",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Germaine%20Carey.jpeg?t=202504111001370",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-harry-lindsay": {
+  "name": "Harry Lindsay",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Harry%20Lindsay_Headshot.jpeg?t=202504111002530",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-john-pocius": {
+  "name": "John Pocius",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/John%20Pocius.jpeg?t=202504111003160",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-rosemary-broderick": {
+  "name": "Rosemary Broderick",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Rosemary%20Broderick.jpeg?t=202504111000450",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-lackawanna-county-tony-grizzanti": {
+  "name": "Tony Grizzanti",
+  "page": "https://www.lackawannacounty.org/government/departments/regional_planning_commission_and_nbsp.php",
+  "image": "https://www.lackawannacounty.org/globalimages/Tony%20Grizzanti.jpeg?t=202504111002140",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-mckean-county-carol-e-duffy": {
+  "name": "Carol E. Duffy",
+  "page": "https://www.mckeancountypa.gov/government/commissioners/",
+  "image": "https://www.mckeancountypa.gov/Carol_Duffy-transformed.jpeg?t=202404041329570",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-mckean-county-marty-wilder": {
+  "name": "Marty Wilder",
+  "page": "https://www.mckeancountypa.gov/government/commissioners/",
+  "image": "https://www.mckeancountypa.gov/Marty_Wilder.jpg?t=202404041339030",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-mckean-county-thomas-f-kreiner": {
+  "name": "Thomas F. Kreiner",
+  "page": "https://www.mckeancountypa.gov/government/commissioners/",
+  "image": "https://www.mckeancountypa.gov/Thomas_Kreiner.jpg?t=202404041339400",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-philadelphia-county-katherine-gilmore-richardson": {
+  "name": "Katherine Gilmore Richardson",
+  "page": "https://phlcouncil.com/council-members/",
+  "image": "https://phlcouncil.com/wp-content/uploads/2020/02/Katherine-Gilmore-Richardson1.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "pa-philadelphia-county-kenyatta-johnson": {
+  "name": "Kenyatta Johnson",
+  "page": "https://phlcouncil.com/council-members/",
+  "image": "https://phlcouncil.com/wp-content/uploads/2025/04/CP_Johnson_Close__RED_TIE__up1-e1744149308872.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "pa-snyder-county-adam-d-ewig": {
+  "name": "Adam D. Ewig",
+  "page": "https://www.snydercounty.org/departments/commissioners/",
+  "image": "https://i0.wp.com/www.snydercounty.org/wp-content/uploads/2021/01/Web-site-photo.jpg?w=960&ssl=1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-snyder-county-chuck-steininger": {
+  "name": "Chuck Steininger",
+  "page": "https://www.snydercounty.org/departments/commissioners/",
+  "image": "https://i0.wp.com/www.snydercounty.org/wp-content/uploads/2021/01/DSC05403.jpg?fit=%2C&ssl=1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-snyder-county-joe-kantz": {
+  "name": "Joe Kantz",
+  "page": "https://www.snydercounty.org/departments/commissioners/",
+  "image": "https://i0.wp.com/www.snydercounty.org/wp-content/uploads/2026/02/Joe-Kantz-120x150-1.jpg?w=1920&ssl=1",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "pa-state-john-f-coleman-jr": {
+  "name": "John F. Coleman, Jr.",
+  "page": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+  "image": "https://www.puc.pa.gov/media/2645/john_coleman_web-oct23-crop.jpg?anchor=center&mode=crop&width=500&height=500&rnd=133438385350000000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-state-kathryn-l-zerfuss": {
+  "name": "Kathryn L. Zerfuss",
+  "page": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+  "image": "https://www.puc.pa.gov/media/3900/zerfuss_kathryn_web_2026_april.jpg?anchor=center&mode=crop&width=500&height=500&rnd=134202002630000000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-state-ralph-v-yanora": {
+  "name": "Ralph V. Yanora",
+  "page": "https://www.puc.pa.gov/about-the-puc/commissioners/",
+  "image": "https://www.puc.pa.gov/media/2643/ralph_yanora_web-oct23-crop.jpg?anchor=center&mode=crop&width=500&height=500&rnd=133438384690000000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "pa-venango-county-kenneth-j-bryan": {
+  "name": "Kenneth J. Bryan",
+  "page": "https://www.venangocountypa.gov/elected_officials/county_commissioners.php",
+  "image": "https://www.venangocountypa.gov/Images/Departments/Court%20Offices/County%20Commissioners/Ken%20Bryan.jpg?t=202610081148230",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "pa-venango-county-samuel-h-breene": {
+  "name": "Samuel H. Breene",
+  "page": "https://www.venangocountypa.gov/elected_officials/county_commissioners.php",
+  "image": "https://www.venangocountypa.gov/Images/Departments/Court%20Offices/County%20Commissioners/Sam%20Breene.jpg?t=202610081148070",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "pa-venango-county-timothy-m-heffernan": {
+  "name": "Timothy M. Heffernan",
+  "page": "https://www.venangocountypa.gov/elected_officials/county_commissioners.php",
+  "image": "https://www.venangocountypa.gov/Images/Departments/Court%20Offices/County%20Commissioners/Tim%20Heffernan.jpg?t=202610081148360",
+  "match": "last",
+  "read": "2026-12-01"
+ }
+}

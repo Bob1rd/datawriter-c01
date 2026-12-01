@@ -1,0 +1,65 @@
+{
+ "ia-boone-county-erich-kretzinger": {
+  "name": "Erich Kretzinger",
+  "page": "https://www.boonecounty.iowa.gov/board_of_supervisors/",
+  "image": "https://www.boonecounty.iowa.gov/images/staff/erich_kretzinger_95172.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-boone-county-mike-salati": {
+  "name": "Mike Salati",
+  "page": "https://www.boonecounty.iowa.gov/planning_development/",
+  "image": "https://www.boonecounty.iowa.gov/images/staff/mike_salati_24933.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-boone-county-scott-longhorn": {
+  "name": "Scott Longhorn",
+  "page": "https://www.boonecounty.iowa.gov/board_of_supervisors/",
+  "image": "https://www.boonecounty.iowa.gov/images/staff/scott_longhorn_74856.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-boone-county-shawn-bryant": {
+  "name": "Shawn Bryant",
+  "page": "https://www.boonecounty.iowa.gov/board_of_supervisors/",
+  "image": "https://www.boonecounty.iowa.gov/images/staff/shawn_bryant_39211.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-clinton-county-dan-srp": {
+  "name": "Dan Srp",
+  "page": "https://www.clintoncounty-ia.gov/board_of_supervisors/",
+  "image": "https://www.clintoncounty-ia.gov/images/staff/dan_srp_81200.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-clinton-county-erin-george": {
+  "name": "Erin George",
+  "page": "https://www.clintoncounty-ia.gov/board_of_supervisors/",
+  "image": "https://www.clintoncounty-ia.gov/images/staff/erin_george_16537.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-clinton-county-jim-irwin-jr": {
+  "name": "Jim Irwin, Jr.",
+  "page": "https://www.clintoncounty-ia.gov/board_of_supervisors/",
+  "image": "https://www.clintoncounty-ia.gov/images/staff/jim_irwin_jr_77745.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-state-jon-dunwell": {
+  "name": "Jon Dunwell",
+  "page": "https://iuc.iowa.gov/about/commissioners",
+  "image": "https://iuc.iowa.gov/sites/default/files/styles/text_editor_content_full_xl/public/images/2026-10/Jon%20Dunwell_2026_0.jpg?itok=Oe5JVjmo",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ia-state-joshua-j-byrnes": {
+  "name": "Joshua J. Byrnes",
+  "page": "https://iuc.iowa.gov/about/commissioners",
+  "image": "https://iuc.iowa.gov/sites/default/files/styles/text_editor_content_full_xl/public/images/2023-05/Joshua%20J%20Byrnes.jpg?itok=RUCpnJ6h",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "or-boardman-brenda-profitt": {
+  "name": "Brenda Profitt",
+  "page": "https://www.cityofboardman.com/1194/City-Council",
+  "image": "https://www.cityofboardman.com/ImageRepository/Document?documentID=552",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-boardman-cristina-cuevas": {
+  "name": "Cristina Cuevas",
+  "page": "https://www.cityofboardman.com/1194/City-Council",
+  "image": "https://www.cityofboardman.com/ImageRepository/Document?documentID=550",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-boardman-heather-baumgartner": {
+  "name": "Heather Baumgartner",
+  "page": "https://www.cityofboardman.com/1194/City-Council",
+  "image": "https://www.cityofboardman.com/ImageRepository/Document?documentID=549",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-boardman-paul-keefer": {
+  "name": "Paul Keefer",
+  "page": "https://www.cityofboardman.com/1194/City-Council",
+  "image": "https://www.cityofboardman.com/ImageRepository/Document?documentID=551",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-boardman-richard-rockwell": {
+  "name": "Richard Rockwell",
+  "page": "https://www.cityofboardman.com/1194/City-Council",
+  "image": "https://www.cityofboardman.com/ImageRepository/Document?documentID=553",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-forest-grove-jesse-vanderzanden": {
+  "name": "Jesse VanderZanden",
+  "page": "https://www.forestgrove-or.gov/333/City-Manager",
+  "image": "https://www.forestgrove-or.gov/ImageRepository/Document?documentID=2335",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-gilliam-county-cris-patnode": {
+  "name": "Cris Patnode",
+  "page": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php",
+  "image": "https://www.gilliamcountyor.gov/Judge%20Cris%20Patnode%20-%20Copy%20(2).jpg?t=202607161703280",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-gilliam-county-grant-wilkins": {
+  "name": "Grant Wilkins",
+  "page": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php",
+  "image": "https://www.gilliamcountyor.gov/Grant%20Wilkins%20-%20Copy.jpg?t=202608051209380",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-gilliam-county-leah-watkins": {
+  "name": "Leah Watkins",
+  "page": "https://www.gilliamcountyor.gov/government/offices/county_court/index.php",
+  "image": "https://www.gilliamcountyor.gov/Images/Government/Offices/County%20Court/Leah%20-%20Copy%20(4).jpeg?t=202601140923530",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-anne-thrall-nash": {
+  "name": "Anne Thrall-Nash",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-159.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-beach-pace": {
+  "name": "Beach Pace",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-29.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-cristian-salgado": {
+  "name": "Cristian Salgado",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1249.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-diana-jackson": {
+  "name": "Diana Jackson",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1219.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-elizabeth-case": {
+  "name": "Elizabeth Case",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-90.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-erin-lewin": {
+  "name": "Erin Lewin",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=17",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-189.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-gabriel-jones-gallardo": {
+  "name": "Gabriel Jones-Gallardo",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1220.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-joe-grillo": {
+  "name": "Joe Grillo",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-123.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-joe-turner": {
+  "name": "Joe Turner",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=17",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-53.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-justin-low": {
+  "name": "Justin Low",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1230.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-kimberly-wetzel": {
+  "name": "Kimberly Wetzel",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=17",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-125.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-kipperlyn-sinclair": {
+  "name": "Kipperlyn Sinclair",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-37.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-mary-mchill": {
+  "name": "Mary McHill",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=17",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-190.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-mujidat-saaka": {
+  "name": "Mujidat Saaka",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-188.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-olivia-alcaire": {
+  "name": "Olivia Alcaire",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-28.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-pooja-dalal": {
+  "name": "Pooja Dalal",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=17",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-124.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-rob-harris": {
+  "name": "Rob Harris",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1234.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-saba-anvery": {
+  "name": "Saba Anvery",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1233.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-hillsboro-stephen-davis": {
+  "name": "Stephen Davis",
+  "page": "https://hillsboro-oregon.civicweb.net/portal/members.aspx?id=16",
+  "image": "https://hillsboro-oregon.civicweb.net/FileStorage/content/UserImages/user-1231.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-morrow-county-august-gus-peterson": {
+  "name": "August (Gus) Peterson",
+  "page": "https://www.morrowcountyor.gov/boc",
+  "image": "https://www.morrowcountyor.gov/sites/default/files/styles/full_node_additional_two_column/public/imageattachments/boc/page/431/eugene_oregon_-_amanda_meg_photography-86.jpg?itok=sEWuaSzu",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-morrow-county-david-sykes": {
+  "name": "David Sykes",
+  "page": "https://www.morrowcountyor.gov/boc",
+  "image": "https://www.morrowcountyor.gov/sites/default/files/styles/full_node_additional_two_column/public/imageattachments/boc/page/431/image.jpg?itok=bz9GdafC",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-morrow-county-jeff-wenholz": {
+  "name": "Jeff Wenholz",
+  "page": "https://www.morrowcountyor.gov/boc",
+  "image": "https://www.morrowcountyor.gov/sites/default/files/styles/full_node_additional_two_column/public/imageattachments/boc/page/431/jeff_wenholz.jpg?itok=gCBXiRsg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-state-karin-power": {
+  "name": "Karin Power",
+  "page": "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx",
+  "image": "https://www.oregon.gov/puc/PublishingImages/K.Power-web-2025.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-state-les-perkins": {
+  "name": "Les Perkins",
+  "page": "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx",
+  "image": "https://www.oregon.gov/puc/PublishingImages/Commissioner-Perkins.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-state-letha-tawney": {
+  "name": "Letha Tawney",
+  "page": "https://www.oregon.gov/puc/about-us/Pages/Commissioners.aspx",
+  "image": "https://www.oregon.gov/puc/PublishingImages/Chair-Tawney.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-state-sophorn-cheang": {
+  "name": "Sophorn Cheang",
+  "page": "https://www.oregon.gov/biz/aboutus/Pages/default.aspx",
+  "image": "https://www.oregon.gov/biz/PublishingImages/headshots/SophornCheangHeadshot2026.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-the-dalles-ben-wring": {
+  "name": "Ben Wring",
+  "page": "https://www.thedalles.gov/government/city_council/index.php",
+  "image": "https://www.thedalles.gov/government/city_council/../city%20council/Wring%202025%20Cropped%20-%20Copy.jpg?t=202501211921260",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "or-the-dalles-dan-richardson": {
+  "name": "Dan Richardson",
+  "page": "https://www.thedalles.gov/government/city_council/index.php",
+  "image": "https://www.thedalles.gov/Richardson.jpg?t=202204191943370",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "or-the-dalles-rod-runyon": {
+  "name": "Rod Runyon",
+  "page": "https://www.thedalles.gov/government/city_council/index.php",
+  "image": "https://www.thedalles.gov/government/city_council/../city%20council/Runyon.jpg?t=202204191918180",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "or-the-dalles-scott-randall": {
+  "name": "Scott Randall",
+  "page": "https://www.thedalles.gov/government/city_council/index.php",
+  "image": "https://www.thedalles.gov/Randall.jpg?t=202204191944430",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-the-dalles-timothy-mcglothlin": {
+  "name": "Timothy McGlothlin",
+  "page": "https://www.thedalles.gov/government/city_council/index.php",
+  "image": "https://www.thedalles.gov/McGlothlin.jpg?t=202204191940550",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "or-umatilla-county-cindy-timmons": {
+  "name": "Cindy Timmons",
+  "page": "https://www.umatillacounty.gov/departments/board-of-commissioners",
+  "image": "https://www.umatillacounty.gov/fileadmin/_processed_/0/b/csm_Cindy_Timmons_Headshot_a43780a74b.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "or-umatilla-county-dan-dorran": {
+  "name": "Dan Dorran",
+  "page": "https://www.umatillacounty.gov/departments/board-of-commissioners/dan-dorran",
+  "image": "https://www.umatillacounty.gov/fileadmin/_processed_/9/f/csm_Dan_Dorran_Headshot_9404f12e5a.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "or-umatilla-county-john-shafer": {
+  "name": "John Shafer",
+  "page": "https://www.umatillacounty.gov/departments/board-of-commissioners",
+  "image": "https://www.umatillacounty.gov/fileadmin/_processed_/6/6/csm_John_Shafer_Headshot_81895e9a0b.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-amber-rosenberry": {
+  "name": "Amber Rosenberry",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_966_wide/s3/2024-07/AmberRosenberry.jpg?VersionId=nFHddJkv1Wyzv3mvCnUZFyJEPqPeuZfi&itok=8hZqhnPD",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-andrea-d-amico": {
+  "name": "Andrea D'Amico",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_966_wide/s3/2026-03/AndreaD%E2%80%99Amico.jpg?VersionId=X1pFDcxA1QXhEW3EwUb6A1IqmCpZk37x&itok=m7S311RS",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-felicita-monteblanco": {
+  "name": "Felicita Monteblanco",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_650_wide/s3/2024-02/Planning%20Commission%20Felicita%20Monteblanco%20At-Large.jpg?VersionId=oceXlAAYLuRP7YtTeOCVnGbfowTfFKPA&itok=CDTcKueB",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-james-just": {
+  "name": "James Just",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_966_wide/s3/2025-01/JamesJust.jpg?VersionId=6_ThATTWFs7i39d3qSOSfgixKq6XYuc2&itok=_0eIKz2K",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-jared-whipps": {
+  "name": "Jared Whipps",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_966_wide/s3/2024-02/Planning%20Commission%20Jared%20Whipps%20Distirct%203.jpg?VersionId=lxzEgffJZkmVfBULdprWhvWkNApMpNOn&itok=ZOualegn",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-jason-snider": {
+  "name": "Jason Snider",
+  "page": "https://washingtoncounty.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://washingtoncounty.civicweb.net/FileStorage/content/UserImages/user-4416.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-jerry-willey": {
+  "name": "Jerry Willey",
+  "page": "https://washingtoncounty.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://washingtoncounty.civicweb.net/FileStorage/content/UserImages/user-59.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-luke-peterson": {
+  "name": "Luke Peterson",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_966_wide/s3/2025-06/LukePeterson_0.jpg?VersionId=lD5J3jNT0Gy0kXkhfoWgIIT9wbQNHxwB&itok=z25CukCI",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-mike-frey": {
+  "name": "Mike Frey",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_650_wide/s3/2023-01/MikeFrey.jpg?VersionId=hBVNLRl4zP.emyQm6vjQZ7ZoSx2nZP2s&itok=8SLxmROP",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-nafisa-fai": {
+  "name": "Nafisa Fai",
+  "page": "https://washingtoncounty.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://washingtoncounty.civicweb.net/FileStorage/content/UserImages/user-62.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-nina-carlson": {
+  "name": "Nina Carlson",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_966_wide/s3/2026-02/NinaCarlson_0.jpg?VersionId=jvRdzJnaXzX7NoAGV2LzRwca_zIsoGgX&itok=Ex_r2vGM",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-pam-treece": {
+  "name": "Pam Treece",
+  "page": "https://washingtoncounty.civicweb.net/portal/members.aspx?id=10",
+  "image": "https://washingtoncounty.civicweb.net/FileStorage/content/UserImages/user-61.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "or-washington-county-rachel-mori-bidou": {
+  "name": "Rachel Mori Bidou",
+  "page": "https://www.washingtoncountyor.gov/lut/planning/planning-commission",
+  "image": "https://media-production.washcotech.net/styles/max_650_wide/s3/2022-11/RachelMoriBidou.jpg?VersionId=cNJG0.ifN53Hg1vDqeDEtV.WBwlhIyqj&itok=HJh_kr0q",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "in-greensburg-philip-deiwert": {
+  "name": "Philip Deiwert",
+  "page": "https://www.cityofgreensburg.com/government/board-of-zoning-appeals/",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_400,q_65,w_300/v1/clients/greensburgin/Diewert_Phillip_2__7409f476-5bb6-42e2-9795-a5c2b1c327c7.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-greensburg-rick-emsweller": {
+  "name": "Rick Emsweller",
+  "page": "https://www.cityofgreensburg.com/government/board-of-zoning-appeals/",
+  "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_400,q_65,w_300/v1/clients/greensburgin/Emsweller_Rick_2__01cc8c33-14bb-4f3d-b897-3afe23132be2.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-lake-county-bill-emerson-jr-p-e": {
+  "name": "Bill Emerson, Jr., P.E.",
+  "page": "https://lakecountyin.gov/departments/planning-commission",
+  "image": "https://lakecountyin.gov/images/headshots/bill_emerson_jr.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "in-michigan-city-donald-przybylinski": {
+  "name": "Donald Przybylinski",
+  "page": "https://michigancityin.gov/government/boards-commissions/city-council/",
+  "image": "https://michigancityin.gov/wp-content/uploads/2025/09/MC-PROOFS-CVP2025-46-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-canneth-lee": {
+  "name": "Canneth Lee",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/IMG_8577.jpeg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-dr-heidi-beidinger": {
+  "name": "Dr. Heidi Beidinger",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/Heidi-Beidinger-11.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-dr-oliver-davis": {
+  "name": "Dr. Oliver Davis",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/06/Oliver-Davis-12.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-james-mueller": {
+  "name": "James Mueller",
+  "page": "https://southbendin.gov/official/mayor-james-mueller/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/06/James-Mueller-Headshot-2024.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-karen-white": {
+  "name": "Karen White",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/2025-SB-City-Council-and-Clerk-43-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-ophelia-gooden-rodgers": {
+  "name": "Ophelia Gooden-Rodgers",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/2025-SB-City-Council-and-Clerk-53-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-rachel-tomas-morgan": {
+  "name": "Rachel Tomas Morgan",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/2025-SB-City-Council-and-Clerk-69-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-sharon-mcbride": {
+  "name": "Sharon McBride",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/06/Sharon-McBride-1.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-sheila-niezgodski": {
+  "name": "Sheila Niezgodski",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/2025-SB-City-Council-and-Clerk-24-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-south-bend-sherry-bolden-simpson": {
+  "name": "Sherry Bolden-Simpson",
+  "page": "https://southbendin.gov/official/",
+  "image": "https://southbendin.gov/wp-content/uploads/2018/05/Sherry-Bolden-Simpson-01.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "in-state-bob-deig": {
+  "name": "Bob Deig",
+  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+  "image": "https://www.in.gov/dA/4988bdef4d/Commissioner-Bob-Deig_March26.png?force_download=1&filename=Commissioner-Bob-Deig_March26.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-state-david-ziegner": {
+  "name": "David Ziegner",
+  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+  "image": "https://www.in.gov/dA/b03e267890/Commissioner_David_Ziegner.jpg?force_download=1&filename=Commissioner_David_Ziegner.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-state-joby-jerrells": {
+  "name": "Joby Jerrells",
+  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+  "image": "https://www.in.gov/dA/a684cc8fdd/Joby%20Jerrells%209555%20copy.jpg?force_download=1&filename=Joby%20Jerrells%209555%20copy.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-state-joshua-bain": {
+  "name": "Joshua Bain",
+  "page": "https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/",
+  "image": "https://www.in.gov/dA/c671e67196/Joshua%20Bain%209582%20copy.jpg?force_download=1&filename=Joshua%20Bain%209582%20copy.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-valparaiso-barbara-domer": {
+  "name": "Barbara Domer",
+  "page": "https://www.ci.valparaiso.in.us/182/Member-Information-Districts",
+  "image": "https://www.ci.valparaiso.in.us/ImageRepository/Document?documentId=9567",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-valparaiso-ellen-kapitan": {
+  "name": "Ellen Kapitan",
+  "page": "https://www.ci.valparaiso.in.us/182/Member-Information-Districts",
+  "image": "https://www.ci.valparaiso.in.us/ImageRepository/Document?documentId=9568",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-valparaiso-emilie-hunt": {
+  "name": "Emilie Hunt",
+  "page": "https://www.ci.valparaiso.in.us/182/Member-Information-Districts",
+  "image": "https://www.ci.valparaiso.in.us/ImageRepository/Document?documentId=9569",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-valparaiso-jack-pupillo": {
+  "name": "Jack Pupillo",
+  "page": "https://www.ci.valparaiso.in.us/182/Member-Information-Districts",
+  "image": "https://www.ci.valparaiso.in.us/ImageRepository/Document?documentID=7413",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-valparaiso-robert-cotton": {
+  "name": "Robert Cotton",
+  "page": "https://www.ci.valparaiso.in.us/182/Member-Information-Districts",
+  "image": "https://www.ci.valparaiso.in.us/ImageRepository/Document?documentID=7956",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "in-valparaiso-ryan-moore": {
+  "name": "Ryan Moore",
+  "page": "https://www.ci.valparaiso.in.us/182/Member-Information-Districts",
+  "image": "https://www.ci.valparaiso.in.us/ImageRepository/Document?documentId=12121",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-white-county-david-davis": {
+  "name": "David Davis",
+  "page": "https://www.in.gov/counties/white/departments/county-commissioners",
+  "image": "https://www.in.gov/dA/360bdadf66/DavidDavis.jpg?language_id=1",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "in-white-county-kaleb-pass": {
+  "name": "Kaleb Pass",
+  "page": "https://www.in.gov/counties/white/departments/county-commissioners",
+  "image": "https://www.in.gov/dA/e0d416f185/KalebPass.jpg?language_id=1",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "in-white-county-mike-smolek": {
+  "name": "Mike Smolek",
+  "page": "https://www.in.gov/counties/white/departments/county-commissioners",
+  "image": "https://www.in.gov/dA/7e71c35500/Mike-Smolek.jpeg?language_id=1",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

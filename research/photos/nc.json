@@ -1,0 +1,149 @@
+{
+ "nc-high-point-britt-w-moore": {
+  "name": "Britt W. Moore",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=500",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22989",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-high-point-dr-patrick-h-harman": {
+  "name": "Dr. Patrick H. Harman",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=933",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22990",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-high-point-michael-a-holmes": {
+  "name": "Michael A. Holmes",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=602",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22985",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-high-point-monica-peters": {
+  "name": "Monica Peters",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=502",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22982",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-high-point-tim-andrew": {
+  "name": "Tim Andrew",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=934",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22983",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-high-point-tyrone-e-johnson": {
+  "name": "Tyrone E. Johnson",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=600",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22987",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-high-point-vickie-m-mckiver": {
+  "name": "Vickie M. McKiver",
+  "page": "https://www.highpointnc.gov/Directory.aspx?EID=932",
+  "image": "https://www.highpointnc.gov/ImageRepository/Document?documentID=22988",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-lee-county-kirk-d-smith": {
+  "name": "Kirk D. Smith",
+  "page": "https://leecountync.gov/government/board_of_commissions/comm_roster.php",
+  "image": "https://leecountync.gov/revize_photo_gallery/Government/Board%20of%20Commissions/kirk-smith_pic.jpg?t=202212060900100",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-lee-county-robert-t-reives": {
+  "name": "Robert T. Reives",
+  "page": "https://leecountync.gov/government/board_of_commissions/comm_roster.php",
+  "image": "https://leecountync.gov/revize_photo_gallery/Government/Board%20of%20Commissions/Reives%20Sr.jpg?t=202212060900550",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nc-lee-county-samantha-martin": {
+  "name": "Samantha Martin",
+  "page": "https://leecountync.gov/government/board_of_commissions/comm_roster.php",
+  "image": "https://leecountync.gov/Document%20Center/Government/Martin%20Portrait.jpg?t=202412310931300",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nc-mooresville-dana-l-tucker": {
+  "name": "Dana L. Tucker",
+  "page": "https://www.mooresvillenc.gov/government/town_board/your_town_board.php",
+  "image": "https://www.mooresvillenc.gov/Site%20Images/Board/Dana%20Tucker.jpg?t=202603061517260",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-mooresville-eddie-dingler": {
+  "name": "Eddie Dingler",
+  "page": "https://www.mooresvillenc.gov/government/town_board/ward_1.php",
+  "image": "https://www.mooresvillenc.gov/Site%20Images/Board/Dingler1.png?t=202402021543340",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "nc-mooresville-edward-karriker": {
+  "name": "Edward Karriker",
+  "page": "https://www.mooresvillenc.gov/government/town_board/your_town_board.php",
+  "image": "https://www.mooresvillenc.gov/Site%20Images/Board/Karriker1.png?t=202402021835200",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "nc-mooresville-frank-owens": {
+  "name": "Frank Owens",
+  "page": "https://www.mooresvillenc.gov/government/town_board/your_town_board.php",
+  "image": "https://www.mooresvillenc.gov/Site%20Images/Board/Frank%20Owens.jpg?t=202512022311000",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-mooresville-gary-west": {
+  "name": "Gary West",
+  "page": "https://www.mooresvillenc.gov/government/town_board/your_town_board.php",
+  "image": "https://www.mooresvillenc.gov/Site%20Images/Board/West%20Edited.png?t=202403181609400",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "nc-mooresville-william-will-aven": {
+  "name": "William (Will) Aven",
+  "page": "https://www.mooresvillenc.gov/government/town_board/your_town_board.php",
+  "image": "https://www.mooresvillenc.gov/Site%20Images/Board/Aven1.png?t=202402021543580",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "nc-state-floyd-b-mckissick-jr": {
+  "name": "Floyd B. McKissick Jr.",
+  "page": "https://ncuc.gov/Overview/commissioners.html",
+  "image": "https://ncuc.gov/assets/img/mckissick.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nc-state-john-gajda": {
+  "name": "John Gajda",
+  "page": "https://ncuc.gov/Overview/commissioners.html",
+  "image": "https://ncuc.gov/assets/img/gajda.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nc-stokes-county-keith-wood": {
+  "name": "Keith Wood",
+  "page": "https://www.co.stokes.nc.us/commissioners/index.php",
+  "image": "https://www.co.stokes.nc.us/Keith%20Wood%202024.jpg?t=202409301410170",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nc-yadkin-county-michael-silverman": {
+  "name": "Michael Silverman",
+  "page": "https://www.yadkincountync.gov/137/County-Manager",
+  "image": "https://www.yadkincountync.gov/ImageRepository/Document?documentId=6530",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "nc-yadkinville-eddie-norman": {
+  "name": "Eddie Norman",
+  "page": "https://www.yadkinville.org/mayor-and-commissioners",
+  "image": "https://www.yadkinville.org/sites/default/files/styles/image_gallery_thumbnail/public/uploads/all_board_info/commissioners/pa010068ab.jpg?itok=53LVqug2",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

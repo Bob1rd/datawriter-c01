@@ -1,0 +1,114 @@
+{
+ "ny-albany-adriana-le-blan": {
+  "name": "Adriana Le Blan",
+  "page": "https://www.albanyny.gov/537/Board-of-Zoning-Appeals",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=6100",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ny-albany-celeste-r-knight": {
+  "name": "Celeste R. Knight",
+  "page": "https://www.albanyny.gov/537/Board-of-Zoning-Appeals",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=15112",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-albany-celeste-roeller-harp": {
+  "name": "Celeste Roeller Harp",
+  "page": "https://www.albanyny.gov/537/Board-of-Zoning-Appeals",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=15539",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-albany-chris-ellis-jr": {
+  "name": "Chris Ellis, Jr.",
+  "page": "https://www.albanyny.gov/542/Planning-Board",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=3561",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ny-albany-dorcey-l-applyrs": {
+  "name": "Dorcey L. Applyrs",
+  "page": "https://www.albanyny.gov/214/Mayors-Office",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentID=13723",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ny-albany-glinnesa-gailliard": {
+  "name": "Glinnesa Gailliard",
+  "page": "https://www.albanyny.gov/542/Planning-Board",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=3562",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-albany-jellisa-joseph": {
+  "name": "Jellisa Joseph",
+  "page": "https://www.albanyny.gov/537/Board-of-Zoning-Appeals",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=15182",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-albany-paige-barnum": {
+  "name": "Paige Barnum",
+  "page": "https://www.albanyny.gov/542/Planning-Board",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=10286",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-albany-serena-joyce-white-lake": {
+  "name": "Serena Joyce White-Lake",
+  "page": "https://www.albanyny.gov/537/Board-of-Zoning-Appeals",
+  "image": "https://www.albanyny.gov/ImageRepository/Document?documentId=3579",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-otsego-county-carol-mcgovern": {
+  "name": "Carol McGovern",
+  "page": "https://www.otsegocounty.com/legislature/board_of_representatives_/index.php",
+  "image": "https://www.otsegocounty.com/revize_photo_gallery/Board%20of%20Representatives/McGovern%2011.19.26.jpg?t=202611190945420",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-state-david-j-valesky": {
+  "name": "David J. Valesky",
+  "page": "https://dps.ny.gov/dps-commissioners",
+  "image": "https://dps.ny.gov/sites/g/files/oee1316/files/styles/wysiwyg/public/media/2022/10/david-j-valesky.jpeg?itok=ll7IQV6u",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-state-denise-m-sheehan": {
+  "name": "Denise M. Sheehan",
+  "page": "https://dps.ny.gov/dps-commissioners",
+  "image": "https://dps.ny.gov/sites/g/files/oee1316/files/styles/wysiwyg/public/media/2024/04/denise-sheehan-cr-sm_0.jpg?itok=QZ3QwdGQ",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-state-james-s-alesi": {
+  "name": "James S. Alesi",
+  "page": "https://dps.ny.gov/dps-commissioners",
+  "image": "https://dps.ny.gov/sites/g/files/oee1316/files/styles/wysiwyg/public/media/2022/10/commissioner-james-alesi.jpg?itok=-wU4h-Td",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-state-john-b-maggiore": {
+  "name": "John B. Maggiore",
+  "page": "https://dps.ny.gov/dps-commissioners",
+  "image": "https://dps.ny.gov/sites/g/files/oee1316/files/styles/wysiwyg/public/media/2022/10/john-b-maggiore-cr.jpg?itok=W6jkuY6B",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-state-radina-r-valova": {
+  "name": "Radina R. Valova",
+  "page": "https://dps.ny.gov/dps-commissioners",
+  "image": "https://dps.ny.gov/sites/g/files/oee1316/files/styles/wysiwyg/public/media/2026/08/r.-valova_headshot_082026-small-web.jpg?itok=GHb8Z9hZ",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ny-state-uchenna-s-bright": {
+  "name": "Uchenna S. Bright",
+  "page": "https://dps.ny.gov/dps-commissioners",
+  "image": "https://dps.ny.gov/sites/g/files/oee1316/files/styles/wysiwyg/public/media/2024/04/uchenna-bright-headshot-cr-sm_0.jpg?itok=IYpiaXjY",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

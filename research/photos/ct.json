@@ -1,0 +1,37 @@
+{
+ "ct-state-david-arconti": {
+  "name": "David Arconti",
+  "page": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+  "image": "https://portal.ct.gov/-/media/pura/1---website-media/arconti-headshot.jpg?h=266.8&w=250.8&rev=c2dfa705a94e431eaf90d4f76bf95212&hash=34EF8ECF50FACDD0604FDE0C04450C05",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ct-state-everett-smith": {
+  "name": "Everett Smith",
+  "page": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+  "image": "https://portal.ct.gov/-/media/pura/1---website-media/smith3.jpg?h=223.2&w=269.6&rev=510acc73404e44f58a22a6f0fc735932&hash=AF7021BC9CDEF6652BD9F02922F6471D",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ct-state-holly-cheeseman": {
+  "name": "Holly Cheeseman",
+  "page": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+  "image": "https://portal.ct.gov/-/media/pura/1---website-media/cheeseman-headshot.jpg?h=241&w=322.4&rev=f2f3a6fd422c4ee9a7f80b8f6ff53820&hash=32FA9A047F5C7B6A0149778C176EE875",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ct-state-janice-beecher": {
+  "name": "Janice Beecher",
+  "page": "https://portal.ct.gov/PURA/About/Commissioners/PURA-Biographies",
+  "image": "https://portal.ct.gov/-/media/pura/1---website-media/beecher-headshot.jpg?h=275.6&w=382.4&rev=9f0d6c252391410d9283bc13e51cf799&hash=C9AD5A5B064C2AB6710CD0EF2BD40A9E",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ct-waterford-robert-j-brule": {
+  "name": "Robert J. Brule",
+  "page": "https://www.waterfordct.gov/227/First-Selectmans-Office",
+  "image": "https://www.waterfordct.gov/ImageRepository/Document?documentId=1729",
+  "match": "last",
+  "read": "2026-12-01"
+ }
+}

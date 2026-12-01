@@ -1,0 +1,191 @@
+{
+ "nm-dona-ana-county-christopher-schaljo-hernandez": {
+  "name": "Christopher Schaljo Hernandez",
+  "page": "https://www.donaana.gov/government/board_of_county_commissioners/district_1.php",
+  "image": "https://www.donaana.gov/bus-directory/Commissioners/Schaljo.jpg?t=202603311725530",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-dona-ana-county-gloria-gameros": {
+  "name": "Gloria Gameros",
+  "page": "https://www.donaana.gov/government/board_of_county_commissioners/index.php",
+  "image": "https://www.donaana.gov/bus-directory/Commissioners/Gameros.jpg?t=202603311750270",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-dona-ana-county-manuel-a-sanchez": {
+  "name": "Manuel A. Sanchez",
+  "page": "https://www.donaana.gov/government/board_of_county_commissioners/index.php",
+  "image": "https://www.donaana.gov/bus-directory/Commissioners/Sanchez.jpg?t=202607061350230",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-dona-ana-county-susana-chaparro": {
+  "name": "Susana Chaparro",
+  "page": "https://www.donaana.gov/government/board_of_county_commissioners/index.php",
+  "image": "https://www.donaana.gov/bus-directory/Commissioners/Chaparro.jpg?t=202603311812490",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-dona-ana-county-susie-kimble": {
+  "name": "Susie Kimble",
+  "page": "https://www.donaana.gov/government/board_of_county_commissioners/index.php",
+  "image": "https://www.donaana.gov/bus-directory/Commissioners/Kimble.jpg?t=202610021059320",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-brad-weber": {
+  "name": "Brad Weber",
+  "page": "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=130",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-corey-needham": {
+  "name": "Corey Needham",
+  "page": "https://www.leacounty.gov/295/Lea-County-Board-of-County-Commissioners",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=5140",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-dee-ann-kimbro": {
+  "name": "Dee Ann Kimbro",
+  "page": "https://www.leacounty.gov/331/Commissioner---District-1",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=5001",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-gary-eidson": {
+  "name": "Gary Eidson",
+  "page": "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=131",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-john-portulano": {
+  "name": "John Portulano",
+  "page": "https://www.leacounty.gov/298/Lea-County-Planning-and-Zoning-Board",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=5181",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-pat-sims": {
+  "name": "Pat Sims",
+  "page": "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=135",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-lea-county-tyson-pierce": {
+  "name": "Tyson Pierce",
+  "page": "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
+  "image": "https://www.leacounty.gov/ImageRepository/Document?documentID=4806",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-angela-g-moore": {
+  "name": "Angela G. Moore",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28350",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-carlos-marrujo": {
+  "name": "Carlos Marrujo",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28351",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-cristina-a-arnold": {
+  "name": "Cristina A. Arnold",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28342",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-darrell-johnson": {
+  "name": "Darrell Johnson",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28349",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-edward-ed-heldenbrand": {
+  "name": "Edward \"Ed\" Heldenbrand",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28346",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-juan-oropesa": {
+  "name": "Juan Oropesa",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28343",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-juliana-halvorson": {
+  "name": "Juliana Halvorson",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28344",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-kurt-gass": {
+  "name": "Kurt Gass",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28347",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-riley-armstrong": {
+  "name": "Riley Armstrong",
+  "page": "https://www.roswell-nm.gov/544/City-Council",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28913",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-roswell-timothy-z-jennings": {
+  "name": "Timothy Z. Jennings",
+  "page": "https://www.roswell-nm.gov/583/Mayor",
+  "image": "https://www.roswell-nm.gov/ImageRepository/Document?documentID=28341",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-state-gabriel-aguilera": {
+  "name": "Gabriel Aguilera",
+  "page": "https://www.prc.nm.gov/learn-about-the-commissioners/",
+  "image": "https://www.prc.nm.gov/wp-content/uploads/2023/06/Aguilera__022_Low-Resolution-214x300.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-state-greg-nibert": {
+  "name": "Greg Nibert",
+  "page": "https://www.prc.nm.gov/learn-about-the-commissioners/",
+  "image": "https://www.prc.nm.gov/wp-content/uploads/2025/03/Greg-Nibert_new.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-state-howie-morales": {
+  "name": "Howie Morales",
+  "page": "https://www.governor.state.nm.us/our-leadership/",
+  "image": "https://www.governor.state.nm.us/assets/www.governor.state.nm.us/wp-content/uploads/2019/08/lt-gov-howie-morales.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "nm-state-patrick-o-connell": {
+  "name": "Patrick O'Connell",
+  "page": "https://www.prc.nm.gov/learn-about-the-commissioners/",
+  "image": "https://www.prc.nm.gov/wp-content/uploads/2025/11/Oconnell_Headshot.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "nm-state-rob-black": {
+  "name": "Rob Black",
+  "page": "https://edd.newmexico.gov/about-us/",
+  "image": "https://edd.newmexico.gov/wp-content/uploads/2026/04/Rob-Black_Headshot_SQUARE.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

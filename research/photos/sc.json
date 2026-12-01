@@ -1,0 +1,100 @@
+{
+ "sc-cherokee-county-david-smith": {
+  "name": "David Smith",
+  "page": "https://cherokeecountysc.gov/county-council-administration/",
+  "image": "https://cherokeecountysc.gov/wp-content/uploads/2025/01/David-Smith-2025-e1737493245479-440x440.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "sc-cherokee-county-donnie-l-hardin": {
+  "name": "Donnie L. Hardin",
+  "page": "https://cherokeecountysc.gov/county-council-administration/",
+  "image": "https://cherokeecountysc.gov/wp-content/uploads/2025/01/Donnie-Hardin-2025-1-e1737492797852-440x440.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "sc-cherokee-county-elliott-hughes": {
+  "name": "Elliott Hughes",
+  "page": "https://cherokeecountysc.gov/county-council-administration/",
+  "image": "https://cherokeecountysc.gov/wp-content/uploads/2025/01/Elliot-Hughes-2025-440x440.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "sc-cherokee-county-peter-m-wilkins": {
+  "name": "Peter M. Wilkins",
+  "page": "https://cherokeecountysc.gov/county-council-administration/",
+  "image": "https://cherokeecountysc.gov/wp-content/uploads/2026/06/Peter-Wilkins-Picture-150x154-1-150x150.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "sc-cherokee-county-teresa-corry-bonner": {
+  "name": "Teresa Corry Bonner",
+  "page": "https://cherokeecountysc.gov/county-council-administration/",
+  "image": "https://cherokeecountysc.gov/wp-content/uploads/2025/01/Teresa-Bonner-2025-440x440.jpg",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "sc-cherokee-county-timothy-f-spencer": {
+  "name": "Timothy F. Spencer",
+  "page": "https://cherokeecountysc.gov/county-council-administration/",
+  "image": "https://cherokeecountysc.gov/wp-content/uploads/2025/01/Tim-Spencer-2025-440x440.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "sc-colleton-county-bubba-trippe": {
+  "name": "Bubba Trippe",
+  "page": "https://www.colletoncounty.org/county-council",
+  "image": "https://www.colletoncounty.org/sites/default/files/styles/council/public/uploads/headshots/btrippenew.jpg?itok=bb8hPZit",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "sc-colleton-county-johnny-frank": {
+  "name": "Johnny Frank",
+  "page": "https://www.colletoncounty.org/county-council",
+  "image": "https://www.colletoncounty.org/sites/default/files/styles/council/public/uploads/headshots/frank-johnnie-council-photo-jan-25.jpg?itok=0tQK1QLy",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "sc-colleton-county-phillip-m-taylor-sr": {
+  "name": "Phillip M. Taylor, Sr.",
+  "page": "https://www.colletoncounty.org/county-council",
+  "image": "https://www.colletoncounty.org/sites/default/files/styles/council/public/uploads/headshots/ptaylorpic.jpg?itok=uT8BC7O6",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "sc-colleton-county-scott-biering": {
+  "name": "Scott Biering",
+  "page": "https://www.colletoncounty.org/county-council",
+  "image": "https://www.colletoncounty.org/sites/default/files/styles/council/public/uploads/headshots/beiring-scott-council-photo-jan25-low-res.jpg?itok=O4qihPyu",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "sc-colleton-county-steven-d-murdaugh": {
+  "name": "Steven D. Murdaugh",
+  "page": "https://www.colletoncounty.org/county-council",
+  "image": "https://www.colletoncounty.org/sites/default/files/styles/council/public/uploads/headshots/s-murdaugh.jpg?itok=0uUF2CyN",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "sc-state-harry-m-lightsey-iii": {
+  "name": "Harry M. Lightsey III",
+  "page": "https://www.sccommerce.com/about/leadership-directors/harry-m-lightsey-iii",
+  "image": "https://s3.amazonaws.com/cdn.sccommerce.com/sccommerce-prod-public/2026-07/HarryLightsey.webp?VersionId=K6AVc_pEK.lX1xU5oloiemPzafSPKUOm",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "sc-state-justin-t-williams": {
+  "name": "Justin T. Williams",
+  "page": "https://psc.sc.gov/about-us/commissioners/chair-justin-t-williams",
+  "image": "https://psc.sc.gov/sites/psc/files/Documents/Images/ChairmanJWilliamsHeadshot-Resized%20for%20Emails_0.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "sc-state-myra-reece": {
+  "name": "Myra Reece",
+  "page": "https://www.des.sc.gov/about-scdes/about-us/agency-leadership/myra-reece-director-scdes",
+  "image": "https://www.des.sc.gov/sites/des/files/inline-images/Myra_2022Headshot_bio.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

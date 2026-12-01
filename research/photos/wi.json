@@ -1,0 +1,93 @@
+{
+ "wi-fredonia-christopher-janik": {
+  "name": "Christopher Janik",
+  "page": "https://www.fredoniawi.gov/1265/Town-Board",
+  "image": "https://www.fredoniawi.gov/ImageRepository/Document?documentID=402",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-state-john-w-miller": {
+  "name": "John W. Miller",
+  "page": "https://evers.wi.gov/Pages/about/cabinet.aspx",
+  "image": "https://evers.wi.gov/PublishingImages/Pages/About/Cabinet/Secretary%20Website%20John%20W.%20Miller.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "wi-state-karen-hyun": {
+  "name": "Karen Hyun",
+  "page": "https://dnr.wisconsin.gov/about/secretary",
+  "image": "https://widnr.widen.net/content/4dcgijtuzr/jpeg/KarenHyun2025.jpeg?w=568&h=378&keep=c&crop=yes&color=ffffffff&quality=80",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wi-state-kristy-nieto": {
+  "name": "Kristy Nieto",
+  "page": "https://psc.wi.gov/Pages/AboutPSC/Commissioners.aspx",
+  "image": "https://psc.wi.gov/PublishingImages/AboutPSCW/Headshots2024/186A1711_websize.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-state-marcus-hawkins": {
+  "name": "Marcus Hawkins",
+  "page": "https://psc.wi.gov/Pages/AboutPSC/Commissioners.aspx",
+  "image": "https://psc.wi.gov/PublishingImages/AboutPSCW/Headshots2024/186A1715_websize.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-state-sara-rodriguez": {
+  "name": "Sara Rodriguez",
+  "page": "https://evers.wi.gov/ltgov/Pages/default.aspx",
+  "image": "https://evers.wi.gov/ltgov/PublishingImages/Pages/default/230207%20LG%20Sara%20Rodriguez%20Portrait%20Second%2002.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wi-state-summer-strand": {
+  "name": "Summer Strand",
+  "page": "https://psc.wi.gov/Pages/AboutPSC/Commissioners.aspx",
+  "image": "https://psc.wi.gov/PublishingImages/AboutPSCW/Headshots2024/186A1685_websize.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-david-degroot": {
+  "name": "David DeGroot",
+  "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=3929",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-david-karas": {
+  "name": "David Karas",
+  "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=4463",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-denise-anastasio": {
+  "name": "Denise Anastasio",
+  "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=3925",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-gina-cefalu-paulick": {
+  "name": "Gina Cefalu-Paulick",
+  "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=4870",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-nancy-washburn": {
+  "name": "Nancy Washburn",
+  "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=3927",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "wi-sturtevant-ram-bhatia": {
+  "name": "Ram Bhatia",
+  "page": "https://www.mtpleasantwi.gov/2225/Village-Board-of-Trustees",
+  "image": "https://www.mtpleasantwi.gov/ImageRepository/Document?documentId=3928",
+  "match": "alt",
+  "read": "2026-12-01"
+ }
+}

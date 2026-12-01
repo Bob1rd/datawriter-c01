@@ -1,0 +1,618 @@
+{
+ "ca-alameda-county-david-haubert": {
+  "name": "David Haubert",
+  "page": "https://bos.acgov.org/",
+  "image": "http://bos.acgov.org/wp-content/uploads/sites/11/2021/03/d1thumb.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-alameda-county-elisa-marquez": {
+  "name": "Elisa Márquez",
+  "page": "https://bos.acgov.org/",
+  "image": "https://bos.alamedacountyca.gov/wp-content/uploads/sites/11/2023/05/Marquez-square.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-alameda-county-lena-tam": {
+  "name": "Lena Tam",
+  "page": "https://bos.acgov.org/",
+  "image": "https://bos.alamedacountyca.gov/wp-content/uploads/sites/11/2023/01/Tam-cropped-edited.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-alameda-county-nate-miley": {
+  "name": "Nate Miley",
+  "page": "https://bos.acgov.org/",
+  "image": "http://bos.acgov.org/wp-content/uploads/sites/11/2021/03/d4thumb.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-alameda-county-nikki-fortunato-bas": {
+  "name": "Nikki Fortunato Bas",
+  "page": "https://bos.acgov.org/",
+  "image": "https://bos.alamedacountyca.gov/wp-content/uploads/sites/11/2025/01/Nikki-Fortunato-Bas-square.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-brisbane-cliff-lentz": {
+  "name": "Cliff Lentz",
+  "page": "https://www.brisbaneca.gov/citycouncil",
+  "image": "https://www.brisbaneca.gov/ImageRepository/Document?documentId=1632",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-brisbane-coleen-mackin": {
+  "name": "Coleen Mackin",
+  "page": "https://www.brisbaneca.gov/citycouncil",
+  "image": "https://www.brisbaneca.gov/ImageRepository/Document?documentId=1627",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-brisbane-frank-kern": {
+  "name": "Frank Kern",
+  "page": "https://www.brisbaneca.gov/citycouncil",
+  "image": "https://www.brisbaneca.gov/ImageRepository/Document?documentId=1634",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-brisbane-madison-davis": {
+  "name": "Madison Davis",
+  "page": "https://www.brisbaneca.gov/citycouncil",
+  "image": "https://www.brisbaneca.gov/ImageRepository/Document?documentId=1633",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-brisbane-terry-o-connell": {
+  "name": "Terry O'Connell",
+  "page": "https://www.brisbaneca.gov/citycouncil",
+  "image": "https://www.brisbaneca.gov/ImageRepository/Document?documentId=1635",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-daly-city-dr-rod-daus-magbual": {
+  "name": "Dr. Rod Daus-Magbual",
+  "page": "https://www.dalycity.org/409/City-Council",
+  "image": "https://www.dalycity.org/ImageRepository/Document?documentId=10842",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-daly-city-glenn-r-sylvester": {
+  "name": "Glenn R. Sylvester",
+  "page": "https://www.dalycity.org/409/City-Council",
+  "image": "https://www.dalycity.org/ImageRepository/Document?documentId=10843",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-daly-city-juslyn-c-manalo": {
+  "name": "Juslyn C. Manalo",
+  "page": "https://www.dalycity.org/409/City-Council",
+  "image": "https://www.dalycity.org/ImageRepository/Document?documentId=1809",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-daly-city-pamela-digiovanni": {
+  "name": "Pamela DiGiovanni",
+  "page": "https://www.dalycity.org/409/City-Council",
+  "image": "https://www.dalycity.org/ImageRepository/Document?documentId=1804",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-daly-city-teresa-g-proano": {
+  "name": "Teresa G. Proaño",
+  "page": "https://www.dalycity.org/409/City-Council",
+  "image": "https://www.dalycity.org/ImageRepository/Document?documentId=9573",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-carol-marques": {
+  "name": "Carol Marques",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=13334",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-dion-bracco": {
+  "name": "Dion Bracco",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=11626",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-greg-bozzo": {
+  "name": "Greg Bozzo",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=15763",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-kelly-ramirez": {
+  "name": "Kelly Ramirez",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=15764",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-matt-morley": {
+  "name": "Matt Morley",
+  "page": "https://www.cityofgilroy.org/Directory.aspx",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=20088",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-sharon-goei": {
+  "name": "Sharon Goei",
+  "page": "https://www.cityofgilroy.org/Directory.aspx?did=21",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=20089",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-terence-fugazzi": {
+  "name": "Terence Fugazzi",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=15762",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-tom-cline": {
+  "name": "Tom Cline",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=13336",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-gilroy-zach-hilton": {
+  "name": "Zach Hilton",
+  "page": "https://www.cityofgilroy.org/341/City-Council",
+  "image": "https://www.cityofgilroy.org/ImageRepository/Document?documentID=11563",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-imperial-county-peggy-price": {
+  "name": "Peggy Price",
+  "page": "https://board.imperialcounty.org/",
+  "image": "https://board.imperialcounty.org/wp-content/uploads/2026/10/Chair-Price-scaled.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-chris-ricci": {
+  "name": "Chris Ricci",
+  "page": "https://www.modestogov.com/Directory.aspx?did=50",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=16876",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-david-wright": {
+  "name": "David Wright",
+  "page": "https://www.modestogov.com/Directory.aspx?did=50",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=16877",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-eric-e-alvarez": {
+  "name": "Eric E. Alvarez",
+  "page": "https://www.modestogov.com/Directory.aspx?did=50",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=20889",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-jeremiah-williams": {
+  "name": "Jeremiah Williams",
+  "page": "https://www.modestogov.com/Directory.aspx?did=50",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=22998",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-jessica-hill": {
+  "name": "Jessica Hill",
+  "page": "https://www.modestogov.com/Directory.aspx?did=42",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=20927",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-joseph-lopez": {
+  "name": "Joseph Lopez",
+  "page": "https://www.modestogov.com/Directory.aspx?did=20",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=11621",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-nick-bavaro": {
+  "name": "Nick Bavaro",
+  "page": "https://www.modestogov.com/Directory.aspx?did=50",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=22997",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-modesto-rosa-escutia-braaton": {
+  "name": "Rosa Escutia-Braaton",
+  "page": "https://www.modestogov.com/Directory.aspx?did=50",
+  "image": "https://www.modestogov.com/ImageRepository/Document?documentID=16878",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-alan-wong": {
+  "name": "Alan Wong",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D04-Alan_Wong_2026_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-bilal-mahmood": {
+  "name": "Bilal Mahmood",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D05-Bilal_Mahmood_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-carmen-chu": {
+  "name": "Carmen Chu",
+  "page": "https://www.sf.gov/departments--city-administrator",
+  "image": "https://media.api.sf.gov/original_images/carmen_chu_hero_two_ts2GlAY.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-chyanne-chen": {
+  "name": "Chyanne Chen",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D11-Chyanne_Chen_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-connie-chan": {
+  "name": "Connie Chan",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D01-Connie_Chan_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-daniel-lurie": {
+  "name": "Daniel Lurie",
+  "page": "https://www.sf.gov/departments--office-mayor",
+  "image": "https://media.api.sf.gov/original_images/qTXGz_copy.jpeg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-danny-sauter": {
+  "name": "Danny Sauter",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D03-Danny_Sauter_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-jackie-fielder": {
+  "name": "Jackie Fielder",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D09-Jackie-Fielder_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-matt-dorsey": {
+  "name": "Matt Dorsey",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D06-Matt_Dorsey_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-myrna-melgar": {
+  "name": "Myrna Melgar",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D07-Myrna_Melgar_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-rafael-mandelman": {
+  "name": "Rafael Mandelman",
+  "page": "https://www.sf.gov/profile--rafael-mandelman/",
+  "image": "https://media.api.sf.gov/original_images/D08-Rafael_Mandelman_2025_profile.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-shamann-walton": {
+  "name": "Shamann Walton",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D10-Shamann_Walton_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-francisco-county-stephen-sherrill": {
+  "name": "Stephen Sherrill",
+  "page": "https://sfbos.org/",
+  "image": "https://media.api.sf.gov/images/D02-Stephen_Sherrill_2025_profile.2e16d0ba.fill-120x120.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-adam-loraine": {
+  "name": "Adam Loraine",
+  "page": "https://www.cityofsanmateo.org/166/Meet-Your-Council",
+  "image": "https://www.cityofsanmateo.org/ImageRepository/Document?documentId=89975",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-david-canepa": {
+  "name": "David Canepa",
+  "page": "https://www.smcgov.org/bos",
+  "image": "https://www.smcgov.org/sites/default/files/styles/media_library/public/2023-03/D.Canepa.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-jackie-speier": {
+  "name": "Jackie Speier",
+  "page": "https://www.smcgov.org/district-1",
+  "image": "https://www.smcgov.org/sites/default/files/styles/square_1x1_065000_2600x2600_100/public/2025-01/JackieSpeier2025.jpg?h=f8a0555a&itok=MH0EQP2X",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-lisa-gauthier": {
+  "name": "Lisa Gauthier",
+  "page": "https://www.smcgov.org/bos",
+  "image": "https://www.smcgov.org/sites/default/files/styles/original_scaled_030000_1200x_100/public/2025-01/LisaGauthier2025.webp",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-mike-callagy": {
+  "name": "Mike Callagy",
+  "page": "https://www.smcgov.org/ceo",
+  "image": "https://www.smcgov.org/sites/default/files/styles/original_scaled_065000_2600x_100/public/2026-06/Mike%20Callagy.jpg?itok=OhDcdqSz",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-noelia-corzo": {
+  "name": "Noelia Corzo",
+  "page": "https://www.smcgov.org/bos",
+  "image": "https://www.smcgov.org/sites/default/files/styles/media_library/public/2023-03/N.Corzo_.png",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-ray-mueller": {
+  "name": "Ray Mueller",
+  "page": "https://www.smcgov.org/bos",
+  "image": "https://www.smcgov.org/sites/default/files/2024-09/SMC-RayMueller-2024.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-county-steve-monowitz": {
+  "name": "Steve Monowitz",
+  "page": "https://www.smcgov.org/planning/leadership",
+  "image": "https://www.smcgov.org/sites/default/files/styles/square_1x1_065000_2600x2600_100/public/2022-09/Monowitz_Steve.jpg?itok=DizNBRrj",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-danielle-cwirko-godycki": {
+  "name": "Danielle Cwirko-Godycki",
+  "page": "https://www.cityofsanmateo.org/166/Meet-Your-Council",
+  "image": "https://www.cityofsanmateo.org/ImageRepository/Document?documentId=96290",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-lisa-diaz-nash": {
+  "name": "Lisa Diaz Nash",
+  "page": "https://www.cityofsanmateo.org/166/Meet-Your-Council",
+  "image": "https://www.cityofsanmateo.org/ImageRepository/Document?documentId=93182",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-nicole-fernandez": {
+  "name": "Nicole Fernandez",
+  "page": "https://www.cityofsanmateo.org/166/Meet-Your-Council",
+  "image": "https://www.cityofsanmateo.org/ImageRepository/Document?documentId=96289",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-san-mateo-rob-newsom-jr": {
+  "name": "Rob Newsom Jr.",
+  "page": "https://www.cityofsanmateo.org/166/Meet-Your-Council",
+  "image": "https://www.cityofsanmateo.org/ImageRepository/Document?documentId=89974",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-allan-calder": {
+  "name": "Allan Calder",
+  "page": "https://www.solanocounty.gov/government/resource-management/planning-services",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-05%2FALLAN%2520circle.jpg%3Fv%3D1747084502&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-cassandra-james": {
+  "name": "Cassandra James",
+  "page": "https://www.solanocounty.gov/government/board-supervisors",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-05%2FCassandra%2520James%25201.5x1.5%2520%2528150%2529.jpg%3Fv%3D1747676451&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-ian-goldberg": {
+  "name": "Ian Goldberg",
+  "page": "https://www.solanocounty.gov/government/county-administrators-office",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-06%2FIan%2520Goldberg.jpg%3Fv%3D1749513137&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-james-bezek": {
+  "name": "James Bezek",
+  "page": "https://www.solanocounty.gov/government/resource-management",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-04%2FJamesBezek-RMDirector%25202_0.png%3Fv%3D1746021303&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-john-m-vasquez": {
+  "name": "John M. Vasquez",
+  "page": "https://www.solanocounty.gov/government/board-supervisors",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-05%2FJMV%2520Headshot%25202023-2.jpg%3Fv%3D1747071647&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-mitch-mashburn": {
+  "name": "Mitch Mashburn",
+  "page": "https://www.solanocounty.gov/government/board-supervisors",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-05%2FMitch%2520Mashburn%25201.5x1.5%2520%2528150%2529.jpg%3Fv%3D1747676822&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-monica-brown": {
+  "name": "Monica Brown",
+  "page": "https://www.solanocounty.gov/government/board-supervisors",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2025-05%2FMonica%2520Brown%25201.5x1.5%2520%2528150%2529.jpg%3Fv%3D1747676572&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-solano-county-wanda-williams": {
+  "name": "Wanda Williams",
+  "page": "https://www.solanocounty.gov/government/board-supervisors",
+  "image": "https://www.solanocounty.gov/_next/image?url=https%3A%2F%2Fcontent.solanocounty.gov%2Fsites%2Fdefault%2Ffiles%2F2026-08%2FWanda%2527s%2520photo%2520for%2520website.jpg%3Fv%3D1786730013&w=1920&q=75",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-stanislaus-county-buck-condit": {
+  "name": "Buck Condit",
+  "page": "https://www.stancounty.com/board/",
+  "image": "https://www.stancounty.com/board/images/bos-district1.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-stanislaus-county-channce-condit": {
+  "name": "Channce Condit",
+  "page": "https://www.stancounty.com/board/",
+  "image": "https://www.stancounty.com/board/images/bos-district5.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-stanislaus-county-jody-l-hayes": {
+  "name": "Jody L. Hayes",
+  "page": "https://www.stancounty.com/ceo/",
+  "image": "https://www.stancounty.com/news-room/images/headshots/ceo.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-stanislaus-county-mani-grewal": {
+  "name": "Mani Grewal",
+  "page": "https://www.stancounty.com/board/",
+  "image": "https://www.stancounty.com/board/images/bos-district4.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-stanislaus-county-terry-withrow": {
+  "name": "Terry Withrow",
+  "page": "https://www.stancounty.com/board/",
+  "image": "https://www.stancounty.com/board/images/bos-district3.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-stanislaus-county-vito-chiesa": {
+  "name": "Vito Chiesa",
+  "page": "https://www.stancounty.com/board/",
+  "image": "https://www.stancounty.com/board/images/bos-district2.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-christine-harada": {
+  "name": "Christine Harada",
+  "page": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+  "image": "https://www.cpuc.ca.gov/-/media/cpuc-website/commissioners/christine-harada/images/christine-harada_030526.jpg?mw=645&hash=5BB1FC0AEED8EB15BADE08D6DDB89084",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-darcie-l-houck": {
+  "name": "Darcie L. Houck",
+  "page": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+  "image": "https://www.cpuc.ca.gov/-/media/cpuc-website/commissioners/darcie-l-houck/images/darcie_houck_150.jpg?mw=645&hash=3C8D881D65B22F5FC9EDAE1AF69494D3",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-david-hochschild": {
+  "name": "David Hochschild",
+  "page": "https://www.energy.ca.gov/about/commissioners",
+  "image": "https://www.energy.ca.gov/sites/default/files/styles/person_portrait/public/2023-11/Chair-Hochschild_360x480.png?itok=-PD086h5",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ca-state-dee-dee-myers": {
+  "name": "Dee Dee Myers",
+  "page": "https://business.ca.gov/about/go-biz-team-page/",
+  "image": "https://business.ca.gov/wp-content/uploads/2020/12/DeeDee_Myers.jpg",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-eleni-kounalakis": {
+  "name": "Eleni Kounalakis",
+  "page": "https://ltg.ca.gov/about/",
+  "image": "https://ltg.ca.gov/wp-content/uploads/sites/247/2023/02/LG-Signing-pt.-1.jpg",
+  "match": "last",
+  "read": "2026-12-01"
+ },
+ "ca-state-john-reynolds": {
+  "name": "John Reynolds",
+  "page": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+  "image": "https://www.cpuc.ca.gov/-/media/cpuc-website/commissioners/john-reynolds/images/john-reynolds.jpg?mw=645&hash=54181BECE7A0A5FBB3E649CB017959E6",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-karen-douglas": {
+  "name": "Karen Douglas",
+  "page": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+  "image": "https://www.cpuc.ca.gov/-/media/cpuc-website/commissioners/karen-douglas/images/2025_douglas_web.jpg?mw=645&hash=371B52B36489B13DAD381CE8AA0F7994",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-matthew-baker": {
+  "name": "Matthew Baker",
+  "page": "https://www.cpuc.ca.gov/about-cpuc/commissioners",
+  "image": "https://www.cpuc.ca.gov/-/media/cpuc-website/commissioners/matt-baker/images/2025_baker_web.jpg?mw=645&hash=A622B33E322147AE9C89DC9C71C977C4",
+  "match": "alt",
+  "read": "2026-12-01"
+ },
+ "ca-state-yana-garcia": {
+  "name": "Yana Garcia",
+  "page": "https://www.gov.ca.gov/about/cabinet/",
+  "image": "https://www.gov.ca.gov/wp-content/uploads/2024/04/Secretary-Yana-Garcia.png",
+  "match": "file",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-alexander-matias": {
+  "name": "Alexander Matias",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/CM%20matias%20Web.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-andrea-sorce": {
+  "name": "Andrea Sorce",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/Mayor%20Sorce%20web.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-charles-palmares": {
+  "name": "Charles Palmares",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/palmares-d4.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-diosdado-jr-matulac": {
+  "name": "Diosdado \"JR\" Matulac",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/matulac-d2.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-helen-marie-gordon": {
+  "name": "Helen-Marie Gordon",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/Councilmember%20Gordon%20web.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-peter-bregenzer": {
+  "name": "Peter Bregenzer",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/BREGENZER-d5.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ },
+ "ca-vallejo-tonia-lediju": {
+  "name": "Tonia Lediju",
+  "page": "https://www.cityofvallejo.net/our_city/city_government/mayor_city_council",
+  "image": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16925367/Image/City%20Hall/City%20Government/Mayor%20&%20City%20Council/CM%20Lediju%20web.jpg",
+  "match": "card",
+  "read": "2026-12-01"
+ }
+}
