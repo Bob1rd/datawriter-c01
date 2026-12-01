@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (253)
+## No successor on file (252)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -158,7 +158,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Young County | County Judge | Edwin (Win) S. Graham IV | not on file |
 | 2027-01-01 | TX | Young County | Commissioner, Precinct 2 | Scott Shook | not on file |
 | 2027-01-01 | TX | Young County | Commissioner, Precinct 4 | Jimmy Wiley | not on file |
-| 2027-01-01 | TX | Midland County | Acting County Judge | Jay Marquez | not on file |
 | 2027-01-01 | TX | Lamar County | County Judge | Brandon Bell | not on file |
 | 2027-01-01 | TX | Lamar County | Commissioner, Precinct 2 | Lonnie Layton | not on file |
 | 2027-01-01 | TX | Lamar County | Commissioner, Precinct 4 | Kevin Anderson | not on file |
@@ -264,7 +263,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (213)
+## Successor on file (214)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -391,6 +390,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | TX | Washington County | Commissioner, Precinct 2 | Candice Bullock | Jim Chisolm |
 | 2027-01-01 | TX | Liberty County | Commissioner, Precinct 2 | Greg Arthur | Wade Brown |
 | 2027-01-01 | TX | Leon County | County Judge | Byron Ryder | Andres de la Garza |
+| 2027-01-01 | TX | Midland County | Acting County Judge | Jay Marquez | Jay Marquez |
 | 2027-01-01 | TX | Midland County | Commissioner, Precinct 2 | Jeff Somers | Brian Carney |
 | 2027-01-01 | TX | Ector County | Commissioner, Precinct 2 | Greg Simmons | Grayson Hankins |
 | 2027-01-01 | TX | Ector County | Commissioner, Precinct 4 | Billy Hall | Jesse M. Porras, III |

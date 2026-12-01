@@ -1,6 +1,6 @@
 {
  "state": "TX",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "counties": {
   "Roberts County": {
    "seat": "Miami",
@@ -124,7 +124,8 @@
      "name": "Jay Marquez",
      "title": "County Judge",
      "url": "https://votemidlandtx.gov/wp-content/uploads/2026/11/Midlland-County-Official-Results.pdf",
-     "from": "2027-01-01"
+     "from": "2027-01-01",
+     "succeeds": "Jay Marquez"
     },
     {
      "name": "Charles Hall",
@@ -164,7 +165,7 @@
     "label": "the Commissioners' Court office"
    },
    "confidence": "high",
-   "note": "PRECINCT 2 COMMISSIONER CHANGES ON 1 JANUARY 2027, AND THE ACTING COUNTY JUDGE BECOMES THE ELECTED JUDGE. The county's Members of the Court page lists Jay Marquez as 'Acting County Judge'; the county's staff directory page for the court still shows a former judge and was not used for that seat. The Midland County Elections Office posts 'Midland County Official Results' for the 3 November 2026 joint general election (headed 'MIDLAND COUNTY OFFICIAL RESULTS', 47 of 47 precincts) beside the official reconciliation totals: County Judge - Jay Marquez (REP) 35,263, unopposed; Commissioner Precinct 2 - Brian Carney 9,265, unopposed (incumbent Jeff Somers was not on the ballot); Commissioner Precinct 4 - Dianne Anderson (REP, incumbent) 12,194, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails for the Precinct 1 and 3 commissioners are as printed on the county's staff directory page; those for Precincts 2 and 4 are on the Members of the Court page. No email is published for the acting judge. Precinct phones: Pct 1 432-688-4801, Pct 2 432-688-4802, Pct 3 432-688-4803, Pct 4 432-688-4804. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "note": "PRECINCT 2 COMMISSIONER CHANGES ON 1 JANUARY 2027, AND THE ACTING COUNTY JUDGE BECOMES THE ELECTED JUDGE. The county's Members of the Court page lists Jay Marquez as 'Acting County Judge'; the county's staff directory page for the court still shows a former judge and was not used for that seat. The Midland County Elections Office posts 'Midland County Official Results' for the 3 November 2026 joint general election (headed 'MIDLAND COUNTY OFFICIAL RESULTS', 47 of 47 precincts) beside the official reconciliation totals: County Judge - Jay Marquez (REP) 35,263, unopposed; Commissioner Precinct 2 - Brian Carney 9,265, unopposed (incumbent Jeff Somers was not on the ballot); Commissioner Precinct 4 - Dianne Anderson (REP, incumbent) 12,194, unopposed. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails for the Precinct 1 and 3 commissioners are as printed on the county's staff directory page; those for Precincts 2 and 4 are on the Members of the Court page. No email is published for the acting judge. Precinct phones: Pct 1 432-688-4801, Pct 2 432-688-4802, Pct 3 432-688-4803, Pct 4 432-688-4804. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. On 1 December 2026 the incoming County Judge entry was given 'succeeds': 'Jay Marquez', because the outgoing title is 'Acting County Judge'; nothing else was changed (the results PDF answered with a bot check that day and was not re-read).",
    "sources": [
     "https://www.co.midland.tx.us/500/Commissioners-Court",
     "https://www.co.midland.tx.us/948/Members-of-the-Court",
@@ -172,7 +173,7 @@
     "https://votemidlandtx.gov/election-information/current-upcoming-elections/",
     "https://votemidlandtx.gov/wp-content/uploads/2026/11/Midlland-County-Official-Results.pdf"
    ],
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   "Ector County": {
    "seat": "Odessa",
@@ -284,7 +285,7 @@
     "label": "the County Judge's office"
    },
    "confidence": "medium",
-   "note": "NO OFFICIAL RESULT COULD BE READ, SO NO WINNERS ARE ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county Elections page links only to its election-night reporting site, which is still headed 'UNOFFICIAL RESULTS' (last updated 3 November 2026, 8:44 pm) and is not marked as canvassed; no canvassed report is posted. The three holders therefore carry until 2027-01-01, the day the new terms begin: for anyone re-elected that date should be removed, otherwise the winner is added with from 2027-01-01. For the record only, the unofficial count showed the county judge unopposed, a contested Precinct 2 race and a different, unopposed candidate in Precinct 4. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster itself was read on the county's Commissioners Court page on 30 November 2026. The commissioners publish no individual email; the contact email is the county judge's own published address. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "note": "NO OFFICIAL RESULT COULD BE READ, SO NO WINNERS ARE ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county Elections page links only to its election-night reporting site, which is still headed 'UNOFFICIAL RESULTS' (last updated 3 November 2026, 8:44 pm) and is not marked as canvassed; no canvassed report is posted. The three holders therefore carry until 2027-01-01, the day the new terms begin: for anyone re-elected that date should be removed, otherwise the winner is added with from 2027-01-01. For the record only, the unofficial count showed the county judge unopposed, a contested Precinct 2 race and a different, unopposed candidate in Precinct 4. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster itself was read on the county's Commissioners Court page on 30 November 2026. The commissioners publish no individual email; the contact email is the county judge's own published address. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026: the Clarity results site is unchanged (last updated 3 November 2026, 8:44 pm, not marked official) and no canvass is posted. No change.",
    "sources": [
     "https://www.lamarcountytx.gov/",
     "https://www.lamarcountytx.gov/page/Commissioners.Court",
@@ -292,7 +293,7 @@
     "https://www.lamarcountytx.gov/page/Elections",
     "https://results.enr.clarityelections.com/TX/Lamar/127484/web.384389/#/summary"
    ],
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   "Tom Green County": {
    "seat": "San Angelo",

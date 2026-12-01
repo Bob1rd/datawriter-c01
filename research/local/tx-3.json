@@ -1,6 +1,6 @@
 {
  "state": "TX",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "counties": {
   "Hood County": {
    "seat": "Granbury",
@@ -313,14 +313,14 @@
     "label": "the County Judge's office"
    },
    "confidence": "high",
-   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial General Election Results' for that election; no canvassed or official results were posted when read on 30 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster itself was read on the county's own pages. The county publishes no email address for the commissioners; the contact email is the county judge's own published address. Commissioners' mailing address: P.O. Box 3067, Albany, TX 76430. The court meets on the second and fourth Mondays. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial General Election Results' for that election; no canvassed or official results were posted when read on 30 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster itself was read on the county's own pages. The county publishes no email address for the commissioners; the contact email is the county judge's own published address. Commissioners' mailing address: P.O. Box 3067, Albany, TX 76430. The court meets on the second and fourth Mondays. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026: the Elections page still posts only the scanned 'Unofficial General Election Results' (created 4 November 2026); the 'Election Reconciliation Official Totals' file on the page is from March 2026. No canvass is posted. No change.",
    "sources": [
     "https://www.shackelfordcounty.org/",
     "https://www.shackelfordcounty.org/page/shackelford.Commissioner",
     "https://www.shackelfordcounty.org/page/shackelford.County.Judge",
     "https://www.shackelfordcounty.org/page/shackelford.Elections"
    ],
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   "Dickens County": {
    "seat": "Dickens",

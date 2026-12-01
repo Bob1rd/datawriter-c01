@@ -1,6 +1,6 @@
 {
  "state": "TX",
- "checked": "2026-11-23",
+ "checked": "2026-12-01",
  "counties": {
   "Bexar County": {
    "seat": "San Antonio",
@@ -46,7 +46,7 @@
     "label": "the County Judge's office"
    },
    "confidence": "high",
-   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's results site (Clarity, linked from elections.bexar.gov) is still headed 'Unofficial Results' (last updated 16 November 2026, 726 of 806 precincts shown as reporting); the only document the elections office labels official is a scanned reconciliation report with no candidate totals. Unofficial returns: County Judge - Ron Nirenberg (DEM) 432,080, Patrick Von Dohlen (REP) 217,072; Precinct 2 - Justin Rodriguez (DEM, incumbent) 100,398, David Sherwood Hill (REP) 39,677; Precinct 4 - Tommy Calvert Jr. (DEM, incumbent) 93,419, Roy Anthony II (IND) 23,342. Judge Sakai is not a candidate on that ballot, so his term ends whoever wins; his successor must be added with from 2027-01-01 once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No personal email is published for the county judge (his office gives a contact page and phone); commissioner emails are the office mailboxes on the county home page and the Precinct 4 contact page. Staff (county engineer / public works) not collected: the county directory refused repeated requests. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+   "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's results site (Clarity, linked from elections.bexar.gov) is still headed 'Unofficial Results' (last updated 16 November 2026, 726 of 806 precincts shown as reporting); the only document the elections office labels official is a scanned reconciliation report with no candidate totals. Unofficial returns: County Judge - Ron Nirenberg (DEM) 432,080, Patrick Von Dohlen (REP) 217,072; Precinct 2 - Justin Rodriguez (DEM, incumbent) 100,398, David Sherwood Hill (REP) 39,677; Precinct 4 - Tommy Calvert Jr. (DEM, incumbent) 93,419, Roy Anthony II (IND) 23,342. Judge Sakai is not a candidate on that ballot, so his term ends whoever wins; his successor must be added with from 2027-01-01 once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). No personal email is published for the county judge (his office gives a contact page and phone); commissioner emails are the office mailboxes on the county home page and the Precinct 4 contact page. Staff (county engineer / public works) not collected: the county directory refused repeated requests. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026, STILL NOT OFFICIAL: the Clarity results site is unchanged (last updated 16 November 2026, not marked official), and the elections department's pages list for 3 November 2026 only an unofficial and an official reconciliation report (no candidate totals); no official results report or canvass is posted. The Secretary of State's results site (results.texas-election.com) answered with a bot check, which was not bypassed. No change.",
    "sources": [
     "https://www.bexar.org/",
     "https://www.bexar.org/146/Commissioners-Court",
@@ -61,7 +61,7 @@
     "https://elections.bexar.gov/35/Historical",
     "https://results.enr.clarityelections.com/TX/Bexar/127291/"
    ],
-   "checked": "2026-11-22"
+   "checked": "2026-12-01"
   },
   "Dallas County": {
    "seat": "Dallas",

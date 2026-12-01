@@ -1,6 +1,6 @@
 {
   "state": "TX",
-  "checked": "2026-11-26",
+  "checked": "2026-12-01",
   "counties": {
     "Pecos County": {
       "seat": "Fort Stockton",
@@ -226,14 +226,15 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial Election Results' (a scanned image with no readable text) and the hand-count audit certification; no canvassed results were posted when read again on 26 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county's Commissioners Court page on 23 November 2026; the emails are the ones linked from that page. Phones: Pct 1 940-207-1336, Pct 2 940-207-9911, Pct 3 325-514-0255, Pct 4 940-207-9915. The county site has a 'Tax Abatement Information' page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "ELECTION RESULT COULD NOT BE READ, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The county's Elections page posts only 'Unofficial Election Results' (a scanned image with no readable text) and the hand-count audit certification; no canvassed results were posted when read again on 26 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county's Commissioners Court page on 23 November 2026; the emails are the ones linked from that page. Phones: Pct 1 940-207-1336, Pct 2 940-207-9911, Pct 3 325-514-0255, Pct 4 940-207-9915. The county site has a 'Tax Abatement Information' page. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026, STILL NOT READ: the Commissioners Court's agenda for 10 November 2026 lists item 7, 'Canvas votes from November 3rd, 2026 election', but the canvass report is not posted on the Elections page (which still has only the scanned unofficial results) and no minutes of that meeting are posted. No change.",
       "sources": [
         "https://www.haskellcountytx.gov/",
         "https://www.haskellcountytx.gov/1209/Commissioners-Court",
         "https://www.haskellcountytx.gov/1194/Elections",
-        "https://www.haskellcountytx.gov/DocumentCenter/View/429/Unofficial-Election-Results-PDF"
+        "https://www.haskellcountytx.gov/DocumentCenter/View/429/Unofficial-Election-Results-PDF",
+        "https://www.haskellcountytx.gov/AgendaCenter/ViewFile/Agenda/_11102026-26"
       ],
-      "checked": "2026-11-26"
+      "checked": "2026-12-01"
     },
     "Willacy County": {
       "seat": "Raymondville",
@@ -280,14 +281,14 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Willacy County Elections page posts only unofficial documents for that election ('Unofficial Election Result Totals by Precinct', 'Unofficial Totals Early Voting and Election Day Combined', a preliminary reconciliation); no canvassed results were posted when read again on 26 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails: the Precinct 2 link on the court page goes to the commissioners' administrative assistant (cindy.concha@willacy.gov), and the Precinct 4 link is mistyped on the page (a comma in place of the dot), so neither is recorded as the commissioner's own address. Commissioners' office: 576 W. Main Ave., Room #145, Raymondville, (956) 689-4214. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Willacy County Elections page posts only unofficial documents for that election ('Unofficial Election Result Totals by Precinct', 'Unofficial Totals Early Voting and Election Day Combined', a preliminary reconciliation); no canvassed results were posted when read again on 26 November 2026. Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and a new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). Emails: the Precinct 2 link on the court page goes to the commissioners' administrative assistant (cindy.concha@willacy.gov), and the Precinct 4 link is mistyped on the page (a comma in place of the dot), so neither is recorded as the commissioner's own address. Commissioners' office: 576 W. Main Ave., Room #145, Raymondville, (956) 689-4214. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026: the Elections page still posts only unofficial totals for 3 November 2026, and no canvass or minutes of the canvass meeting are posted. No change.",
       "sources": [
         "https://www.willacy.gov/",
         "https://www.willacy.gov/page/willacy.Commissioners.Court",
         "https://www.willacy.gov/page/willacy.County.Judge",
         "https://www.willacy.gov/page/willacy.Elections"
       ],
-      "checked": "2026-11-26"
+      "checked": "2026-12-01"
     },
     "Angelina County": {
       "seat": "Lufkin",
@@ -656,7 +657,7 @@
         "label": "the County Judge's office"
       },
       "confidence": "high",
-      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Denton County Elections results site is still headed 'Final Unofficial Results' (last updated 10 November 2026) and no canvass was found on votedenton.gov when read again on 26 November 2026. Unofficial returns: County Judge - Andy Eads (REP, incumbent) 193,218, Nick Pappas (DEM) 187,571; Commissioner Precinct 2 - Candace Valenzuela (DEM) 46,500, Kevin Falconer (REP, incumbent) 41,909; Commissioner Precinct 4 - David Wylie (REP) 58,357, Stephanie Draper (DEM) 47,174 (Dianne Edmondson is not a candidate on that ballot, so her term ends whoever wins). Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and each new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. No email is published for the judge or commissioners; each has a contact form. Phones: Pct 1 940-349-2810, Pct 3 972-434-4780, Pct 4 972-434-3960. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "ELECTION RESULT NOT OFFICIAL, NO WINNER ADDED. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot. The Denton County Elections results site is still headed 'Final Unofficial Results' (last updated 10 November 2026) and no canvass was found on votedenton.gov when read again on 26 November 2026. Unofficial returns: County Judge - Andy Eads (REP, incumbent) 193,218, Nick Pappas (DEM) 187,571; Commissioner Precinct 2 - Candace Valenzuela (DEM) 46,500, Kevin Falconer (REP, incumbent) 41,909; Commissioner Precinct 4 - David Wylie (REP) 58,357, Stephanie Draper (DEM) 47,174 (Dianne Edmondson is not a candidate on that ballot, so her term ends whoever wins). Following the research rules, the three holders of seats that were on the ballot carry until 2027-01-01, the day the new terms begin; a re-elected incumbent should have that date removed, and each new winner added with from 2027-01-01, once the canvass is published. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). The roster is the one on the county site on 23 November 2026. No email is published for the judge or commissioners; each has a contact form. Phones: Pct 1 940-349-2810, Pct 3 972-434-4780, Pct 4 972-434-3960. Staff not collected. What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026, CANVASSED BUT NOT READ: the Commissioners Court's agenda for 17 November 2026 (item 13.A) was the approval of the canvass of the 3 November election, but its attachment is only the elections administrator's placement memo, with no totals; the Clarity results site is unchanged (last updated 10 November 2026, not marked official); votedenton.gov answered with a bot check (HTTP 202, empty) and the Secretary of State's results site (results.texas-election.com) answered with a bot check, which was not bypassed. No change.",
       "sources": [
         "https://www.dentoncounty.gov/",
         "https://www.dentoncounty.gov/165/Commissioners-Court",
@@ -667,9 +668,10 @@
         "https://www.dentoncounty.gov/562/Dianne-Edmondson",
         "https://www.dentoncounty.gov/1021/Elections",
         "https://www.votedenton.gov/election-results-and-maps/election-results/",
-        "https://results.enr.clarityelections.com/TX/Denton/127398/"
+        "https://results.enr.clarityelections.com/TX/Denton/127398/",
+        "https://dentoncounty.granicus.com/MetaViewer.php?view_id=26&clip_id=2102&meta_id=317738"
       ],
-      "checked": "2026-11-26"
+      "checked": "2026-12-01"
     },
     "Travis County": {
       "seat": "Austin",
@@ -747,12 +749,12 @@
         "label": "the County Judge's office"
       },
       "confidence": "low",
-      "note": "COUNTY SITE COULD NOT BE READ: ONLY THE COUNTY JUDGE IS LISTED. The county's website (reevescounty.org) refused every scripted request ('Access Denied') on 23 November and again on 26 November 2026, so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If he was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "COUNTY SITE COULD NOT BE READ: ONLY THE COUNTY JUDGE IS LISTED. The county's website (reevescounty.org) refused every scripted request ('Access Denied') on 23 November and again on 26 November 2026, so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If he was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026: reevescounty.org still refuses requests (HTTP 403) and the Secretary of State's results site (results.texas-election.com) answered with a bot check, which was not bypassed. No change.",
       "sources": [
         "https://www.reevescounty.org/",
         "https://www.sos.state.tx.us/elections/voter/judges.shtml"
       ],
-      "checked": "2026-11-26"
+      "checked": "2026-12-01"
     },
     "Childress County": {
       "seat": "Childress",
@@ -771,11 +773,13 @@
         "label": "the County Judge's office"
       },
       "confidence": "low",
-      "note": "NO COUNTY WEBSITE COULD BE FOUND OR READ: ONLY THE COUNTY JUDGE IS LISTED. No working official website for Childress County was found (the addresses tried did not resolve on 23 or 26 November 2026), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If she was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules.",
+      "note": "NO COUNTY WEBSITE COULD BE FOUND OR READ: ONLY THE COUNTY JUDGE IS LISTED. No working official website for Childress County was found (the addresses tried did not resolve on 23 or 26 November 2026), so the four commissioners, the phone number and the election results could not be read and are left out. The county judge's name and mailing address are from the Texas Secretary of State's list of county judges, which carries no date. County Judge and Commissioner Precincts 2 and 4 were on the 3 November 2026 ballot; no official result could be read, so the judge carries until 2027-01-01, the day the new terms begin. If she was re-elected that date should be removed; otherwise the winner is added with from 2027-01-01. Terms of county officers elected on 3 November 2026 begin 1 January 2027 (Government Code s. 601.003; four-year terms, Texas Constitution Art. V, s. 18). What the court can decide for a data center: it has no zoning power outside city limits (Texas counties generally cannot zone; inside a city the city council zones). In the unincorporated area it votes on county tax abatements and other incentives, approves subdivision plats, and sets county road, driveway and drainage rules. RE-CHECKED 1 DECEMBER 2026, STILL NOT OFFICIAL: the county's own site was found at www.childresstx.us (not a .gov address; it carries the County Judge, Commissioners Court, minutes and Elections pages). Its 'General Election Nov. 2026 Results' page posts one spreadsheet headed 'CHILDRESS COUNTY — CONSOLIDATED UNOFFICIAL RESULTS', in which Kimberly R Jones (REP) is the only candidate for County Judge; it is not marked official or canvassed and no canvass is posted, so the end date stays. Its Commissioners Court page names Commissioners Jeremy Hill (Precinct 1), Mark Ross (Precinct 2), Kevin Hackler (Precinct 3) and Rick Elliot (Precinct 4), with the Precinct 2 and 4 terms ending 31 December 2026; they are not added here, as this pass changes only seats already on file.",
       "sources": [
-        "https://www.sos.state.tx.us/elections/voter/judges.shtml"
+        "https://www.sos.state.tx.us/elections/voter/judges.shtml",
+        "https://www.childresstx.us/pages/general-election-nov-2026-results",
+        "https://www.childresstx.us/pages/commissioners-court"
       ],
-      "checked": "2026-11-26"
+      "checked": "2026-12-01"
     }
   },
   "munis": {
