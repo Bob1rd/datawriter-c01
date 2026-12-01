@@ -1,0 +1,431 @@
+{
+ "state": "NM",
+ "checked": "2026-12-01",
+ "counties": {
+  "Doña Ana County": {
+   "seat": "Las Cruces",
+   "website": "https://www.donaana.gov/",
+   "leadershipPage": "https://www.donaana.gov/government/board_of_county_commissioners/index.php",
+   "governmentType": "Board of County Commissioners (5, elected by district)",
+   "leaders": [
+    {
+     "name": "Christopher Schaljo Hernandez",
+     "title": "Commissioner, District 1",
+     "email": "schaljohernandez@donaana.gov",
+     "url": "https://www.donaana.gov/government/board_of_county_commissioners/district_1.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Daisy Ann Maldonado",
+     "title": "Commissioner, District 1",
+     "party": "D",
+     "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=07&name=Dona%20Ana",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Gloria Gameros",
+     "title": "Vice Chair, Commissioner, District 2",
+     "email": "ggameros@donaana.gov",
+     "url": "https://www.donaana.gov/government/board_of_county_commissioners/district_2.php"
+    },
+    {
+     "name": "Susie Kimble",
+     "title": "Commissioner, District 3",
+     "email": "skimble@donaana.gov",
+     "url": "https://www.donaana.gov/government/board_of_county_commissioners/district_3.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Willie D Madrid",
+     "title": "Commissioner, District 3",
+     "party": "D",
+     "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=07&name=Dona%20Ana",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Susana Chaparro",
+     "title": "Commissioner, District 4",
+     "email": "schaparro@donaana.gov",
+     "url": "https://www.donaana.gov/government/board_of_county_commissioners/district_4.php"
+    },
+    {
+     "name": "Manuel A. Sanchez",
+     "title": "Chair, Commissioner, District 5",
+     "email": "msanchez@donaana.gov",
+     "url": "https://www.donaana.gov/government/board_of_county_commissioners/district_5.php"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Doña Ana County Planning and Zoning Commission",
+     "role": "planning",
+     "url": "https://www.donaana.gov/departments/community_services/community_development/planning_and_zoning.php",
+     "email": "planningdivision@donaana.gov",
+     "phone": "575-525-7350",
+     "address": "845 N. Motel Blvd., Las Cruces, NM 88007-8100"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Christina Ainsworth",
+     "title": "Director, Community Development",
+     "url": "https://www.donaana.gov/departments/community_services/community_development/index.php"
+    }
+   ],
+   "contact": {
+    "phone": "575-647-7200",
+    "address": "Doña Ana County Government Center, 845 N Motel Blvd, Las Cruces, NM 88007",
+    "label": "Doña Ana County Government Center"
+   },
+   "confidence": "high",
+   "note": "ELECTION, TWO SEATS CHANGE HANDS. Districts 1 and 3 were on the 3 November 2026 ballot. The Secretary of State's results site, headed 'Official Results, GENERAL 2026' (last updated 24 November 2026, the day the state canvassing board met), was read for Doña Ana County: District 1, Daisy Ann Maldonado (Democrat) 8,275 to Samantha R Barncastle Salopek (Republican) 5,555 (Christopher Schaljo Hernandez was not on the ballot); District 3, Willie D Madrid (Democrat) 7,119 to Patricia Susan Kimble (Independent) 4,582 and Julia Tondaleah Brown (write-in) 276, so Commissioner Susie Kimble leaves. The site prints names in capitals; they are given here in normal case. Start date: 'The term of office of every state, county or district officer ... shall commence on the first day of January next after the officer's election' (N.M. Const. art. XX, sec. 3(A), Secretary of State's 2025 edition). The roster, officer titles and emails were read on the county's commission and district pages; the district pages print office and cell numbers for some commissioners (District 1 office 575-525-5808, District 3 office 575-525-5807, District 4 office 575-525-5810). The county was taking applications for appointed County Clerk and County Treasurer vacancies when read. The Planning and Zoning Commission has seven members appointed by the Board for two-year terms; its member list is an attachment that could not be found on the page, so no names are given. What the board can decide for a data center: In New Mexico the county commission decides zoning outside city limits and the city council or other municipal governing body decides inside a city, town or village (Section 3-21-1 NMSA 1978, as cited in this project's New Mexico state file). On unincorporated land the Planning and Zoning Commission hears zone changes, special use permits and master plans under the county's Unified Development Code, and the Board of County Commissioners decides; Project Jupiter at Santa Teresa is on unincorporated land.",
+   "sources": [
+    "https://www.donaana.gov/government/board_of_county_commissioners/index.php",
+    "https://www.donaana.gov/government/board_of_county_commissioners/district_1.php",
+    "https://www.donaana.gov/government/board_of_county_commissioners/district_2.php",
+    "https://www.donaana.gov/government/board_of_county_commissioners/district_3.php",
+    "https://www.donaana.gov/government/board_of_county_commissioners/district_4.php",
+    "https://www.donaana.gov/government/board_of_county_commissioners/district_5.php",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=07&name=Dona%20Ana",
+    "https://electionresults.sos.nm.gov/",
+    "https://www.donaana.gov/departments/community_services/community_development/planning_and_zoning.php",
+    "https://www.donaana.gov/departments/community_services/community_development/index.php",
+    "https://sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf"
+   ]
+  },
+  "Lea County": {
+   "seat": "Lovington",
+   "website": "https://www.leacounty.gov/",
+   "leadershipPage": "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
+   "governmentType": "Board of County Commissioners (5, elected by district) with an appointed County Manager",
+   "leaders": [
+    {
+     "name": "Dee Ann Kimbro",
+     "title": "Commissioner, District 1",
+     "email": "dkimbro@leacounty.gov",
+     "url": "https://www.leacounty.gov/331/Commissioner---District-1"
+    },
+    {
+     "name": "Brad Weber",
+     "title": "Vice Chair, Commissioner, District 2",
+     "email": "bweber@leacounty.gov",
+     "url": "https://www.leacounty.gov/332/Commissioner---District-2"
+    },
+    {
+     "name": "Gary Eidson",
+     "title": "Commissioner, District 3",
+     "email": "geidson@leacounty.gov",
+     "url": "https://www.leacounty.gov/165/Commissioner---District-3",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Brian Wayne Pointer",
+     "title": "Commissioner, District 3",
+     "party": "R",
+     "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=06&name=Lea",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Tyson Pierce",
+     "title": "Chair, Commissioner, District 4",
+     "email": "typierce@leacounty.gov",
+     "url": "https://www.leacounty.gov/168/Commissioner---District-4"
+    },
+    {
+     "name": "Pat Sims",
+     "title": "Commissioner, District 5",
+     "email": "psims@leacounty.gov",
+     "url": "https://www.leacounty.gov/1336/Commissioner---District-5"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Lea County Planning and Zoning Board",
+     "role": "planning",
+     "url": "https://www.leacounty.gov/298/Lea-County-Planning-and-Zoning-Board",
+     "email": "jportulano@leacounty.gov",
+     "phone": "575-396-8696",
+     "address": "Lea County, 100 North Main, Lovington, NM 88260"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Corey Needham",
+     "title": "County Manager",
+     "email": "cneedham@leacounty.gov",
+     "url": "https://www.leacounty.gov/295/Lea-County-Board-of-County-Commissioners"
+    },
+    {
+     "name": "John Portulano",
+     "title": "Lea County Planner",
+     "email": "jportulano@leacounty.gov",
+     "url": "https://www.leacounty.gov/298/Lea-County-Planning-and-Zoning-Board"
+    }
+   ],
+   "contact": {
+    "email": "cneedham@leacounty.gov",
+    "phone": "575-396-8521",
+    "address": "Lea County, 100 North Main, Lovington, NM 88260",
+    "label": "Lea County (County Manager for commission business)"
+   },
+   "confidence": "high",
+   "note": "ELECTION, ONE SEAT CHANGES HANDS. Districts 2 and 3 were on the 3 November 2026 ballot. The Secretary of State's results site, headed 'Official Results, GENERAL 2026' (last updated 24 November 2026), was read for Lea County: District 2, Bradley D Weber (Republican) 2,704, unopposed, re-elected (the county page calls him Brad Weber); District 3, Brian Wayne Pointer (Republican) 2,382, unopposed (Gary Eidson was not on the ballot). The site prints names in capitals; they are given here in normal case. Start date: 'The term of office of every state, county or district officer ... shall commence on the first day of January next after the officer's election' (N.M. Const. art. XX, sec. 3(A), Secretary of State's 2025 edition). Roster and emails are from each commissioner's district page on leacounty.gov (read 1 December 2026). Tyson Pierce's page calls him 'Chair, District 4' and Brad Weber's 'Vice Chair, District 2', while the biography on Gary Eidson's page still says he serves as Chair; the contact blocks are followed here. The Planning and Zoning Board has seven members appointed by the commission (one per district plus one each from the Hobbs and Lovington extraterritorial zoning boards); no roster is published. What the board can decide for a data center: In New Mexico the county commission decides zoning outside city limits and the city council or other municipal governing body decides inside a city, town or village (Section 3-21-1 NMSA 1978, as cited in this project's New Mexico state file). On unincorporated land the Planning and Zoning Board reviews and recommends and the Board of County Commissioners decides.",
+   "sources": [
+    "https://www.leacounty.gov/161/Lea-County-Board-of-County-Commissioners",
+    "https://www.leacounty.gov/295/Lea-County-Board-of-County-Commissioners",
+    "https://www.leacounty.gov/157/Elected-Officials",
+    "https://www.leacounty.gov/331/Commissioner---District-1",
+    "https://www.leacounty.gov/332/Commissioner---District-2",
+    "https://www.leacounty.gov/165/Commissioner---District-3",
+    "https://www.leacounty.gov/168/Commissioner---District-4",
+    "https://www.leacounty.gov/1336/Commissioner---District-5",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=06&name=Lea",
+    "https://www.leacounty.gov/298/Lea-County-Planning-and-Zoning-Board",
+    "https://sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf"
+   ]
+  },
+  "Chaves County": {
+   "seat": "Roswell",
+   "website": "https://www.chavescounty.gov/",
+   "leadershipPage": "https://www.chavescounty.gov/government/county_commissions/index.php",
+   "governmentType": "Board of County Commissioners (5, elected by district)",
+   "leaders": [
+    {
+     "name": "Dara Dana",
+     "title": "Commissioner, District 1",
+     "url": "https://www.chavescounty.gov/government/county_commissions/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "J Shay Wagner",
+     "title": "Commissioner, District 1",
+     "party": "R",
+     "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=04&name=Chaves",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Cliff Waide",
+     "title": "Commissioner, District 2",
+     "url": "https://www.chavescounty.gov/government/county_commissions/index.php"
+    },
+    {
+     "name": "Hub Corn",
+     "title": "Commissioner, District 3",
+     "url": "https://www.chavescounty.gov/government/county_commissions/index.php"
+    },
+    {
+     "name": "Richard Taylor",
+     "title": "Commissioner, District 4",
+     "url": "https://www.chavescounty.gov/government/county_commissions/index.php"
+    },
+    {
+     "name": "Michael Perry",
+     "title": "Commissioner, District 5",
+     "url": "https://www.chavescounty.gov/government/county_commissions/index.php",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Will Cavin",
+     "title": "Commissioner, District 5",
+     "party": "R",
+     "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=04&name=Chaves",
+     "from": "2027-01-01"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "Chaves County Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.chavescounty.gov/government/boards_and_commissions/planning_zoning_commission.php",
+     "phone": "575-624-6600",
+     "address": "Chaves County Administrative Building, #1 St. Mary's Place, Roswell, NM 88203",
+     "members": [
+      {
+       "name": "Andy Morley",
+       "title": "Member"
+      },
+      {
+       "name": "Valli West",
+       "title": "Member"
+      },
+      {
+       "name": "Mark Lewis",
+       "title": "Member"
+      },
+      {
+       "name": "Cody Rattan",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "phone": "575-624-6600",
+    "address": "Chaves County Commission, 1 St. Mary's Place, Roswell, NM 88203",
+    "label": "the Chaves County Commission office"
+   },
+   "confidence": "high",
+   "note": "ELECTION, TWO SEATS CHANGE HANDS. Districts 1 and 5 were on the 3 November 2026 ballot. The Secretary of State's results site, headed 'Official Results, GENERAL 2026' (last updated 24 November 2026), was read for Chaves County: District 1, J Shay Wagner (Republican) 1,928, unopposed; District 5, Will Cavin (Republican) 2,221, unopposed. Neither sitting commissioner (Dara Dana, District 1; Michael Perry, District 5) was on the ballot. The site prints names in capitals; they are given here in normal case. Start date: 'The term of office of every state, county or district officer ... shall commence on the first day of January next after the officer's election' (N.M. Const. art. XX, sec. 3(A), Secretary of State's 2025 edition). The commission page lists the commissioners as 'Dana, Dara', 'Waide, Cliff', 'Corn, Hub', 'Taylor, Richard' and 'Perry, Michael', with a direct phone only for District 1 (575-317-3272) and no emails; it names no chair. The Planning & Zoning Commission page lists five current members; the fifth is printed only as a nickname (\"Dane\" Marley) and is left out. What the board can decide for a data center: In New Mexico the county commission decides zoning outside city limits and the city council or other municipal governing body decides inside a city, town or village (Section 3-21-1 NMSA 1978, as cited in this project's New Mexico state file). On unincorporated land outside the Roswell extraterritorial zone the county Planning & Zoning Commission recommends and the Board of County Commissioners decides; near Roswell a joint Roswell-Chaves County Extraterritorial Zoning Authority and commission act. The tracker's Roswell site is inside the city (see that record).",
+   "sources": [
+    "https://www.chavescounty.gov/government/county_commissions/index.php",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYSPEC&map=CTY&cty=04&name=Chaves",
+    "https://www.chavescounty.gov/government/boards_and_commissions/planning_zoning_commission.php",
+    "https://www.chavescounty.gov/",
+    "https://sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf"
+   ]
+  }
+ },
+ "munis": {
+  "Doña Ana County|Santa Teresa": {
+   "municipality": "Unincorporated Doña Ana County (Santa Teresa)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "SANTA TERESA IS NOT INCORPORATED. The example site (Project Jupiter, next to Pete V Domenici Hwy; 31.81646, -106.678) is in the South Doña Ana census division, outside every city, town and village on the US Census Bureau boundary file and with none within 1.5 miles. The Doña Ana County Board of County Commissioners decides, after its Planning and Zoning Commission; see the county record.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-106.678&y=31.81646&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-106.678,31.81646&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Lea County|Lea County": {
+   "municipality": "Unincorporated Lea County",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The example site (New Era Energy & Digital Data Center, 'near powerlines and energy sources'; 32.882626, -103.42699) lies west of Lovington in the Lovington census division, outside every city, town and village on the US Census Bureau boundary file and with none within 1.5 miles. The Lea County Board of County Commissioners decides, after the Lea County Planning and Zoning Board; see the county record. The tracker's location is approximate, so if the project is in fact inside Hobbs, Lovington or another municipality, that council decides instead.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-103.42699&y=32.882626&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query?geometry=-103.42699,32.882626&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&distance=2414&units=esriSRUnit_Meter&outFields=NAME&returnGeometry=false&f=json"
+   ]
+  },
+  "Chaves County|Roswell": {
+   "municipality": "City of Roswell",
+   "type": "city",
+   "website": "https://www.roswell-nm.gov/",
+   "bodies": [
+    {
+     "name": "Roswell City Council",
+     "role": "governing",
+     "url": "https://www.roswell-nm.gov/544/City-Council",
+     "phone": "575-624-6700",
+     "address": "City Hall, 425 N Richardson, Roswell, NM 88201",
+     "members": [
+      {
+       "name": "Timothy Z. Jennings",
+       "title": "Mayor",
+       "email": "mayortimjennings@roswell-nm.gov",
+       "url": "https://www.roswell-nm.gov/583/Mayor"
+      },
+      {
+       "name": "Cristina A. Arnold",
+       "title": "Councilor, Ward 1",
+       "email": "c.arnold@roswell-nm.gov"
+      },
+      {
+       "name": "Juan Oropesa",
+       "title": "Councilor, Ward 1",
+       "email": "j.oropesa@roswell-nm.gov"
+      },
+      {
+       "name": "Juliana Halvorson",
+       "title": "Councilor, Ward 2",
+       "email": "j.halvorson@roswell-nm.gov"
+      },
+      {
+       "name": "Riley Armstrong",
+       "title": "Councilor, Ward 2",
+       "email": "r.armstrong@roswell-nm.gov"
+      },
+      {
+       "name": "Edward \"Ed\" Heldenbrand",
+       "title": "Councilor, Ward 3",
+       "email": "e.heldenbrand@roswell-nm.gov"
+      },
+      {
+       "name": "Kurt Gass",
+       "title": "Councilor, Ward 3"
+      },
+      {
+       "name": "Robert Corn",
+       "title": "Councilor, Ward 4",
+       "email": "r.corn@roswell-nm.gov"
+      },
+      {
+       "name": "Darrell Johnson",
+       "title": "Councilor, Ward 4",
+       "email": "d.johnson@roswell-nm.gov"
+      },
+      {
+       "name": "Angela G. Moore",
+       "title": "Councilor, Ward 5",
+       "email": "a.moore@roswell-nm.gov"
+      },
+      {
+       "name": "Carlos Marrujo",
+       "title": "Councilor, Ward 5",
+       "email": "c.marrujo@roswell-nm.gov"
+      }
+     ]
+    },
+    {
+     "name": "Roswell Planning & Zoning Commission",
+     "role": "planning",
+     "url": "https://www.roswell-nm.gov/489/Planning-Zoning-Commission",
+     "email": "m.hildreth@roswell-nm.gov",
+     "phone": "575-637-6294",
+     "address": "Roswell Community Development, 400 W. Second St., Roswell, NM 88201",
+     "members": [
+      {
+       "name": "Saul Aguilar",
+       "title": "Chair"
+      },
+      {
+       "name": "Jana Lessard",
+       "title": "Vice Chair"
+      },
+      {
+       "name": "Greg Holman",
+       "title": "Secretary"
+      },
+      {
+       "name": "Steve Henderson",
+       "title": "Member"
+      },
+      {
+       "name": "Richard L. Gutierrez",
+       "title": "Member"
+      },
+      {
+       "name": "Alicia Gilmore",
+       "title": "Member"
+      },
+      {
+       "name": "Joel Smith",
+       "title": "Member"
+      }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Merideth Hildreth",
+     "title": "Senior Planner (Planning & Zoning Commission staff liaison)",
+     "email": "m.hildreth@roswell-nm.gov",
+     "url": "https://www.roswell-nm.gov/489/Planning-Zoning-Commission"
+    }
+   ],
+   "contact": {
+    "email": "info@roswell-nm.gov",
+    "phone": "575-624-6700",
+    "address": "City Hall, 425 N Richardson, Roswell, NM 88201",
+    "label": "Roswell City Hall"
+   },
+   "confidence": "high",
+   "note": "The example site (Zenith Volts Data Center; 33.38971, -104.536) is inside the Roswell city limits on the US Census Bureau boundary file, so the Roswell City Council (council-manager form: ten councilors, two per ward, with the mayor presiding and voting only to break a tie) decides zoning after the Planning & Zoning Commission; the Chaves County commission has no zoning vote there. The council and Planning & Zoning pages were read on 1 December 2026. Councilor emails are taken from the council page's 'Contact all City Council members' link, which lists each address; Kurt Gass's address there is misspelled (roswel-nm.gov), so none is given for him. The council page gives terms expiring in December 2027 or December 2029; no city seat was on the 3 November 2026 ballot.",
+   "sources": [
+    "https://www.roswell-nm.gov/544/City-Council",
+    "https://www.roswell-nm.gov/583/Mayor",
+    "https://www.roswell-nm.gov/489/Planning-Zoning-Commission",
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-104.536&y=33.38971&benchmark=Public_AR_Current&vintage=Current_Current&layers=all&format=json"
+   ]
+  }
+ }
+}

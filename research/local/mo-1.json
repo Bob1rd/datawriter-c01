@@ -1,0 +1,64 @@
+{
+ "state": "MO",
+ "checked": "2026-12-01",
+ "counties": {
+  "Callaway County": {
+   "seat": "Fulton",
+   "website": "https://callawaycounty.org/",
+   "leadershipPage": "https://callawaycounty.org/commission/",
+   "governmentType": "County Commission (Presiding Commissioner + 2 district commissioners)",
+   "leaders": [
+    {
+     "name": "Gary Jungermann",
+     "title": "Presiding Commissioner",
+     "url": "https://callawaycounty.org/commission/",
+     "until": "2027-01-01"
+    },
+    {
+     "name": "Clay Chism",
+     "title": "Presiding Commissioner",
+     "party": "R",
+     "url": "https://callawaycountyclerk.com/wp-content/uploads/2026/10/BP-70C31_20261106_135521.pdf",
+     "from": "2027-01-01"
+    },
+    {
+     "name": "Curt Warfield",
+     "title": "Eastern District Commissioner",
+     "url": "https://callawaycounty.org/commission/"
+    },
+    {
+     "name": "Christopher Scott",
+     "title": "Western District Commissioner",
+     "url": "https://callawaycounty.org/commission/"
+    }
+   ],
+   "contact": {
+    "phone": "573-642-0737",
+    "address": "10 East 5th Street, Room 301, Fulton, MO 65251",
+    "label": "the County Commission office"
+   },
+   "confidence": "high",
+   "note": "Commissioners read on the county's Commission page, which publishes no emails. The Presiding Commissioner's seat was on the 3 November 2026 ballot: the County Clerk's 'Official Results' election summary (6 November 2026) shows Clay Chism (REP, 8,504) defeating Mike Conner (DEM, 5,286); Gary Jungermann was not on the ballot. Commissioners take office on 1 January after their election (RSMo 49.020), so the seat passes on 1 January 2027. The district commissioners are elected in presidential years and were not on the ballot. Callaway County has not adopted planning or zoning: the Commission's signed Planning and Zoning letter (current for 2026) says so and that no building or occupancy permits are required in the unincorporated area. Outside a city the Commission has no rezoning vote; it can act through county ordinances (sewage, floodplain), road right-of-way permits and incentives. The County Clerk's site has a Data Center page with audio of the Commission's July and September 2026 meetings on a data center.",
+   "sources": [
+    "https://callawaycounty.org/commission/",
+    "https://callawaycounty.org/commission/callaway-county-planning-and-zoning-information/",
+    "https://callawaycountyclerk.com/?p=21179",
+    "https://callawaycountyclerk.com/wp-content/uploads/2026/10/BP-70C31_20261106_135521.pdf",
+    "https://callawaycountyclerk.com/?page_id=20969",
+    "https://revisor.mo.gov/main/OneSection.aspx?section=49.020"
+   ]
+  }
+ },
+ "munis": {
+  "Callaway County|Unknown (Northern Callaway Co)": {
+   "municipality": "Unincorporated Callaway County (Jackson Township)",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "The tracker gives no address, only approximate coordinates (Crusoe Data Center; 39.012173, -91.884415). The U.S. Census Bureau geocoder places that point in Jackson Township, unincorporated northern Callaway County, inside no city or village. Callaway County has not adopted planning or zoning, so there is no rezoning vote there; the Callaway County Commission is the body to write to (see the county record). If the site is in fact inside a city or village (Auxvasse and Kingdom City are the nearest), that city's council decides its zoning.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-91.884415&y=39.012173&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://callawaycounty.org/commission/callaway-county-planning-and-zoning-information/"
+   ]
+  }
+ }
+}

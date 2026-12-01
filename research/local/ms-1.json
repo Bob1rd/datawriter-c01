@@ -1,0 +1,73 @@
+{
+ "state": "MS",
+ "checked": "2026-12-01",
+ "counties": {
+  "Jefferson Davis County": {
+   "seat": "Prentiss",
+   "website": "https://www.jeffersondaviscountyms.com/",
+   "leadershipPage": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+   "governmentType": "Board of Supervisors (5 districts)",
+   "leaders": [
+    {
+     "name": "Macon (Corky) Holliman",
+     "title": "Supervisor, District 1",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    },
+    {
+     "name": "Ricky Barrett",
+     "title": "Supervisor, District 2",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    },
+    {
+     "name": "Demarrio Booth",
+     "title": "Supervisor, District 3",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    },
+    {
+     "name": "Michael O. Evans",
+     "title": "Supervisor, District 4",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    },
+    {
+     "name": "Jerry P. Gholar, Sr.",
+     "title": "Supervisor, District 5",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Bobby Rushing",
+     "title": "Chancery Clerk (clerk of the Board of Supervisors)",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    },
+    {
+     "name": "Wes Daughdrill",
+     "title": "Board Attorney",
+     "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+    }
+   ],
+   "contact": {
+    "phone": "601-792-4336",
+    "address": "Jefferson Davis County Board of Supervisors, P.O. Box 1317, Prentiss, MS 39474",
+    "label": "the Board of Supervisors"
+   },
+   "confidence": "medium",
+   "note": "Supervisors, districts, mailing address and phone read in the Mississippi Secretary of State's 'County Offices and Directory 2026'. The county's own website (jeffersondaviscountyms.com) could not be reached from this session (connection failed, 1 December 2026), so no emails are given and the roster was not checked against the county's own page. No supervisor seat is known to have been on the 3 November 2026 ballot; this was not checked against election results. The Board of Supervisors adopts county ordinances, sets tax levies and approves industrial incentives and road matters; whether Jefferson Davis County has adopted a zoning ordinance could not be confirmed.",
+   "sources": [
+    "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+   ]
+  }
+ },
+ "munis": {
+  "Jefferson Davis County|Sumrall/ Bassfield": {
+   "municipality": "Unincorporated Jefferson Davis County",
+   "type": "unincorporated community",
+   "confidence": "medium",
+   "note": "The site is in neither Sumrall nor Bassfield. The tracker's example (Big Woods Technology Park: Gum Swamp/Sumrall Rd; 31.499382, -89.61303) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Jefferson Davis County, inside no town, in the Census county subdivision 'District 3'. The Jefferson Davis County Board of Supervisors is the body that decides there (see the county record); the Census division is named for a supervisor district, which suggests the District 3 supervisor's area, but current supervisor district lines were not checked.",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-89.61303&y=31.499382&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf"
+   ]
+  }
+ }
+}

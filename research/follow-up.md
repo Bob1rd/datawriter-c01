@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (262)
+## No successor on file (265)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -114,6 +114,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | IN | White County | Commissioner, District 3 | Mike Smolek | not on file |
 | 2027-01-01 | MI | State | Governor of Michigan | Gretchen Whitmer | not on file |
 | 2027-01-01 | MI | State | Lieutenant Governor of Michigan | Garlin Gilchrist II | not on file |
+| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 1 | Ryan Underhill | not on file |
+| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 3 | Jacob Gates | not on file |
+| 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 5 | Andrew Scibbe | not on file |
 | 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | not on file |
 | 2027-01-01 | NJ | Atlantic County|Hammonton / Hamilton Township Committee | Committeeman | Eric Aiken | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
@@ -273,7 +276,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (192)
+## Successor on file (203)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -316,6 +319,7 @@ change date, then a notice that the seat changed hands.
 | 2026-12-08 | FL | Orange County | County Mayor | Jerry L. Demings | Tiffany Moore Russell |
 | 2026-12-08 | FL | Orange County | Commissioner, District 2 | Mike Crabb | Kamia Brown |
 | 2026-12-08 | FL | Orange County | Commissioner, District 4 | Maribel Gomez Cordero | Johanna López |
+| 2026-12-08 | NE | Buffalo County|Kearney / Kearney City Council | Council Member | Tami James Moore | Kristin Ohri |
 | 2027-01-01 | AZ | Maricopa County|Goodyear / Goodyear City Council | Councilmember | Wally Campbell | Sheri Lauritano |
 | 2027-01-01 | GA | State | Commissioner, Georgia Public Service Commission | Stan Wise | Shelia Edwards |
 | 2027-01-01 | GA | Fulton County | Chairman (at large) | Robb Pitts | Mo Ivory |
@@ -355,8 +359,14 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | GA | McDuffie County | Vice Chairman, District 1, Seat A | Sammie Wilson Sr. | Larry Adaway |
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
+| 2027-01-01 | MO | Callaway County | Presiding Commissioner | Gary Jungermann | Clay Chism |
 | 2027-01-01 | NM | State | Governor | Michelle Lujan Grisham | Deb Haaland |
 | 2027-01-01 | NM | State | Lieutenant Governor | Howie Morales | Stephanie Garcia Richard |
+| 2027-01-01 | NM | Doña Ana County | Commissioner, District 1 | Christopher Schaljo Hernandez | Daisy Ann Maldonado |
+| 2027-01-01 | NM | Doña Ana County | Commissioner, District 3 | Susie Kimble | Willie D Madrid |
+| 2027-01-01 | NM | Lea County | Commissioner, District 3 | Gary Eidson | Brian Wayne Pointer |
+| 2027-01-01 | NM | Chaves County | Commissioner, District 1 | Dara Dana | J Shay Wagner |
+| 2027-01-01 | NM | Chaves County | Commissioner, District 5 | Michael Perry | Will Cavin |
 | 2027-01-01 | SC | Colleton County | Council Chairman, Seat #2 Eastern | Scott Biering | Art Williams |
 | 2027-01-01 | SC | Colleton County | Council Member, Seat #4 Western | Steven D. Murdaugh | Bubba Trippe |
 | 2027-01-01 | TX | Williamson County | County Judge | Steven Snell | Heather Jefts |
@@ -405,6 +415,9 @@ change date, then a notice that the seat changed hands.
 | 2027-01-03 | FL | Miami-Dade County | Commissioner, District 1 | Oliver Gilbert | Steve Gallon III |
 | 2027-01-04 | AZ | Maricopa County|Mesa / Mesa City Council | Councilmember, District 4 | Jennifer Duff | Nick Willis |
 | 2027-01-04 | CA | Amador County | Supervisor, District V | Brian Oneto | Jamie Lubenko |
+| 2027-01-04 | KY | Carroll County | County Judge/Executive | David Wilhoite | Mark Bates |
+| 2027-01-04 | KY | Carroll County | Magistrate, District 1 | Benjie Long | Lance Maiden |
+| 2027-01-04 | KY | Carroll County | Magistrate, District 3 | Scott Nab | Jennifer Beach |
 | 2027-01-04 | MN | State | Governor | Tim Walz | Amy Klobuchar |
 | 2027-01-04 | MN | State | Lieutenant Governor | Peggy Flanagan | Ben Schierer |
 | 2027-01-04 | MN | Wright County | Commissioner, District 1 | Tina Diedrick | Christine A Husom |
@@ -445,6 +458,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-05 | MN | Dakota County|Cannon Falls / Cannon Falls City Council | Council Member | Chad Johnson | Jim Hoffman |
 | 2027-01-05 | SD | State | Vice Chairperson, South Dakota Public Utilities Commission | Kristie Fiegen | Don Haggar |
 | 2027-01-06 | ME | State | Governor of Maine | Janet T. Mills | Hannah M. Pingree |
+| 2027-01-07 | NE | Buffalo County | Chairman, Commissioner, District 5 | Sherry Morrow | Mike Morgan |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Tina Conde | Natosha Edmonds |
 | 2027-01-11 | AZ | Maricopa County|Tolleson / Avondale City Council | Councilmember | Max White | Patti Nielson |
 | 2027-01-11 | ID | Ada County | Commissioner, District 1 | Ryan Davidson | Kelceymarie Warner |

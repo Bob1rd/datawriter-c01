@@ -1,0 +1,111 @@
+{
+ "state": "KY",
+ "checked": "2026-12-01",
+ "counties": {
+  "Carroll County": {
+   "seat": "Carrollton",
+   "website": "https://carrollcountygov.us/",
+   "leadershipPage": "https://carrollcountygov.us/directory",
+   "governmentType": "Fiscal Court (Judge/Executive + 3 magistrates)",
+   "leaders": [
+    {
+     "name": "David Wilhoite",
+     "title": "County Judge/Executive",
+     "email": "jdwilhoite@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/directory",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Mark Bates",
+     "title": "County Judge/Executive",
+     "party": "R",
+     "url": "https://elect.ky.gov/results/2020-2029/2026ElectionReports/GeneralRecaps/Carroll.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Benjie Long",
+     "title": "Magistrate, District 1",
+     "email": "blong@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/directory",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Lance Maiden",
+     "title": "Magistrate, District 1",
+     "party": "R",
+     "url": "https://elect.ky.gov/results/2020-2029/2026ElectionReports/GeneralRecaps/Carroll.pdf",
+     "from": "2027-01-04"
+    },
+    {
+     "name": "Clay Cable",
+     "title": "Magistrate, District 2",
+     "email": "ccable@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/directory"
+    },
+    {
+     "name": "Scott Nab",
+     "title": "Magistrate, District 3",
+     "email": "snab@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/directory",
+     "until": "2027-01-04"
+    },
+    {
+     "name": "Jennifer Beach",
+     "title": "Magistrate, District 3",
+     "url": "https://elect.ky.gov/results/2020-2029/2026ElectionReports/GeneralRecaps/Carroll.pdf",
+     "from": "2027-01-04"
+    }
+   ],
+   "staff": [
+    {
+     "name": "Mike Humphrey",
+     "title": "Deputy Judge/Executive",
+     "email": "mhumphrey@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/directory"
+    },
+    {
+     "name": "Matt Dusing",
+     "title": "Director of Government Services",
+     "email": "mdusing@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/directory"
+    },
+    {
+     "name": "Kali Powell",
+     "title": "Fiscal Court Clerk",
+     "email": "kpowell@carrollcountygov.us",
+     "url": "https://carrollcountygov.us/s/10-22-2026-Minutes.pdf"
+    }
+   ],
+   "contact": {
+    "email": "jdwilhoite@carrollcountygov.us",
+    "phone": "502-732-7000",
+    "address": "Carroll County Judge/Executive, 440 Main Street, Carrollton, KY 41008",
+    "label": "the Judge/Executive's office"
+   },
+   "confidence": "high",
+   "note": "Judge/Executive, magistrates, districts and emails read on the county's Directory page (carrollcountygov.us); the office address comes from the Kentucky Energy and Environment Cabinet's judge-executive directory (updated 22 October 2026), which gives the same phone and email. All four seats were on the 3 November 2026 ballot. The Kentucky State Board of Elections' recap sheet for Carroll County, marked 'Official Results', shows: Judge/Executive, Mark Bates (REP, 1,676) over Ruby Tucker (DEM, 956) and write-in Benjamin Long (327); District 1, Lance Maiden (REP, 568) over John Proctor (DEM, 455); District 2, Clay Cable (REP) unopposed and re-elected; District 3, Jennifer Beach (633) over Keifer McIntyre (516). David Wilhoite, Benjie Long and Scott Nab were not elected and leave office when the winners take office on the first Monday in January after the election (Kentucky Constitution, Section 99), 4 January 2027. Carroll County has no county zoning: at the 22 October 2026 special meeting the county's consultant said that 'with the lack of zoning' a development and community benefits agreement with the data center developer (DECA) is the county's main tool, and the Fiscal Court tabled that agreement. So for a data center outside a city the Fiscal Court decides through such agreements, tax incentives and road and utility approvals. No county planning commission or board of adjustment was found on the county's site.",
+   "sources": [
+    "https://carrollcountygov.us/directory",
+    "https://carrollcountygov.us/contact",
+    "https://carrollcountygov.us/fiscal-court-1",
+    "https://carrollcountygov.us/s/10-22-2026-Minutes.pdf",
+    "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Co.JudgeExecutive109BoardChairs.pdf",
+    "https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx",
+    "https://elect.ky.gov/results/2020-2029/2026ElectionReports/GeneralRecaps/Carroll.pdf",
+    "https://apps.legislature.ky.gov/law/constitution/Constitution/ViewConstitution?rsn=108"
+   ]
+  }
+ },
+ "munis": {
+  "Carroll County|Carollton": {
+   "municipality": "Unincorporated Carroll County, outside the City of Carrollton",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The tracker spells the place 'Carollton'. Its example (PowerHouse Data Centers: Green Bottom Rd; 38.634716, -85.12583) was checked with the U.S. Census Bureau geocoder: it is in unincorporated Carroll County (Prestonville division), outside the City of Carrollton. Carroll County has no county zoning, so there is no rezoning vote; the Carroll County Fiscal Court decides what it can through development and community benefits agreements, incentives and road approvals (see the county record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-85.12583&y=38.634716&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://carrollcountygov.us/s/10-22-2026-Minutes.pdf"
+   ]
+  }
+ }
+}

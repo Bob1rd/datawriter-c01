@@ -1,0 +1,142 @@
+{
+ "state": "AK",
+ "checked": "2026-12-01",
+ "counties": {
+  "North Slope Borough": {
+   "seat": "Utqiagvik",
+   "website": "https://www.north-slope.org/",
+   "leadershipPage": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/",
+   "governmentType": "Borough Mayor + Assembly (11 seats)",
+   "leaders": [
+    {
+     "name": "Josiah Aullaqsruaq Patkotak",
+     "title": "Borough Mayor",
+     "url": "https://www.north-slope.org/departments/mayors-office/"
+    },
+    {
+     "name": "Avaiyak Burnell",
+     "title": "Assembly President, District A-3A (Barrow)",
+     "url": "https://www.north-slope.org/news/assembly-certifies-runoff-election-results-and-elects-leadership/"
+    },
+    {
+     "name": "Trina Paul",
+     "title": "Assembly Vice President, District A-3D (Barrow)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Eva Kinneeveauk",
+     "title": "Assembly Member, District A-1 (Point Hope)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Chalmer Panik",
+     "title": "Assembly Member, District A-2 (Wainwright)",
+     "url": "https://www.north-slope.org/news/north-slope-borough-assembly-certifies-election-results/"
+    },
+    {
+     "name": "Stefanie Lozano",
+     "title": "Assembly Member, District A-3B (Barrow)",
+     "url": "https://www.north-slope.org/news/assembly-certifies-runoff-election-results-and-elects-leadership/"
+    },
+    {
+     "name": "Crawford A. Patkotak",
+     "title": "Assembly Member, District A-3C (Barrow)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Frederick F. Brower",
+     "title": "Assembly Member, District A-3E (Barrow)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Michael Q. Donovan",
+     "title": "Assembly Member, District A-3F (Barrow)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Thomas Napageak, Jr.",
+     "title": "Assembly Member, District A-4 (Nuiqsut)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Cilia Attungowruk",
+     "title": "Assembly Member, District A-5 (Atqasuk and Point Lay)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    },
+    {
+     "name": "Robin J. Kaleak",
+     "title": "Assembly Member, District A-6 (Kaktovik and Anaktuvuk Pass)",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/assembly-members/"
+    }
+   ],
+   "bodies": [
+    {
+     "name": "North Slope Borough Planning Commission",
+     "role": "planning",
+     "url": "https://www.north-slope.org/departments/planning-community-services/central-office/planning-commission/",
+     "email": "chastity.olemaun@north-slope.org",
+     "phone": "907-852-0320",
+     "address": "North Slope Borough Planning & Community Services, P.O. Box 69, Utqiagvik, AK 99723",
+     "members": [
+      { "name": "Selene Sanchez", "title": "Member, Barrow" },
+      { "name": "Esther S. Hugo", "title": "Member, Anaktuvuk Pass" },
+      { "name": "Paul Bodfish Sr.", "title": "Member, Atqasuk" },
+      { "name": "Lee Kayotuk", "title": "Member, Kaktovik" },
+      { "name": "Peter J. Kosbruk", "title": "Member, Nuiqsut" },
+      { "name": "Nancy Rock", "title": "Member, Point Hope" },
+      { "name": "Carrie Labrado", "title": "Member, Point Lay" },
+      { "name": "Jimmie F. Kagak", "title": "Member, Wainwright" },
+      { "name": "Ethel Toovak", "title": "Alternate, Barrow" },
+      { "name": "Peter E. Williams", "title": "Alternate, Anaktuvuk Pass" },
+      { "name": "Lilly Simmonds", "title": "Alternate, Atqasuk" },
+      { "name": "Jimmie Tazruk", "title": "Alternate, Point Lay" }
+     ]
+    }
+   ],
+   "staff": [
+    {
+     "name": "Chastity Kayutak Olemaun",
+     "title": "Planning Director",
+     "email": "chastity.olemaun@north-slope.org",
+     "url": "https://www.north-slope.org/departments/planning-community-services/"
+    },
+    {
+     "name": "Sheila Burke",
+     "title": "Borough Clerk",
+     "email": "sheila.burke@north-slope.org",
+     "url": "https://www.north-slope.org/departments/assembly-clerk/"
+    }
+   ],
+   "contact": {
+    "email": "sheila.burke@north-slope.org",
+    "phone": "907-852-0360",
+    "address": "North Slope Borough, P.O. Box 69, Utqiagvik, AK 99723 (1274 Agvik Street)",
+    "label": "the Borough Clerk (for the Assembly)"
+   },
+   "confidence": "high",
+   "note": "The borough's Assembly Members page is out of date, so it was combined with the borough's own certification notices. The 6 October 2026 regular election was certified on 14 October 2026: Mayor Josiah Aullaqsruaq Patkotak was re-elected and sworn in for a second three-year term; Eva Kinneeveauk (A-1), Michael Quuniq Donovan (A-3F) and Cilia Attungowruk (A-5) were re-elected; Chalmer Panik took the vacant District A-2 seat (the members page still lists Stanley Brower). The District A-3B runoff, held 3 November 2026, was certified by the Assembly (borough notice of 13 November 2026): Stefanie Lozano won with 855 votes (64 percent), replacing Martin Q. Edwardsen, and the Assembly then elected Avaiyak Burnell president and re-elected Trina Paul vice president (Crawford A. Patkotak was president before). All of these changes have already taken effect, so no dates are needed. The borough, not a city, regulates land use outside the incorporated cities under its Land Management Regulations; the Planning Commission, whose members the Mayor appoints and the Assembly confirms, reviews development permits and master plans, and the Assembly adopts zoning and land-use ordinances. Assembly members publish no individual emails; write through the Borough Clerk. The mayor's office takes meeting requests through Joanne Simmonds (joanne.simmonds@north-slope.org, 907-852-0200).",
+   "sources": [
+    "https://www.north-slope.org/departments/assembly-clerk/assembly-members/",
+    "https://www.north-slope.org/departments/assembly-clerk/",
+    "https://www.north-slope.org/departments/assembly-clerk/assembly-and-clerk-contacts/",
+    "https://www.north-slope.org/news/north-slope-borough-assembly-certifies-election-results/",
+    "https://www.north-slope.org/news/assembly-certifies-runoff-election-results-and-elects-leadership/",
+    "https://www.north-slope.org/departments/mayors-office/",
+    "https://www.north-slope.org/departments/planning-community-services/",
+    "https://www.north-slope.org/departments/planning-community-services/central-office/planning-commission/"
+   ]
+  }
+ },
+ "munis": {
+  "North Slope Borough|North Slope Borough": {
+   "municipality": "Unincorporated North Slope Borough (Dalton Highway south of Deadhorse)",
+   "type": "unincorporated community",
+   "confidence": "high",
+   "note": "The tracker names only the borough. Its example (Stak Energy Data Center: Dalton Hwy, 26 miles south of Deadhorse; 69.90071, -148.81477) was checked with the U.S. Census Bureau geocoder: it is in the North Slope census subarea, inside no city or census-designated place. Land use there is regulated by the North Slope Borough itself: the Planning Commission reviews development permits under the borough's Land Management Regulations and the Borough Assembly adopts land-use ordinances (see the borough record).",
+   "sources": [
+    "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-148.81477&y=69.90071&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "https://www.north-slope.org/departments/planning-community-services/"
+   ]
+  }
+ }
+}

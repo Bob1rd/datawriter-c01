@@ -55,7 +55,7 @@
      "name": "Jamey Laudate",
      "title": "Commissioner, District IV",
      "party": "D",
-     "url": "https://er.ncsbe.gov/?election_dt=11/03/2026&county_id=53&office=ALL&contest=0",
+     "url": "https://er.ncsbe.gov/enr/20261103/data/results_53.txt",
      "from": "2026-12-07"
     }
    ],
@@ -149,6 +149,7 @@
     "https://leecountync.gov/departments/lee_county_board_of_adjustment/index.php",
     "https://leecountync.gov/news_detail_T12_R305.php",
     "https://er.ncsbe.gov/enr/20261103/data/county.txt",
+    "https://er.ncsbe.gov/enr/20261103/data/results_53.txt",
     "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
     "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_153A/GS_153A-26.html"
    ]
@@ -189,7 +190,7 @@
      "name": "Todd Martin",
      "title": "Commissioner",
      "party": "R",
-     "url": "https://er.ncsbe.gov/?election_dt=11/03/2026&county_id=99&office=ALL&contest=0",
+     "url": "https://er.ncsbe.gov/enr/20261103/data/results_99.txt",
      "from": "2026-12-07"
     }
    ],
@@ -288,6 +289,7 @@
     "https://www.yadkincountync.gov/163/Planning",
     "https://www.yadkincountync.gov/137/County-Manager",
     "https://er.ncsbe.gov/enr/20261103/data/county.txt",
+    "https://er.ncsbe.gov/enr/20261103/data/results_99.txt",
     "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
     "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2024_11_05/results_pct_20241105.zip",
     "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2022_11_08/results_pct_20221108.zip",
