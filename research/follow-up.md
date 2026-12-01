@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (214)
+## No successor on file (213)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -74,7 +74,6 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 1 | Ryan Underhill | not on file |
 | 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 3 | Jacob Gates | not on file |
 | 2027-01-01 | MI | Calhoun County|Marshall / Marshall City Council | Council Member, Ward 5 | Andrew Scibbe | not on file |
-| 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | not on file |
 | 2027-01-01 | NJ | Atlantic County|Hammonton / Hamilton Township Committee | Committeeman | Eric Aiken | not on file |
 | 2027-01-01 | NY | State | Lieutenant Governor | Antonio Delgado | not on file |
 | 2027-01-01 | OH | Hamilton County | President, Board of County Commissioners | Stephanie Summerow Dumas | not on file |
@@ -225,7 +224,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (226)
+## Successor on file (227)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -326,6 +325,7 @@ change date, then a notice that the seat changed hands.
 | 2027-01-01 | LA | State | Commissioner, District 1, Louisiana Public Service Commission | Eric Skrmetta | Stephanie Hilferty |
 | 2027-01-01 | LA | State | Commissioner, District 5, Louisiana Public Service Commission | Foster L. Campbell | John E. Atkins |
 | 2027-01-01 | MO | Callaway County | Presiding Commissioner | Gary Jungermann | Clay Chism |
+| 2027-01-01 | MT | Cascade County | Commissioner, District 2 | James L. Larson | Tom Lynch |
 | 2027-01-01 | NM | State | Governor | Michelle Lujan Grisham | Deb Haaland |
 | 2027-01-01 | NM | State | Lieutenant Governor | Howie Morales | Stephanie Garcia Richard |
 | 2027-01-01 | NM | Doña Ana County | Commissioner, District 1 | Christopher Schaljo Hernandez | Daisy Ann Maldonado |

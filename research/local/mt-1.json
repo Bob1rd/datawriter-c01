@@ -144,6 +144,12 @@
      "until": "2027-01-01"
     },
     {
+     "name": "Tom Lynch",
+     "title": "Commissioner, District 2",
+     "url": "https://www.cascadecountymt.gov/DocumentCenter/View/8441/2026-Federal-General-Cascade-County-Official-Abstract-of-Results",
+     "from": "2027-01-01"
+    },
+    {
      "name": "Eric Hinebauch",
      "title": "Commissioner, District 3",
      "email": "ehinebauch@cascadecountymt.gov",
@@ -227,8 +233,10 @@
     "label": "the Cascade County Commission Office"
    },
    "confidence": "medium",
-   "note": "ELECTION (3 November 2026): THE DISTRICT 2 RESULT COULD NOT BE READ FROM AN OFFICIAL CANVASS, SO NO WINNER IS ADDED. District 2, held by James L. Larson, was the commissioner seat on the ballot. The county elections page says 'Check out the 2026 Federal General Official Abstract of Results!' but carries no link to the document, and it was not found on the county's election pages. The Secretary of State's results site (last updated 20 November 2026, not marked official; the state file records that results are unofficial until canvassed) lists Tom Lynch (Republican) 16,561 and Barbara Bessette (Democrat) 12,474 for County Commissioner District 2; Larson is not a candidate there, so the seat changes hands whoever is declared elected. Larson is given an end date of 1 January 2027: 'A county commissioner takes office at 12:01 a.m. on January 1 succeeding the date of the election' (MCA 7-4-2105). Add the winner once the county abstract or the state canvass can be read. Districts 1 and 3 were not on the ballot. The commissioners' page still labels Larson 'Chairman (2024)'; the current chair was not confirmed, so all three are recorded as commissioners. Confidence is medium for that reason. Emails are published on the commissioners' page behind an email-protection script and were decoded from the page. The Planning & GIS Department's director is not named on its page (406-454-6905). What the board can decide for a data center: outside Great Falls, Belt, Cascade and Neihart the commissioners adopt and amend the county zoning regulations and decide rezones after the Planning Board's recommendation; the Zoning Board of Adjustment decides special use permits, variances and appeals (MCA 76-2-223). Inside Great Falls the City Commission decides.",
+   "checked": "2026-12-01",
+   "note": "ELECTION (3 November 2026): District 2, held by James L. Larson, was the commissioner seat on the ballot, and Larson was not a candidate, so the seat changes hands. The county's '2026 Federal General Cascade County Official Abstract of Results' (headed 'OFFICIAL RESULTS', Cascade County Abstract of Votes, 11/3/2026 Montana General Election; file dated 17 November 2026, linked from the county's 2026 Federal General Election Information page) was read on 1 December 2026: County Commissioner District 2 - Tom Lynch 16,561, Barbara Bessette 12,474. Tom Lynch is added from 1 January 2027 and Larson keeps that end date: 'A county commissioner takes office at 12:01 a.m. on January 1 succeeding the date of the election' (MCA 7-4-2105). No party is given because the abstract prints none. Districts 1 and 3 were not on the ballot. The commissioners' page still labels Larson 'Chairman (2024)'; the current chair was not confirmed, so all three are recorded as commissioners. Confidence is medium for that reason. Emails are published on the commissioners' page behind an email-protection script and were decoded from the page. The Planning & GIS Department's director is not named on its page (406-454-6905). What the board can decide for a data center: outside Great Falls, Belt, Cascade and Neihart the commissioners adopt and amend the county zoning regulations and decide rezones after the Planning Board's recommendation; the Zoning Board of Adjustment decides special use permits, variances and appeals (MCA 76-2-223). Inside Great Falls the City Commission decides.",
    "sources": [
+    "https://www.cascadecountymt.gov/DocumentCenter/View/8441/2026-Federal-General-Cascade-County-Official-Abstract-of-Results",
     "https://www.cascadecountymt.gov/470/Commissioners",
     "https://www.cascadecountymt.gov/182/James-Larson",
     "https://www.cascadecountymt.gov/181/Joe-Briggs",
