@@ -6,7 +6,7 @@ On 19 November 2026 most states had not certified the 3 November results, so a w
 recorded from an official source. Until a successor is added, the panel shows the holder up to the
 change date, then a notice that the seat changed hands.
 
-## No successor on file (252)
+## No successor on file (214)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -21,22 +21,15 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | CA | San Mateo County|San Mateo / San Mateo City Council | Mayor (District 5) | Adam Loraine | not on file |
 | 2026-12-07 | CA | San Mateo County|San Mateo / San Mateo City Council | Council Member (District 3) | Rob Newsom Jr. | not on file |
 | 2026-12-07 | IL | Cook County | County Board President | Toni Preckwinkle | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 1st District | Tara S. Stamps | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 2nd District | Michael Scott Jr. | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 3rd District | Bill Lowry | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 4th District | Stanley Moore | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 5th District | Kisha McCaskill | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 6th District | Donna Miller | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 7th District | Alma Anaya | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 8th District | Jessica Vásquez | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 9th District | Maggie Trevor | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 10th District | Bridget Gainer | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 11th District | John P. Daley | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 12th District | Bridget Degnen | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 13th District | Josina Morita | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 14th District | Scott R. Britton | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 15th District | Kevin B. Morrison | not on file |
-| 2026-12-07 | IL | Cook County | Commissioner, 16th District | Frank J. Aguilar | not on file |
 | 2026-12-07 | IL | Cook County | Commissioner, 17th District | Sean M. Morrison | not on file |
 | 2026-12-07 | IL | DuPage County | County Board Chair | Deborah Conroy | not on file |
 | 2026-12-07 | IL | DuPage County | County Board Member, District 1 | Michael Childress | not on file |
@@ -51,23 +44,9 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | DuPage County | County Board Member, District 5 | Dawn DeSart | not on file |
 | 2026-12-07 | IL | DuPage County | County Board Member, District 6 | Melissa Martinez | not on file |
 | 2026-12-07 | IL | DuPage County | County Board Member, District 6 | James Zay | not on file |
-| 2026-12-07 | IL | DeKalb County | County Board Chair, County Board Member, District 12 | John Frieders | not on file |
 | 2026-12-07 | IL | DeKalb County / Planning and Zoning Committee of the DeKalb County Board | Chair | Tim Bagby | not on file |
 | 2026-12-07 | IL | Grundy County / Land Use Committee of the Grundy County Board | Vice Chair | Ann Gill | not on file |
 | 2026-12-07 | IL | Grundy County / Land Use Committee of the Grundy County Board | Member | Tina Jenkins | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 1 | Linda Pedersen | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 3 | Ann Maine | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 4 | Gina Roberts | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 6 | John Wasik | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 7 | Carissa Casbon | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 9 | Brandon X. Ewing | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 10 | Jessica Vealitzek | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 11 | Paul Frank | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 14 | Angelo Kyle | not on file |
-| 2026-12-07 | IL | Lake County | Vice Chair, County Board Member, District 15 | Jennifer Clark | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 16 | Esiah Campos | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 17 | Michael Danforth | not on file |
-| 2026-12-07 | IL | Lake County | County Board Member, District 19 | Marah Altenberg | not on file |
 | 2026-12-07 | IL | Logan County | County Board Member, District 1 | Keenan Leesman | not on file |
 | 2026-12-07 | IL | Logan County | County Board Member, District 2 | James Glenn | not on file |
 | 2026-12-07 | IL | Logan County | County Board Member, District 3 | Bob Sanders | not on file |
@@ -75,23 +54,6 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | Logan County | County Board Member, District 4 | Jim Wessbecher | not on file |
 | 2026-12-07 | IL | Logan County | County Board Member, District 5 | Andrea Hinton | not on file |
 | 2026-12-07 | IL | Logan County | Chair, District 6 | J Lance Conahan | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 1 | Harry "Tom" Fraase, Jr. | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 2 | Rusty Edwards | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 3 | David Mendenhall | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 4 | Lanae Clarke | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 5 | Pam Deppe | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 6 | Tracy Sheppard | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 7 | Craig Hall | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 10 | Paul Truax | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 11 | James Schackmann | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 12 | Sheila Feipel | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 14 | Joel Tjelmeland, Jr. | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 18 | Sam Cahnman | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 20 | Linda Douglas-Williams | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 21 | Reggie Guyton | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 23 | Tony DelGiorno | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 26 | Justin Davsko | not on file |
-| 2026-12-07 | IL | Sangamon County | County Board Member, District 29 | Cathy Scaife | not on file |
 | 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 1 | Vanessa Hall-Harper | not on file |
 | 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 2 | Anthony Archie | not on file |
 | 2026-12-07 | OK | Wagoner County|Cartoosa / Tulsa City Council and Mayor | City Councilor, District 3 | Jackie Dutton | not on file |
@@ -263,7 +225,7 @@ change date, then a notice that the seat changed hands.
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 2 | Jim Waring | not on file |
 | 2027-04-19 | AZ | Maricopa County|Phoeniz / Phoenix City Council | Councilmember, District 4 | Laura Pastor | not on file |
 
-## Successor on file (214)
+## Successor on file (226)
 
 | Changes on | State | Where | Seat | Holder now | Successor |
 |---|---|---|---|---|---|
@@ -276,6 +238,8 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | AK | State | Governor of Alaska | Mike Dunleavy | Jonathan S. Kreiss-Tomkins |
 | 2026-12-07 | AK | State | Lieutenant Governor of Alaska | Nancy Dahlstrom | Zac Johnson |
 | 2026-12-07 | HI | State | Lieutenant Governor of Hawaii | Sylvia Luke | Derek S.K. Kawakami |
+| 2026-12-07 | IL | Cook County | Commissioner, 10th District | Bridget Gainer | Drake Warren |
+| 2026-12-07 | IL | Cook County | Commissioner, 16th District | Frank J. Aguilar | Miranda E. Hernandez |
 | 2026-12-07 | IL | Will County | County Board Member, District 1 | Katie Deane-Schlottman | Debbie Militello |
 | 2026-12-07 | IL | Will County | County Board Member, District 2 | Judy Ogalla | Bob Howard |
 | 2026-12-07 | IL | Will County | County Board Member, District 4 | Steve Balich | Sheri Boniecki-Cooling |
@@ -286,6 +250,7 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | DeKalb County | County Board Member, District 5 | Suzanne Fahnestock | Selma Saenz |
 | 2026-12-07 | IL | DeKalb County | County Board Member, District 5 | Benjamin Haier | Devon Wilcox |
 | 2026-12-07 | IL | DeKalb County | County Board Member, District 11 | Joseph Marcinkowski | Gennie Siwicki |
+| 2026-12-07 | IL | DeKalb County | County Board Chair, County Board Member, District 12 | John Frieders | Colton Otto |
 | 2026-12-07 | IL | Madison County | County Board Member, District 1 | Fred Michael | Jennifer Korte |
 | 2026-12-07 | IL | Madison County | County Board Member, District 16 | Robert "Bob" Meyer | Amy M. Mohme |
 | 2026-12-07 | IL | Madison County | County Board Member, District 17 | Victor Valentine, Jr. | Yolanda Crochrell |
@@ -295,6 +260,11 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | Grundy County | County Board Member, District 3 | Ann Gill | Carly Koehn |
 | 2026-12-07 | IL | Effingham County | County Board Member, District A | Norbert Soltwedel | Ronald E Kelly |
 | 2026-12-07 | IL | Effingham County | County Board Member, District E | Christopher Keller | Jeremy Kyle |
+| 2026-12-07 | IL | Lake County | County Board Member, District 1 | Linda Pedersen | Jose S. Martinez |
+| 2026-12-07 | IL | Lake County | County Board Member, District 3 | Ann Maine | Wendy S. Meister |
+| 2026-12-07 | IL | Lake County | County Board Member, District 10 | Jessica Vealitzek | Nicki Sullivan |
+| 2026-12-07 | IL | Lake County | County Board Member, District 14 | Angelo Kyle | Vance D. Wyatt |
+| 2026-12-07 | IL | Lake County | County Board Member, District 17 | Michael Danforth | Mary Mesa |
 | 2026-12-07 | IL | Kane County | County Board Member, District 2 | Kimberley Young | Ellen Nottke |
 | 2026-12-07 | IL | Kane County | County Board Member, District 5 | Bill Lenert | Philip Silagi |
 | 2026-12-07 | IL | Kane County | County Board Member, District 9 | Jennifer Abbatacola | Marc A. Guttke |
@@ -302,6 +272,10 @@ change date, then a notice that the seat changed hands.
 | 2026-12-07 | IL | Kane County | County Board Member, District 13 | Michael Linder | Nicolas G. "Nico" Jimenez |
 | 2026-12-07 | IL | Kane County | County Board Member, District 15 | David Young | Kate Monteleone |
 | 2026-12-07 | IL | Kane County | County Board Member, District 21 | Clifford Surges | Deborah Chabi |
+| 2026-12-07 | IL | Sangamon County | County Board Member, District 5 | Pam Deppe | Dan Rourke |
+| 2026-12-07 | IL | Sangamon County | County Board Member, District 7 | Craig Hall | Richard (Rich) King |
+| 2026-12-07 | IL | Sangamon County | County Board Member, District 18 | Sam Cahnman | Miguel M. Valente |
+| 2026-12-07 | IL | Sangamon County | County Board Member, District 29 | Cathy Scaife | Adam Davsko |
 | 2026-12-07 | NC | Lee County | Commissioner, District IV | Eric Davidson | Jamey Laudate |
 | 2026-12-07 | NC | Yadkin County | Commissioner | Cliff Collins | Todd Martin |
 | 2026-12-08 | FL | Orange County | County Mayor | Jerry L. Demings | Tiffany Moore Russell |
