@@ -111,8 +111,9 @@ Portraits are not collected for new research yet. People without one show their 
 
 ### Known gaps in this fork (November 2026)
 
-- **Counties and towns.** State officials cover every state on the tracker once the state files in `research/state/` are merged. County and municipal officials are missing for most of the states Datawriter never covered, and for most of Georgia, Illinois, South Carolina and Florida. See [coverage.md](coverage.md).
-- **County boards elected on 3 November 2026.** The inherited county and municipal records have not been checked against the election. Most new members take office in December 2026 or January 2027.
+- **Blocked sites.** Every county with an undecided project has been researched, but about one local record in ten has no names, because the government's site refuses scripted reading. Those are marked low confidence. See [coverage.md](coverage.md) and [research/STATUS.md](../research/STATUS.md).
+- **Seats awaiting certified results.** Many winners of the 3 November 2026 election could not be recorded from an official source yet. [research/follow-up.md](../research/follow-up.md) lists each seat and the day it changes.
+- **Inherited county and town records.** The county and municipal records that came from Datawriter have not been checked against the election. Only their state-level blocks were refreshed.
 - **Officials are filed by place name, not by project.** The tracker's place is often a postal name. Where one name holds projects in different jurisdictions ("Midlothian" covers a site in Midlothian and one in Grand Prairie), the record follows the tracker's example project and its note says so. Read the note before writing.
 - **Tips are English only**, as in Datawriter.
 - **Portraits** for officials researched in November 2026.

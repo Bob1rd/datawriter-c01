@@ -1,38 +1,25 @@
 # Research status and how to pick it up
 
-Written 30 November 2026. Read this first in a new session.
+Read this first in a new session.
 
 ## Where it stands
 
-Of 1,045 undecided projects on the tracker: 100% have state officials, 89% county officials, 74% a
+Updated 1 December 2026.
+
+Of 1,045 undecided projects on the tracker: 100% have state officials, 93% county officials, 78% a
 municipal record. The numbers by state are in `docs/coverage.md`. Every state on the tracker has been
-researched or re-checked at state level since the 3 November 2026 election.
+researched or re-checked at state level since the 3 November 2026 election, and every county that holds
+an undecided project has had a research pass (703 county and municipal records in `research/local/`).
 
 ## What is left
 
-### 1. Counties not yet researched
+### 1. Records with no names
 
-Each holds one or two undecided projects. Some of these batches were cut off part-way; their files in
-`research/local/` hold what was finished.
+74 of the 703 local records are marked `"confidence": "low"`: the government's site refused scripted
+reading, so the record holds contact details at most. They account for most of the gap between 93% and
+100%. A person opening the page in a browser can finish each one in minutes. See section 3.
 
-- **AK** (1): North Slope
-- **AL** (3): Madison, Tuscaloosa, Shleby
-- **GA** (8): Candler, Irwin, Effingham, Walton, Upson, McDuffie, Lowndes, Houston
-- **IA** (2): Boone, Clinton
-- **IL** (6): Effingham, Lake, Logan, Christian, Kane, Sangamon
-- **IN** (2): Howard, White
-- **KY** (1): Carroll
-- **MI** (1): Calhoun
-- **MO** (1): Callaway
-- **MS** (1): Jefferson Davis
-- **NC** (2): Lee, Yadkin
-- **NE** (2): Lancaster, Buffalo
-- **NJ** (2): Hunterdon, Atlantic
-- **NM** (3): Doña Ana, Lea County, Chaves
-- **TX** (10): Collin, Harris, Brazos, Hays, Lubbock, Johnson, Victoria, Bosque, Montgomery, Winkler
-- **UT** (5): Iron, Tooele, Beaver, Carbon, Salt Lake
-
-To run a batch: give a researcher `research/BATCH-BRIEF.md`, the state, an output file name
+To research anything new: give a researcher `research/BATCH-BRIEF.md`, the state, an output file name
 (`research/local/<xx>-<n>.json`, not one already used) and the county list. Then `sh tools/rebuild.sh`.
 
 ### 2. Seats awaiting certified results

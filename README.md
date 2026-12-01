@@ -8,7 +8,7 @@ It is a fork of [Datawriter](https://github.com/bob1rd/datawriter), which does t
 
 Every community has a right to clean water, breathable air and affordable energy. Data centers are approved by local boards, often with little notice and under code names, and the costs fall on the people who live nearby. Datawriter closes the gap between a resident and the hearing room.
 
-Status: **c.01** (build 0.1.0), not yet released. Before release: FracTracker's consent (see below) and the rest of the officials research ([docs/coverage.md](docs/coverage.md), [research/follow-up.md](research/follow-up.md)).
+Status: **c.01** (build 0.1.0), not yet released. Before release: FracTracker's consent (see below), and the open items in [research/STATUS.md](research/STATUS.md): seats awaiting certified results and records whose sites refused scripted reading.
 
 A plain-language guide for people who will use it is in [docs/instructions/](docs/instructions/), in all three languages.
 
