@@ -109,7 +109,7 @@ node tools/coverage.mjs research/snapshot/<file>.json         # docs/coverage.md
 
 ### Portraits
 
-`tools/build-photos.py` collects portraits after research. It reads the page a person's record cites and takes the image that page ties to the person's name: by alt text, by file name, or by the short block the image sits in. The image must show exactly one face. An image two names share is a placeholder and is dropped. The portrait is cropped to the face and shrunk to 96 px.
+`tools/build-photos.py` collects portraits after research. It reads the page a person's record cites and takes the image that page ties to the person's name: by alt text, by file name, or by the short block the image sits in. The image must show exactly one face. An image two names share is a placeholder and is dropped. The portrait is cropped to the face and shrunk to 80 px, as WebP.
 
 It looks nowhere else. A page that draws its images with scripts, refuses scripted reading or is a PDF yields no portrait, and the person shows their initials. `research/photos/<xx>.json` records the page and the image address of every portrait collected this way, and how it matched (`alt`, `file`, `card` or `last`), so a wrong face can be traced and removed.
 

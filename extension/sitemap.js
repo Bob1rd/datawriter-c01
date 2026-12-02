@@ -154,43 +154,68 @@ const DCF_SITEMAP = (() => {
     const toScreen = (w) => [(w[0] - center[0]) * 2 ** zf * TILE + W / 2, (w[1] - center[1]) * 2 ** zf * TILE + H / 2];
     const metresPerPx = () => (156543.03392 * cosLat) / 2 ** zf;
 
-    function drawOverlay() {
-      over.setAttribute('viewBox', `0 0 ${W} ${H}`);
-      over.textContent = '';
-      const [sx, sy] = toScreen(site);
-      // Other projects, drawn first so the site sits on top. Dots grow a little as the view closes in.
-      const r = zf < 6 ? 2.5 : zf < 10 ? 4 : 5.5;
+    // The overlay's shapes are made once and moved on every frame. Making them afresh each frame, with
+    // some 1,700 dots for the tracker's other projects, cost more than the tiles did during the fly-in.
+    const shapes = {};
+    function buildOverlay() {
+      shapes.dots = svg('g', {}, over);
       for (const o of others) {
-        const [x, y] = toScreen(o.w);
-        if (x < -8 || y < -8 || x > W + 8 || y > H + 8) continue;
-        const dot = svg('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r, fill: o.color || '#77777a', stroke: '#111a28', 'stroke-width': zf < 6 ? 0.6 : 1.2, class: 'zm-dot', tabindex: zf >= 8 ? 0 : -1, role: 'button' }, over);
-        svg('title', {}, dot).textContent = text.pick ? text.pick.replace('{name}', o.name) : o.name;
-        dot.dataset.id = o.id;
+        o.node = svg('circle', { fill: o.color || '#77777a', stroke: '#111a28', class: 'zm-dot', role: 'button', display: 'none' }, shapes.dots);
+        svg('title', {}, o.node).textContent = text.pick ? text.pick.replace('{name}', o.name) : o.name;
+        o.node.dataset.id = o.id;
+        o.shown = false;
       }
       if (origin) {
-        const [ox, oy] = toScreen(origin);
-        svg('line', { x1: ox.toFixed(1), y1: oy.toFixed(1), x2: sx.toFixed(1), y2: sy.toFixed(1), class: 'zm-trip' }, over);
-        if (ox > -40 && oy > -40 && ox < W + 40 && oy < H + 40) {
-          svg('rect', { x: (ox - 6).toFixed(1), y: (oy - 6).toFixed(1), width: 12, height: 12, class: 'zm-origin' }, over);
-          if (opts.origin.label) {
-            const label = svg('text', { x: (ox + 11).toFixed(1), y: (oy + 4).toFixed(1), class: 'zm-olabel' }, over);
-            label.textContent = opts.origin.label;
-          }
-        }
+        shapes.trip = svg('line', { class: 'zm-trip' }, over);
+        shapes.origin = svg('rect', { width: 12, height: 12, class: 'zm-origin' }, over);
+        if (opts.origin.label) { shapes.olabel = svg('text', { class: 'zm-olabel' }, over); shapes.olabel.textContent = opts.origin.label; }
       }
       // The reported land area as a circle of that area. The real boundary is not on file.
       if (areaR) {
-        const rr = areaR / metresPerPx();
-        if (rr > 12) {
-          svg('circle', { cx: sx.toFixed(1), cy: sy.toFixed(1), r: rr.toFixed(1), class: 'zm-area' }, over);
-          if (opts.area.label && rr > 34) svg('text', { x: sx.toFixed(1), y: (sy - rr - 6).toFixed(1), class: 'zm-alabel', 'text-anchor': 'middle' }, over).textContent = opts.area.label;
-        }
+        shapes.area = svg('circle', { class: 'zm-area' }, over);
+        if (opts.area.label) { shapes.alabel = svg('text', { class: 'zm-alabel', 'text-anchor': 'middle' }, over); shapes.alabel.textContent = opts.area.label; }
       }
       // The site: the tracker's own marker (stage colour, dark ring) inside a survey cross.
-      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
-        svg('line', { x1: (sx + dx * 15).toFixed(1), y1: (sy + dy * 15).toFixed(1), x2: (sx + dx * 27).toFixed(1), y2: (sy + dy * 27).toFixed(1), class: 'zm-cross' }, over);
+      shapes.cross = [[1, 0], [-1, 0], [0, 1], [0, -1]].map((d) => ({ d, node: svg('line', { class: 'zm-cross' }, over) }));
+      shapes.site = svg('circle', { r: 10, fill: opts.color || '#eba519', class: 'zm-site' }, over);
+    }
+    const put = (node, attrs) => { for (const k of Object.keys(attrs)) node.setAttribute(k, attrs[k]); };
+    const show = (node, on) => { if (node) node.setAttribute('display', on ? 'inline' : 'none'); };
+
+    function drawOverlay() {
+      if (!shapes.site) buildOverlay();
+      over.setAttribute('viewBox', `0 0 ${W} ${H}`);
+      const k = 2 ** zf * TILE;
+      const [sx, sy] = toScreen(site);
+      // Dots grow a little as the view closes in, and take keyboard focus only once they can be told apart.
+      const r = zf < 6 ? 2.5 : zf < 10 ? 4 : 5.5;
+      const sw = zf < 6 ? 0.6 : 1.2;
+      const tab = zf >= 8 ? 0 : -1;
+      for (const o of others) {
+        const x = (o.w[0] - center[0]) * k + W / 2;
+        const y = (o.w[1] - center[1]) * k + H / 2;
+        const on = x > -8 && y > -8 && x < W + 8 && y < H + 8;
+        if (on) put(o.node, { cx: x.toFixed(1), cy: y.toFixed(1), r, 'stroke-width': sw, tabindex: tab });
+        if (on !== o.shown) { show(o.node, on); o.shown = on; }
       }
-      svg('circle', { cx: sx.toFixed(1), cy: sy.toFixed(1), r: 10, fill: opts.color || '#eba519', class: 'zm-site' }, over);
+      if (origin) {
+        const [ox, oy] = toScreen(origin);
+        put(shapes.trip, { x1: ox.toFixed(1), y1: oy.toFixed(1), x2: sx.toFixed(1), y2: sy.toFixed(1) });
+        const near = ox > -40 && oy > -40 && ox < W + 40 && oy < H + 40;
+        show(shapes.origin, near); show(shapes.olabel, near);
+        if (near) {
+          put(shapes.origin, { x: (ox - 6).toFixed(1), y: (oy - 6).toFixed(1) });
+          if (shapes.olabel) put(shapes.olabel, { x: (ox + 11).toFixed(1), y: (oy + 4).toFixed(1) });
+        }
+      }
+      if (shapes.area) {
+        const rr = areaR / metresPerPx();
+        show(shapes.area, rr > 12); show(shapes.alabel, rr > 34);
+        if (rr > 12) put(shapes.area, { cx: sx.toFixed(1), cy: sy.toFixed(1), r: rr.toFixed(1) });
+        if (rr > 34 && shapes.alabel) put(shapes.alabel, { x: sx.toFixed(1), y: (sy - rr - 6).toFixed(1) });
+      }
+      for (const { d, node } of shapes.cross) put(node, { x1: (sx + d[0] * 15).toFixed(1), y1: (sy + d[1] * 15).toFixed(1), x2: (sx + d[0] * 27).toFixed(1), y2: (sy + d[1] * 27).toFixed(1) });
+      put(shapes.site, { cx: sx.toFixed(1), cy: sy.toFixed(1) });
     }
 
     function drawScale() {

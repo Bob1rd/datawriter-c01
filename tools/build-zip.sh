@@ -25,11 +25,14 @@ if [ "${1:-}" = "--demo" ]; then
   mkdir "$dest/guide"
   cp "$root"/docs/instructions/INSTRUCTIONS*.md "$dest/guide/"
   rm -f "$out"
-  (cd "$work" && zip -q -r -X "$out" datawriter-c01-demo)
+  (cd "$work" && zip -q -9 -r -X "$out" datawriter-c01-demo)
 else
   out="$root/dist/datawriter-c01-$version.zip"
   rm -f "$out"
   # -X drops OS metadata.
-  (cd "$root/extension" && zip -q -r -X "$out" . -x '.DS_Store' '*/.DS_Store' 'Thumbs.db')
+  (cd "$root/extension" && zip -q -9 -r -X "$out" . -x '.DS_Store' '*/.DS_Store' 'Thumbs.db')
 fi
 ls -l "$out"
+# What the package is made of, largest first, so growth is noticed before it ships.
+printf '  %6.1f MB  extension/ unpacked, in all\n' "$(du -sk "$root/extension" | awk '{ print $1 / 1024 }')"
+(cd "$root/extension" && du -sk data/photos data/leaders data/zips.js i18n.js panel.js | sort -rn | awk '{ printf "  %6.1f MB  %s\n", $1 / 1024, $2 }')

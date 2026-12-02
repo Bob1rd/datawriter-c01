@@ -88,7 +88,7 @@ extension/            the unpacked extension (load this folder in the browser)
   i18n.js             generated string tables for en, es and zh_CN
   data/zips.js        40,977 ZIP centroids (GeoNames, CC BY 4.0)
   data/leaders/xx.js  one module per state: state, county and municipal officials
-  data/photos/xx.js   one module per state: official portraits as 96 px data URLs
+  data/photos/xx.js   one module per state: official portraits as 80 px WebP data URLs
 research/
   README.md           the rules and file shapes for officials research
   worklists/          per state: the counties and places that hold tracker records

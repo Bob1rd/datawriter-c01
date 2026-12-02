@@ -247,7 +247,7 @@ h2 { margin: 6px 0 2px; font-size: 25px; line-height: 1.12; font-weight: 750; le
 .cta .prog, .composer .prog { color: var(--ok); font-weight: 750; }
 
 /* ---------- panels: every block is a ruled box with a labelled header bar ---------- */
-.pic, .media, section.numbers, section.dyk, section.blk, .stage, .victory, .gap, .kpis, .actions.maplinks {
+.pic, section.numbers, section.dyk, section.blk, .stage, .victory, .gap, .kpis, .actions.maplinks {
   margin: 12px 12px 0; background: var(--card); border: 1px solid var(--line); border-radius: 3px;
 }
 section.numbers, section.dyk, section.blk { padding: 0 12px 12px; }
@@ -274,7 +274,7 @@ section.numbers h3, section.dyk h3, section.blk h3, .pic-h {
 /* ---------- the workbench: columns when there is room ---------- */
 .bench { display: flex; flex-direction: column; }
 .col { display: contents; }
-.bench .pic, .bench .media { order: 1; }
+.bench .pic { order: 1; }
 .bench .stage { order: 2; }
 .bench section.numbers { order: 3; }
 .bench section.dyk { order: 4; }
@@ -374,9 +374,6 @@ section.numbers h3, section.dyk h3, section.blk h3, .pic-h {
 .cap .k-area { background: rgba(255, 200, 87, .3); border: 2px dashed #e8a31a; }
 .cap .k-zip { border-radius: 0; background: #025687; border-color: #fff; outline: 1px solid #025687; }
 .cap .cap-line { flex: 1 1 100%; }
-.media { overflow: hidden; }
-.media video, .media img { width: 100%; display: block; background: #000; }
-.media .mcap { padding: 6px 12px 8px; font-size: 12.5px; color: var(--muted); }
 
 /* ---------- by the numbers ---------- */
 .fig {
@@ -389,15 +386,11 @@ section.numbers h3 + .fig { margin-top: 0; }
 .fig.building { --fc: #264a8c; }
 .fig.cost { --fc: #a3271f; }
 .fig.carbon { --fc: #4e5d6c; }
-.fig.jobs { --fc: #5c4a8a; }
-.fig.timeline { --fc: #025687; }
 :host(.dark) .fig { --fc: #ffc857; }
 :host(.dark) .fig.land { --fc: #8fe08a; }
 :host(.dark) .fig.building { --fc: #8fb3ee; }
 :host(.dark) .fig.cost { --fc: #ff9b8f; }
 :host(.dark) .fig.carbon { --fc: #aab8c6; }
-:host(.dark) .fig.jobs { --fc: #c3b3f0; }
-:host(.dark) .fig.timeline { --fc: #7cc4f2; }
 .fig .ico { width: 22px; height: 22px; flex: none; margin-top: 2px; display: grid; place-items: center; color: var(--fc); }
 .fig .ico svg { width: 22px; height: 22px; }
 .fbody { flex: 1; min-width: 0; }

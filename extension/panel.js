@@ -93,7 +93,6 @@
   };
 
   // A small stable number from a record id, to vary what is shown between projects.
-  const idHash = (id) => [...String(id)].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 9973, 7);
 
   // ---------- data ----------
 
@@ -638,20 +637,6 @@
     state.zoomedFor = rec.id;
   }
 
-  function mediaBlock(rec) {
-    const items = (Array.isArray(rec.media) ? rec.media : []).filter((m) => safeHref(m.src));
-    if (!items.length) return '';
-    return items.slice(0, 2).map((m) => {
-      const src = safeHref(m.src);
-      const credit = m.credit ? (safeHref(m.creditUrl) ? html`<a href="${safeHref(m.creditUrl)}" target="_blank" rel="noopener">${m.credit}</a>` : m.credit) : '';
-      const el = m.type === 'video'
-        ? html`<video controls preload="metadata" src="${src}"></video>`
-        : html`<img src="${src}" alt="${m.caption || rec.name}">`;
-      const mcap = m.caption && credit ? tx('panel.media_caption_join', { caption: m.caption }, { credit }) : html`${m.caption || ''}${credit}`;
-      return html`<div class="media">${el}<div class="mcap">${mcap}</div></div>`;
-    });
-  }
-
   const ICON_MAIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.5 6.5h17v11h-17zM3.5 7l8.5 6 8.5-6"/></svg>';
   const ICON_PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.6 3.5h3l1.6 4-2 1.4a11 11 0 0 0 5.9 5.9l1.4-2 4 1.6v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg>';
   const ICONS = {
@@ -661,7 +646,6 @@
     cost: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 2h2v2.1c2.3.3 4 1.8 4.2 4h-2.4c-.2-1.1-1.3-1.9-2.8-1.9-1.7 0-2.8.8-2.8 2 0 1.1.9 1.6 3.1 2.1 3.1.7 5.1 1.7 5.1 4.4 0 2.3-1.8 3.9-4.4 4.2V21h-2v-2.1c-2.6-.3-4.4-1.9-4.6-4.3h2.4c.2 1.3 1.5 2.2 3.2 2.2 1.8 0 3-.8 3-2.1 0-1.1-.8-1.7-3.3-2.2C8.8 11.9 7 10.8 7 8.3c0-2.1 1.6-3.8 4-4.2z"/></svg>',
     carbon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 19a5 5 0 0 1-.6-9.96A6.5 6.5 0 0 1 18.9 10.2 4.5 4.5 0 0 1 18 19z"/></svg>',
     jobs: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm7 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 19.5C2 16.5 5.1 14 9 14s7 2.5 7 5.5V21H2zm15.5 1.5v-1.5c0-1.6-.6-3-1.6-4.2 3.3.3 6.1 2.3 6.1 4.7V21z"/></svg>',
-    timeline: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm-1 7v11h12V9zm2 2h3v3H8z"/></svg>',
   };
 
   // One "big figure" card: headline number, then plain-English comparisons.
@@ -808,28 +792,6 @@
         html`${altBlock('money')}<div class="fnote">${t('panel.cost_estimate_note', { basis: cost.basis })}</div>`));
     } else missing.push(t('panel.missing_cost'));
 
-    // Permanent jobs, set against the land and the money.
-    const jobsL = DCF.metric(rec, 'jobsLongTerm').min;
-    const jobsC = DCF.metric(rec, 'jobsConstruction').min;
-    if (jobsL) {
-      const lines = [];
-      const topAcres = acres.max || acres.min;
-      if (topAcres && jobsL < topAcres) lines.push(tx('panel.jobs_per_acre', {}, { acres: html`<b>${DCF.friendly(topAcres / jobsL)}</b>` }));
-      if (cost.kind !== 'none' && cost.low) lines.push(tx('panel.cost_per_job', {}, { amount: html`<b>${DCF.money(cost.low / jobsL)}</b>` }));
-      if (jobsC) lines.push(tx('panel.jobs_construction_line', {}, { n: html`<b>${DCF.count(jobsC)}</b>` }));
-      cards.push(figure('jobs', t('panel.jobs_card'), DCF.count(jobsL), jobsL === 1 ? t('panel.jobs_unit_one') : t('panel.jobs_unit_many'), lines,
-        html`<div class="fnote">${t('panel.jobs_note')}</div>`));
-    }
-
-    // Announcement to planned opening.
-    const tl = DCF.timeline(rec);
-    if (tl) {
-      cards.push(figure('timeline', t('panel.timeline'), tl.yearsText, Number(tl.yearsText) === 1 ? t('panel.timeline_unit_one') : t('panel.timeline_unit_many'), [
-        tx('panel.timeline_announced', {}, { date: html`<b>${tl.announced}</b>` }),
-        tx('panel.timeline_online', {}, { date: html`<b>${tl.online}</b>` }),
-      ], html`<div class="fnote">${t('panel.timeline_note')}</div>`));
-    }
-
     const hasAlt = state.alt && Object.values(state.alt).some((d) => d.items.length);
     return html`<section class="numbers">
       <h3>${t('panel.by_the_numbers')}</h3>
@@ -908,38 +870,26 @@
   const yesNo = (v, yes, no) => (String(v) === 'true' ? yes : String(v) === 'false' ? no : '');
 
   function facts(rec, hit) {
-    const jobsC = DCF.metric(rec, 'jobsConstruction').min;
-    const jobsL = DCF.metric(rec, 'jobsLongTerm').min;
-    const jobsT = DCF.metric(rec, 'jobsTotal').min;
-    const jobs = [jobsC && t('panel.jobs_construction', { n: DCF.count(jobsC) }), jobsL && t('panel.jobs_permanent', { n: DCF.count(jobsL) }), !jobsC && !jobsL && jobsT && t('panel.jobs_total', { n: DCF.count(jobsT) })].filter(Boolean).join(' · ');
     const power = (Array.isArray(rec.powerSource) ? rec.powerSource : []).map((p) => DCF.label(DCF.POWER, p)).join(', ');
     const btm = (Array.isArray(rec.btmPowerName) ? rec.btmPowerName : []).join(', ');
     const cooling = [DCF.label(DCF.COOLING_SOURCE, rec.coolingSource), DCF.COOLING_TYPE[rec.coolingType] || ''].filter(Boolean).join(', ');
     const online = [DCF.fmtDate(rec.dateOnline), rec.dateOnlineMax ? t('panel.date_range_to', { date: DCF.fmtDate(rec.dateOnlineMax) }) : ''].filter(Boolean).join(' ');
     const gens = DCF.metric(rec, 'numberOfGenerators', 'numberOfGeneratorsMax');
-    const water = (Array.isArray(rec.waterUse) ? rec.waterUse : []).map((w) => [w.amount != null ? DCF.friendly(w.amount) : '', w.unit, w.type, w.basis ? `(${w.basis})` : ''].filter(Boolean).join(' ')).filter(Boolean).join('; ');
     const rows = [
       [t('panel.fact_status'), DCF.phaseLabel(rec.phase)],
       [t('panel.fact_record_type'), rec.type && rec.type !== 'Data Center' ? rec.type : ''],
       [t('panel.fact_size_class'), rec.sizeRank || ''],
       [t('panel.fact_purpose'), rec.purpose || ''],
       [t('panel.fact_focus'), (Array.isArray(rec.niche) ? rec.niche : []).map((n) => DCF.label(DCF.NICHES, n)).join(', ')],
-      [t('panel.fact_announced'), DCF.fmtDate(rec.dateAnnounced)],
       [t('panel.fact_expected_online'), rec.onlineText && !/^\d{4}$/.test(rec.onlineText) ? rec.onlineText : online],
       [t('panel.fact_power_source'), power],
       [t('panel.fact_onsite_plant'), btm || yesNo(rec.btmPower, t('panel.planned_btm'), '')],
-      [t('panel.fact_substation'), yesNo(rec.dedicatedSubstation, t('panel.planned'), t('panel.not_mentioned'))],
       [t('panel.fact_generators'), DCF.range(gens.min, gens.max, DCF.count) || rec.generatorsText || ''],
       [t('panel.fact_buildings_note'), rec.buildingsText || ''],
       [t('panel.fact_cost_note'), rec.costText || ''],
       [t('panel.fact_cooling'), cooling],
-      [t('panel.fact_water_use'), water],
-      [t('panel.fact_jobs'), jobs],
-      [t('panel.fact_land_sold'), yesNo(rec.landSold, t('panel.yes'), t('panel.no'))],
-      [t('panel.fact_zoned'), yesNo(rec.zoningAllowance, t('panel.yes'), t('panel.no'))],
       [t('panel.fact_nda'), rec.nda ? String(rec.nda) : ''],
       [t('panel.fact_address'), hit.site.address || rec.address],
-      [t('panel.fact_sites'), Array.isArray(rec.sites) && rec.sites.length > 1 ? t('panel.sites_showing_closest', { n: rec.sites.length }) : ''],
       [t('panel.fact_accuracy'), DCF.CONFIDENCE[hit.site.locationConfidence || rec.locationConfidence] || ''],
       [t('panel.fact_added'), DCF.fmtDate(rec.dateAdded)],
       [t('panel.fact_updated'), DCF.fmtDate(rec.dateUpdated)],
@@ -1438,19 +1388,8 @@
     for (const [code, names] of Object.entries(groups)) {
       for (const name of Array.isArray(names) ? names : []) chips.push(html`<span class="chip">${tx('panel.company_role_chip', { role: DCF.ROLES[code] ? t(DCF.ROLES[code]) : code }, { name: html`<b>${name}</b>` })}</span>`);
     }
-    if (!chips.length && Array.isArray(rec.companies)) rec.companies.forEach((n) => chips.push(html`<span class="chip"><b>${n}</b></span>`));
     if (!chips.length) return '';
     return html`<section class="blk"><h3>${t('panel.companies_involved')}</h3><div class="co">${chips}</div></section>`;
-  }
-
-  function approvals(rec) {
-    const list = Array.isArray(rec.approvals) ? rec.approvals : [];
-    if (!list.length) return '';
-    return html`<section class="blk"><h3>${t('panel.local_approvals')}</h3><ul class="plain">${list.map((a) => {
-      const notes = a.notes && !/^migrated from/i.test(a.notes) ? `: ${a.notes}` : '';
-      const status = DCF.label(DCF.APPROVAL_STATUS, a.status) || t('panel.status_unknown');
-      return html`<li>${tx('panel.approval_line', { type: DCF.label(DCF.APPROVAL_TYPES, a.type), by: a.body ? t('panel.by_body', { body: a.body }) : '', date: a.date ? ` (${DCF.fmtDate(a.date)})` : '', notes }, { status: html`<b>${status}</b>` })}</li>`;
-    })}</ul></section>`;
   }
 
   function notes(rec) {
@@ -1515,10 +1454,6 @@
   }
 
   // The tracker's summaries mark paragraph breaks with a literal "\n".
-  function paragraphs(text) {
-    const parts = String(text || '').split(/\\n|\n/).map((p) => p.trim()).filter(Boolean);
-    return parts.map((p) => html`<p class="summary">${p}</p>`);
-  }
 
   let renderSeq = 0;
   async function renderResult() {
@@ -1551,11 +1486,9 @@
       <div class="bench">
         <div class="col col-site">
           ${picture(hit)}
-          ${mediaBlock(rec)}
           ${stageBlock(rec.phase)}
           ${facts(rec, hit)}
           ${companies(rec)}
-          ${approvals(rec)}
           ${notes(rec)}
           ${sources(rec)}
           <div class="actions maplinks">

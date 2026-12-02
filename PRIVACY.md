@@ -28,7 +28,7 @@ When you choose to send a letter, your browser opens Gmail, Outlook, Yahoo Mail 
 
 ## Permissions it asks for
 
-- **storage** and **unlimitedStorage**: to keep the preferences above and the cached project data on your computer.
+- **storage**: to keep the preferences above and the cached project data on your computer.
 - Access to **services.arcgis.com** (FracTracker's data) and **api.zippopotam.us** (the ZIP lookup).
 - The panel's button also appears on FracTracker's tracker page at experience.arcgis.com. There it reads one thing from the page: the record number in the page address, when you select a project on the map.
 

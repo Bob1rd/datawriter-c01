@@ -3,7 +3,7 @@
 
 For each person without a portrait it reads the government page the person's record cites, finds the image
 that page ties to their name, checks that the image shows one face, crops to the face and shrinks it to
-96 px. It never searches elsewhere: a portrait comes from the cited page or not at all.
+80 px (WebP). It never searches elsewhere: a portrait comes from the cited page or not at all.
 
 An image is tied to a name in one of four ways, strongest first:
   alt    the image's alt, title or label text holds the first and last name, and little else
@@ -28,6 +28,7 @@ Then run tools/build-leaders.mjs, which gives each person the id of their portra
   python3 tools/build-photos.py                 every state
   python3 tools/build-photos.py --state va tx   some states
   python3 tools/build-photos.py --sheets        also write contact sheets to .cache/sheets/ for review
+  python3 tools/build-photos.py --repack        re-encode what is on file and drop unused portraits
 
 Needs Python 3 with Pillow, beautifulsoup4, lxml and opencv-python-headless, and the YuNet face model at
 .cache/models/yunet.onnx (opencv_zoo: face_detection_yunet_2023mar.onnx). Pages and images are cached in
@@ -61,7 +62,17 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 CACHE = os.path.join(ROOT, '.cache')
 MODEL = os.path.join(CACHE, 'models', 'yunet.onnx')
 AGENT = 'Mozilla/5.0 (X11; Linux x86_64) officials-research-check'
-SIZE = 96
+# Portraits show at 40 px, so 80 px covers a high-density screen. WebP at this size is about 40% of the
+# bytes of the 96 px JPEG used before, and portraits are most of the package.
+SIZE = 80
+MIME = 'image/webp'
+
+
+def encode(im):
+    """A square PIL image as portrait bytes."""
+    buf = io.BytesIO()
+    im.convert('RGB').resize((SIZE, SIZE), Image.LANCZOS).save(buf, 'WEBP', quality=70, method=6)
+    return buf.getvalue()
 
 SUFFIX = {'jr', 'sr', 'ii', 'iii', 'iv', 'v', 'phd', 'md', 'esq', 'pe', 'aicp', 'cpa', 'jd', 'dds', 'dvm', 'mba', 'mpa', 'rn', 'cfm', 'pla'}
 PREFIX = {'dr', 'hon', 'mr', 'mrs', 'ms', 'rev', 'judge', 'mayor', 'commissioner', 'councilmember', 'councilman', 'councilwoman', 'supervisor', 'senator', 'governor'}
@@ -315,10 +326,7 @@ def portrait(data):
     cx, cy = x + w / 2, y + h / 2 + 0.12 * h
     left = min(max(cx - side / 2, 0), W - side)
     top = min(max(cy - side / 2, 0), H - side)
-    crop = im.crop((round(left), round(top), round(left + side), round(top + side))).resize((SIZE, SIZE), Image.LANCZOS)
-    buf = io.BytesIO()
-    crop.save(buf, 'JPEG', quality=80, optimize=True)
-    return buf.getvalue(), None
+    return encode(im.crop((round(left), round(top), round(left + side), round(top + side)))), None
 
 
 def ahash(jpeg):
@@ -440,7 +448,7 @@ def read_photos(state):
 
 def write_photos(state, photos):
     path = os.path.join(ROOT, 'extension', 'data', 'photos', f'{state}.js')
-    lines = ['// Official portraits from government websites in one state, shrunk to 96px. Built by tools/build-photos.py;',
+    lines = ['// Official portraits from government websites in one state, 80 px WebP. Built by tools/build-photos.py;',
              '// where each one came from is in research/photos/. Do not edit by hand.',
              'export const PHOTOS = {']
     lines += [f'"{k}":"{v}",' for k, v in sorted(photos.items())]
@@ -463,12 +471,46 @@ def sheet(state, entries):
     im.save(os.path.join(CACHE, 'sheets', f'{state}.jpg'), quality=85)
 
 
+def repack():
+    """Re-encode every portrait on file and drop the ones no person carries. No page is read."""
+    people = json.loads(subprocess.run(['node', os.path.join(ROOT, 'tools', 'dump-people.mjs')], capture_output=True, check=True).stdout)
+    used = defaultdict(set)
+    for p in people:
+        if p['photo']:
+            used[p['state']].add(p['photo'])
+    before = after = kept = dropped = 0
+    folder = os.path.join(ROOT, 'extension', 'data', 'photos')
+    for name in sorted(os.listdir(folder)):
+        st = name[:2]
+        photos = read_photos(st)
+        out = {}
+        for pid, url in photos.items():
+            before += len(url)
+            if pid not in used[st]:
+                dropped += 1
+                continue
+            if not url.startswith(f'data:{MIME};'):
+                im = Image.open(io.BytesIO(base64.b64decode(url.split(',', 1)[1])))
+                url = f'data:{MIME};base64,' + base64.b64encode(encode(im)).decode()
+            out[pid] = url
+            after += len(url)
+            kept += 1
+        if out:
+            write_photos(st, out)
+        else:
+            os.remove(os.path.join(folder, name))
+    print(f'{kept} portraits kept, {dropped} dropped as unused; {before / 1e6:.1f} MB -> {after / 1e6:.1f} MB')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--state', nargs='*', default=[], help='two-letter codes; default all')
     ap.add_argument('--workers', type=int, default=24)
     ap.add_argument('--sheets', action='store_true', help='write contact sheets to .cache/sheets/')
+    ap.add_argument('--repack', action='store_true', help='re-encode the portraits on file at the current size and format, and drop those no record uses; reads no website')
     args = ap.parse_args()
+    if args.repack:
+        return repack()
     if not os.path.exists(MODEL):
         sys.exit(f'missing face model: {MODEL}')
     states = {s.lower() for s in args.state}
@@ -524,7 +566,7 @@ def main():
     for st, recs in sorted(per_state.items()):
         photos = on_file.get(st) or {}
         for pid, rec in recs.items():
-            photos[pid] = 'data:image/jpeg;base64,' + base64.b64encode(rec['jpeg']).decode()
+            photos[pid] = f'data:{MIME};base64,' + base64.b64encode(rec['jpeg']).decode()
         write_photos(st, photos)
         prov_path = os.path.join(ROOT, 'research', 'photos', f'{st}.json')
         prov = json.load(open(prov_path, encoding='utf8')) if os.path.exists(prov_path) else {}

@@ -74,9 +74,6 @@ const DCF = (() => {
     subdivision_plat: 'finder.approval_subdivision_plat',
     other: 'finder.approval_other',
   };
-  const APPROVAL_STATUS = {
-    pending: 'finder.status_pending', approved: 'finder.status_approved', denied: 'finder.status_denied', withdrawn: 'finder.status_withdrawn', appealed: 'finder.status_appealed',
-  };
   const CONFIDENCE = {
     exact: 'finder.confidence_exact',
     approximate: 'finder.confidence_approximate',
@@ -131,15 +128,6 @@ const DCF = (() => {
   }
 
   // Years between the announcement and the expected opening, when the tracker has both dates.
-  function timeline(rec) {
-    const toDate = (v) => { const [y, m, d] = String(v || '').split('-').map((p) => parseInt(p, 10)); return y ? new Date(y, (m || 7) - 1, d || 1) : null; };
-    const a = toDate(rec.dateAnnounced);
-    const o = toDate(rec.dateOnline);
-    if (!a || !o || o <= a) return null;
-    const years = (o - a) / (365.25 * 24 * 3600 * 1000);
-    return { years, yearsText: String(Number(years.toFixed(1))), announced: fmtDate(rec.dateAnnounced), online: fmtDate(rec.dateOnline) };
-  }
-
   const month = (m) => (m >= 1 && m <= 12 ? t(`finder.month_${m}`) : '');
 
   const rad = (d) => (d * Math.PI) / 180;
@@ -423,9 +411,9 @@ const DCF = (() => {
   const label = (table, key) => (table[key] ? t(table[key]) : key ? String(key).replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase()) : '');
 
   return {
-    PHASES, INACTIVE_PHASES, ROLES, NICHES, POWER, COOLING_SOURCE, COOLING_TYPE, APPROVAL_TYPES, APPROVAL_STATUS, CONFIDENCE,
+    PHASES, INACTIVE_PHASES, ROLES, NICHES, POWER, COOLING_SOURCE, COOLING_TYPE, APPROVAL_TYPES, CONFIDENCE,
     COST_PER_MW, STATES, stateInfo, DC_AREA, COVERED_STATES, STATE_ABBR, REF, distanceMiles, compass, sitePoints, inCoverage, rankByDistance,
-    money, count, friendly, range, metric, costInfo, powerCompare, landCompare, floorCompare, perResident, carbonCompare, timeline,
+    money, count, friendly, range, metric, costInfo, powerCompare, landCompare, floorCompare, perResident, carbonCompare,
     STAGES, STAGE_ORDER, WINDOW_LABEL, WINDOW_SHORT, stageInfo,
     zipInfo, isZip, parsePlace, placeIndex, searchPlaces, US_STATES, stateCode: (name) => ABBR_OF[name] || (US_STATES[name] ? name : ''),
     stateName: (code) => US_STATES[String(code || '').toUpperCase()] || (ABBR_OF[code] ? code : ''),
