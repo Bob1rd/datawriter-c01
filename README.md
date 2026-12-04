@@ -39,8 +39,13 @@ The panel uses the tracker's own colours: its navy and amber, and for each stage
 
 ![A project recorded as a community victory](docs/screenshots/victory.png)
 
+![The website's start screen](docs/screenshots/web-start.png)
+
+![The website on a phone: a project, and the letter composer](docs/screenshots/web-phone.png)
+
 ## Where it runs
 
+- **As a website.** The same panel, built as static files with `sh tools/build-web.sh`. No install. A link such as `?zip=47240` opens on a project, so an organizer can send one address or print it as a QR code. It works on a phone. It is built and tested but **not published**: see [docs/hosting.md](docs/hosting.md) for the hosts compared and the steps.
 - **As its own page.** The toolbar button opens the panel in a tab. The tracker's data is a public service, so the panel does not need the tracker's site.
 - **On the tracker's page.** A "Nearest data center" button appears on FracTracker's tracker. Select a project on its map and the panel shows the same one.
 
@@ -89,6 +94,7 @@ extension/            the unpacked extension (load this folder in the browser)
   data/zips.js        40,977 ZIP centroids (GeoNames, CC BY 4.0)
   data/leaders/xx.js  one module per state: state, county and municipal officials
   data/photos/xx.js   one module per state: official portraits as 80 px WebP data URLs
+web/                  the website's own pages: index.html, 404.html, _headers (the panel itself comes from extension/)
 research/
   README.md           the rules and file shapes for officials research
   worklists/          per state: the counties and places that hold tracker records
@@ -110,10 +116,12 @@ tools/
   dump-people.mjs, photo-id.mjs   helpers for the portrait collector
   follow-up.mjs       writes research/follow-up.md: seats whose successor is not on file yet
   make-worklists.mjs  writes research/worklists/
+  build-web.sh        builds the website into dist/web/
   build-zip.sh        packages extension/ into dist/; with --demo, the folder to hand out for "Load unpacked"
   harness/run.mjs     renders both modes in headless Chromium against a stand-in for the tracker
   harness/live.mjs    the same page against the tracker's live service
   harness/extension.mjs  loads the unpacked extension itself: popup, background worker, panel page
+  harness/web.mjs     builds the website, serves it and drives it as a visitor, on a desktop and a phone
   test/               tests for tracker.js against the snapshot
 docs/
   data-report.md      the tracker's layers, fields and coverage, and the fork decision
@@ -140,6 +148,8 @@ node tools/harness/run.mjs           # render both modes headlessly; screenshots
 node tools/harness/live.mjs 20147    # the same, against the tracker's live service
 node tools/harness/extension.mjs     # load the real extension and drive popup, worker and panel
 python3 tools/build-photos.py        # collect portraits from the cited pages, then run build-leaders
+sh tools/build-web.sh                # build the website into dist/web/
+node tools/harness/web.mjs           # build, serve and drive the website
 sh tools/build-zip.sh                # write dist/datawriter-c01-<version>.zip
 sh tools/build-zip.sh --demo         # write dist/datawriter-c01-demo.zip
 ```

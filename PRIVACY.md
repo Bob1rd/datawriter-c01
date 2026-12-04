@@ -18,6 +18,14 @@ Your name and contact details can be typed in the popup, beside the search box, 
 
 Remove the extension and all of it is deleted. You can also clear any field in the composer.
 
+## The website
+
+The website is the same tool without the install. Three things differ.
+
+- **The host sees your IP address.** Whoever serves the pages receives it, as with any website. The extension has no host. The site carries no analytics and no cookies.
+- **Your details are kept in the browser's storage for the site.** They are sent nowhere. Clear the site's data in your browser to remove them.
+- **A link can carry a search.** An address such as `?zip=47240&project=254` holds a ZIP code and a project id, nothing about you. The host sees the address you open.
+
 ## What it connects to
 
 - **FracTracker Alliance's public data service** (services.arcgis.com): the project list, the victories list, and the moratoriums and restrictions that cover a project's site. For the last of these the service receives the project's coordinates, not your ZIP.

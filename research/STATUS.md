@@ -68,7 +68,7 @@ checked against the election. Only their state-level blocks were refreshed.
 
 ### 5. Before release
 
-- Write to FracTracker Alliance for consent (README, "FracTracker's terms").
+- Write to FracTracker Alliance for consent (README, "FracTracker's terms"). This covers the website too: it is built and tested, not published (`docs/hosting.md`).
 - Portraits: 2,173 were collected on 1 December 2026 by `tools/build-photos.py` (4,344 of 14,799 people now
   have one). They were matched by name, not compared by eye. Read through `research/photos/` for the `card`
   and `last` matches, or spot-check faces against the cited pages. Run the collector again after new research.

@@ -867,5 +867,11 @@
   "popup_html.me_note": "仅保存在这台电脑上。之后信件会自动署名。",
   "panel.action_lead": "这里的居民已经在组织行动。",
   "panel.victory_title": "社区胜利",
-  "panel.wins_score": "次社区胜利，由 {publisher} 在全美记录"
+  "panel.wins_score": "次社区胜利，由 {publisher} 在全美记录",
+  "panel.copy_link": "复制此项目的链接",
+  "panel.link_copied": "链接已复制。打开它的人会看到这个项目。",
+  "panel.link_copy_prompt": "请复制此链接：",
+  "about.web_note": "在网站上：托管这些页面的服务会收到您的 IP 地址，任何网站都是如此。您的信息保存在此浏览器为本网站提供的存储中，不会发送到任何地方。在浏览器中清除本网站的数据即可删除。",
+  "panel.start_title": "查找您附近规划中的数据中心。",
+  "panel.start_promise": "免费，无需注册。本工具不发送任何内容：信件会在您自己的邮箱中打开，由您点击发送。"
 }

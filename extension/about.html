@@ -71,6 +71,8 @@
     appear only in letters you choose to send. The only outside services it contacts are the tracker, Esri's map
     service for pictures, and a public ZIP lookup for ZIP codes outside the bundled states.</p>
 
+  <p id="web-note" hidden data-i18n="about.web_note">On the website: the service that hosts these pages receives your IP address, as any website does. Your details are kept in this browser's storage for this site and are sent nowhere. Clear the site's data in your browser to remove them.</p>
+
   <h2 data-i18n="about.h_version">Version</h2>
   <dl>
     <dt data-i18n="about.dt_release">Release</dt><dd id="release">Beta 0.5</dd>
@@ -83,15 +85,6 @@
 
   <footer data-i18n="about.footer">Datawriter, By CUAI · Created by CU Amnesty International (CUAI), the Columbia University chapter of Amnesty International · Free to use and share.</footer>
 </main>
-<script>
-  // The version comes from the manifest so this page never goes stale.
-  try {
-    const m = chrome.runtime.getManifest();
-    document.getElementById('ver').textContent = m.version_name || m.version;
-    document.getElementById('release').textContent = m.version_name || m.version;
-    document.getElementById('build').textContent = m.version;
-  } catch (e) { /* opened outside the extension */ }
-  DCF_I18N.init().then(() => DCF_I18N.applyI18n(document));
-</script>
+<script src="about.js"></script>
 </body>
 </html>

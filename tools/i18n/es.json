@@ -867,5 +867,11 @@
   "popup_html.me_note": "Se guarda solo en esta computadora. Las cartas saldrán firmadas.",
   "panel.action_lead": "Los vecinos de aquí ya se están organizando.",
   "panel.victory_title": "Victoria comunitaria",
-  "panel.wins_score": "victorias comunitarias registradas por {publisher} en todo el país"
+  "panel.wins_score": "victorias comunitarias registradas por {publisher} en todo el país",
+  "panel.copy_link": "Copiar un enlace a este proyecto",
+  "panel.link_copied": "Enlace copiado. Quien lo abra verá este proyecto.",
+  "panel.link_copy_prompt": "Copie este enlace:",
+  "about.web_note": "En el sitio web: el servicio que aloja estas páginas recibe su dirección IP, como cualquier sitio web. Sus datos se guardan en el almacenamiento de este navegador para este sitio y no se envían a ninguna parte. Borre los datos del sitio en su navegador para eliminarlos.",
+  "panel.start_title": "Encuentre el centro de datos previsto cerca de usted.",
+  "panel.start_promise": "Gratis. Sin cuenta. Esta herramienta no envía nada: su propio correo se abre con la carta, y usted pulsa Enviar."
 }

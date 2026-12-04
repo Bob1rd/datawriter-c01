@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only this site's own scripts run. The page may read FracTracker's public data service and a public ZIP
+       lookup, and may show Esri's map tiles. Nothing else. A host that sets headers sends the same policy
+       (see _headers); this tag keeps it on a host that cannot. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://server.arcgisonline.com; connect-src 'self' https://services.arcgis.com https://api.zippopotam.us; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Datawriter c.01, By CUAI</title>
+  <meta name="description" content="Type your ZIP code. See the data center planned near you, what your neighbors have done about it, the officials who decide, and a letter ready to send them.">
+  <meta property="og:title" content="Datawriter c.01, By CUAI">
+  <meta property="og:description" content="Type your ZIP code. See the data center planned near you, the officials who decide, and a letter ready to send them.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="icons/icon-128.png">
+  <link rel="icon" href="icons/icon-32.png">
+  <style>
+    html, body { margin: 0; height: 100%; background: #e6ebef; font-family: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) { html, body { background: #0a151d; color: #e8eef2; } }
+    noscript { display: block; max-width: 560px; margin: 15vh auto; padding: 0 20px; font-size: 17px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <noscript>Datawriter needs JavaScript to read the data center tracker and to write your letter. It sends nothing on its own. Please turn JavaScript on for this site.</noscript>
+  <!-- The panel: the same scripts the browser extension runs, filling the page. web-config.js says so. -->
+  <script src="web-config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="states.js"></script>
+  <script src="finder.js"></script>
+  <script src="tracker.js"></script>
+  <script src="perspectives.js"></script>
+  <script src="letter.js"></script>
+  <script src="sitemap.js"></script>
+  <script src="panel-css.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

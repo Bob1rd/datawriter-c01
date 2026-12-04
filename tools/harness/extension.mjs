@@ -117,6 +117,8 @@ try {
   await about.goto(`chrome-extension://${id}/about.html`);
   await about.waitForTimeout(500);
   expect(/FracTracker Alliance/.test(await about.innerText('main')), 'about page credits the publisher');
+  expect(/c\.01/.test(await about.innerText('#release')), 'about page shows the version from the manifest');
+  expect(!(await about.isVisible('#web-note')), 'no website note inside the extension');
   await about.screenshot({ path: join(out, 'ext-about.png'), fullPage: true });
 } finally {
   await context.close();

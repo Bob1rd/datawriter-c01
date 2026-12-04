@@ -185,6 +185,15 @@ h3 { margin: 0; }
 }
 
 /* ---------- states ---------- */
+/* the start of the panel's own page */
+.state.start { max-width: 640px; margin: 6vh auto 0; padding: 28px 24px 26px; background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--brand); border-radius: 3px; color: var(--ink); }
+.state.start h2 { margin: 0 0 10px; font-size: 30px; line-height: 1.12; letter-spacing: -.4px; }
+.state.start p { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--muted); }
+.state.start .promise { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13.5px; font-weight: 650; color: var(--ink); }
+.examples { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+.examples .ex-l { flex: 1 1 100%; font-size: 11.5px; font-weight: 750; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.examples button { padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 3px; background: var(--card); color: var(--ink); font-size: 14px; font-weight: 700; cursor: pointer; }
+.examples button:hover { border-color: var(--brand); box-shadow: inset 0 -3px 0 var(--accent); }
 .state { padding: 36px 24px; text-align: center; color: var(--muted); }
 .state.error { color: var(--ink); }
 .state p { margin: 8px 0 0; }
@@ -703,6 +712,27 @@ textarea.letter {
 .tour .ti { flex: none; width: 24px; height: 24px; border-radius: 2px; display: grid; place-items: center; background: var(--brand); color: #fff; font-size: 12.5px; font-weight: 750; margin-top: 1px; font-style: normal; }
 .tour .btn { width: 100%; }
 .tour .tf { margin-top: 8px; text-align: center; font-size: 12px; color: var(--muted); }
+
+/* ---------- a narrow window or a phone: the bar stacks, the composer takes the whole width ---------- */
+@media (max-width: 760px) {
+  .drawer.full { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); }
+  .drawer.full .top { grid-area: 1 / 1; padding: 10px 12px; }
+  .drawer.full .search { grid-area: 2 / 1; padding: 0 12px 10px; }
+  .drawer.full .body { grid-area: 3 / 1; }
+  .drawer.full .top .lang { margin-left: auto; }
+  .drawer.full .search .row { flex: 1 1 100%; min-width: 0; }
+  .drawer.full .search .me { max-width: none; flex: 1 1 100%; }
+  .drawer.full .search .me-form { left: 0; right: 0; width: auto; }
+  .drawer.full .search .toggle { margin: 0; }
+  .drawer.full .search .hint:empty { display: none; }
+  .drawer.full .sliders { grid-template-columns: minmax(0, 1fr); }
+  .state.start { margin: 12px 12px 0; padding: 22px 18px; }
+  .state.start h2 { font-size: 25px; }
+}
+@media (max-width: 900px) {
+  .drawer.full .composer { left: 0; width: auto; border-left: 0; }
+  .drawer.full.composing .body { margin-right: 0; }
+}
 
 /* ---------- the extension's own page: the panel fills the tab ---------- */
 .drawer.solo { transform: none; transition: none; box-shadow: none; }

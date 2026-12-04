@@ -867,5 +867,11 @@
   "popup_html.me_note": "Saved on this computer only. Letters are then signed for you.",
   "panel.action_lead": "Neighbors here are already organizing.",
   "panel.victory_title": "Community victory",
-  "panel.wins_score": "community victories recorded by {publisher} across the country"
+  "panel.wins_score": "community victories recorded by {publisher} across the country",
+  "panel.copy_link": "Copy a link to this project",
+  "panel.link_copied": "Link copied. Anyone who opens it sees this project.",
+  "panel.link_copy_prompt": "Copy this link:",
+  "about.web_note": "On the website: the service that hosts these pages receives your IP address, as any website does. Your details are kept in this browser’s storage for this site and are sent nowhere. Clear the site’s data in your browser to remove them.",
+  "panel.start_title": "Find the data center planned near you.",
+  "panel.start_promise": "Free. No account. This tool sends nothing: your own email opens with the letter, and you press Send."
 }

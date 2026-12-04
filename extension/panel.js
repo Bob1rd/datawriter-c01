@@ -11,6 +11,8 @@
   const PENDING_KEY = 'dcfPending';
   // True on the extension's own page; false in the drawer on the tracker's page.
   const SOLO = window.__dcfSolo === true || /^(chrome|moz)-extension:$/.test(location.protocol);
+  // The same page served as a website: addresses can be shared, and there is no extension behind it.
+  const WEB = window.__dcfWeb === true;
   const CACHE_MS = 30 * 60 * 1000;
   const NEARBY_COUNT = 6; // "Closest" list at first
   const NEARBY_MAX = 15; // after "Show more"
@@ -47,17 +49,25 @@
 
   const hasChrome = typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local;
   const memStore = {};
+  // Inside the extension: chrome.storage.local. On the website: this site's localStorage, so a name, a
+  // home ZIP and the letters already written survive a reload. Where neither works (a private window
+  // that refuses storage), values are kept in memory for the visit.
+  const web = {
+    get(key) { try { const v = localStorage.getItem(key); return v == null ? memStore[key] : JSON.parse(v); } catch { return memStore[key]; } },
+    set(key, value) { memStore[key] = value; try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* full or refused: memory only */ } },
+    remove(key) { delete memStore[key]; try { localStorage.removeItem(key); } catch { /* ignore */ } },
+  };
   const store = {
     async get(key) {
-      if (!hasChrome) return memStore[key];
+      if (!hasChrome) return web.get(key);
       try { return (await chrome.storage.local.get(key))[key]; } catch { return undefined; }
     },
     async set(key, value) {
-      if (!hasChrome) { memStore[key] = value; return; }
+      if (!hasChrome) { web.set(key, value); return; }
       try { await chrome.storage.local.set({ [key]: value }); } catch { /* storage full or unavailable: keep going without cache */ }
     },
     async remove(key) {
-      if (!hasChrome) { delete memStore[key]; return; }
+      if (!hasChrome) { web.remove(key); return; }
       try { await chrome.storage.local.remove(key); } catch { /* ignore */ }
     },
   };
@@ -115,9 +125,15 @@
     const { ZIPS } = await mod('zips');
     const hit = DCF.zipInfo(zip, ZIPS);
     if (hit) return hit;
-    if (!hasChrome || !chrome.runtime || !chrome.runtime.sendMessage) return null;
     try {
-      const r = await chrome.runtime.sendMessage({ type: 'dcf-zip-lookup', zip });
+      let r = null;
+      if (hasChrome && chrome.runtime && chrome.runtime.sendMessage) r = await chrome.runtime.sendMessage({ type: 'dcf-zip-lookup', zip });
+      else if (WEB && /^\d{5}$/.test(String(zip))) {
+        // The same public lookup the extension's worker uses. It receives the five digits and nothing else.
+        const res = await fetch(`https://api.zippopotam.us/us/${zip}`, { referrerPolicy: 'no-referrer' });
+        const place = res.ok ? ((await res.json()).places || [])[0] : null;
+        if (place) r = { lat: parseFloat(place.latitude), lon: parseFloat(place.longitude), place: place['place name'], state: place['state abbreviation'] };
+      }
       return r && Number.isFinite(r.lat) ? { zip, ...r, county: '', label: [r.place, r.state].filter(Boolean).join(', ') } : null;
     } catch {
       return null;
@@ -126,6 +142,19 @@
 
   const outsideHint = () => t('panel.outside_hint');
   const idleText = () => t('panel.idle_text');
+  // On its own page the empty panel offers a few places to try, as the toolbar popup does.
+  const idleExtra = () => (SOLO ? html`<div class="examples"><div class="ex-l">${t('popup.examples')}</div>${DCF.EXAMPLES.map((z) => html`<button type="button" data-example="${z}">${z}</button>`)}</div>` : '');
+  const showIdle = () => {
+    if (!SOLO) { setStatus('idle', idleText()); return; }
+    // The panel's own page starts with what it is for, places to try, and what it will never do.
+    setHTML(body, html`<div class="state idle start">
+      <h2>${t('panel.start_title')}</h2>
+      <p>${idleText()}</p>
+      ${idleExtra()}
+      <p class="promise">${t('panel.start_promise')}</p>
+    </div>`);
+    mod('zips').then(({ ZIPS }) => body.querySelectorAll('.examples button').forEach((b) => { const z = DCF.zipInfo(b.dataset.example, ZIPS); if (z) b.textContent = `${b.dataset.example} · ${z.place || z.label}`; }), () => {});
+  };
 
   // ---------- shell ----------
 
@@ -298,7 +327,7 @@
       renderResult().then(() => { body.scrollTop = y; if (!composer.hidden) renderComposer(); }, showRenderError);
       return;
     }
-    if (body.querySelector('.state.idle') && !state.origin) setStatus('idle', idleText());
+    if (body.querySelector('.state.idle') && !state.origin) showIdle();
     if (!composer.hidden) renderComposer();
   }
 
@@ -473,7 +502,7 @@
       await loadData();
       if (!state.origin || !state.origin.zip) {
         const site = DCF.sitePoints(rec)[0];
-        if (!site) { hint.textContent = t('panel.no_location', { project: rec.name }); hint.classList.add('err'); setStatus('idle', idleText()); return; }
+        if (!site) { hint.textContent = t('panel.no_location', { project: rec.name }); hint.classList.add('err'); showIdle(); return; }
         const muni = rec.municipality || {};
         state.origin = { zip: '', lat: site.lat, lon: site.lon, place: (muni.towns || [])[0] || rec.name, county: (muni.counties || [])[0] || '', state: DCF.stateCode(rec.state) || rec.state, label: DCF.placeLine(muni) };
       }
@@ -542,7 +571,7 @@
       if (!origin) {
         hint.textContent = t('panel.zip_not_found', { zip });
         hint.classList.add('err');
-        setStatus('idle', idleText());
+        showIdle();
         return;
       }
       hint.classList.remove('err');
@@ -1494,6 +1523,7 @@
           <div class="actions maplinks">
             <a class="btn primary" data-map-link href="${DCF_TRACKER.mapLink(rec)}" target="_blank" rel="noopener">${t('panel.show_on_map')}</a>
             <a class="btn" href="${gmaps}" target="_blank" rel="noopener">${t('panel.open_google_maps')}</a>
+            ${WEB ? html`<button type="button" class="btn" data-act="copy-link">${t('panel.copy_link')}</button>` : ''}
           </div>
         </div>
         <div class="col col-impact">
@@ -1512,7 +1542,7 @@
         ${tx('panel.foot_data', { ago: minutesAgo(dataCache.ts) }, { tracker: html`<a href="${DCF_TRACKER.EXPERIENCE}" target="_blank" rel="noopener">${DCF_TRACKER.NAME}</a>`, publisher: html`<a href="${DCF_TRACKER.HOME}" target="_blank" rel="noopener">${DCF_TRACKER.PUBLISHER}</a>` })}<button type="button" data-act="refresh">${t('panel.refresh')}</button><br>
         ${t('panel.foot_zip')}<br>
         ${t('panel.foot_comparisons')}<br>
-        ${t('panel.foot_credit')}${hasChrome && chrome.runtime && chrome.runtime.getURL ? html` · <a href="${chrome.runtime.getURL('about.html')}" target="_blank" rel="noopener">${t('panel.about_link')}</a>` : ''}
+        ${t('panel.foot_credit')}${WEB || (hasChrome && chrome.runtime && chrome.runtime.getURL) ? html` · <a href="${extUrl('about.html')}" target="_blank" rel="noopener">${t('panel.about_link')}</a>` : ''}
       </div>`);
     mountMap();
     // Count the figures up only when a new project appears, not when the same one re-renders.
@@ -1523,6 +1553,7 @@
     markImpact();
     fillPhotos();
     refreshMapLink();
+    syncAddress();
     fillRules(hit);
   }
 
@@ -1553,6 +1584,12 @@
       const next = replaceWith(btn.closest('.alt'), altBlock(kind));
       next.classList.add('fresh');
       next.querySelector('.shuffle').focus();
+    } else if (btn.dataset.example) {
+      search(btn.dataset.example);
+    } else if (act === 'copy-link') {
+      const url = shareUrl();
+      (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(url) : Promise.reject(new Error('no clipboard')))
+        .then(() => toast(t('panel.link_copied')), () => window.prompt(t('panel.link_copy_prompt'), url));
     } else if (act === 'pick-id') {
       const rec = dataCache.rows.find((r) => r.id === btn.dataset.id);
       if (rec) pickProject(rec);
@@ -2266,6 +2303,42 @@
 
   // ---------- start-up ----------
 
+  // ---------- the address: ?zip=47240, ?q=Leesburg, VA, ?project=<tracker id> ----------
+  // On the website the address follows what is on screen, so it can be copied, sent or printed as a QR
+  // code, and opening it shows the same project. Nothing in it is personal: a ZIP code and a project id.
+  const shareUrl = () => {
+    const hit = state.ranked[state.idx];
+    const u = new URL(location.href);
+    u.search = ''; u.hash = '';
+    if (state.origin && state.origin.zip) u.searchParams.set('zip', state.origin.zip);
+    if (hit && (state.idx > 0 || !(state.origin && state.origin.zip))) u.searchParams.set('project', hit.rec.id);
+    return u.toString();
+  };
+  function syncAddress() {
+    if (!WEB || !state.ranked.length) return;
+    try { history.replaceState(null, '', shareUrl()); } catch { /* a sandboxed frame: leave the address alone */ }
+  }
+  async function openFromAddress() {
+    if (!WEB) return false;
+    const q = new URLSearchParams(location.search);
+    const zip = (q.get('zip') || '').replace(/\D/g, '').slice(0, 5);
+    const project = (q.get('project') || '').slice(0, 80);
+    const text = (q.get('q') || '').slice(0, 48);
+    if (zip.length === 5) {
+      await search(zip);
+      const i = project ? state.ranked.findIndex((h) => String(h.rec.id) === project) : -1;
+      if (i > 0) { state.idx = i; await renderResult(); return true; }
+      if (i === 0 || !project) return true;
+    }
+    if (project) {
+      await loadData();
+      const rec = dataCache.rows.find((r) => String(r.id) === project);
+      if (rec) { input.value = rec.name; await pickProject(rec); return true; }
+    }
+    if (text) { await search(text); return true; }
+    return zip.length === 5;
+  }
+
   async function checkPending() {
     const pending = await store.get(PENDING_KEY);
     if (!pending || (!pending.zip && !pending.query) || Date.now() - pending.ts > 2 * 60 * 1000) return;
@@ -2291,8 +2364,8 @@
     inactiveBox.checked = !!p.includeInactive;
     if (SOLO) { drawer.classList.add('solo', 'full'); openDrawer(); }
     else if (p.full) setFull(true, { save: false });
-    setStatus('idle', idleText());
-    await checkPending();
+    showIdle();
+    if (!(await openFromAddress().catch(() => false))) await checkPending();
   })();
 
   if (hasChrome && chrome.runtime && chrome.runtime.onMessage) {

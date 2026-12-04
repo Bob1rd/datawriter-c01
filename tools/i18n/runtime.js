@@ -19,6 +19,9 @@ const DCF_I18N = (() => {
     let saved;
     if (typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local) {
       try { saved = (await chrome.storage.local.get('dcfLang')).dcfLang; } catch { saved = undefined; }
+    } else {
+      // The website keeps the same choice in this site's storage.
+      try { saved = JSON.parse(localStorage.getItem('dcfLang')); } catch { saved = undefined; }
     }
     lang = resolve(saved);
     return lang;

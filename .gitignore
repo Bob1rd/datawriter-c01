@@ -9,3 +9,4 @@ node_modules/
 # Local harness output
 tools/harness/out/
 .cache/
+dist/web/
