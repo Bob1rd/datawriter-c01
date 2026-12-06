@@ -10,3 +10,5 @@ node_modules/
 tools/harness/out/
 .cache/
 dist/web/
+dist/preview/
+dist/preview-files.txt

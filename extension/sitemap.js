@@ -143,7 +143,10 @@ const DCF_SITEMAP = (() => {
           img.style.left = `${tx * TILE - L.ox}px`;
           img.style.top = `${ty * TILE - L.oy}px`;
           img.addEventListener('load', () => img.classList.add('in'), { once: true });
-          img.src = `${SERVICES[L.name]}/${L.z}/${ty}/${((tx % n) + n) % n}`;
+          // A page that may not reach Esri (the self-contained preview) supplies saved tiles instead.
+          const src = api.tileUrl ? api.tileUrl(L.name, L.z, ty, ((tx % n) + n) % n) : `${SERVICES[L.name]}/${L.z}/${ty}/${((tx % n) + n) % n}`;
+          if (!src) { img.remove(); L.imgs.set(id, { complete: true }); continue; }
+          img.src = src;
           L.imgs.set(id, img);
         }
       }
@@ -350,6 +353,8 @@ const DCF_SITEMAP = (() => {
     };
   }
 
-  return { mount, world, SITE_Z };
+  // tileUrl: optional (layer, z, y, x) => address, or '' for no tile. Unset, tiles come from Esri.
+  const api = { mount, world, SITE_Z, tileUrl: null };
+  return api;
 })();
 if (typeof module !== 'undefined') module.exports = DCF_SITEMAP;

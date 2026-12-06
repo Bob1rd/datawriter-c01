@@ -18,6 +18,11 @@ python3 -m http.server 8080 --directory dist/web
 Then open `http://localhost:8080`. Opening `index.html` straight from the folder does not work: browsers
 refuse to load the data files that way.
 
+To look at it inside Claude instead, `node tools/build-preview.mjs` builds a self-contained preview in
+`dist/preview/`: the same site with the tracker's data saved inside it and map pictures saved for one
+example, because a Claude artifact may not reach FracTracker's service or Esri's tiles. Published as an
+artifact it is private to its owner.
+
 **Nothing has been published.** A public website is a release. FracTracker's terms ask for their consent
 first (README, "FracTracker's terms").
 

@@ -84,8 +84,10 @@ h3 { margin: 0; }
 }
 .drawer.open { transform: none; }
 /* Full width: the title and the search share one bar, and the results spread into columns. */
+/* Edge to edge by left and right, not by 100vw: a frame with a scrollbar gutter is narrower than 100vw,
+   and the panel would run off its left side. */
 .drawer.full {
-  width: 100vw; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr);
+  left: 0; width: auto; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr);
 }
 .drawer.full .top { grid-area: 1 / 1; }
 .drawer.full .search { grid-area: 1 / 2; }

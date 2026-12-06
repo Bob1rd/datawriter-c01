@@ -117,6 +117,7 @@ tools/
   follow-up.mjs       writes research/follow-up.md: seats whose successor is not on file yet
   make-worklists.mjs  writes research/worklists/
   build-web.sh        builds the website into dist/web/
+  build-preview.mjs   builds a self-contained preview into dist/preview/, with saved data, for a page that may use no network
   build-zip.sh        packages extension/ into dist/; with --demo, the folder to hand out for "Load unpacked"
   harness/run.mjs     renders both modes in headless Chromium against a stand-in for the tracker
   harness/live.mjs    the same page against the tracker's live service
